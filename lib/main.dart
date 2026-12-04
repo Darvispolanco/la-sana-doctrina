@@ -518,7 +518,8 @@ letterSpacing: 1,
 String dictionaryCategoryFor(String rawCategory) {
   final value = rawCategory.toLowerCase();
 
-  if (value.contains('trinidad') || value.contains('trinitaria')) return 'Trinidad';
+  if (value.contains('trinidad') || value.contains('trinitaria') ||
+      value.contains('teología trinitaria')) return 'Trinidad';
   if (value.contains('cristolog')) return 'Cristología';
   if (value.contains('pneumatolog') || value.contains('espíritu santo')) return 'Pneumatología';
   if (value.contains('escatolog') || value.contains('profecía')) return 'Escatología';
