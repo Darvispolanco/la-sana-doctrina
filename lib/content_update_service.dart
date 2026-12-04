@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:crypto/crypto.dart';
 import 'package:path_provider/path_provider.dart';
+import 'package:flutter/services.dart';
 
 /// Sincroniza documentos de contenido individualmente.
 /// La copia incluida en la APK sigue siendo el respaldo offline.
@@ -140,27 +141,9 @@ class ContentUpdateService {
     }
 
     if (await cachedFile.exists()) return cachedFile.readAsString();
-    return File(fallbackAssetPath).exists()
-        ? await cachedFile.readAsString()
-        : _loadBundledAsset(fallbackAssetPath);
+    return _loadBundledAsset(fallbackAssetPath);
   }
 
-  static Future<String> _loadBundledAsset(String assetPath) async {
-    // Carga diferida para no acoplar el servicio a widgets ni repositorios.
-    final data = await _rootBundleLoad(assetPath);
-    return data;
-  }
-
-  static Future<String> Function(String) _rootBundleLoad = _defaultAssetLoader;
-
-  static Future<String> _defaultAssetLoader(String assetPath) async {
-    throw StateError(
-      'No se configuró el lector de recursos Flutter para $assetPath.',
-    );
-  }
-
-  /// Se configura desde el punto de entrada de la aplicación.
-  static void configureAssetLoader(Future<String> Function(String) loader) {
-    _rootBundleLoad = loader;
-  }
+  static Future<String> _loadBundledAsset(String assetPath) =>
+      rootBundle.loadString(assetPath);
 }
