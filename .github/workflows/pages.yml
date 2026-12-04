@@ -6,6 +6,8 @@ on:
       - main
     paths:
       - 'docs/**'
+      - 'assets/defensa_doctrinal/**'
+      - 'scripts/publish_content.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -30,6 +32,9 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+
+      - name: Build verified partial-content catalog
+        run: python3 scripts/publish_content.py
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4

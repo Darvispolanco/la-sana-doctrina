@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'update_service.dart';
+import 'content_update_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dictionary_extra.dart';
 import 'dictionary_tranche_02.dart';
@@ -909,7 +910,10 @@ class DefensaRepository {
     final docs = await Future.wait(entries.map((entry) async {
       final file = entry['file'] as String;
       final id = entry['id'] as String;
-      final content = await rootBundle.loadString('assets/defensa_doctrinal/$file');
+      final content = await ContentUpdateService.loadText(
+        'defensa/$file',
+        fallbackAssetPath: 'assets/defensa_doctrinal/$file',
+      );
       final firstLine = content.split('\n').first.trim();
       final title = firstLine.replaceFirst(RegExp(r'^#\s*(?:Estudio\s+\d+[.:]?\s*|D-\d{3}[.:]?\s*)', caseSensitive: false), '').trim();
       return DefensaDoc(id: id, title: title.isEmpty ? file : title, file: file, content: content);
@@ -1754,7 +1758,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '6. Conexión a Internet y terceros',
-            'El contenido de estudio incluido en la aplicación está disponible como recursos de la propia aplicación. Se requiere conexión a Internet para cargar anuncios y comprobar actualizaciones. En la versión APK, la función «Actualizar aplicación» consulta la API pública de GitHub para comprobar si existe una versión nueva. Esa solicitud puede transmitir a GitHub la dirección IP y datos técnicos habituales de conexión. Si el usuario elige actualizar, la aplicación descarga el APK y un archivo de verificación desde los activos de una publicación del repositorio público. No se envían a GitHub los estudios guardados ni el contenido personal del dispositivo. GitHub trata los datos de sus servicios conforme a su política de privacidad: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement. Google Mobile Ads es un servicio de terceros y su tratamiento de datos se rige también por la política de privacidad de Google: https://policies.google.com/privacy.',
+            'El contenido incluido en la aplicación conserva una copia local para funcionar sin conexión. Cuando hay Internet, la aplicación puede comprobar actualizaciones de la aplicación y descargar documentos de contenido modificados de forma individual desde GitHub Pages. La sincronización actual cubre los documentos de Defensa de la doctrina; los estudios, evaluaciones y diccionario continúan incluidos en la aplicación. En la versión APK, la función «Actualizar aplicación» consulta la API pública de GitHub para comprobar si existe una versión nueva. Esa solicitud puede transmitir a GitHub la dirección IP y datos técnicos habituales de conexión. Si el usuario elige actualizar, la aplicación descarga el APK y un archivo de verificación desde los activos de una publicación del repositorio público. Las solicitudes de contenido pueden transmitir a GitHub Pages la dirección IP y datos técnicos habituales de conexión. No se envían los estudios guardados ni el contenido personal del dispositivo. GitHub trata los datos de sus servicios conforme a su política de privacidad: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement. Google Mobile Ads es un servicio de terceros y su tratamiento de datos se rige también por la política de privacidad de Google: https://policies.google.com/privacy.',
           ),
           _section(
             '7. Conservación y eliminación',

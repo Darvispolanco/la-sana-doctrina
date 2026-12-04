@@ -38,9 +38,9 @@ La aplicación no incorpora funciones de registro de cuentas ni solicita al usua
 
 ## 6. Conexión a Internet y terceros
 
-El contenido de estudio incluido en la aplicación está disponible como recursos de la propia aplicación. Se requiere conexión a Internet para cargar anuncios y comprobar actualizaciones.
+El contenido incluido en la aplicación conserva una copia local para funcionar sin conexión. Cuando hay Internet, la aplicación puede comprobar actualizaciones de la aplicación y descargar documentos de contenido modificados de forma individual desde GitHub Pages. La sincronización actual cubre los documentos de Defensa de la doctrina; los estudios, evaluaciones y diccionario continúan incluidos en la aplicación.
 
-En la versión APK, la función «Actualizar aplicación» consulta la API pública de GitHub para comprobar si existe una versión nueva. Esa solicitud puede transmitir a GitHub la dirección IP y datos técnicos habituales de conexión. Si el usuario elige actualizar, la aplicación descarga el APK y un archivo de verificación desde los activos de una publicación del repositorio público. No se envían a GitHub los estudios guardados ni el contenido personal del dispositivo.
+En la versión APK, la función «Actualizar aplicación» consulta la API pública de GitHub para comprobar si existe una versión nueva. Esa solicitud puede transmitir a GitHub la dirección IP y datos técnicos habituales de conexión. Si el usuario elige actualizar, la aplicación descarga el APK y un archivo de verificación desde los activos de una publicación del repositorio público. Las solicitudes de contenido pueden transmitir a GitHub Pages la dirección IP y datos técnicos habituales de conexión. No se envían los estudios guardados ni el contenido personal del dispositivo.
 
 GitHub trata los datos de sus servicios conforme a su política de privacidad:
 
