@@ -43,7 +43,7 @@ class ContentUpdateService {
 
       if (await cachedFile.exists()) {
         unawaited(_refreshFile(relativePath, cachedFile, cacheDirectory));
-        return cachedFile.readAsString();
+        return await cachedFile.readAsString();
       }
 
       unawaited(_refreshFile(relativePath, cachedFile, cacheDirectory));
@@ -51,7 +51,7 @@ class ContentUpdateService {
       // Entornos sin almacenamiento/plugin y dispositivos sin acceso conservan assets.
     }
 
-    return rootBundle.loadString(fallbackAssetPath);
+    return await rootBundle.loadString(fallbackAssetPath);
   }
 
   static Future<void> _refreshFile(
