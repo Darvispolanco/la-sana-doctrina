@@ -1740,7 +1740,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '4. Publicidad y servicios de Google',
-            'La aplicación integra Google Mobile Ads (AdMob) para mostrar anuncios. El SDK de anuncios puede recopilar y compartir automáticamente datos como la dirección IP, interacciones con la aplicación y anuncios, información de diagnóstico y rendimiento, e identificadores del dispositivo o de publicidad. La dirección IP puede utilizarse para estimar una ubicación general. Google trata estos datos para prestar, medir y proteger sus servicios publicitarios, de analítica y prevención del fraude, conforme a sus propias condiciones y políticas. La transmisión de los datos del SDK se cifra en tránsito mediante TLS, según la documentación de Google.',
+            'La aplicación integra Google Mobile Ads (AdMob) para mostrar anuncios. El SDK de anuncios puede recopilar y compartir automáticamente datos como la dirección IP, interacciones con la aplicación y anuncios, información de diagnóstico y rendimiento, e identificadores del dispositivo o de publicidad. La dirección IP puede utilizarse para estimar una ubicación general. Google trata estos datos para prestar, medir y proteger sus servicios publicitarios, de analítica y prevención del fraude, conforme a sus propias condiciones y políticas. La transmisión de los datos del SDK se cifra en tránsito mediante TLS, según la documentación de Google. La aplicación utiliza también Google User Messaging Platform (UMP) para actualizar la información de consentimiento en cada inicio. Según la región y los mensajes de privacidad configurados en AdMob, UMP puede mostrar formularios y permitir revisar o modificar preferencias. Cuando UMP indica que se requiere un acceso a opciones de privacidad, este aparece en la sección Acerca de. La aplicación solicita anuncios únicamente cuando UMP indica que pueden solicitarse.',
           ),
           _section(
             '5. Información que la aplicación no solicita',
@@ -1760,7 +1760,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '9. Privacidad de menores',
-            'La aplicación no solicita datos personales para crear una cuenta. La configuración de audiencia, publicidad y consentimiento debe cumplir las normas aplicables de Google Play, Google AdMob y las leyes de los territorios donde se distribuya. La información de esta política se actualizará si cambia el público objetivo o el tratamiento de datos.',
+            'La aplicación no solicita datos personales para crear una cuenta. Google UMP gestiona los formularios y preferencias de consentimiento que correspondan según la configuración de AdMob y la región. La configuración de audiencia, publicidad y consentimiento debe cumplir las normas aplicables de Google Play, Google AdMob y las leyes de los territorios donde se distribuya. La información de esta política se actualizará si cambia el público objetivo o el tratamiento de datos.',
           ),
           _section(
             '10. Cambios en esta política',
