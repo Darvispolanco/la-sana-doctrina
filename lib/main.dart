@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'update_service.dart';
+import 'content_update_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dictionary_extra.dart';
 import 'dictionary_tranche_02.dart';
@@ -909,7 +910,10 @@ class DefensaRepository {
     final docs = await Future.wait(entries.map((entry) async {
       final file = entry['file'] as String;
       final id = entry['id'] as String;
-      final content = await rootBundle.loadString('assets/defensa_doctrinal/$file');
+      final content = await ContentUpdateService.loadText(
+        'defensa/$file',
+        fallbackAssetPath: 'assets/defensa_doctrinal/$file',
+      );
       final firstLine = content.split('\n').first.trim();
       final title = firstLine.replaceFirst(RegExp(r'^#\s*(?:Estudio\s+\d+[.:]?\s*|D-\d{3}[.:]?\s*)', caseSensitive: false), '').trim();
       return DefensaDoc(id: id, title: title.isEmpty ? file : title, file: file, content: content);
