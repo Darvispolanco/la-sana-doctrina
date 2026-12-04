@@ -50,6 +50,24 @@ jobs:
             cp -R /tmp/la_sana_doctrina_android/android ./android
           fi
 
+      - name: Configure sideload updater only for distributed Debug APK
+        run: |
+          set -euo pipefail
+          mkdir -p android/app/src/debug android/app/src/release
+          cat > android/app/src/debug/AndroidManifest.xml <<'XML'
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+              <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+          </manifest>
+          XML
+          cat > android/app/src/release/AndroidManifest.xml <<'XML'
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:tools="http://schemas.android.com/tools">
+              <uses-permission
+                  android:name="android.permission.REQUEST_INSTALL_PACKAGES"
+                  tools:node="remove" />
+          </manifest>
+          XML
+
       - name: Apply La Sana Doctrina launcher icon
         run: |
           set -euo pipefail
