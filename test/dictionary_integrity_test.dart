@@ -64,6 +64,12 @@ void main() {
     expect(grouped.length, greaterThanOrEqualTo(10));
     expect(grouped.length, lessThanOrEqualTo(20));
     expect(grouped.values.every((count) => count > 0), isTrue);
+    expect(grouped.containsKey('Trinidad'), isTrue);
+    expect(grouped.containsKey('Cristología'), isTrue);
+    expect(grouped.containsKey('Pneumatología'), isTrue);
+    expect(grouped.containsKey('Hermenéutica y estudio bíblico'), isTrue);
+    expect(grouped.containsKey('Salvación y soteriología'), isTrue);
+    expect(dictionaryCategoryFor('Teología trinitaria'), 'Trinidad');
   });
 
   test('el diccionario visible integra sus colecciones sin duplicados', () {
