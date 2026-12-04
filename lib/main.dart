@@ -520,9 +520,10 @@ String dictionaryCategoryFor(String rawCategory) {
 
   if (value.contains('trinidad') || value.contains('trinitaria') ||
       value.contains('teología trinitaria')) return 'Trinidad';
-  if (value.contains('cristolog')) return 'Cristología';
+  if (value.contains('cristolog') || value.contains('enseñanza de jesús')) return 'Cristología';
   if (value.contains('pneumatolog') || value.contains('espíritu santo')) return 'Pneumatología';
   if (value.contains('escatolog') || value.contains('profecía')) return 'Escatología';
+  if (value.contains('pacto bíblico')) return 'Teología bíblica';
   if (value.contains('soteriolog') || value.contains('salvación') ||
       value.contains('redención') || value.contains('pacto')) return 'Salvación y soteriología';
   if (value.contains('hermenéut') || value.contains('interpretación') ||
@@ -531,7 +532,8 @@ String dictionaryCategoryFor(String rawCategory) {
   if (value.contains('historia')) return 'Historia bíblica y doctrinal';
   if (value.contains('eclesiolog') || value.contains('iglesia') ||
       value.contains('ministerio') || value.contains('misión') ||
-      value.contains('culto')) return 'Iglesia, culto y misión';
+      value.contains('culto') || value.contains('educación cristiana') ||
+      value.contains('práctica de la iglesia')) return 'Iglesia, culto y misión';
   if (value.contains('antropolog')) return 'Antropología bíblica';
   if (value.contains('ética')) return 'Ética cristiana';
   if (value.contains('adoración') || value.contains('oración') ||
@@ -540,10 +542,13 @@ String dictionaryCategoryFor(String rawCategory) {
       value.contains('revelación') || value.contains('transmisión bíblica')) return 'Escritura, revelación y canon';
   if (value.contains('atributos') || value.contains('providencia') ||
       value.contains('teología propia') || value.contains('teología sistemática')) return 'Teología propia y atributos divinos';
-  if (value.contains('apologética') || value.contains('errores doctrinales')) return 'Doctrina y apologética';
+  if (value.contains('apologética') || value.contains('errores doctrinales') ||
+      value.contains('defensa') || value.contains('movimientos') ||
+      value.contains('controversias') || value.contains('discernimiento') ||
+      value.contains('polémica')) return 'Doctrina y apologética';
   // Debe evaluarse antes de la regla general «biblia».
   if (value.contains('teología bíblica')) return 'Teología bíblica';
-  if (value.contains('biblia')) return 'Biblia y estudio bíblico';
+  if (value.contains('biblia') || value.contains('personajes bíblicos')) return 'Biblia y estudio bíblico';
   return 'Doctrina y teología';
 }
 
