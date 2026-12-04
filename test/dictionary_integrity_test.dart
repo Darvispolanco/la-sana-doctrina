@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:la_sana_doctrina/main.dart' show dictionaryTerms;
+import 'package:la_sana_doctrina/main.dart' show dictionaryTerms, dictionaryCategoryFor;
 import 'package:la_sana_doctrina/dictionary_extra.dart';
 import 'package:la_sana_doctrina/dictionary_tranche_02.dart';
 import 'package:la_sana_doctrina/dictionary_tranche_03.dart';
@@ -51,6 +51,20 @@ void main() {
       expect(context.key.trim(), isNotEmpty);
       expect(context.value.trim(), isNotEmpty);
     }
+  });
+
+  test('todas las entradas quedan asignadas a categorías temáticas pobladas', () {
+    final grouped = <String, int>{};
+    for (final entry in dictionaryTerms) {
+      final category = dictionaryCategoryFor(entry.category);
+      expect(category.trim(), isNotEmpty,
+          reason: 'El término ${entry.term} no tiene categoría.');
+      grouped.update(category, (count) => count + 1, ifAbsent: () => 1);
+    }
+
+    expect(grouped.length, greaterThanOrEqualTo(10));
+    expect(grouped.length, lessThanOrEqualTo(20));
+    expect(grouped.values.every((count) => count > 0), isTrue);
   });
 
   test('el diccionario visible integra sus colecciones sin duplicados', () {
