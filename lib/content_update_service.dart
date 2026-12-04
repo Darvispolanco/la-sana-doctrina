@@ -111,7 +111,6 @@ class ContentUpdateService {
         // Escritura atómica: la copia anterior permanece intacta hasta validar.
         final temporary = File('${cachedFile.path}.tmp');
         await temporary.writeAsBytes(bytes, flush: true);
-        if (await cachedFile.exists()) await cachedFile.delete();
         await temporary.rename(cachedFile.path);
       } finally {
         client.close(force: true);
@@ -177,7 +176,6 @@ class ContentUpdateService {
 
         final temporary = File('${cachedManifest.path}.tmp');
         await temporary.writeAsBytes(bytes, flush: true);
-        if (await cachedManifest.exists()) await cachedManifest.delete();
         await temporary.rename(cachedManifest.path);
         return decoded;
       } finally {
