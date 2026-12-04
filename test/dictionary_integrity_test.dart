@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:la_sana_doctrina/main.dart' show dictionaryTerms;
+import 'package:la_sana_doctrina/main.dart' show dictionaryTerms, dictionaryCategoryFor;
 import 'package:la_sana_doctrina/dictionary_extra.dart';
 import 'package:la_sana_doctrina/dictionary_tranche_02.dart';
 import 'package:la_sana_doctrina/dictionary_tranche_03.dart';
@@ -51,6 +51,37 @@ void main() {
       expect(context.key.trim(), isNotEmpty);
       expect(context.value.trim(), isNotEmpty);
     }
+  });
+
+  test('todas las entradas quedan asignadas a categorías temáticas pobladas', () {
+    final grouped = <String, int>{};
+    for (final entry in dictionaryTerms) {
+      final category = dictionaryCategoryFor(entry.category);
+      expect(category.trim(), isNotEmpty,
+          reason: 'El término ${entry.term} no tiene categoría.');
+      grouped.update(category, (count) => count + 1, ifAbsent: () => 1);
+    }
+    expect(grouped.length, greaterThanOrEqualTo(10));
+    expect(grouped.length, lessThanOrEqualTo(20));
+    expect(grouped.values.every((count) => count > 0), isTrue);
+    expect(grouped.containsKey('Trinidad'), isTrue);
+    expect(grouped.containsKey('Cristología'), isTrue);
+    expect(grouped.containsKey('Pneumatología'), isTrue);
+    expect(grouped.containsKey('Hermenéutica y estudio bíblico'), isTrue);
+    expect(grouped.containsKey('Salvación y soteriología'), isTrue);
+    expect(dictionaryCategoryFor('Teología trinitaria'), 'Trinidad');
+    expect(dictionaryCategoryFor('Teología bíblica'), 'Teología bíblica');
+    expect(dictionaryCategoryFor('Biblia y lenguas'), 'Lenguas bíblicas');
+    expect(dictionaryCategoryFor('Movimientos contemporáneos'), 'Doctrina y apologética');
+    expect(dictionaryCategoryFor('Movimientos y controversias'), 'Doctrina y apologética');
+    expect(dictionaryCategoryFor('Defensa de la fe'), 'Doctrina y apologética');
+    expect(dictionaryCategoryFor('Polémica teológica'), 'Doctrina y apologética');
+    expect(dictionaryCategoryFor('Educación cristiana'), 'Iglesia, culto y misión');
+    expect(dictionaryCategoryFor('Práctica de la iglesia'), 'Iglesia, culto y misión');
+    expect(dictionaryCategoryFor('Personajes bíblicos'), 'Biblia y estudio bíblico');
+    expect(dictionaryCategoryFor('Pacto bíblico'), 'Teología bíblica');
+    expect(dictionaryCategoryFor('Pacto y salvación'), 'Salvación y soteriología');
+    expect(dictionaryCategoryFor('Enseñanza de Jesús'), 'Cristología');
   });
 
   test('el diccionario visible integra sus colecciones sin duplicados', () {

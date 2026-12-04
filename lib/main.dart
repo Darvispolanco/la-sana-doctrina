@@ -514,6 +514,44 @@ letterSpacing: 1,
 }
 }
 
+/// Agrupa las etiquetas históricas en categorías temáticas consistentes.
+String dictionaryCategoryFor(String rawCategory) {
+  final value = rawCategory.toLowerCase();
+
+  if (value.contains('trinidad') || value.contains('trinitaria') ||
+      value.contains('teología trinitaria')) return 'Trinidad';
+  if (value.contains('cristolog') || value.contains('enseñanza de jesús')) return 'Cristología';
+  if (value.contains('pneumatolog') || value.contains('espíritu santo')) return 'Pneumatología';
+  if (value.contains('escatolog') || value.contains('profecía')) return 'Escatología';
+  if (value.contains('pacto bíblico')) return 'Teología bíblica';
+  if (value.contains('soteriolog') || value.contains('salvación') ||
+      value.contains('redención') || value.contains('pacto')) return 'Salvación y soteriología';
+  if (value.contains('hermenéut') || value.contains('interpretación') ||
+      value.contains('estudio bíblico')) return 'Hermenéutica y estudio bíblico';
+  if (value.contains('lenguas bíblicas') || value.contains('biblia y lenguas')) return 'Lenguas bíblicas';
+  if (value.contains('historia')) return 'Historia bíblica y doctrinal';
+  if (value.contains('eclesiolog') || value.contains('iglesia') ||
+      value.contains('ministerio') || value.contains('misión') ||
+      value.contains('culto') || value.contains('educación cristiana') ||
+      value.contains('práctica de la iglesia')) return 'Iglesia, culto y misión';
+  if (value.contains('antropolog')) return 'Antropología bíblica';
+  if (value.contains('ética')) return 'Ética cristiana';
+  if (value.contains('adoración') || value.contains('oración') ||
+      value.contains('espiritualidad') || value.contains('vida cristiana')) return 'Vida cristiana y espiritualidad';
+  if (value.contains('canon') || value.contains('escritura') ||
+      value.contains('revelación') || value.contains('transmisión bíblica')) return 'Escritura, revelación y canon';
+  if (value.contains('atributos') || value.contains('providencia') ||
+      value.contains('teología propia') || value.contains('teología sistemática')) return 'Teología propia y atributos divinos';
+  if (value.contains('apologética') || value.contains('errores doctrinales') ||
+      value.contains('defensa') || value.contains('movimientos') ||
+      value.contains('controversias') || value.contains('discernimiento') ||
+      value.contains('polémica')) return 'Doctrina y apologética';
+  // Debe evaluarse antes de la regla general «biblia».
+  if (value.contains('teología bíblica')) return 'Teología bíblica';
+  if (value.contains('biblia') || value.contains('personajes bíblicos')) return 'Biblia y estudio bíblico';
+  return 'Doctrina y teología';
+}
+
 String _dictionarySortKey(String value) => value.toLowerCase().replaceAll(RegExp('[áàä]'), 'a').replaceAll(RegExp('[éèë]'), 'e').replaceAll(RegExp('[íìï]'), 'i').replaceAll(RegExp('[óòö]'), 'o').replaceAll(RegExp('[úùü]'), 'u').replaceAll('ñ', 'n~');
 
 class DictionaryTerm {
@@ -660,7 +698,10 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
   String category = 'Todas';
 
   List<String> get categories {
-    final values = dictionaryTerms.map((term) => term.category).toSet().toList()
+    final values = dictionaryTerms
+        .map((term) => dictionaryCategoryFor(term.category))
+        .toSet()
+        .toList()
       ..sort();
     return ['Todas', ...values];
   }
@@ -669,7 +710,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
   Widget build(BuildContext context) {
     final normalized = _dictionarySortKey(query.trim());
     final filtered = dictionaryTerms.where((term) {
-      final matchesCategory = category == 'Todas' || term.category == category;
+      final matchesCategory = category == 'Todas' || dictionaryCategoryFor(term.category) == category;
       final searchableText = _dictionarySortKey([
         term.term,
         term.definition,
@@ -746,7 +787,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                   term.term,
                   style: const TextStyle(fontWeight: FontWeight.w700),
                 ),
-                subtitle: Text(term.category),
+                subtitle: Text(dictionaryCategoryFor(term.category)),
                 children: [
                   Padding(
                     padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
