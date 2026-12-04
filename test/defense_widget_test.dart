@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:la_sana_doctrina/main.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -7,6 +8,13 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   setUp(() {
+    TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+        .setMockMethodCallHandler(
+      const MethodChannel('plugins.flutter.io/path_provider'),
+      (call) async => throw MissingPluginException(
+        'El almacenamiento de archivos no se usa en esta prueba.',
+      ),
+    );
     SharedPreferences.setMockInitialValues({});
     SavedStudyStore.saved.value = <String>{};
   });
