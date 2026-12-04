@@ -19,6 +19,7 @@ export 'study_data.dart';
 export 'quiz_data.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 const bool adsEnabled = bool.fromEnvironment('ENABLE_ADS', defaultValue: true);
+const bool githubUpdaterEnabled = bool.fromEnvironment('ENABLE_GITHUB_UPDATER', defaultValue: false);
 
 final ValueNotifier<bool> privacyOptionsRequired = ValueNotifier<bool>(false);
 
@@ -1625,7 +1626,7 @@ class AboutPage extends StatelessWidget {
             subtitle: Text('0.1.0'),
           ),
           const SizedBox(height: 8),
-          const AppUpdateTile(),
+          if (githubUpdaterEnabled) const AppUpdateTile(),
           const Divider(height: 28),
           Card(
             child: ListTile(
