@@ -514,6 +514,37 @@ letterSpacing: 1,
 }
 }
 
+/// Agrupa las etiquetas históricas en categorías temáticas consistentes.
+String dictionaryCategoryFor(String rawCategory) {
+  final value = rawCategory.toLowerCase();
+
+  if (value.contains('trinidad') || value.contains('trinitaria')) return 'Trinidad';
+  if (value.contains('cristolog')) return 'Cristología';
+  if (value.contains('pneumatolog') || value.contains('espíritu santo')) return 'Pneumatología';
+  if (value.contains('escatolog') || value.contains('profecía')) return 'Escatología';
+  if (value.contains('soteriolog') || value.contains('salvación') ||
+      value.contains('redención') || value.contains('pacto')) return 'Salvación y soteriología';
+  if (value.contains('hermenéut') || value.contains('interpretación') ||
+      value.contains('estudio bíblico')) return 'Hermenéutica y estudio bíblico';
+  if (value.contains('lenguas bíblicas') || value.contains('biblia y lenguas')) return 'Lenguas bíblicas';
+  if (value.contains('historia')) return 'Historia bíblica y doctrinal';
+  if (value.contains('eclesiolog') || value.contains('iglesia') ||
+      value.contains('ministerio') || value.contains('misión') ||
+      value.contains('culto')) return 'Iglesia, culto y misión';
+  if (value.contains('antropolog')) return 'Antropología bíblica';
+  if (value.contains('ética')) return 'Ética cristiana';
+  if (value.contains('adoración') || value.contains('oración') ||
+      value.contains('espiritualidad') || value.contains('vida cristiana')) return 'Vida cristiana y espiritualidad';
+  if (value.contains('canon') || value.contains('escritura') ||
+      value.contains('revelación') || value.contains('transmisión bíblica')) return 'Escritura, revelación y canon';
+  if (value.contains('atributos') || value.contains('providencia') ||
+      value.contains('teología propia') || value.contains('teología sistemática')) return 'Teología propia y atributos divinos';
+  if (value.contains('apologética') || value.contains('errores doctrinales')) return 'Doctrina y apologética';
+  if (value.contains('teología bíblica')) return 'Teología bíblica';
+  if (value.contains('biblia')) return 'Biblia y estudio bíblico';
+  return 'Doctrina y teología';
+}
+
 String _dictionarySortKey(String value) => value.toLowerCase().replaceAll(RegExp('[áàä]'), 'a').replaceAll(RegExp('[éèë]'), 'e').replaceAll(RegExp('[íìï]'), 'i').replaceAll(RegExp('[óòö]'), 'o').replaceAll(RegExp('[úùü]'), 'u').replaceAll('ñ', 'n~');
 
 class DictionaryTerm {
@@ -660,7 +691,10 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
   String category = 'Todas';
 
   List<String> get categories {
-    final values = dictionaryTerms.map((term) => term.category).toSet().toList()
+    final values = dictionaryTerms
+        .map((term) => dictionaryCategoryFor(term.category))
+        .toSet()
+        .toList()
       ..sort();
     return ['Todas', ...values];
   }
@@ -669,7 +703,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
   Widget build(BuildContext context) {
     final normalized = _dictionarySortKey(query.trim());
     final filtered = dictionaryTerms.where((term) {
-      final matchesCategory = category == 'Todas' || term.category == category;
+      final matchesCategory = category == 'Todas' || dictionaryCategoryFor(term.category) == category;
       final searchableText = _dictionarySortKey([
         term.term,
         term.definition,
