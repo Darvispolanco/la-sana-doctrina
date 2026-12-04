@@ -1,29 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
 <defs>
- <radialGradient id="b" cx="50%" cy="38%" r="72%"><stop stop-color="#21456c"/><stop offset=".62" stop-color="#14243a"/><stop offset="1" stop-color="#050d18"/></radialGradient>
- <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0c1"/><stop offset=".45" stop-color="#d5b46a"/><stop offset="1" stop-color="#86551d"/></linearGradient>
- <linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#c7b18b"/></linearGradient>
- <radialGradient id="light"><stop stop-color="#ffe6a0" stop-opacity=".8"/><stop offset="1" stop-color="#e5b85c" stop-opacity="0"/></radialGradient>
- <filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter>
+ <radialGradient id="night" cx="50%" cy="36%" r="72%"><stop stop-color="#214c78"/><stop offset=".58" stop-color="#102b4b"/><stop offset="1" stop-color="#030b17"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1bd"/><stop offset=".42" stop-color="#e2bd65"/><stop offset="1" stop-color="#95601f"/></linearGradient>
+ <linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffef5"/><stop offset="1" stop-color="#c9b58e"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#fff0b1" stop-opacity=".9"/><stop offset="1" stop-color="#f2c86d" stop-opacity="0"/></radialGradient>
+ <clipPath id="disc"><circle cx="512" cy="512" r="478"/></clipPath>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
 </defs>
-<circle cx="512" cy="512" r="512" fill="#06101d"/><circle cx="512" cy="512" r="493" fill="url(#b)" stroke="url(#g)" stroke-width="18"/><circle cx="512" cy="512" r="467" fill="none" stroke="#e4c477" stroke-opacity=".55" stroke-width="3"/>
-<circle cx="512" cy="390" r="340" fill="url(#light)"/>
-<g stroke="#e9c778" stroke-opacity=".2" stroke-width="8"><path d="M512 70v330M300 110l135 280M724 110L589 390M140 310l290 100M884 310L594 410"/></g>
-<!-- cross -->
-<path d="M478 116h68v260h-68zM395 207h234v66H395z" fill="url(#g)" stroke="#fff0bc" stroke-width="5"/>
-<!-- dove -->
-<path d="M700 205q45-62 95-18-31 4-42 30 48-10 70 28-40-10-64 18-16 19-48 8l-43-26 20-22-42-10 27-19z" fill="#fff9ea" stroke="url(#g)" stroke-width="5"/>
-<!-- bible shadow -->
-<ellipse cx="512" cy="600" rx="382" ry="84" fill="#000" opacity=".4" filter="url(#shadow)"/>
-<!-- open bible -->
-<path d="M126 420Q310 335 497 437v235Q300 565 126 682z" fill="url(#p)" stroke="url(#g)" stroke-width="13"/>
-<path d="M898 420Q714 335 527 437v235Q724 565 898 682z" fill="url(#p)" stroke="url(#g)" stroke-width="13"/>
-<path d="M512 438v237" stroke="#98703a" stroke-width="13"/>
-<g fill="none" stroke="#988365" stroke-width="5" opacity=".65"><path d="M165 463q140-52 290 2M160 510q145-52 295 2M155 557q150-52 300 2M151 604q150-52 304 2M570 465q145-52 290 2M570 512q145-52 290 2M570 559q145-52 290 2M570 606q145-52 290 2"/></g>
-<path d="M512 670l-22 88 22 20 22-20z" fill="url(#g)"/>
-<!-- title plaque -->
-<path d="M92 718Q512 676 932 718v188Q512 963 92 906z" fill="#071426" stroke="url(#g)" stroke-width="10"/>
-<path d="M160 735h704M160 891h704" stroke="#d5b46a" stroke-width="3" opacity=".8"/>
-<text x="512" y="798" text-anchor="middle" fill="#fff4d6" font-family="Georgia,serif" font-size="72" font-weight="bold" letter-spacing="3">LA SANA</text>
-<text x="512" y="872" text-anchor="middle" fill="url(#g)" font-family="Georgia,serif" font-size="78" font-weight="bold" letter-spacing="1">DOCTRINA</text>
+<circle cx="512" cy="512" r="512" fill="#020916"/>
+<circle cx="512" cy="512" r="493" fill="url(#night)" stroke="url(#gold)" stroke-width="18"/>
+<circle cx="512" cy="512" r="472" fill="none" stroke="#f1d58e" stroke-opacity=".55" stroke-width="4"/>
+<g clip-path="url(#disc)">
+ <circle cx="512" cy="410" r="365" fill="url(#glow)"/>
+ <!-- Tierra y horizonte -->
+ <circle cx="512" cy="440" r="330" fill="#0b2543" stroke="#4b9ed2" stroke-width="9"/>
+ <path d="M190 430Q512 260 834 430" fill="none" stroke="#77c7ef" stroke-width="12" opacity=".8"/>
+ <path d="M214 455Q512 330 810 455M245 500Q512 400 779 500" fill="none" stroke="#5e9fc6" stroke-width="5" opacity=".55"/>
+ <path d="M310 160Q255 280 300 405l75 28 30-58 65-27-8-77-71-31-26-71zM655 188l-30 65 44 43-17 57 81 45 50-56-25-90-57-52zM430 475l55-28 60 24 45 66-38 65-80-12-42-57z" fill="#397c9b" opacity=".38"/>
+ <!-- Resplandor central -->
+ <ellipse cx="512" cy="330" rx="190" ry="260" fill="url(#glow)"/>
+ <!-- Cruz -->
+ <path d="M480 116h64v300h-64zM374 220h276v64H374z" fill="url(#gold)" stroke="#fff0c2" stroke-width="5"/>
+ <!-- Paloma -->
+ <path d="M700 190q44-59 94-17-30 4-42 29 48-10 70 28-40-10-64 18-17 19-49 8l-43-26 20-22-42-10 27-19z" fill="#fffdf4" stroke="url(#gold)" stroke-width="5"/>
+ <!-- Biblia -->
+ <ellipse cx="512" cy="650" rx="390" ry="76" fill="#000" opacity=".45" filter="url(#soft)"/>
+ <path d="M120 444Q310 355 498 460v220Q300 580 120 690z" fill="url(#page)" stroke="url(#gold)" stroke-width="14"/>
+ <path d="M904 444Q714 355 526 460v220Q724 580 904 690z" fill="url(#page)" stroke="url(#gold)" stroke-width="14"/>
+ <path d="M512 460v222" stroke="#8f6b38" stroke-width="14"/>
+ <g fill="none" stroke="#9e8a69" stroke-width="5" opacity=".65"><path d="M160 485q140-52 295 2M155 532q145-52 300 2M150 579q150-52 305 2M145 626q150-52 310 2M569 487q145-52 295 2M569 534q145-52 295 2M569 581q145-52 295 2M569 628q145-52 295 2"/></g>
+ <!-- Placa -->
+ <path d="M76 718Q512 674 948 718v210Q512 986 76 928z" fill="#061326" stroke="url(#gold)" stroke-width="11"/>
+ <path d="M135 739h754M135 911h754" stroke="#d5b46a" stroke-width="4" opacity=".85"/>
+ <text x="512" y="805" text-anchor="middle" fill="#fff5dc" font-family="Georgia,serif" font-size="77" font-weight="bold" letter-spacing="3">LA SANA</text>
+ <text x="512" y="883" text-anchor="middle" fill="url(#gold)" font-family="Georgia,serif" font-size="83" font-weight="bold" letter-spacing="1">DOCTRINA</text>
+</g>
 </svg>
