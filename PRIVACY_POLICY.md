@@ -28,6 +28,8 @@ La aplicación integra **Google Mobile Ads (AdMob)** para mostrar anuncios. El S
 
 Google trata estos datos para prestar, medir y proteger sus servicios publicitarios, de analítica y prevención del fraude, conforme a sus propias condiciones y políticas. Google indica que la transmisión de los datos recopilados por Google Mobile Ads se cifra en tránsito mediante TLS.
 
+La aplicación utiliza también el SDK de Google User Messaging Platform (UMP) para actualizar la información de consentimiento en cada inicio. Según la región y los mensajes de privacidad configurados en AdMob, UMP puede mostrar formularios de consentimiento y permitir revisar o modificar preferencias. Cuando UMP indica que se requiere un acceso a opciones de privacidad, este aparece en la sección Acerca de. La aplicación solicita anuncios únicamente cuando UMP indica que pueden solicitarse.
+
 La información concreta puede variar según la versión del SDK, la configuración de anuncios y las funciones habilitadas. El responsable de la aplicación debe revisar la documentación vigente de Google y reflejar la configuración final en la sección Seguridad de los datos de Google Play.
 
 ## 5. Información que la aplicación no solicita
@@ -56,7 +58,7 @@ Google indica que los datos recopilados por Google Mobile Ads se transmiten cifr
 
 ## 9. Privacidad de menores
 
-La aplicación no solicita datos personales para crear una cuenta. La configuración de audiencia, publicidad y consentimiento debe cumplir las normas aplicables de Google Play, Google AdMob y las leyes de los territorios donde se distribuya.
+La aplicación no solicita datos personales para crear una cuenta. Google UMP gestiona los formularios y preferencias de consentimiento que correspondan según la configuración de AdMob y la región. La configuración de audiencia, publicidad y consentimiento debe cumplir las normas aplicables de Google Play, Google AdMob y las leyes de los territorios donde se distribuya.
 
 La información de esta política se actualizará si cambia el público objetivo o el tratamiento de datos. Antes de publicar, el responsable debe verificar que la configuración de anuncios y consentimiento sea adecuada para la audiencia declarada y los territorios de distribución.
 
