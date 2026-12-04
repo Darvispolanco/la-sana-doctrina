@@ -360,8 +360,12 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           set -euo pipefail
+          UPDATER_FLAG=false
+          if [ "${ANDROID_SIGNING_CONFIGURED:-false}" = "true" ]; then
+            UPDATER_FLAG=true
+          fi
           for attempt in 1 2 3; do
-            if flutter build apk --debug --dart-define=USE_PRODUCTION_ADS=true --dart-define=ENABLE_GITHUB_UPDATER=true --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
+            if flutter build apk --debug --dart-define=USE_PRODUCTION_ADS=true --dart-define=ENABLE_GITHUB_UPDATER="${UPDATER_FLAG}" --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
               exit 0
             fi
             if [ "$attempt" -lt 3 ]; then
