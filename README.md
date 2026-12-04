@@ -17,7 +17,7 @@ Aplicación Flutter para formación bíblica y defensa de la doctrina cristiana,
 - **Diccionario teológico:** catálogo ampliado de 658 términos con definiciones, contexto y referencias bíblicas.
 - **Evaluaciones:** 50 evaluaciones de 20 preguntas cada una. La curación editorial de las preguntas sigue en proceso; el número total no significa que todos los reactivos hayan sido revisados individualmente.
 - **Guardados:** conserva localmente los identificadores de estudios y documentos de Defensa mediante `shared_preferences`.
-- **Anuncios:** Google Mobile Ads está integrado. El identificador de aplicación y la unidad de banner se configuran en el flujo de GitHub Actions; Debug usa el ID oficial de prueba y Release usa la unidad configurada para producción. La publicación requiere revisión de consentimiento, privacidad y aprobación de AdMob.
+- **Anuncios:** Google Mobile Ads está integrado. El identificador de aplicación y la unidad de banner se configuran en el flujo de GitHub Actions. Las compilaciones distribuidas por CI (APK Debug y AAB de Play Store) habilitan explícitamente la unidad de anuncios de producción; las compilaciones locales usan el ID oficial de prueba. La publicación requiere revisión de consentimiento, privacidad y aprobación de AdMob.
 - **Uso sin conexión:** los estudios, documentos de Defensa y diccionario están incluidos como recursos locales; los anuncios requieren conexión. No hay un buscador bíblico independiente ni una Biblia completa integrada.
 
 No se incluye una sección de enseñanzas en audio ni una traducción bíblica completa integrada.
@@ -41,6 +41,4 @@ El identificador Android configurado por el flujo es `com.lasanadoctrina.la_sana
 
 ## Estado
 
-El proyecto continúa en desarrollo. La rama de trabajo y las comprobaciones más recientes se encuentran en el pull request:
-
-https://github.com/Darvispolanco/la-sana-doctrina/pull/117
+El proyecto continúa en preparación para su publicación. La rama principal contiene la integración del trabajo del pull request #117. La publicación en Google Play todavía requiere completar las declaraciones de Play Console, la configuración de privacidad y consentimiento publicitario, y la revisión final de la ficha.
