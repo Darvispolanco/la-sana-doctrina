@@ -422,6 +422,33 @@ jobs:
             )
           fi
 
+      - name: Prepare APK for in-app updates
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        run: |
+          set -euo pipefail
+          OUT="build/app/outputs/flutter-apk"
+          cp "${OUT}"/LaSanaDoctrina-*-debug.apk "${OUT}/LaSanaDoctrina-latest.apk"
+          (
+            cd "${OUT}"
+            sha256sum "LaSanaDoctrina-latest.apk" > "LaSanaDoctrina-latest.apk.sha256"
+          )
+
+      - name: Publish in-app update on GitHub Releases
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1.0-build${{ github.run_number }}
+          name: La Sana Doctrina 0.1.0 (build ${{ github.run_number }})
+          body: |
+            Actualización oficial de La Sana Doctrina.
+            Build: ${{ github.run_number }}
+            Instala esta versión desde la opción «Actualizar aplicación» dentro de la app.
+          files: |
+            build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk
+            build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk.sha256
+          make_latest: true
+          fail_on_unmatched_files: true
+
       - name: Upload debug APK
         uses: actions/upload-artifact@v6
         with:
