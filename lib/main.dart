@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'update_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dictionary_extra.dart';
 import 'dictionary_tranche_02.dart';
@@ -1623,6 +1624,8 @@ class AboutPage extends StatelessWidget {
             title: Text('Versión'),
             subtitle: Text('0.1.0'),
           ),
+          const SizedBox(height: 8),
+          const AppUpdateTile(),
           const Divider(height: 28),
           Card(
             child: ListTile(
