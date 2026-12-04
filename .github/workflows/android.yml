@@ -88,7 +88,9 @@ jobs:
           manifest = Path('android/app/src/main/AndroidManifest.xml')
           source = manifest.read_text()
           app_id = 'com.google.android.gms.ads.APPLICATION_ID'
-          provider = 'com.google.android.gms.ads.MobileAdsInitProvider'
+          ads_provider = 'com.google.android.gms.ads.MobileAdsInitProvider'
+          startup_provider = 'androidx.startup.InitializationProvider'
+          work_initializer = 'androidx.work.WorkManagerInitializer'
 
           if app_id not in source:
               raise SystemExit('AdMob App ID metadata is required and must remain in the manifest')
@@ -100,19 +102,39 @@ jobs:
                   1,
               )
 
-          removal = '''
+          # El SDK de anuncios se inicializa desde Dart, después de que Flutter
+          # ya mostró la interfaz. Evita su ContentProvider automático.
+          ads_removal = '''
                   <provider
                       android:name="com.google.android.gms.ads.MobileAdsInitProvider"
                       tools:node="remove" />
           '''
-          if provider not in source:
-              source = source.replace('</application>', removal + '    </application>', 1)
+          if ads_provider not in source:
+              source = source.replace('</application>', ads_removal + '    </application>', 1)
+
+          # WorkManager no se utiliza directamente en la aplicación. Su
+          # inicializador automático crea WorkDatabase antes de ejecutar
+          # Flutter y provoca el cierre observado en algunos dispositivos.
+          # Se conserva AndroidX Startup para los demás inicializadores.
+          work_removal = '''
+                  <provider
+                      android:name="androidx.startup.InitializationProvider"
+                      android:authorities="${applicationId}.androidx-startup"
+                      android:exported="false"
+                      tools:node="merge">
+                      <meta-data
+                          android:name="androidx.work.WorkManagerInitializer"
+                          tools:node="remove" />
+                  </provider>
+          '''
+          if work_initializer not in source:
+              source = source.replace('</application>', work_removal + '    </application>', 1)
 
           manifest.write_text(source)
 
-          if app_id not in source or provider not in source:
-              raise SystemExit('Safe AdMob startup configuration was not applied')
-          print('AdMob keeps its App ID but initializes only from Dart after Flutter starts.')
+          if app_id not in source or ads_provider not in source or work_initializer not in source:
+              raise SystemExit('Safe Android startup configuration was not applied')
+          print('AdMob and WorkManager automatic startup are disabled; Flutter starts first.')
           PY
 
       - name: Configure app identity and Android 16 target
