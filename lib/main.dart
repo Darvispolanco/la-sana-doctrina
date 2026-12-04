@@ -19,17 +19,94 @@ export 'quiz_data.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 const bool adsEnabled = bool.fromEnvironment('ENABLE_ADS', defaultValue: true);
 
+final ValueNotifier<bool> privacyOptionsRequired = ValueNotifier<bool>(false);
+
+Future<void> _refreshPrivacyOptionsRequirement() async {
+  try {
+    final status = await ConsentInformation.instance
+        .getPrivacyOptionsRequirementStatus();
+    privacyOptionsRequired.value =
+        status == PrivacyOptionsRequirementStatus.required;
+  } catch (error) {
+    debugPrint('No se pudo consultar el requisito de opciones de privacidad: $error');
+  }
+}
+
+Future<bool> _requestAdConsent() async {
+  final completer = Completer<bool>();
+
+  Future<void> completeWithAvailableConsent() async {
+    try {
+      final canRequest = await ConsentInformation.instance.canRequestAds();
+      if (!completer.isCompleted) completer.complete(canRequest);
+    } catch (error) {
+      debugPrint('No se pudo comprobar el consentimiento publicitario: $error');
+      if (!completer.isCompleted) completer.complete(false);
+    }
+  }
+
+  ConsentInformation.instance.requestConsentInfoUpdate(
+    ConsentRequestParameters(),
+    () async {
+      try {
+        await ConsentForm.loadAndShowConsentFormIfRequired((formError) {
+          if (formError != null) {
+            debugPrint(
+              'No se pudo mostrar el formulario de consentimiento: '
+              '${formError.errorCode} ${formError.message}',
+            );
+          }
+        });
+        await _refreshPrivacyOptionsRequirement();
+      } catch (error, stackTrace) {
+        debugPrint('Error durante la recopilación del consentimiento: $error');
+        debugPrintStack(stackTrace: stackTrace);
+      }
+      await completeWithAvailableConsent();
+    },
+    (formError) async {
+      debugPrint(
+        'No se pudo actualizar la información de consentimiento: '
+        '${formError.errorCode} ${formError.message}',
+      );
+      await _refreshPrivacyOptionsRequirement();
+      // UMP permite utilizar el estado válido de la sesión anterior
+      // si la actualización falla por falta de conexión.
+      await completeWithAvailableConsent();
+    },
+  );
+
+  try {
+    return await completer.future.timeout(
+      const Duration(seconds: 30),
+      onTimeout: () async {
+        debugPrint('Tiempo agotado al actualizar el consentimiento.');
+        return ConsentInformation.instance.canRequestAds();
+      },
+    );
+  } catch (error, stackTrace) {
+    debugPrint('No se pudo completar la comprobación de consentimiento: $error');
+    debugPrintStack(stackTrace: stackTrace);
+    return false;
+  }
+}
+
 Future<bool>? _adsInitialization;
 
 Future<bool> _initializeAdsSafely() {
   return _adsInitialization ??= () async {
-    // Dar 30 segundos a Flutter para completar el arranque y mostrar
-    // la interfaz antes de inicializar el SDK de Google Mobile Ads.
+    // Mantener la interfaz disponible antes de iniciar los SDK publicitarios.
     await Future<void>.delayed(const Duration(seconds: 30));
 
     try {
+      final canRequestAds = await _requestAdConsent();
+      if (!canRequestAds) {
+        debugPrint('Anuncios omitidos: UMP no autorizó solicitudes publicitarias.');
+        return false;
+      }
+
       await MobileAds.instance.initialize();
-      debugPrint('AdMob se inicializó 30 segundos después del inicio.');
+      debugPrint('UMP verificó el consentimiento y AdMob se inicializó.');
       return true;
     } catch (error, stackTrace) {
       debugPrint('No se pudieron inicializar los anuncios: $error');
@@ -37,6 +114,30 @@ Future<bool> _initializeAdsSafely() {
       return false;
     }
   }();
+}
+
+Future<void> _showPrivacyOptions(BuildContext context) async {
+  try {
+    await ConsentForm.showPrivacyOptionsForm((formError) {
+      if (formError != null) {
+        debugPrint(
+          'No se pudieron mostrar las opciones de privacidad: '
+          '${formError.errorCode} ${formError.message}',
+        );
+      }
+    });
+    await _refreshPrivacyOptionsRequirement();
+  } catch (error, stackTrace) {
+    debugPrint('Error al abrir las opciones de privacidad: $error');
+    debugPrintStack(stackTrace: stackTrace);
+    if (context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('No se pudieron abrir las opciones de privacidad.'),
+        ),
+      );
+    }
+  }
 }
 
 Future<void> main() async {
@@ -1540,6 +1641,29 @@ class AboutPage extends StatelessWidget {
               ),
             ),
           ),
+          ValueListenableBuilder<bool>(
+            valueListenable: privacyOptionsRequired,
+            builder: (context, isRequired, child) {
+              if (!isRequired) return const SizedBox.shrink();
+              return Card(
+                child: ListTile(
+                  leading: const Icon(
+                    Icons.tune_rounded,
+                    color: _navy,
+                  ),
+                  title: const Text(
+                    'Opciones de privacidad',
+                    style: TextStyle(fontWeight: FontWeight.w600),
+                  ),
+                  subtitle: const Text(
+                    'Revisa o modifica tus preferencias de consentimiento publicitario.',
+                  ),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => _showPrivacyOptions(context),
+                ),
+              );
+            },
+          ),
           const SizedBox(height: 8),
           const Text(
             'Repositorio y canal de consultas:',
@@ -1616,7 +1740,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '4. Publicidad y servicios de Google',
-            'La aplicación integra Google Mobile Ads (AdMob) para mostrar anuncios. El SDK de anuncios puede recopilar y compartir automáticamente datos como la dirección IP, interacciones con la aplicación y anuncios, información de diagnóstico y rendimiento, e identificadores del dispositivo o de publicidad. La dirección IP puede utilizarse para estimar una ubicación general. Google trata estos datos para prestar, medir y proteger sus servicios publicitarios, de analítica y prevención del fraude, conforme a sus propias condiciones y políticas. La transmisión de los datos del SDK se cifra en tránsito mediante TLS, según la documentación de Google.',
+            'La aplicación integra Google Mobile Ads (AdMob) para mostrar anuncios. El SDK de anuncios puede recopilar y compartir automáticamente datos como la dirección IP, interacciones con la aplicación y anuncios, información de diagnóstico y rendimiento, e identificadores del dispositivo o de publicidad. La dirección IP puede utilizarse para estimar una ubicación general. Google trata estos datos para prestar, medir y proteger sus servicios publicitarios, de analítica y prevención del fraude, conforme a sus propias condiciones y políticas. La transmisión de los datos del SDK se cifra en tránsito mediante TLS, según la documentación de Google. La aplicación utiliza también Google User Messaging Platform (UMP) para actualizar la información de consentimiento en cada inicio. Según la región y los mensajes de privacidad configurados en AdMob, UMP puede mostrar formularios y permitir revisar o modificar preferencias. Cuando UMP indica que se requiere un acceso a opciones de privacidad, este aparece en la sección Acerca de. La aplicación solicita anuncios únicamente cuando UMP indica que pueden solicitarse.',
           ),
           _section(
             '5. Información que la aplicación no solicita',
@@ -1636,7 +1760,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '9. Privacidad de menores',
-            'La aplicación no solicita datos personales para crear una cuenta. La configuración de audiencia, publicidad y consentimiento debe cumplir las normas aplicables de Google Play, Google AdMob y las leyes de los territorios donde se distribuya. La información de esta política se actualizará si cambia el público objetivo o el tratamiento de datos.',
+            'La aplicación no solicita datos personales para crear una cuenta. Google UMP gestiona los formularios y preferencias de consentimiento que correspondan según la configuración de AdMob y la región. La configuración de audiencia, publicidad y consentimiento debe cumplir las normas aplicables de Google Play, Google AdMob y las leyes de los territorios donde se distribuya. La información de esta política se actualizará si cambia el público objetivo o el tratamiento de datos.',
           ),
           _section(
             '10. Cambios en esta política',
