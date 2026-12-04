@@ -541,6 +541,7 @@ String dictionaryCategoryFor(String rawCategory) {
   if (value.contains('atributos') || value.contains('providencia') ||
       value.contains('teología propia') || value.contains('teología sistemática')) return 'Teología propia y atributos divinos';
   if (value.contains('apologética') || value.contains('errores doctrinales')) return 'Doctrina y apologética';
+  // Debe evaluarse antes de la regla general «biblia».
   if (value.contains('teología bíblica')) return 'Teología bíblica';
   if (value.contains('biblia')) return 'Biblia y estudio bíblico';
   return 'Doctrina y teología';
