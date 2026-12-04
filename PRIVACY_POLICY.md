@@ -1,6 +1,6 @@
 # Política de privacidad — La Sana Doctrina
 
-**Última actualización: 3 de diciembre de 2026**
+**Última actualización: 4 de diciembre de 2026**
 
 ## 1. Responsable y contacto
 
@@ -38,7 +38,13 @@ La aplicación no incorpora funciones de registro de cuentas ni solicita al usua
 
 ## 6. Conexión a Internet y terceros
 
-El contenido de estudio incluido en la aplicación está disponible como recursos de la propia aplicación. Se requiere conexión a Internet para las funciones que dependan de servicios externos, como la carga de anuncios.
+El contenido de estudio incluido en la aplicación está disponible como recursos de la propia aplicación. Se requiere conexión a Internet para cargar anuncios y comprobar actualizaciones.
+
+En la versión APK, la función «Actualizar aplicación» consulta la API pública de GitHub para comprobar si existe una versión nueva. Esa solicitud puede transmitir a GitHub la dirección IP y datos técnicos habituales de conexión. Si el usuario elige actualizar, la aplicación descarga el APK y un archivo de verificación desde los activos de una publicación del repositorio público. No se envían a GitHub los estudios guardados ni el contenido personal del dispositivo.
+
+GitHub trata los datos de sus servicios conforme a su política de privacidad:
+
+https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
 
 Google Mobile Ads es un servicio de terceros y su tratamiento de datos se rige también por la política de privacidad de Google:
 
