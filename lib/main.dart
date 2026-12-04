@@ -120,6 +120,16 @@ title: Text(
 titles[selectedIndex],
 style: const TextStyle(fontWeight: FontWeight.w700),
 ),
+actions: [
+IconButton(
+tooltip: 'Acerca de y privacidad',
+icon: const Icon(Icons.info_outline),
+onPressed: () => Navigator.push(
+context,
+MaterialPageRoute(builder: (_) => const AboutPage()),
+),
+),
+],
 ),
 body: IndexedStack(index: selectedIndex, children: pages),
 bottomNavigationBar: NavigationBar(
@@ -1434,4 +1444,215 @@ height: _bannerAd!.size.height.toDouble(),
 child: AdWidget(ad: _bannerAd!),
 );
 }
+}
+
+class AboutPage extends StatelessWidget {
+  const AboutPage({super.key});
+
+  static const Color _navy = Color(0xFF14243A);
+  static const Color _gold = Color(0xFFD5B46A);
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Acerca de')),
+      body: ListView(
+        padding: const EdgeInsets.all(18),
+        children: [
+          Container(
+            padding: const EdgeInsets.all(22),
+            decoration: BoxDecoration(
+              color: _navy,
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: const Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(Icons.menu_book_rounded, color: _gold, size: 42),
+                SizedBox(height: 14),
+                Text(
+                  'LA SANA DOCTRINA',
+                  style: TextStyle(
+                    color: _gold,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: 1.2,
+                  ),
+                ),
+                SizedBox(height: 8),
+                Text(
+                  'Conociendo más de Dios',
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 23,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                SizedBox(height: 8),
+                Text(
+                  'Una herramienta de formación bíblica para estudiar las Escrituras, consultar conceptos teológicos y examinar las enseñanzas a la luz de la Biblia.',
+                  style: TextStyle(color: Colors.white70, height: 1.45),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 20),
+          const ListTile(
+            leading: Icon(Icons.menu_book_outlined, color: _navy),
+            title: Text('Contenido'),
+            subtitle: Text(
+              'Estudios bíblicos, defensa de la doctrina, diccionario teológico y evaluaciones.',
+            ),
+          ),
+          const ListTile(
+            leading: Icon(Icons.auto_stories_outlined, color: _navy),
+            title: Text('Enfoque doctrinal'),
+            subtitle: Text(
+              'Formación bíblica centrada en la enseñanza de un solo Dios: Padre, Hijo y Espíritu Santo.',
+            ),
+          ),
+          const ListTile(
+            leading: Icon(Icons.person_outline, color: _navy),
+            title: Text('Proyecto y desarrollo'),
+            subtitle: Text('La Sana Doctrina · Darvis Polanco'),
+          ),
+          const ListTile(
+            leading: Icon(Icons.info_outline, color: _navy),
+            title: Text('Versión'),
+            subtitle: Text('0.1.0'),
+          ),
+          const Divider(height: 28),
+          Card(
+            child: ListTile(
+              leading: const Icon(Icons.privacy_tip_outlined, color: _navy),
+              title: const Text(
+                'Política de privacidad',
+                style: TextStyle(fontWeight: FontWeight.w600),
+              ),
+              subtitle: const Text(
+                'Consulta qué información utiliza la aplicación y cómo se gestiona.',
+              ),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => const PrivacyPolicyPage(),
+                ),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          const Text(
+            'Repositorio y canal de consultas:',
+            style: TextStyle(fontWeight: FontWeight.w600),
+          ),
+          const SelectableText(
+            'https://github.com/Darvispolanco/la-sana-doctrina',
+            style: TextStyle(color: _navy),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class PrivacyPolicyPage extends StatelessWidget {
+  const PrivacyPolicyPage({super.key});
+
+  static const Color _navy = Color(0xFF14243A);
+
+  Widget _section(String heading, String body) {
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 18),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            heading,
+            style: const TextStyle(
+              color: _navy,
+              fontSize: 16,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(body, style: const TextStyle(height: 1.5)),
+        ],
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Política de privacidad')),
+      body: ListView(
+        padding: const EdgeInsets.all(18),
+        children: [
+          const Text(
+            'LA SANA DOCTRINA',
+            style: TextStyle(
+              color: _navy,
+              fontSize: 19,
+              fontWeight: FontWeight.w800,
+            ),
+          ),
+          const SizedBox(height: 4),
+          const Text(
+            'Última actualización: 3 de diciembre de 2026',
+            style: TextStyle(color: Colors.black54, fontSize: 12),
+          ),
+          const SizedBox(height: 18),
+          _section(
+            '1. Responsable y contacto',
+            'Esta política corresponde a la aplicación La Sana Doctrina, un proyecto educativo de formación bíblica desarrollado por Darvis Polanco. Para consultas relacionadas con privacidad, puede utilizarse el canal de incidencias del repositorio público del proyecto: https://github.com/Darvispolanco/la-sana-doctrina/issues. Las consultas publicadas allí pueden ser visibles para otras personas; no incluya contraseñas ni información personal sensible.',
+          ),
+          _section(
+            '2. Cuentas y registro',
+            'La versión actual de La Sana Doctrina no ofrece creación de cuentas, inicio de sesión ni perfiles de usuario. La aplicación no solicita nombre, correo electrónico ni número telefónico para utilizar sus funciones principales.',
+          ),
+          _section(
+            '3. Información guardada en el dispositivo',
+            'La función Guardados almacena localmente identificadores de los estudios y documentos que el usuario marca como favoritos. Esta información se conserva en el almacenamiento privado de la aplicación mediante SharedPreferences y se utiliza para mostrar la lista de elementos guardados. El código de la aplicación no envía esa lista a un servidor. Los datos locales pueden eliminarse borrando los datos de la aplicación desde los ajustes de Android o desinstalándola.',
+          ),
+          _section(
+            '4. Publicidad y servicios de Google',
+            'La aplicación integra Google Mobile Ads (AdMob) para mostrar anuncios. El SDK de anuncios puede recopilar y compartir automáticamente datos como la dirección IP, interacciones con la aplicación y anuncios, información de diagnóstico y rendimiento, e identificadores del dispositivo o de publicidad. La dirección IP puede utilizarse para estimar una ubicación general. Google trata estos datos para prestar, medir y proteger sus servicios publicitarios, de analítica y prevención del fraude, conforme a sus propias condiciones y políticas. La transmisión de los datos del SDK se cifra en tránsito mediante TLS, según la documentación de Google.',
+          ),
+          _section(
+            '5. Información que la aplicación no solicita',
+            'La aplicación no incorpora funciones de registro de cuentas ni solicita al usuario acceso a sus contactos, cámara, micrófono o fotografías para ofrecer sus funciones principales. No se integra un servicio propio de analítica ni un sistema propio de perfiles de usuario en esta versión.',
+          ),
+          _section(
+            '6. Conexión a Internet y terceros',
+            'El contenido de estudio incluido en la aplicación está disponible como recursos de la propia aplicación. Se requiere conexión a Internet para las funciones que dependan de servicios externos, como la carga de anuncios. Google Mobile Ads es un servicio de terceros y su tratamiento de datos se rige también por la política de privacidad de Google: https://policies.google.com/privacy.',
+          ),
+          _section(
+            '7. Conservación y eliminación',
+            'Los identificadores de elementos guardados permanecen en el dispositivo hasta que el usuario los quite de Guardados, borre los datos de la aplicación o la desinstale. La aplicación no mantiene cuentas ni una base de datos propia en servidores. Los plazos de conservación de la información tratada por Google se rigen por las políticas y controles de Google.',
+          ),
+          _section(
+            '8. Seguridad',
+            'Los datos de Guardados se almacenan en el espacio privado de la aplicación en el dispositivo. La aplicación no transmite esa lista a un servidor propio. Google indica que los datos recopilados por Google Mobile Ads se transmiten cifrados mediante TLS. Ningún método de almacenamiento o transmisión puede garantizar seguridad absoluta.',
+          ),
+          _section(
+            '9. Privacidad de menores',
+            'La aplicación no solicita datos personales para crear una cuenta. La configuración de audiencia, publicidad y consentimiento debe cumplir las normas aplicables de Google Play, Google AdMob y las leyes de los territorios donde se distribuya. La información de esta política se actualizará si cambia el público objetivo o el tratamiento de datos.',
+          ),
+          _section(
+            '10. Cambios en esta política',
+            'Esta política puede actualizarse cuando cambien las funciones de la aplicación, los SDK integrados o los requisitos legales y de las plataformas. La fecha de actualización aparecerá al comienzo del documento.',
+          ),
+          _section(
+            '11. Documentación de terceros',
+            'Política de privacidad de Google: https://policies.google.com/privacy. Información de Google Mobile Ads para la sección Seguridad de los datos de Google Play: https://developers.google.com/admob/android/privacy/play-data-disclosure.',
+          ),
+          const Divider(),
+          const Text(
+            'Esta política describe la versión actual del proyecto. Antes de la publicación en Google Play, el responsable debe verificar que coincida con la configuración final de los SDK, los anuncios, el público objetivo y el formulario Seguridad de los datos.',
+            style: TextStyle(color: Colors.black54, fontSize: 12, height: 1.45),
+          ),
+        ],
+      ),
+    );
+  }
 }
