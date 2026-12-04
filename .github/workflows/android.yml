@@ -50,6 +50,64 @@ jobs:
             cp -R /tmp/la_sana_doctrina_android/android ./android
           fi
 
+      - name: Apply La Sana Doctrina launcher icon
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin
+          python3 - <<'PY'
+          from pathlib import Path
+          import subprocess
+          import re
+
+          artwork = Path('assets/brand/app_icon.svg')
+          if not artwork.is_file():
+              raise SystemExit('La Sana Doctrina app icon artwork is missing')
+
+          android = Path('android/app/src/main')
+          sizes = {
+              'mipmap-mdpi': 48,
+              'mipmap-hdpi': 72,
+              'mipmap-xhdpi': 96,
+              'mipmap-xxhdpi': 144,
+              'mipmap-xxxhdpi': 192,
+          }
+          for folder, size in sizes.items():
+              target = android / 'res' / folder
+              target.mkdir(parents=True, exist_ok=True)
+              for name in ('ic_launcher.png', 'ic_launcher_round.png'):
+                  subprocess.run([
+                      'rsvg-convert', '-w', str(size), '-h', str(size),
+                      str(artwork), '-o', str(target / name)
+                  ], check=True)
+
+          manifest = android / 'AndroidManifest.xml'
+          source = manifest.read_text()
+          source, count = re.subn(
+              r'android:icon="[^"]+"',
+              'android:icon="@mipmap/ic_launcher"',
+              source,
+              count=1,
+          )
+          if count != 1:
+              raise SystemExit('Could not set the Android launcher icon')
+          if 'android:roundIcon=' in source:
+              source = re.sub(
+                  r'android:roundIcon="[^"]+"',
+                  'android:roundIcon="@mipmap/ic_launcher_round"',
+                  source,
+                  count=1,
+              )
+          else:
+              source = source.replace(
+                  'android:icon="@mipmap/ic_launcher"',
+                  'android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round"',
+                  1,
+              )
+          manifest.write_text(source)
+          print('La Sana Doctrina custom launcher icons installed for all Android densities.')
+          PY
+
       - name: Install dependencies
         run: flutter pub get
 
