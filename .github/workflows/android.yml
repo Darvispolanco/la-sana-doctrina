@@ -11,7 +11,7 @@ on:
       - main
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: android-${{ github.event.pull_request.number || github.ref }}
@@ -361,7 +361,7 @@ jobs:
         run: |
           set -euo pipefail
           for attempt in 1 2 3; do
-            if flutter build apk --debug --dart-define=USE_PRODUCTION_ADS=true --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
+            if flutter build apk --debug --dart-define=USE_PRODUCTION_ADS=true --dart-define=ENABLE_GITHUB_UPDATER=true --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
               exit 0
             fi
             if [ "$attempt" -lt 3 ]; then
