@@ -72,6 +72,16 @@ void main() {
     expect(dictionaryCategoryFor('Teología trinitaria'), 'Trinidad');
     expect(dictionaryCategoryFor('Teología bíblica'), 'Teología bíblica');
     expect(dictionaryCategoryFor('Biblia y lenguas'), 'Lenguas bíblicas');
+    expect(dictionaryCategoryFor('Movimientos contemporáneos'), 'Doctrina y apologética');
+    expect(dictionaryCategoryFor('Movimientos y controversias'), 'Doctrina y apologética');
+    expect(dictionaryCategoryFor('Defensa de la fe'), 'Doctrina y apologética');
+    expect(dictionaryCategoryFor('Polémica teológica'), 'Doctrina y apologética');
+    expect(dictionaryCategoryFor('Educación cristiana'), 'Iglesia, culto y misión');
+    expect(dictionaryCategoryFor('Práctica de la iglesia'), 'Iglesia, culto y misión');
+    expect(dictionaryCategoryFor('Personajes bíblicos'), 'Biblia y estudio bíblico');
+    expect(dictionaryCategoryFor('Pacto bíblico'), 'Teología bíblica');
+    expect(dictionaryCategoryFor('Pacto y salvación'), 'Salvación y soteriología');
+    expect(dictionaryCategoryFor('Enseñanza de Jesús'), 'Cristología');
   });
 
   test('el diccionario visible integra sus colecciones sin duplicados', () {
