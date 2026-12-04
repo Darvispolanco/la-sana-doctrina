@@ -26,6 +26,9 @@ jobs:
       - name: Download repository
         uses: actions/checkout@v5
 
+      - name: Validate partial content export
+        run: python3 scripts/publish_content.py
+
       - name: Install Java 21 (required by current Android Lint runtime)
         uses: actions/setup-java@v5
         with:
