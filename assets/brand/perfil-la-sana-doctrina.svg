@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="t d">
+<title id="t">La Sana Doctrina — imagen de perfil</title>
+<desc id="d">Emblema circular azul marino y oro con una Biblia abierta, una cruz y el nombre La Sana Doctrina.</desc>
+<defs>
+ <radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop stop-color="#1e4168"/><stop offset=".62" stop-color="#10233d"/><stop offset="1" stop-color="#050d19"/></radialGradient>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bb"/><stop offset=".42" stop-color="#e3bd68"/><stop offset="1" stop-color="#956322"/></linearGradient>
+ <linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#c9b48d"/></linearGradient>
+ <filter id="s"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<circle cx="512" cy="512" r="500" fill="#06101e"/>
+<circle cx="512" cy="512" r="478" fill="url(#bg)" stroke="url(#g)" stroke-width="18"/>
+<circle cx="512" cy="512" r="448" fill="none" stroke="#e5c477" stroke-opacity=".45" stroke-width="3"/>
+<circle cx="512" cy="512" r="330" fill="#e9bd68" opacity=".12" filter="url(#s)"/>
+<!-- rays -->
+<g stroke="#e9c778" stroke-opacity=".18" stroke-width="5">
+ <path d="M512 100V270M320 150l105 155M704 150L599 305M170 340l200 80M854 340l-200 80"/>
+</g>
+<!-- cross -->
+<path d="M478 150h68v205h-68zM405 220h214v62H405z" fill="url(#g)" stroke="#fff0bc" stroke-width="5"/>
+<path d="M512 132v220" stroke="#fff5d6" stroke-opacity=".6" stroke-width="5"/>
+<!-- dove symbol -->
+<path d="M690 230q45-55 88-12-28 3-39 27 42-9 62 24-37-9-58 15-15 18-45 7l-38-23 18-20-37-8 25-18z" fill="#fff9e9" stroke="#d9b86e" stroke-width="5"/>
+<!-- bible -->
+<ellipse cx="512" cy="560" rx="355" ry="70" fill="#000" opacity=".38"/>
+<path d="M170 440Q320 365 497 454v205Q318 570 170 652z" fill="url(#p)" stroke="url(#g)" stroke-width="12"/>
+<path d="M854 440Q704 365 527 454v205Q706 570 854 652z" fill="url(#p)" stroke="url(#g)" stroke-width="12"/>
+<path d="M512 455v207" stroke="#a77b37" stroke-width="12"/>
+<g fill="none" stroke="#9e8966" stroke-width="5" opacity=".65">
+ <path d="M208 474q120-45 245 4M205 515q125-45 248 4M204 556q125-45 249 4M204 597q125-45 249 4"/>
+ <path d="M570 478q120-50 245-4M570 519q120-50 245-4M570 560q120-50 245-4M570 601q120-50 245-4"/>
+</g>
+<!-- title band -->
+<path d="M110 700Q512 655 914 700v188Q512 930 110 888z" fill="#071426" stroke="url(#g)" stroke-width="9"/>
+<text x="512" y="774" text-anchor="middle" fill="#f8edcf" font-family="Georgia,serif" font-size="69" font-weight="bold" letter-spacing="3">LA SANA</text>
+<text x="512" y="850" text-anchor="middle" fill="url(#g)" font-family="Georgia,serif" font-size="82" font-weight="bold" letter-spacing="2">DOCTRINA</text>
+<path d="M210 914h604" stroke="url(#g)" stroke-width="5"/>
+</svg>
