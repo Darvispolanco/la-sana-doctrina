@@ -787,7 +787,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                   term.term,
                   style: const TextStyle(fontWeight: FontWeight.w700),
                 ),
-                subtitle: Text(term.category),
+                subtitle: Text(dictionaryCategoryFor(term.category)),
                 children: [
                   Padding(
                     padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
