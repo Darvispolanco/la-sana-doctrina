@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+<title id="title">La Sana Doctrina</title>
+<desc id="desc">Emblema circular azul y oro con una Biblia abierta, cruz, paloma, mundo y el lema Conocer, Estudiar y Defender la Verdad de las Escrituras. Tito 2:1.</desc>
+<defs>
+ <radialGradient id="night" cx="50%" cy="42%" r="72%"><stop stop-color="#16416f"/><stop offset=".58" stop-color="#081b36"/><stop offset="1" stop-color="#020914"/></radialGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2c9"/><stop offset=".3" stop-color="#f4d17d"/><stop offset=".65" stop-color="#bd842d"/><stop offset="1" stop-color="#ffe7a4"/></linearGradient>
+ <linearGradient id="pages" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffdf4"/><stop offset="1" stop-color="#d6c39c"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#fff2bf" stop-opacity=".95"/><stop offset=".3" stop-color="#f3bd4e" stop-opacity=".6"/><stop offset="1" stop-color="#e9ae39" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter>
+ <clipPath id="inside"><circle cx="512" cy="512" r="470"/></clipPath>
+</defs>
+<circle cx="512" cy="512" r="502" fill="#030b18"/>
+<circle cx="512" cy="512" r="486" fill="url(#night)" stroke="url(#gold)" stroke-width="17"/>
+<circle cx="512" cy="512" r="461" fill="none" stroke="#e8c476" stroke-width="3" opacity=".8"/>
+<g clip-path="url(#inside)">
+ <circle cx="512" cy="390" r="340" fill="url(#sun)" filter="url(#glow)"/>
+ <g stroke="#f3cd78" stroke-width="5" opacity=".2">
+  <path d="M512 28V400M370 54l90 330M654 54l-90 330M205 140l230 290M819 140L589 430M72 330l365 120M952 330L587 450"/>
+ </g>
+ <!-- world horizon -->
+ <path d="M40 420Q512 200 984 420v170H40z" fill="#0b2a4b" stroke="#5d9ac4" stroke-width="5" opacity=".9"/>
+ <path d="M40 430Q512 210 984 430" fill="none" stroke="#78b9e7" stroke-width="9" opacity=".8"/>
+ <g fill="#1c5b84" opacity=".7"><path d="M140 410l38-50 50-15 24 20-22 26 16 28-30 16-39-10zM670 350l42-28 53 8 20 34-28 22-8 40-40 5-25-33zM780 440l42-20 32 25-21 37-35 2z"/></g>
+ <!-- cross -->
+ <path d="M476 112h72v226h-72zM399 187h226v68H399z" fill="url(#gold)" stroke="#fff0bf" stroke-width="5"/>
+ <path d="M512 95v265" stroke="#fff5d8" stroke-width="6" opacity=".7"/>
+ <!-- dove -->
+ <g transform="translate(700 175)" fill="#fffdf5" stroke="#d9b66b" stroke-width="5">
+  <path d="M-15 42Q-74-4-105-78Q-28-60 17-5Q44-42 103-35Q65 7 51 46Q99 46 129 91Q69 84 33 113Q4 135-35 110L-82 76-48 49-105 31Q-58 7-15 42z"/>
+  <path d="M22 106l-14 47 34-34" fill="none"/>
+ </g>
+ <!-- bible shadow and book -->
+ <ellipse cx="512" cy="610" rx="400" ry="75" fill="#000" opacity=".5" filter="url(#shadow)"/>
+ <path d="M116 445Q310 345 498 460v220Q300 568 116 680z" fill="url(#pages)" stroke="url(#gold)" stroke-width="13"/>
+ <path d="M908 445Q714 345 526 460v220Q724 568 908 680z" fill="url(#pages)" stroke="url(#gold)" stroke-width="13"/>
+ <path d="M512 456v229" stroke="#9b6c28" stroke-width="12"/>
+ <path d="M512 462q-22 100-3 218" fill="none" stroke="#fff5d5" stroke-width="7" opacity=".7"/>
+ <g fill="none" stroke="#97815e" stroke-width="4" opacity=".65">
+  <path d="M155 478q150-65 310 0M150 520q150-65 315 0M146 562q150-65 319 0M140 604q150-65 325 0"/>
+  <path d="M559 478q150-65 310 0M559 520q150-65 315 0M559 562q150-65 319 0M559 604q150-65 325 0"/>
+ </g>
+ <!-- laurel branches -->
+ <g fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round">
+  <path d="M115 700Q80 790 190 900M909 700Q944 790 834 900"/>
+ </g>
+ <g fill="url(#gold)" opacity=".95">
+  <path d="M100 752q-38-34-43-72 45 13 60 52zM123 800q-48-18-65-54 49-3 78 31zM151 844q-49-8-76-39 46-14 84 14zM185 880q-48 3-83-20 40-26 84-3z"/>
+  <path d="M924 752q38-34 43-72-45 13-60 52zM901 800q48-18 65-54-49-3-78 31zM873 844q49-8 76-39-46-14-84 14zM839 880q48 3 83-20-40-26-84-3z"/>
+ </g>
+</g>
+<!-- title plaque -->
+<path d="M95 686Q512 640 929 686v218Q512 974 95 904z" fill="#061326" stroke="url(#gold)" stroke-width="11"/>
+<path d="M120 710Q512 675 904 710" fill="none" stroke="#e4bd6b" stroke-width="3"/>
+<text x="512" y="773" text-anchor="middle" fill="#fff9e9" font-family="Georgia,serif" font-size="61" font-weight="bold" letter-spacing="2">LA SANA</text>
+<text x="512" y="843" text-anchor="middle" fill="url(#gold)" font-family="Georgia,serif" font-size="76" font-weight="bold" letter-spacing="1">DOCTRINA</text>
+<text x="512" y="885" text-anchor="middle" fill="#f4ead2" font-family="Georgia,serif" font-size="23" font-style="italic">Conocer · Estudiar · Defender la Verdad</text>
+<path d="M330 925h364" stroke="url(#gold)" stroke-width="4"/>
+<path d="M512 913l12 12-12 12-12-12z" fill="url(#gold)"/>
+</svg>
