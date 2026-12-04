@@ -1,5 +1,13 @@
 # La Sana Doctrina
 
+<p align="center">
+  <img src="assets/brand/la-sana-doctrina-portada.svg" alt="La Sana Doctrina — Conociendo más de Dios" width="100%">
+</p>
+
+<p align="center">
+  <strong>Estudia la Palabra. Afirma la verdad. Defiende la fe con fundamento bíblico.</strong>
+</p>
+
 Aplicación Flutter para formación bíblica y defensa de la doctrina cristiana, con énfasis en la enseñanza trinitaria: un solo Dios, Padre, Hijo y Espíritu Santo.
 
 ## Módulos disponibles en el código
