@@ -186,7 +186,6 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
   void initState() {
     super.initState();
     _loadInstalledVersion();
-    _checkForUpdate();
   }
 
   Future<void> _loadInstalledVersion() async {
@@ -211,7 +210,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
       setState(() {
         _update = update;
         _message = update == null
-            ? 'La aplicación está actualizada.'
+            ? 'No hay actualizaciones pendientes.'
             : 'Hay una versión nueva disponible.';
       });
     } catch (error) {
@@ -266,77 +265,76 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
   @override
   Widget build(BuildContext context) {
     const navy = Color(0xFF14243A);
+    final hasUpdate = _update != null;
+    final buttonLabel = _checking
+        ? 'Comprobando…'
+        : _downloading
+            ? 'Descargando…'
+            : hasUpdate
+                ? 'Actualizar'
+                : 'Comprobar actualizaciones';
+
     return Card(
       child: Padding(
-        padding: const EdgeInsets.all(4),
+        padding: const EdgeInsets.all(16),
         child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            ListTile(
-              leading: const Icon(Icons.system_update_alt, color: navy),
-              title: const Text(
-                'Actualizar aplicación',
-                style: TextStyle(fontWeight: FontWeight.w600),
-              ),
-              subtitle: Text('Versión instalada: $_installedVersion'),
-              trailing: _checking
-                  ? const SizedBox(
-                      width: 22,
-                      height: 22,
-                      child: CircularProgressIndicator(strokeWidth: 2),
-                    )
-                  : IconButton(
-                      tooltip: 'Comprobar actualizaciones',
-                      onPressed: _downloading ? null : _checkForUpdate,
-                      icon: const Icon(Icons.refresh),
-                    ),
-            ),
-            if (_update != null) ...[
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 16),
-                child: Align(
-                  alignment: Alignment.centerLeft,
+            Row(
+              children: [
+                const Icon(Icons.system_update_alt, color: navy, size: 26),
+                const SizedBox(width: 12),
+                const Expanded(
                   child: Text(
-                    'Disponible: ${_update!.version}',
-                    style: const TextStyle(fontWeight: FontWeight.w600),
+                    'Actualizaciones',
+                    style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
                   ),
                 ),
+                Text(
+                  _installedVersion,
+                  style: const TextStyle(fontSize: 12, color: Colors.black54),
+                ),
+              ],
+            ),
+            const SizedBox(height: 12),
+            if (hasUpdate) ...[
+              Text(
+                'Hay una actualización disponible: ${_update!.version}',
+                style: const TextStyle(fontWeight: FontWeight.w600),
               ),
-              if (_update!.releaseNotes.isNotEmpty)
-                Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
-                  child: Align(
-                    alignment: Alignment.centerLeft,
-                    child: Text(_update!.releaseNotes),
-                  ),
-                ),
-              Padding(
-                padding: const EdgeInsets.all(12),
-                child: SizedBox(
-                  width: double.infinity,
-                  child: FilledButton.icon(
-                    onPressed: _downloading ? null : _downloadAndInstall,
-                    icon: const Icon(Icons.download),
-                    label: const Text('Descargar e instalar'),
-                  ),
-                ),
+              if (_update!.releaseNotes.isNotEmpty) ...[
+                const SizedBox(height: 6),
+                Text(_update!.releaseNotes),
+              ],
+            ],
+            if (_downloading) ...[
+              const SizedBox(height: 10),
+              LinearProgressIndicator(value: _progress),
+            ],
+            if (_message != null) ...[
+              const SizedBox(height: 8),
+              Text(
+                _message!,
+                style: const TextStyle(fontSize: 12, color: Colors.black54),
               ),
             ],
-            if (_downloading)
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 16),
-                child: LinearProgressIndicator(value: _progress),
+            const SizedBox(height: 12),
+            FilledButton.icon(
+              onPressed: _checking || _downloading
+                  ? null
+                  : hasUpdate
+                      ? _downloadAndInstall
+                      : _checkForUpdate,
+              icon: Icon(
+                hasUpdate ? Icons.download : Icons.refresh,
               ),
-            if (_message != null)
-              Padding(
-                padding: const EdgeInsets.fromLTRB(16, 4, 16, 14),
-                child: Align(
-                  alignment: Alignment.centerLeft,
-                  child: Text(
-                    _message!,
-                    style: const TextStyle(fontSize: 12, color: Colors.black54),
-                  ),
-                ),
+              label: Text(buttonLabel),
+              style: FilledButton.styleFrom(
+                backgroundColor: navy,
+                foregroundColor: Colors.white,
+                padding: const EdgeInsets.symmetric(vertical: 13),
               ),
+            ),
           ],
         ),
       ),
