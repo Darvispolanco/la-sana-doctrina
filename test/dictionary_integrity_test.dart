@@ -70,6 +70,8 @@ void main() {
     expect(grouped.containsKey('Hermenéutica y estudio bíblico'), isTrue);
     expect(grouped.containsKey('Salvación y soteriología'), isTrue);
     expect(dictionaryCategoryFor('Teología trinitaria'), 'Trinidad');
+    expect(dictionaryCategoryFor('Teología bíblica'), 'Teología bíblica');
+    expect(dictionaryCategoryFor('Biblia y lenguas'), 'Lenguas bíblicas');
   });
 
   test('el diccionario visible integra sus colecciones sin duplicados', () {
