@@ -79,9 +79,11 @@ Future<bool> _requestAdConsent() async {
   try {
     return await completer.future.timeout(
       const Duration(seconds: 30),
-      onTimeout: () async {
-        debugPrint('Tiempo agotado al actualizar el consentimiento.');
-        return ConsentInformation.instance.canRequestAds();
+      onTimeout: () {
+        // Ante un estado incierto no solicitar anuncios; se reintentará
+        // en el siguiente inicio de la aplicación.
+        debugPrint('Tiempo agotado al actualizar el consentimiento; se omiten anuncios.');
+        return false;
       },
     );
   } catch (error, stackTrace) {
