@@ -43,7 +43,11 @@ class AppUpdateInfo {
 }
 
 class PendingAppDownload {
-  const PendingAppDownload({required this.update, required this.downloadId});
+  const PendingAppDownload({
+    required this.update,
+    required this.downloadId,
+    this.verifiedApkPath,
+  });
 
   final AppUpdateInfo update;
   final int downloadId;
