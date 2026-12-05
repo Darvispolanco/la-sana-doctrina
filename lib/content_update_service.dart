@@ -45,15 +45,23 @@ class ContentUpdateService {
         RegExp(r'^estudios/[0-9]{2,3}\.json$').hasMatch(path) ||
         RegExp(r'^evaluaciones/[a-z0-9_]+\.json$').hasMatch(path) ||
         path == 'diccionario/terminos.json' ||
-        RegExp(r'^perfil/[A-Za-z0-9_-][A-Za-z0-9_.-]*\\.svg
+        RegExp(r'^perfil/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.svg$')
+            .hasMatch(path);
   }
 
   static String? fallbackAssetPath(String relativePath) {
     if (RegExp(r'^defensa/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.md$')
         .hasMatch(relativePath)) {
-      return 'assets/defensa_doctrinal/${relativePath.substring('defensa/'.length)}';
+      return 'assets/defensa_doctrinal/' +
+          relativePath.substring('defensa/'.length);
     }
-    if (RegExp(r'^perfil/[A-Za-z0-9_-][A-Za-z0-9_.-]*\\.svg
+    if (RegExp(r'^perfil/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.svg$')
+        .hasMatch(relativePath)) {
+      return 'assets/brand/' + relativePath.substring('perfil/'.length);
+    }
+    if (isAllowedContentPath(relativePath)) {
+      return 'assets/content/' + relativePath;
+    }
     return null;
   }
 
