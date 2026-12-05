@@ -156,7 +156,7 @@ for source_name, target_name, width, height, title, description in [
         check=True,
     )
     data = asset_target.read_bytes()
-    if not data.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
+    if not data.startswith(b"\x89PNG\r\n\x1a\n"):
         raise SystemExit(f"No se pudo generar el PNG de identidad visual: {target_name}")
     (PROFILE_OUTPUT / target_name).write_bytes(data)
     add_file(
