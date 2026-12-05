@@ -19,7 +19,6 @@ export 'dictionary_data.dart';
 export 'quiz_data.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 const bool adsEnabled = bool.fromEnvironment('ENABLE_ADS', defaultValue: true);
-const bool githubUpdaterEnabled = bool.fromEnvironment('ENABLE_GITHUB_UPDATER', defaultValue: false);
 const bool contentUpdatesEnabled = bool.fromEnvironment('ENABLE_CONTENT_UPDATES', defaultValue: true);
 
 /// Convierte las referencias bíblicas reconocidas en enlaces accesibles.
@@ -2151,13 +2150,11 @@ class AboutPage extends StatelessWidget {
             subtitle: Text('0.1.0'),
           ),
           const SizedBox(height: 8),
-          if (githubUpdaterEnabled) ...[
-            const AppUpdateTile(),
-            const SizedBox(height: 10),
-          ],
+          const AppUpdateTile(),
+          const SizedBox(height: 10),
           if (contentUpdatesEnabled)
-            ContentUpdatesTile(
-              startNumber: githubUpdaterEnabled ? 2 : 1,
+            const ContentUpdatesTile(
+              startNumber: 2,
             ),
           const Divider(height: 28),
           Card(
