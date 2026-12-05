@@ -63,7 +63,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     final index = source.toLowerCase().indexOf(reference.toLowerCase());
     if (index < 0) return '';
 
-    final paragraphBreak = RegExp(r'\\n\\s*\\n');
+    final paragraphBreak = RegExp(r'\n\s*\n');
     var start = 0;
     var end = source.length;
     for (final match in paragraphBreak.allMatches(source)) {
@@ -77,7 +77,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 
     var context = source.substring(start, end).trim();
     if (context.length < 180) {
-      final boundaries = RegExp(r'[.!?](?=\\s|$)');
+      final boundaries = RegExp(r'[.!?](?=\s|$)');
       final sentenceStarts = <int>[0];
       for (final match in boundaries.allMatches(source)) {
         sentenceStarts.add(match.end);
@@ -278,6 +278,50 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     return selected.map((verse) => verse['text'] as String).join('\n\n');
   }
 
+  // Construye una explicación aplicada a la cita usando el párrafo real del estudio
+  // y el texto bíblico cargado desde la Biblia sin conexión.
+  String _appliedContext(String passage) {
+    final source = widget.contextText.trim();
+    if (source.isEmpty) {
+      return 'No se encontró el párrafo del estudio asociado a esta referencia. Por eso, la explicación se limita al pasaje bíblico y no atribuye al estudio una intención que no puede comprobarse.';
+    }
+
+    final lowerSource = source.toLowerCase();
+    final citationIndex = lowerSource.indexOf(widget.reference.toLowerCase());
+    if (citationIndex < 0) {
+      return 'La referencia no aparece literalmente en el texto asociado. Se muestra el pasaje bíblico, pero no se le atribuye una función dentro de un argumento que no se ha podido localizar.';
+    }
+
+    final sentenceStarts = <int>[0];
+    for (final match in RegExp(r'[.!?](?=\\s|$)').allMatches(source)) {
+      sentenceStarts.add(match.end);
+    }
+    var current = sentenceStarts.lastIndexWhere((value) => value <= citationIndex);
+    if (current < 0) current = 0;
+    final previous = current > 0 ? source.substring(sentenceStarts[current - 1], sentenceStarts[current]).trim() : '';
+    final focalEnd = current + 1 < sentenceStarts.length ? sentenceStarts[current + 1] : source.length;
+    final focal = source.substring(sentenceStarts[current], focalEnd).trim();
+    final next = current + 2 < sentenceStarts.length ? source.substring(sentenceStarts[current + 1], sentenceStarts[current + 2]).trim() : '';
+
+    final parts = <String>[];
+    if (previous.isNotEmpty) {
+      parts.add('El desarrollo del estudio venía tratando lo siguiente: “$previous”. Esto establece el marco inmediato en el que debe leerse la referencia, en lugar de aislarla del argumento.');
+    } else {
+      parts.add('La referencia aparece al comienzo del fragmento disponible. No hay una oración anterior en este contexto que permita afirmar qué asunto se venía desarrollando.');
+    }
+    parts.add('La oración del estudio que incorpora esta cita dice: “$focal”. Esa es la afirmación concreta que el autor del estudio pretende respaldar con el pasaje.');
+    parts.add('El texto bíblico citado declara: “$passage”. La afirmación central debe extraerse de estas palabras. La voz que habla y el destinatario se identifican únicamente cuando el propio pasaje o su contexto inmediato los señala; no se asignan por suposición.');
+    parts.add('Al observar sus términos, deben conservarse las palabras y expresiones que llevan la idea del pasaje. No se debe introducir un significado técnico o una definición que el texto no aporte.');
+    if (next.isNotEmpty) {
+      parts.add('Después de la referencia, el estudio continúa así: “$next”. Esta continuación permite comprobar cómo conecta el autor la cita con el razonamiento que sigue.');
+    } else {
+      parts.add('En el fragmento disponible no aparece una oración posterior a la cita. Por tanto, no se atribuye al estudio una continuación que no está presente.');
+    }
+    parts.add('La relación entre la Biblia y el estudio queda delimitada: el pasaje debe sostener la afirmación citada en su sentido propio, y cualquier conclusión doctrinal debe armonizarse con el conjunto de la enseñanza bíblica sin exigirle a este versículo más de lo que expresa.');
+    parts.add('Conclusión: esta referencia respalda la idea formulada en el estudio en la medida en que esa idea coincide con lo que el pasaje afirma. Lo explícito del texto se distingue de las inferencias y no se inventan autor, audiencia ni circunstancias históricas.');
+    return parts.join('\\n\\n');
+  }
+
   @override
   Widget build(BuildContext context) {
     final height = MediaQuery.of(context).size.height;
@@ -401,48 +445,26 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                       ),
                       const SizedBox(height: 12),
                       if (widget.contextText.trim().isNotEmpty) ...[
-                        const Text(
-                          '1. MARCO INMEDIATO EN EL ESTUDIO',
-                          style: TextStyle(
-                            color: Color(0xFF14243A),
-                            fontSize: 11,
-                            fontWeight: FontWeight.w800,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
-                        SelectableText(
-                          widget.contextText,
-                          style: const TextStyle(
-                            color: ink,
-                            fontSize: 14,
-                            height: 1.55,
-                          ),
-                        ),
-                        const SizedBox(height: 14),
-                        const Text(
-                          '2. CÓMO EXAMINAR EL PASAJE',
-                          style: TextStyle(
-                            color: Color(0xFF14243A),
-                            fontSize: 11,
-                            fontWeight: FontWeight.w800,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
-                        const Text(
-                          '1. ANTES DE LA CITA: revisa qué asunto se venía tratando en las frases y versículos anteriores.\n\n'
-                          '2. QUIÉN HABLA: identifica al hablante según el propio pasaje; no atribuyas sus palabras a otro personaje.\n\n'
-                          '3. A QUIÉN SE DIRIGE: distingue el destinatario original de las personas mencionadas dentro del relato o argumento.\n\n'
-                          '4. AFIRMACIÓN PRINCIPAL: determina qué declara realmente el versículo, atendiendo a sus palabras y no a una frase aislada.\n\n'
-                          '5. TÉRMINOS IMPORTANTES: observa las palabras que sostienen la idea del pasaje y cómo se usan en las frases cercanas.\n\n'
-                          '6. DESPUÉS DE LA CITA: lee los versículos siguientes para comprobar cómo continúa o se aclara el argumento.\n\n'
-                          '7. RELACIÓN CON EL PÁRRAFO: explica qué parte de la idea desarrollada en el estudio respalda esta referencia concreta.\n\n'
-                          '8. ALCANCE DOCTRINAL: compara la enseñanza con el conjunto de los textos bíblicos relacionados, sin hacer que un versículo contradiga su propio contexto.\n\n'
-                          '9. CONCLUSIÓN RESPONSABLE: separa lo que el pasaje afirma expresamente de las deducciones. No inventes autoría, audiencia, circunstancias históricas ni significados que no estén comprobados.',
-                          style: TextStyle(
-                            color: ink,
-                            fontSize: 13,
-                            height: 1.5,
-                          ),
+                        FutureBuilder<String>(
+                          future: _readOfflinePassage(widget.reference),
+                          builder: (context, snapshot) {
+                            if (snapshot.connectionState != ConnectionState.done) {
+                              return const Padding(
+                                padding: EdgeInsets.symmetric(vertical: 12),
+                                child: Center(child: CircularProgressIndicator()),
+                              );
+                            }
+                            if (snapshot.hasError) {
+                              return const Text(
+                                'No se pudo completar el análisis contextual de esta cita.',
+                                style: TextStyle(color: ink, fontSize: 13, height: 1.5),
+                              );
+                            }
+                            return SelectableText(
+                              _appliedContext(snapshot.data ?? 'Pasaje no disponible.'),
+                              style: const TextStyle(color: ink, fontSize: 13, height: 1.6),
+                            );
+                          },
                         ),
                       ] else
                         const Text(
