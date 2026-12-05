@@ -354,7 +354,7 @@ jobs:
         run: flutter test
 
       - name: Publish Shorebird release APK (first compatible installation and future patch base)
-        if: (github.event_name != 'workflow_dispatch' || inputs.operation != 'patch') && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: github.event_name != 'pull_request' && (github.event_name != 'workflow_dispatch' || inputs.operation != 'patch') && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '' && env.ANDROID_SIGNING_CONFIGURED == 'true'
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
@@ -366,7 +366,7 @@ jobs:
           echo "SHOREBIRD_RELEASE_BUILD=true" >> "$GITHUB_ENV"
 
       - name: Build debug APK with a unique Android version code
-        if: (github.event_name != 'workflow_dispatch' || inputs.operation != 'patch') && (hashFiles('shorebird.yaml') == '' || env.SHOREBIRD_TOKEN == '' || env.ANDROID_SIGNING_CONFIGURED != 'true')
+        if: github.event_name == 'pull_request' || ((github.event_name != 'workflow_dispatch' || inputs.operation != 'patch') && (hashFiles('shorebird.yaml') == '' || env.SHOREBIRD_TOKEN == '' || env.ANDROID_SIGNING_CONFIGURED != 'true'))
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
@@ -390,7 +390,7 @@ jobs:
           exit 1
 
       - name: Build Play Store App Bundle
-        if: (github.event_name != 'workflow_dispatch' || inputs.operation != 'patch') && env.ANDROID_SIGNING_CONFIGURED == 'true' && env.SHOREBIRD_RELEASE_BUILD != 'true'
+        if: github.event_name != 'pull_request' && (github.event_name != 'workflow_dispatch' || inputs.operation != 'patch') && env.ANDROID_SIGNING_CONFIGURED == 'true' && env.SHOREBIRD_RELEASE_BUILD != 'true'
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
