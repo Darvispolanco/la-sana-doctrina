@@ -8,7 +8,6 @@ import android.os.Environment
 import android.database.Cursor
 import android.Manifest
 import android.content.pm.PackageManager
-import androidx.core.app.ActivityCompat
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
@@ -40,8 +39,7 @@ class MainActivity : FlutterActivity() {
                             if (Build.VERSION.SDK_INT >= 33 &&
                                 checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
                             ) {
-                                ActivityCompat.requestPermissions(
-                                    this,
+                                requestPermissions(
                                     arrayOf(Manifest.permission.POST_NOTIFICATIONS),
                                     notificationPermissionRequest
                                 )
