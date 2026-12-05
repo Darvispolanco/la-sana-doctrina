@@ -1,11 +1,13 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:apk_sideload/install_apk.dart';
 import 'package:crypto/crypto.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:package_info_plus/package_info_plus.dart';
-import 'package:path_provider/path_provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class AppUpdateInfo {
   const AppUpdateInfo({
@@ -21,6 +23,29 @@ class AppUpdateInfo {
   final String releaseNotes;
   final Uri apkUrl;
   final Uri checksumUrl;
+
+  Map<String, dynamic> toJson() => {
+        'version': version,
+        'buildNumber': buildNumber,
+        'releaseNotes': releaseNotes,
+        'apkUrl': apkUrl.toString(),
+        'checksumUrl': checksumUrl.toString(),
+      };
+
+  factory AppUpdateInfo.fromJson(Map<String, dynamic> json) => AppUpdateInfo(
+        version: json['version'] as String,
+        buildNumber: json['buildNumber'] as int,
+        releaseNotes: json['releaseNotes'] as String? ?? '',
+        apkUrl: Uri.parse(json['apkUrl'] as String),
+        checksumUrl: Uri.parse(json['checksumUrl'] as String),
+      );
+}
+
+class PendingAppDownload {
+  const PendingAppDownload({required this.update, required this.downloadId});
+
+  final AppUpdateInfo update;
+  final int downloadId;
 }
 
 class AppUpdateService {
@@ -29,6 +54,9 @@ class AppUpdateService {
   static const _apkAssetName = 'LaSanaDoctrina-latest.apk';
   static const _checksumAssetName = 'LaSanaDoctrina-latest.apk.sha256';
   static const _maxApkBytes = 250 * 1024 * 1024;
+  static const _channel = MethodChannel('com.lasanadoctrina/app_updates');
+  static const _updateInfoKey = 'pending_app_update_info';
+  static const _downloadIdKey = 'pending_app_update_download_id';
 
   static Future<AppUpdateInfo?> checkForUpdate() async {
     if (!Platform.isAndroid) return null;
@@ -47,10 +75,12 @@ class AppUpdateService {
       final payload = jsonDecode(await response.transform(utf8.decoder).join())
           as Map<String, dynamic>;
       final tag = (payload['tag_name'] as String? ?? '').trim();
-      final match = RegExp(r'build(\d+)', caseSensitive: false).firstMatch(tag);
+      final match = RegExp(r'build(\\d+)', caseSensitive: false).firstMatch(tag);
       final remoteBuild = int.tryParse(match?.group(1) ?? '');
       if (remoteBuild == null) {
-        throw const FormatException('La versión publicada no tiene un número de compilación válido.');
+        throw const FormatException(
+          'La versión publicada no tiene un número de compilación válido.',
+        );
       }
 
       final packageInfo = await PackageInfo.fromPlatform();
@@ -66,10 +96,13 @@ class AppUpdateService {
         if (asset['name'] == _checksumAssetName) checksumAsset = asset;
       }
       if (apkAsset == null || checksumAsset == null) {
-        throw const FormatException('La publicación no contiene el APK y su suma de verificación.');
+        throw const FormatException(
+          'La publicación no contiene el APK y su suma de verificación.',
+        );
       }
 
-      final apkUrl = Uri.tryParse(apkAsset['browser_download_url'] as String? ?? '');
+      final apkUrl =
+          Uri.tryParse(apkAsset['browser_download_url'] as String? ?? '');
       final checksumUrl =
           Uri.tryParse(checksumAsset['browser_download_url'] as String? ?? '');
       if (apkUrl == null ||
@@ -93,57 +126,79 @@ class AppUpdateService {
     }
   }
 
-  static Future<File> downloadAndVerify(
-    AppUpdateInfo update, {
-    required void Function(int received, int total) onProgress,
-  }) async {
-    final directory = await getTemporaryDirectory();
-    final apkFile = File('${directory.path}/LaSanaDoctrina-update.apk');
-    if (await apkFile.exists()) await apkFile.delete();
+  /// Encola la descarga en el DownloadManager nativo de Android.
+  /// Android continúa la transferencia aunque la pantalla o el proceso Flutter
+  /// dejen de estar activos. El identificador queda guardado para recuperarla.
+  static Future<int> enqueueBackgroundDownload(AppUpdateInfo update) async {
+    if (!Platform.isAndroid) {
+      throw UnsupportedError('La descarga en segundo plano está disponible en Android.');
+    }
+
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(_updateInfoKey, jsonEncode(update.toJson()));
+
+    final id = await _channel.invokeMethod<int>('enqueueDownload', {
+      'url': update.apkUrl.toString(),
+      'filename': 'LaSanaDoctrina-update-${update.buildNumber}.apk',
+    });
+    if (id == null || id <= 0) {
+      throw const HttpException('Android no pudo iniciar la descarga.');
+    }
+    await prefs.setInt(_downloadIdKey, id);
+    return id;
+  }
+
+  static Future<PendingAppDownload?> readPendingDownload() async {
+    final prefs = await SharedPreferences.getInstance();
+    final raw = prefs.getString(_updateInfoKey);
+    final id = prefs.getInt(_downloadIdKey);
+    if (raw == null || id == null) return null;
+    try {
+      final decoded = jsonDecode(raw) as Map<String, dynamic>;
+      return PendingAppDownload(
+        update: AppUpdateInfo.fromJson(decoded),
+        downloadId: id,
+      );
+    } catch (_) {
+      await clearPendingDownload();
+      return null;
+    }
+  }
+
+  static Future<Map<String, dynamic>> queryBackgroundDownload(int id) async {
+    final result = await _channel.invokeMapMethod<String, dynamic>(
+      'queryDownload',
+      {'id': id},
+    );
+    return result ?? const {'status': 'missing'};
+  }
+
+  static Future<File> verifyDownloadedApk(
+    AppUpdateInfo update,
+    String path,
+  ) async {
+    final apkFile = File(path);
+    if (!await apkFile.exists()) {
+      throw const FormatException('Android no encontró el APK descargado.');
+    }
+    final length = await apkFile.length();
+    if (length <= 0 || length > _maxApkBytes) {
+      throw const FormatException('El tamaño del APK descargado no es válido.');
+    }
 
     final client = HttpClient()..connectionTimeout = const Duration(seconds: 20);
     try {
-      final request = await client.getUrl(update.apkUrl);
+      final request = await client.getUrl(update.checksumUrl);
       request.headers.set(HttpHeaders.userAgentHeader, 'LaSanaDoctrina-App-Updater');
-      final response = await request.close().timeout(const Duration(seconds: 30));
+      final response = await request.close().timeout(const Duration(seconds: 25));
       if (response.statusCode != HttpStatus.ok) {
-        throw HttpException('No se pudo descargar el APK (HTTP ${response.statusCode}).');
+        throw const HttpException(
+          'No se pudo descargar la verificación de integridad del APK.',
+        );
       }
-      final total = response.contentLength;
-      if (total > _maxApkBytes) {
-        throw const FormatException('El archivo de actualización supera el tamaño permitido.');
-      }
-
-      final sink = apkFile.openWrite();
-      var received = 0;
-      try {
-        await for (final chunk in response) {
-          received += chunk.length;
-          if (received > _maxApkBytes) {
-            throw const FormatException('El archivo de actualización supera el tamaño permitido.');
-          }
-          sink.add(chunk);
-          onProgress(received, total);
-        }
-        await sink.flush();
-      } finally {
-        await sink.close();
-      }
-
-      if (received == 0 || (total > 0 && received != total)) {
-        throw const FormatException('La descarga quedó incompleta.');
-      }
-
-      final checksumRequest = await client.getUrl(update.checksumUrl);
-      checksumRequest.headers.set(HttpHeaders.userAgentHeader, 'LaSanaDoctrina-App-Updater');
-      final checksumResponse =
-          await checksumRequest.close().timeout(const Duration(seconds: 20));
-      if (checksumResponse.statusCode != HttpStatus.ok) {
-        throw const HttpException('No se pudo verificar la integridad de la actualización.');
-      }
-      final checksumText =
-          await checksumResponse.transform(utf8.decoder).join();
-      final expectedHash = checksumText.trim().split(RegExp(r'\s+')).first.toLowerCase();
+      final checksumText = await response.transform(utf8.decoder).join();
+      final expectedHash =
+          checksumText.trim().split(RegExp(r'\\s+')).first.toLowerCase();
       if (!RegExp(r'^[a-f0-9]{64}$').hasMatch(expectedHash)) {
         throw const FormatException('La suma de verificación publicada no es válida.');
       }
@@ -151,15 +206,30 @@ class AppUpdateService {
       final actualHash = await sha256.bind(apkFile.openRead()).first;
       if (actualHash.toString() != expectedHash) {
         await apkFile.delete();
-        throw const FormatException('La verificación de seguridad del APK no coincide.');
+        throw const FormatException(
+          'La verificación de seguridad del APK no coincide. Se eliminó el archivo.',
+        );
       }
       return apkFile;
-    } catch (_) {
-      if (await apkFile.exists()) await apkFile.delete();
-      rethrow;
     } finally {
       client.close(force: true);
     }
+  }
+
+  static Future<void> clearPendingDownload({int? downloadId}) async {
+    if (Platform.isAndroid && downloadId != null) {
+      try {
+        await _channel.invokeMethod<void>(
+          'removeDownload',
+          {'id': downloadId},
+        );
+      } catch (_) {
+        // La limpieza local no debe bloquear la aplicación.
+      }
+    }
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.remove(_updateInfoKey);
+    await prefs.remove(_downloadIdKey);
   }
 
   static Future<void> install(File apkFile) async {
@@ -179,6 +249,12 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
   String _installedVersion = 'consultando…';
   bool _checking = false;
   bool _downloading = false;
+  bool _verifying = false;
+  bool _downloadReady = false;
+  bool _polling = false;
+  int? _downloadId;
+  File? _verifiedApk;
+  Timer? _pollTimer;
   String? _message;
   double? _progress;
 
@@ -186,6 +262,13 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
   void initState() {
     super.initState();
     _loadInstalledVersion();
+    _restorePendingDownload();
+  }
+
+  @override
+  void dispose() {
+    _pollTimer?.cancel();
+    super.dispose();
   }
 
   Future<void> _loadInstalledVersion() async {
@@ -198,8 +281,38 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
     }
   }
 
+  Future<void> _restorePendingDownload() async {
+    try {
+      final pending = await AppUpdateService.readPendingDownload();
+      if (!mounted || pending == null) return;
+
+      final packageInfo = await PackageInfo.fromPlatform();
+      final installedBuild = int.tryParse(packageInfo.buildNumber) ?? 0;
+      if (installedBuild >= pending.update.buildNumber) {
+        await AppUpdateService.clearPendingDownload(
+          downloadId: pending.downloadId,
+        );
+        return;
+      }
+
+      setState(() {
+        _update = pending.update;
+        _downloadId = pending.downloadId;
+        _message = 'Recuperando el estado de la descarga…';
+      });
+      await _refreshDownloadStatus();
+    } catch (error) {
+      if (mounted) {
+        setState(() {
+          _message = 'No se pudo recuperar el estado de la descarga anterior.';
+        });
+      }
+      debugPrint('Error al recuperar actualización: $error');
+    }
+  }
+
   Future<void> _checkForUpdate() async {
-    if (_checking || _downloading) return;
+    if (_checking || _downloading || _verifying) return;
     setState(() {
       _checking = true;
       _message = null;
@@ -209,56 +322,180 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
       if (!mounted) return;
       setState(() {
         _update = update;
+        _downloadReady = false;
+        _verifiedApk = null;
         _message = update == null
             ? 'La aplicación está actualizada. No hay parches pendientes.'
-            : 'Hay un parche de aplicación listo para descargar e instalar.';
+            : 'Hay un parche disponible: ${update.version}.';
       });
     } catch (error) {
       if (!mounted) return;
-      setState(() => _message = 'No se pudo comprobar si hay parches. Revisa tu conexión e inténtalo de nuevo.');
+      setState(() {
+        _message =
+            'No se pudo comprobar si hay parches. Revisa tu conexión e inténtalo de nuevo.';
+      });
       debugPrint('Error al comprobar actualizaciones: $error');
     } finally {
       if (mounted) setState(() => _checking = false);
     }
   }
 
-  Future<void> _downloadAndInstall() async {
+  Future<void> _startBackgroundDownload() async {
     final update = _update;
-    if (update == null || _downloading) return;
+    if (update == null || _downloading || _verifying) return;
+
     setState(() {
       _downloading = true;
       _progress = 0;
-      _message = 'Descargando parche de aplicación…';
+      _message =
+          'Preparando descarga en segundo plano. Puedes salir de esta pantalla; Android continuará descargando.';
     });
+
     try {
-      final apk = await AppUpdateService.downloadAndVerify(
-        update,
-        onProgress: (received, total) {
-          if (!mounted) return;
-          setState(() {
-            _progress = total > 0 ? received / total : null;
-            _message = total > 0
-                ? 'Descargando parche: ${(received / total * 100).toStringAsFixed(0)}%'
-                : 'Descargando parche de aplicación…';
-          });
-        },
-      );
+      final id = await AppUpdateService.enqueueBackgroundDownload(update);
       if (!mounted) return;
-      setState(() => _message = 'Parche verificado. Abriendo el instalador de Android…');
-      await AppUpdateService.install(apk);
-      if (!mounted) return;
-      setState(() => _message = 'Confirma la instalación en Android para aplicar el parche.');
+      setState(() => _downloadId = id);
+      _startPolling();
     } catch (error) {
       if (!mounted) return;
-      setState(() => _message = 'No se pudo aplicar el parche. Si Android solicita permiso, permite instalar aplicaciones desde La Sana Doctrina y vuelve a intentarlo.');
-      debugPrint('Error al instalar actualización: $error');
-    } finally {
-      if (mounted) {
+      setState(() {
+        _downloading = false;
+        _message = 'No se pudo iniciar la descarga. Comprueba tu conexión e inténtalo de nuevo.';
+      });
+      debugPrint('Error al iniciar descarga en segundo plano: $error');
+    }
+  }
+
+  void _startPolling() {
+    _pollTimer?.cancel();
+    unawaited(_refreshDownloadStatus());
+    _pollTimer = Timer.periodic(
+      const Duration(seconds: 1),
+      (_) => unawaited(_refreshDownloadStatus()),
+    );
+  }
+
+  Future<void> _refreshDownloadStatus() async {
+    final id = _downloadId;
+    final update = _update;
+    if (id == null || update == null || _polling || !mounted) return;
+
+    _polling = true;
+    try {
+      final status = await AppUpdateService.queryBackgroundDownload(id);
+      if (!mounted) return;
+      final state = status['status'] as String? ?? 'unknown';
+      final received = (status['bytesDownloaded'] as num?)?.toInt() ?? 0;
+      final total = (status['totalBytes'] as num?)?.toInt() ?? 0;
+
+      if (state == 'running' || state == 'pending' || state == 'paused') {
         setState(() {
+          _downloading = true;
+          _progress = total > 0 ? (received / total).clamp(0.0, 1.0) : null;
+          _message = state == 'paused'
+              ? 'Descarga pausada por Android. Se reanudará cuando el sistema lo permita.'
+              : total > 0
+                  ? 'Descargando en segundo plano: ${(received / total * 100).toStringAsFixed(0)}%. Puedes salir de aquí.'
+                  : 'Descargando en segundo plano. Puedes salir de aquí.';
+        });
+        return;
+      }
+
+      if (state == 'complete') {
+        _pollTimer?.cancel();
+        final path = status['path'] as String?;
+        if (path == null || path.isEmpty) {
+          throw const FormatException('Android terminó la descarga, pero no devolvió la ruta del APK.');
+        }
+        await _verifyAndPrepare(update, path);
+        return;
+      }
+
+      if (state == 'failed' || state == 'missing') {
+        _pollTimer?.cancel();
+        await AppUpdateService.clearPendingDownload(downloadId: id);
+        if (!mounted) return;
+        setState(() {
+          _downloadId = null;
           _downloading = false;
           _progress = null;
+          _message =
+              'La descarga no pudo completarse. Comprueba tu conexión y vuelve a intentarlo.';
         });
+        return;
       }
+
+      setState(() {
+        _message = 'Comprobando el estado de la descarga…';
+      });
+    } catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _downloading = false;
+        _progress = null;
+        _message = 'No se pudo comprobar la descarga. Vuelve a abrir esta sección para recuperarla.';
+      });
+      _pollTimer?.cancel();
+      debugPrint('Error consultando descarga: $error');
+    } finally {
+      _polling = false;
+    }
+  }
+
+  Future<void> _verifyAndPrepare(AppUpdateInfo update, String path) async {
+    if (_verifying) return;
+    setState(() {
+      _verifying = true;
+      _downloading = false;
+      _progress = null;
+      _message = 'Descarga terminada. Verificando la integridad del APK…';
+    });
+    try {
+      final file = await AppUpdateService.verifyDownloadedApk(update, path);
+      if (!mounted) return;
+      setState(() {
+        _verifiedApk = file;
+        _downloadReady = true;
+        _message = 'Actualización descargada y verificada. Ya puedes aplicarla.';
+      });
+    } catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _message = 'No se pudo verificar el archivo descargado. El parche no se instalará.';
+        _downloadReady = false;
+      });
+      debugPrint('Error verificando APK descargado: $error');
+    } finally {
+      if (mounted) setState(() => _verifying = false);
+    }
+  }
+
+  Future<void> _installVerifiedUpdate() async {
+    final apk = _verifiedApk;
+    if (apk == null || !_downloadReady) return;
+    setState(() => _message = 'Abriendo el instalador de Android…');
+    try {
+      await AppUpdateService.install(apk);
+      if (!mounted) return;
+      setState(() {
+        _message = 'Confirma la instalación en Android para aplicar el parche.';
+      });
+    } catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _message = 'No se pudo abrir el instalador. Revisa el permiso para instalar actualizaciones.';
+      });
+      debugPrint('Error al instalar actualización: $error');
+    }
+  }
+
+  Future<void> _downloadOrInstall() async {
+    if (_downloadReady) {
+      await _installVerifiedUpdate();
+    } else if (_downloadId != null) {
+      _startPolling();
+    } else {
+      await _startBackgroundDownload();
     }
   }
 
@@ -266,13 +503,18 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
   Widget build(BuildContext context) {
     const navy = Color(0xFF14243A);
     final hasUpdate = _update != null;
+    final busy = _checking || _downloading || _verifying;
     final buttonLabel = _checking
         ? 'Comprobando…'
-        : _downloading
-            ? 'Descargando…'
-            : hasUpdate
-                ? 'Descargar parche y aplicar'
-                : 'Comprobar actualizaciones';
+        : _verifying
+            ? 'Verificando…'
+            : _downloading
+                ? 'Descargando en segundo plano…'
+                : _downloadReady
+                    ? 'Aplicar actualización'
+                    : hasUpdate
+                        ? 'Descargar actualización'
+                        : 'Comprobar actualizaciones';
 
     return Card(
       child: Padding(
@@ -286,7 +528,10 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
                   radius: 15,
                   backgroundColor: navy,
                   foregroundColor: Colors.white,
-                  child: Text('1', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold)),
+                  child: Text(
+                    '1',
+                    style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold),
+                  ),
                 ),
                 const SizedBox(width: 12),
                 const Expanded(
@@ -325,13 +570,19 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
             ],
             const SizedBox(height: 12),
             FilledButton.icon(
-              onPressed: _checking || _downloading
+              onPressed: _checking || _verifying
                   ? null
-                  : hasUpdate
-                      ? _downloadAndInstall
-                      : _checkForUpdate,
+                  : _downloading
+                      ? null
+                      : hasUpdate
+                          ? _downloadOrInstall
+                          : _checkForUpdate,
               icon: Icon(
-                hasUpdate ? Icons.download : Icons.refresh,
+                _downloadReady
+                    ? Icons.system_update_alt
+                    : hasUpdate
+                        ? Icons.download
+                        : Icons.refresh,
               ),
               label: Text(buttonLabel),
               style: FilledButton.styleFrom(
