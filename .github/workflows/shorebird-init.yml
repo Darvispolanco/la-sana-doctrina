@@ -2,6 +2,9 @@ name: Initialize Shorebird
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -15,7 +18,7 @@ jobs:
     name: Initialize Code Push
     runs-on: ubuntu-latest
     env:
-      SHOREBIRD_TOKEN: \${{ secrets.SHOREBIRD_TOKEN }}
+      SHOREBIRD_TOKEN: ${{ secrets.SHOREBIRD_TOKEN }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
