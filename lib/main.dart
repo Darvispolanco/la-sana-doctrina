@@ -176,7 +176,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       return 'No se pudo identificar el libro de esta referencia.';
     }
 
-    final location = RegExp(r'^(\d{1,3}):(.+)).firstMatch(passagePart);
+    final location = RegExp(r'^(\d{1,3}):(.+)$').firstMatch(passagePart);
     if (location == null) return 'La referencia no tiene un formato válido.';
     final chapterNo = int.tryParse(location.group(1)!);
     if (chapterNo == null) return 'Capítulo no válido.';
@@ -195,7 +195,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final wanted = <int>{};
     for (final part in location.group(2)!.replaceAll('–', '-').split(',')) {
       final range =
-          RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*).firstMatch(part);
+          RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
       if (range == null) continue;
       final first = int.parse(range.group(1)!);
       final last = int.tryParse(range.group(2) ?? '') ?? first;
