@@ -2,33 +2,52 @@
 /// El contenido se mantiene separado de la interfaz para facilitar su revisión.
 
 class Study {
-final String number;
-final String title;
-final String subtitle;
-final String introduction;
-final List<StudySection> sections;
-final String conclusion;
+  final String number;
+  final String title;
+  final String subtitle;
+  final String introduction;
+  final List<StudySection> sections;
+  final String conclusion;
 
-const Study({
-required this.number,
-required this.title,
-required this.subtitle,
-required this.introduction,
-required this.sections,
-required this.conclusion,
-});
+  const Study({
+    required this.number,
+    required this.title,
+    required this.subtitle,
+    required this.introduction,
+    required this.sections,
+    required this.conclusion,
+  });
+
+  factory Study.fromJson(Map<String, dynamic> json) => Study(
+        number: json['number'] as String,
+        title: json['title'] as String,
+        subtitle: json['subtitle'] as String,
+        introduction: json['introduction'] as String,
+        sections: (json['sections'] as List<dynamic>)
+            .map((item) => StudySection.fromJson(
+                  Map<String, dynamic>.from(item as Map),
+                ))
+            .toList(growable: false),
+        conclusion: json['conclusion'] as String,
+      );
 }
 
 class StudySection {
-final String title;
-final String content;
-final String references;
+  final String title;
+  final String content;
+  final String references;
 
-const StudySection({
-required this.title,
-required this.content,
-required this.references,
-});
+  const StudySection({
+    required this.title,
+    required this.content,
+    required this.references,
+  });
+
+  factory StudySection.fromJson(Map<String, dynamic> json) => StudySection(
+        title: json['title'] as String,
+        content: json['content'] as String,
+        references: json['references'] as String,
+      );
 }
 
 const List<Study> studyCatalog = <Study>[
