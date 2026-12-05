@@ -1,5 +1,6 @@
 /// Modelo y catálogo de términos teológicos de La Sana Doctrina.
 /// Separado de la interfaz para permitir exportación y sincronización autónomas.
+import 'dictionary_extra.dart';
 import 'dictionary_tranche_02.dart';
 import 'dictionary_tranche_03.dart';
 import 'dictionary_tranche_04.dart';
