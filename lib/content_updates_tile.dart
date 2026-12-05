@@ -21,6 +21,7 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
         'evaluaciones' => 'Evaluaciones',
         'diccionario' => 'Diccionario',
         'perfil' => 'Perfil e identidad visual',
+        'biblia' => 'Biblia sin conexión',
         _ => category,
       };
 
@@ -101,7 +102,7 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
       });
       await _recordUpdate(item);
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('${item.title} se guardó dentro de La Sana Doctrina. Reinicia la aplicación para cargar la versión actualizada.')),
+        SnackBar(content: Text('${item.title} se guardó dentro de La Sana Doctrina. El cambio estará disponible al volver a abrir el pasaje bíblico.')),
       );
     } catch (error) {
       if (!mounted) return;
