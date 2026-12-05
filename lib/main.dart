@@ -53,6 +53,41 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 
   final List<TapGestureRecognizer> _recognizers = [];
 
+  // Devuelve únicamente la oración del estudio que contiene esta referencia.
+  // Si la cita no aparece literalmente en el texto asociado, no reutiliza
+  // el contexto de otra cita ni muestra el estudio completo como sustituto.
+  String _contextForReference(String reference) {
+    final source = widget.contextText.trim();
+    if (source.isEmpty) return '';
+
+    final sourceLower = source.toLowerCase();
+    final referenceLower = reference.toLowerCase();
+    final index = sourceLower.indexOf(referenceLower);
+    if (index < 0) return '';
+
+    var start = index;
+    while (start > 0) {
+      final previous = source[start - 1];
+      if (previous == '.' || previous == '?' || previous == '!' ||
+          previous == '\\n' || previous == '\\r') {
+        break;
+      }
+      start--;
+    }
+
+    var end = index + reference.length;
+    while (end < source.length) {
+      final current = source[end];
+      end++;
+      if (current == '.' || current == '?' || current == '!' ||
+          current == '\\n' || current == '\\r') {
+        break;
+      }
+    }
+
+    return source.substring(start, end).trim();
+  }
+
   @override
   void dispose() {
     for (final recognizer in _recognizers) {
@@ -82,7 +117,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
           context: context,
           builder: (_) => BiblePassageDialog(
             reference: reference,
-            contextText: widget.contextText,
+            contextText: _contextForReference(reference),
           ),
         );
       _recognizers.add(recognizer);
@@ -256,7 +291,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       ),
       content: SizedBox(
         width: double.maxFinite,
-        height: height * 0.62,
+        height: height * 0.78,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -320,7 +355,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
               const SizedBox(height: 10),
               Container(
                 width: double.infinity,
-                constraints: BoxConstraints(maxHeight: height * 0.14),
+                constraints: BoxConstraints(maxHeight: height * 0.28),
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
                   color: const Color(0xFFF7F5F0),
@@ -332,7 +367,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const Text(
-                        'CONTEXTO DEL ESTUDIO',
+                        'CONTEXTO DE ESTA CITA',
                         style: TextStyle(
                           color: Color(0xFF14243A),
                           fontSize: 11,
