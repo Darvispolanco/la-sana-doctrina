@@ -210,8 +210,8 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
       setState(() {
         _update = update;
         _message = update == null
-            ? 'No hay actualizaciones pendientes.'
-            : 'Hay una versión nueva disponible.';
+            ? 'La aplicación está actualizada. No hay parches pendientes.'
+            : 'Hay un parche de aplicación listo para descargar e instalar.';
       });
     } catch (error) {
       if (!mounted) return;
@@ -228,7 +228,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
     setState(() {
       _downloading = true;
       _progress = 0;
-      _message = 'Descargando actualización…';
+      _message = 'Descargando parche de aplicación…';
     });
     try {
       final apk = await AppUpdateService.downloadAndVerify(
@@ -238,16 +238,16 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
           setState(() {
             _progress = total > 0 ? received / total : null;
             _message = total > 0
-                ? 'Descargando: ${(received / total * 100).toStringAsFixed(0)}%'
+                ? 'Descargando parche: ${(received / total * 100).toStringAsFixed(0)}%'
                 : 'Descargando actualización…';
           });
         },
       );
       if (!mounted) return;
-      setState(() => _message = 'Descarga verificada. Abriendo el instalador de Android…');
+      setState(() => _message = 'Parche verificado. Abriendo el instalador de Android…');
       await AppUpdateService.install(apk);
       if (!mounted) return;
-      setState(() => _message = 'Confirma la instalación en Android para completar la actualización.');
+      setState(() => _message = 'Confirma la instalación en Android para aplicar el parche.');
     } catch (error) {
       if (!mounted) return;
       setState(() => _message = 'No se pudo instalar la actualización. Si Android solicita permiso, permite instalar aplicaciones desde La Sana Doctrina y vuelve a intentarlo.');
@@ -271,7 +271,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
         : _downloading
             ? 'Descargando…'
             : hasUpdate
-                ? 'Actualizar'
+                ? 'Descargar parche y aplicar'
                 : 'Comprobar actualizaciones';
 
     return Card(
@@ -291,7 +291,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
                 const SizedBox(width: 12),
                 const Expanded(
                   child: Text(
-                    'Actualizaciones',
+                    'Parche de aplicación',
                     style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
                   ),
                 ),
@@ -304,7 +304,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
             const SizedBox(height: 12),
             if (hasUpdate) ...[
               Text(
-                'Hay una actualización disponible: ${_update!.version}',
+                'Hay un parche de aplicación disponible: ${_update!.version}',
                 style: const TextStyle(fontWeight: FontWeight.w600),
               ),
               if (_update!.releaseNotes.isNotEmpty) ...[
