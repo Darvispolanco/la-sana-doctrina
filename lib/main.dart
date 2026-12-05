@@ -425,6 +425,487 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
 
   @override
   Widget build(BuildContext context) {
+    final height = MediaQuery.of(context).size.height;
+    const ink = Color(0xFF263445);
+
+    return AlertDialog(
+      insetPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 20),
+      titlePadding: const EdgeInsets.fromLTRB(20, 18, 12, 8),
+      contentPadding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+      title: Row(
+        children: [
+          const Icon(Icons.menu_book_rounded, color: Color(0xFF14243A)),
+          const SizedBox(width: 9),
+          Expanded(
+            child: Text(
+              widget.reference,
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+            ),
+          ),
+          IconButton(
+            tooltip: 'Cerrar',
+            onPressed: () => Navigator.of(context).pop(),
+            icon: const Icon(Icons.close),
+          ),
+        ],
+      ),
+      content: SizedBox(
+        width: double.maxFinite,
+        height: height * 0.74,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+              decoration: BoxDecoration(
+                color: const Color(0xFFEFE9DC),
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: const Text(
+                'REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN',
+                style: TextStyle(
+                  color: Color(0xFF14243A),
+                  fontSize: 10,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: .35,
+                ),
+              ),
+            ),
+            const SizedBox(height: 8),
+            SizedBox(
+              height: height * 0.22,
+              child: Container(
+                width: double.infinity,
+                padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFF7F5F0),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: const Color(0xFFE3D9C5)),
+                ),
+                child: FutureBuilder<String>(
+                  future: _readOfflinePassage(widget.reference),
+                  builder: (context, snapshot) {
+                    if (snapshot.connectionState != ConnectionState.done) {
+                      return const Center(child: CircularProgressIndicator());
+                    }
+                    if (snapshot.hasError) {
+                      return const Center(
+                        child: Text(
+                          'No se pudo abrir la Biblia sin conexión. Comprueba que el APK incluya los recursos bíblicos.',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(color: ink),
+                        ),
+                      );
+                    }
+                    return SingleChildScrollView(
+                      child: SelectableText(
+                        snapshot.data ?? 'Pasaje no disponible.',
+                        style: const TextStyle(
+                          color: ink,
+                          fontSize: 14,
+                          height: 1.55,
+                        ),
+                      ),
+                    );
+                  },
+                ),
+              ),
+            ),
+            const SizedBox(height: 10),
+            Expanded(
+              child: Container(
+                width: double.infinity,
+                padding: const EdgeInsets.all(13),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFF7F5F0),
+                  border: Border.all(color: const Color(0xFFE3D9C5)),
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: SingleChildScrollView(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Text(
+                        'CONTEXTO AMPLIADO DE ESTA CITA',
+                        style: TextStyle(
+                          color: Color(0xFF14243A),
+                          fontSize: 12,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: .25,
+                        ),
+                      ),
+                      const SizedBox(height: 5),
+                      const Text(
+                        'Se muestra el párrafo del estudio donde aparece esta referencia y su desarrollo inmediato. Léelo junto con el pasaje bíblico para no separar la cita del argumento que la acompaña.',
+                        style: TextStyle(
+                          color: Color(0xFF526174),
+                          fontSize: 12,
+                          height: 1.4,
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                      if (widget.contextText.trim().isNotEmpty) ...[
+                        FutureBuilder<String>(
+                          future: _readContextualPassage(widget.reference),
+                          builder: (context, snapshot) {
+                            if (snapshot.connectionState != ConnectionState.done) {
+                              return const Padding(
+                                padding: EdgeInsets.symmetric(vertical: 12),
+                                child: Center(child: CircularProgressIndicator()),
+                              );
+                            }
+                            if (snapshot.hasError) {
+                              return const Text(
+                                'No se pudo completar el análisis contextual de esta cita.',
+                                style: TextStyle(color: ink, fontSize: 13, height: 1.5),
+                              );
+                            }
+                            return SelectableText(
+                              _appliedContext(snapshot.data ?? 'Pasaje no disponible.'),
+                              style: const TextStyle(color: ink, fontSize: 13, height: 1.6),
+                            );
+                          },
+                        ),
+                      ] else
+                        const Text(
+                          'Esta referencia no aparece literalmente en el texto asociado. Para evitar atribuirle el contexto de otra cita, se muestra únicamente el pasaje bíblico.',
+                          style: TextStyle(color: ink, fontSize: 13, height: 1.5),
+                        ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  runApp(const SanaDoctrinaApp());
+
+  try {
+    await SavedStudyStore.load();
+  } catch (error, stackTrace) {
+    debugPrint('No se pudieron recuperar los estudios guardados: $error');
+    debugPrintStack(stackTrace: stackTrace);
+  }
+}
+
+class SanaDoctrinaApp extends StatelessWidget {
+const SanaDoctrinaApp({super.key});
+
+@override
+Widget build(BuildContext context) {
+const navy = Color(0xFF14243A);
+const gold = Color(0xFFD5B46A);
+
+return MaterialApp(
+debugShowCheckedModeBanner: false,
+title: 'La Sana Doctrina',
+theme: ThemeData(
+useMaterial3: true,
+colorScheme: ColorScheme.fromSeed(
+seedColor: navy,
+primary: navy,
+secondary: gold,
+surface: const Color(0xFFF7F5F0),
+),
+scaffoldBackgroundColor: const Color(0xFFF7F5F0),
+textTheme: ThemeData.light().textTheme.apply(
+  bodyColor: const Color(0xFF263445),
+  displayColor: navy,
+),
+appBarTheme: const AppBarTheme(
+backgroundColor: navy,
+foregroundColor: Colors.white,
+centerTitle: false,
+),
+),
+home: const HomeScreen(),
+);
+}
+}
+
+class HomeScreen extends StatefulWidget {
+const HomeScreen({super.key});
+
+@override
+State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+int selectedIndex = 0;
+
+List<Widget> get pages => <Widget>[
+  _animatedPage(0, InicioTab(onNavigate: (i) { if (mounted) setState(() => selectedIndex = i); })),
+  _animatedPage(1, const EstudiosTab()),
+  _animatedPage(2, const DiccionarioTab()),
+  _animatedPage(3, const CuestionariosTab()),
+  _animatedPage(4, const GuardadosTab()),
+];
+
+Widget _animatedPage(int index, Widget child) => IgnorePointer(
+  ignoring: selectedIndex != index,
+  child: AnimatedOpacity(
+    opacity: selectedIndex == index ? 1 : 0,
+    duration: const Duration(milliseconds: 260),
+    curve: Curves.easeOut,
+    child: AnimatedSlide(
+      offset: selectedIndex == index ? Offset.zero : const Offset(0.018, 0),
+      duration: const Duration(milliseconds: 300),
+      curve: Curves.easeOutCubic,
+      child: child,
+    ),
+  ),
+);
+
+static const titles = [
+'La Sana Doctrina',
+'Estudios bíblicos',
+'Diccionario teológico',
+'Cuestionarios',
+'Mis guardados',
+];
+
+@override
+Widget build(BuildContext context) {
+return Scaffold(
+appBar: AppBar(
+title: Text(
+titles[selectedIndex],
+style: const TextStyle(fontWeight: FontWeight.w700),
+),
+actions: [
+IconButton(
+tooltip: 'Acerca de y privacidad',
+icon: const Icon(Icons.info_outline),
+onPressed: () => Navigator.push(
+context,
+MaterialPageRoute(builder: (_) => const AboutPage()),
+),
+),
+],
+),
+body: IndexedStack(index: selectedIndex, children: pages),
+bottomNavigationBar: NavigationBar(
+selectedIndex: selectedIndex,
+onDestinationSelected: (value) =>
+setState(() => selectedIndex = value),
+destinations: const [
+NavigationDestination(
+icon: Icon(Icons.home_outlined),
+selectedIcon: Icon(Icons.home),
+label: 'Inicio',
+),
+NavigationDestination(
+icon: Icon(Icons.menu_book_outlined),
+selectedIcon: Icon(Icons.menu_book),
+label: 'Estudios',
+),
+NavigationDestination(
+icon: Icon(Icons.auto_stories_outlined),
+selectedIcon: Icon(Icons.auto_stories),
+label: 'Diccionario',
+),
+NavigationDestination(
+icon: Icon(Icons.quiz_outlined),
+selectedIcon: Icon(Icons.quiz),
+label: 'Pruebas',
+),
+NavigationDestination(
+icon: Icon(Icons.bookmark_border),
+selectedIcon: Icon(Icons.bookmark),
+label: 'Guardados',
+),
+],
+),
+);
+}
+}
+
+class InicioTab extends StatelessWidget {
+  const InicioTab({super.key, required this.onNavigate});
+  final ValueChanged<int> onNavigate;
+
+  @override
+  Widget build(BuildContext context) => ListView(
+    padding: const EdgeInsets.all(18),
+    children: [
+      TweenAnimationBuilder<double>(
+        tween: Tween<double>(begin: 0.965, end: 1),
+        duration: const Duration(milliseconds: 850),
+        curve: Curves.easeOutCubic,
+        builder: (context, scale, child) => Opacity(
+          opacity: ((scale - 0.965) / 0.035).clamp(0.0, 1.0),
+          child: Transform.scale(scale: scale, child: child),
+        ),
+        child: Container(
+          padding: const EdgeInsets.all(18),
+          decoration: BoxDecoration(
+            gradient: const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xFF14243A), Color(0xFF243F5D)],
+            ),
+            borderRadius: BorderRadius.circular(24),
+            boxShadow: const [
+              BoxShadow(
+                color: Color(0x2414243A),
+                blurRadius: 22,
+                offset: Offset(0, 9),
+              ),
+            ],
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: const [
+              BrandArtwork(),
+              SizedBox(height: 18),
+              Text(
+                'CONOCIENDO MÁS DE DIOS',
+                style: TextStyle(
+                  color: Color(0xFFD5B46A),
+                  fontSize: 12,
+                  letterSpacing: 1.5,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              SizedBox(height: 10),
+              Text(
+                'Crecer en la verdad de las Escrituras.',
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 25,
+                  height: 1.2,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              SizedBox(height: 14),
+              Text(
+                '“Pero tú habla lo que está de acuerdo con la sana doctrina”.',
+                style: TextStyle(
+                  color: Colors.white70,
+                  height: 1.45,
+                  fontStyle: FontStyle.italic,
+                ),
+              ),
+              SizedBox(height: 6),
+              Text(
+                'Tito 2:1',
+                style: TextStyle(
+                  color: Color(0xFFD5B46A),
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+      const SizedBox(height: 26),
+      const SectionHeading('Explora la aplicación'),
+      const SizedBox(height: 8),
+      FeatureTile(
+        icon: Icons.menu_book_rounded,
+        title: 'Estudios bíblicos',
+        subtitle: 'Explora los 150 estudios y profundiza en cada tema.',
+        onTap: () => onNavigate(1),
+      ),
+      FeatureTile(
+        icon: Icons.shield_outlined,
+        title: 'Defensa de la doctrina',
+        subtitle: 'Consulta los 100 estudios de defensa bíblica e histórica.',
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => const DefensaDoctrinalPage()),
+        ),
+      ),
+      FeatureTile(
+        icon: Icons.search_rounded,
+        title: 'Diccionario teológico',
+        subtitle: 'Busca conceptos y términos de la sana doctrina.',
+        onTap: () => onNavigate(2),
+      ),
+      FeatureTile(
+        icon: Icons.quiz_rounded,
+        title: 'Evaluaciones bíblicas',
+        subtitle: 'Comprueba lo aprendido con preguntas explicadas.',
+        onTap: () => onNavigate(3),
+      ),
+      FeatureTile(
+        icon: Icons.bookmark_rounded,
+        title: 'Mis guardados',
+        subtitle: 'Vuelve rápidamente a tus estudios favoritos.',
+        onTap: () => onNavigate(4),
+      ),
+      const SizedBox(height: 12),
+      const SizedBox(height: 14),
+      const Text(
+        'Contenido de estudio fundamentado en las Escrituras.',
+        textAlign: TextAlign.center,
+        style: TextStyle(color: Colors.black54, fontSize: 12),
+      ),
+    ],
+  );
+}
+class StudyCatalogStore {
+  static List<Study> current = List<Study>.of(studyCatalog);
+
+  static Future<List<Study>> loadUpdated() async {
+    final loaded = await Future.wait(studyCatalog.map((fallback) async {
+      try {
+        final raw = await ContentUpdateService.loadText(
+          'estudios/${fallback.number}.json',
+          fallbackAssetPath: 'assets/content/estudios/${fallback.number}.json',
+        );
+        final decoded = jsonDecode(raw);
+        if (decoded is! Map<String, dynamic>) return fallback;
+        final updated = Study.fromJson(decoded);
+        return updated.number == fallback.number &&
+                updated.title.trim().isNotEmpty &&
+                updated.sections.isNotEmpty
+            ? updated
+            : fallback;
+      } catch (error) {
+        debugPrint('Se conserva el estudio ${fallback.number}: $error');
+        return fallback;
+      }
+    }));
+    current = loaded;
+    return loaded;
+  }
+}
+
+class EstudiosTab extends StatefulWidget {
+const EstudiosTab({super.key});
+
+static const studies = studyCatalog;
+@override
+State<EstudiosTab> createState() => _EstudiosTabState();
+}
+
+class _EstudiosTabState extends State<EstudiosTab> {
+  String query = '';
+  List<Study> _studies = StudyCatalogStore.current;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadStudies();
+  }
+
+  Future<void> _loadStudies() async {
+    final updated = await StudyCatalogStore.loadUpdated();
+    if (mounted) setState(() => _studies = updated);
+  }
+
+  @override
+  Widget build(BuildContext context) {
 final normalizedQuery = _dictionarySortKey(query.trim());
 final filteredStudies = _studies.where((study) {
   final searchableText = _dictionarySortKey([
