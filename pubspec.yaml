@@ -30,4 +30,5 @@ flutter:
     - assets/content/evaluaciones/
     - assets/content/diccionario/
     - assets/bible/
+    - assets/exegesis/
     - shorebird.yaml
