@@ -195,11 +195,134 @@ class ContentUpdateService {
       if (metadata is! Map<String, dynamic>) return;
       final hash = (metadata['sha256'] as String? ?? '').toLowerCase();
       final size = metadata['size'];
-      if (!RegExp(r'^[a-f0-9]{64}$').hasMatch(hash) ||
+      if (!RegExp(r'^[a-f0-9]{64}
+    } catch (_) {
+      // El refresco silencioso no puede interrumpir la lectura actual.
+    } finally {
+      _refreshing.remove(path);
+    }
+  }
+
+  static Future<void> _downloadAndVerify(
+    String path,
+    File cachedFile,
+    String expectedHash,
+    int expectedSize,
+  ) async {
+    final client = HttpClient()
+      ..connectionTimeout = const Duration(seconds: 12);
+    try {
+      final request = await client.getUrl(Uri.parse('$_contentBase$path'));
+      request.headers
+        ..set(HttpHeaders.userAgentHeader, 'LaSanaDoctrina-Content-Sync')
+        ..set(HttpHeaders.acceptHeader, 'application/octet-stream');
+      final response =
+          await request.close().timeout(const Duration(seconds: 20));
+      if (response.statusCode != HttpStatus.ok) {
+        throw HttpException('Contenido HTTP ${response.statusCode}');
+      }
+
+      final bytes = await response.fold<List<int>>(
+        <int>[],
+        (buffer, chunk) {
+          if (buffer.length + chunk.length > _maxFileBytes) {
+            throw const FormatException('Archivo de contenido demasiado grande.');
+          }
+          return buffer..addAll(chunk);
+        },
+      );
+      if (bytes.length != expectedSize ||
+          sha256.convert(bytes).toString() != expectedHash) {
+        throw const FormatException(
+          'El archivo descargado no coincide con el tamaño y SHA-256 publicados.',
+        );
+      }
+
+      await cachedFile.parent.create(recursive: true);
+      final temporary = File('${cachedFile.path}.tmp');
+      await temporary.writeAsBytes(bytes, flush: true);
+      if (await cachedFile.exists()) await cachedFile.delete();
+      await temporary.rename(cachedFile.path);
+    } finally {
+      client.close(force: true);
+    }
+  }
+
+  static Future<Map<String, dynamic>> _fetchManifest(
+    Directory cacheDirectory,
+  ) async {
+    final cachedManifest = File('${cacheDirectory.path}/manifest.json');
+    Map<String, dynamic>? localManifest;
+    if (await cachedManifest.exists()) {
+      try {
+        final decoded = jsonDecode(await cachedManifest.readAsString());
+        if (decoded is Map<String, dynamic> &&
+            decoded['schemaVersion'] is int &&
+            decoded['schemaVersion'] >= 1 &&
+            decoded['files'] is Map<String, dynamic>) {
+          localManifest = decoded;
+        }
+      } catch (_) {
+        // Se intentará recuperar el manifiesto remoto.
+      }
+    }
+
+    final client = HttpClient()
+      ..connectionTimeout = const Duration(seconds: 12);
+    try {
+      final request = await client.getUrl(Uri.parse(_manifestUrl));
+      request.headers
+        ..set(HttpHeaders.acceptHeader, 'application/json')
+        ..set(HttpHeaders.userAgentHeader, 'LaSanaDoctrina-Content-Sync');
+      final response =
+          await request.close().timeout(const Duration(seconds: 18));
+      if (response.statusCode != HttpStatus.ok) {
+        throw HttpException('Manifiesto HTTP ${response.statusCode}');
+      }
+      final bytes = await response.fold<List<int>>(
+        <int>[],
+        (buffer, chunk) {
+          if (buffer.length + chunk.length > 1024 * 1024) {
+            throw const FormatException('El manifiesto supera el tamaño permitido.');
+          }
+          return buffer..addAll(chunk);
+        },
+      );
+      final decoded = jsonDecode(utf8.decode(bytes));
+      if (decoded is! Map<String, dynamic> ||
+          decoded['schemaVersion'] is! int ||
+          decoded['schemaVersion'] < 1 ||
+          decoded['files'] is! Map<String, dynamic>) {
+        throw const FormatException('Formato de manifiesto no compatible.');
+      }
+
+      await cacheDirectory.create(recursive: true);
+      final temporary = File('${cachedManifest.path}.tmp');
+      await temporary.writeAsBytes(bytes, flush: true);
+      if (await cachedManifest.exists()) await cachedManifest.delete();
+      await temporary.rename(cachedManifest.path);
+      return decoded;
+    } catch (_) {
+      // Si falla Internet se conserva la última versión conocida y se reintenta
+      // en la siguiente comprobación; nunca se fija un manifiesto vacío en memoria.
+      _manifestFuture = null;
+      return localManifest ??
+          <String, dynamic>{'schemaVersion': 2, 'files': <String, dynamic>{}};
+    } finally {
+      client.close(force: true);
+    }
+  }
+}
+).hasMatch(hash) ||
           size is! int ||
           size <= 0 ||
           size > _maxFileBytes) {
         return;
+      }
+      if (await cachedFile.exists()) {
+        final cachedHash =
+            (await sha256.bind(cachedFile.openRead()).first).toString();
+        if (cachedHash == hash) return;
       }
       await _downloadAndVerify(path, cachedFile, hash, size);
     } catch (_) {
