@@ -7,6 +7,7 @@ import 'package:crypto/crypto.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class AppUpdateInfo {
@@ -46,6 +47,7 @@ class PendingAppDownload {
 
   final AppUpdateInfo update;
   final int downloadId;
+  final String? verifiedApkPath;
 }
 
 class AppUpdateService {
@@ -57,6 +59,7 @@ class AppUpdateService {
   static const _channel = MethodChannel('com.lasanadoctrina/app_updates');
   static const _updateInfoKey = 'pending_app_update_info';
   static const _downloadIdKey = 'pending_app_update_download_id';
+  static const _verifiedApkPathKey = 'pending_app_update_verified_apk_path';
 
   static Future<AppUpdateInfo?> checkForUpdate() async {
     if (!Platform.isAndroid) return null;
@@ -158,6 +161,7 @@ class AppUpdateService {
       return PendingAppDownload(
         update: AppUpdateInfo.fromJson(decoded),
         downloadId: id,
+        verifiedApkPath: prefs.getString(_verifiedApkPathKey),
       );
     } catch (_) {
       await clearPendingDownload();
@@ -210,7 +214,22 @@ class AppUpdateService {
           'La verificación de seguridad del APK no coincide. Se eliminó el archivo.',
         );
       }
-      return apkFile;
+      // Copia el APK ya verificado al almacenamiento interno privado de la app.
+      // No depende del registro de DownloadManager ni de la carpeta externa.
+      final supportDirectory = await getApplicationSupportDirectory();
+      final updatesDirectory = Directory('${supportDirectory.path}/updates');
+      await updatesDirectory.create(recursive: true);
+      final savedApk = File(
+        '${updatesDirectory.path}/LaSanaDoctrina-update-${update.buildNumber}.apk',
+      );
+      final temporaryApk = File('${savedApk.path}.part');
+      if (await temporaryApk.exists()) await temporaryApk.delete();
+      await apkFile.copy(temporaryApk.path);
+      if (await savedApk.exists()) await savedApk.delete();
+      final persistentApk = await temporaryApk.rename(savedApk.path);
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString(_verifiedApkPathKey, persistentApk.path);
+      return persistentApk;
     } finally {
       client.close(force: true);
     }
@@ -228,8 +247,18 @@ class AppUpdateService {
       }
     }
     final prefs = await SharedPreferences.getInstance();
+    final savedPath = prefs.getString(_verifiedApkPathKey);
+    if (savedPath != null) {
+      try {
+        final savedApk = File(savedPath);
+        if (await savedApk.exists()) await savedApk.delete();
+      } catch (_) {
+        // La limpieza de un archivo antiguo no debe bloquear la actualización.
+      }
+    }
     await prefs.remove(_updateInfoKey);
     await prefs.remove(_downloadIdKey);
+    await prefs.remove(_verifiedApkPathKey);
   }
 
   static Future<bool> requestNotificationPermission() async {
@@ -393,6 +422,24 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
           downloadId: pending.downloadId,
         );
         return;
+      }
+
+      final savedPath = pending.verifiedApkPath;
+      if (savedPath != null && savedPath.isNotEmpty) {
+        final savedApk = File(savedPath);
+        if (await savedApk.exists() && await savedApk.length() > 0) {
+          if (!mounted) return;
+          setState(() {
+            _update = pending.update;
+            _downloadId = pending.downloadId;
+            _verifiedApk = savedApk;
+            _downloadReady = true;
+            _downloading = false;
+            _progress = null;
+            _message = 'La actualización descargada y verificada sigue guardada en este dispositivo. Puedes instalarla sin volver a descargarla.';
+          });
+          return;
+        }
       }
 
       setState(() {
