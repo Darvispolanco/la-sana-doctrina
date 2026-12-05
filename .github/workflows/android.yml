@@ -126,6 +126,9 @@ jobs:
           print('La Sana Doctrina custom launcher icons installed for all Android densities.')
           PY
 
+      - name: Prepare complete offline Bible (RV1909, public domain)
+        run: python3 scripts/build_offline_bible.py
+
       - name: Install dependencies
         run: flutter pub get
 
