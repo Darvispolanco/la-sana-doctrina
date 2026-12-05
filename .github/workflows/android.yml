@@ -471,9 +471,10 @@ jobs:
           tag_name: v0.1.0-build${{ github.run_number }}
           name: La Sana Doctrina 0.1.0 (build ${{ github.run_number }})
           body: |
-            Actualización oficial de La Sana Doctrina.
+            Parche de aplicación de La Sana Doctrina.
             Build: ${{ github.run_number }}
-            Instala esta versión desde la opción «Actualizar aplicación» dentro de la app.
+            Incluye los cambios de código y funcionamiento validados en esta compilación.
+            Desde Acerca de, pulsa «Comprobar actualizaciones» y luego «Descargar parche y aplicar».
           files: |
             build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk
             build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk.sha256
