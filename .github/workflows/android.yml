@@ -399,11 +399,11 @@ jobs:
           jarsigner -verify build/app/outputs/bundle/release/app-release.aab
           mv build/app/outputs/bundle/release/app-release.aab build/app/outputs/flutter-apk/app-release.aab
 
-      - name: Apply Shorebird patch to an existing release
-        if: github.event_name == 'workflow_dispatch' && inputs.operation == 'patch'
+      - name: Apply Shorebird patch to the installed base release
+        if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'patch')
         env:
           SHOREBIRD_TOKEN: ${{ secrets.SHOREBIRD_TOKEN }}
-          RELEASE_VERSION: ${{ inputs.release_version }}
+          RELEASE_VERSION: ${{ inputs.release_version || '0.1.0+655' }}
         run: |
           set -euo pipefail
           test -s shorebird.yaml || { echo 'shorebird.yaml is missing; initialize Shorebird first.' >&2; exit 1; }
