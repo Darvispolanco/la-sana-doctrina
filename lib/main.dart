@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter/services.dart';
 import 'update_service.dart';
 import 'content_update_service.dart';
@@ -1664,6 +1665,88 @@ child: AdWidget(ad: _bannerAd!),
 }
 }
 
+class BrandArtwork extends StatefulWidget {
+  const BrandArtwork({super.key});
+
+  @override
+  State<BrandArtwork> createState() => _BrandArtworkState();
+}
+
+class _BrandArtworkState extends State<BrandArtwork> {
+  late final Future<String> _cover = ContentUpdateService.loadText(
+    'perfil/la-sana-doctrina-portada.svg',
+    fallbackAssetPath: 'assets/brand/la-sana-doctrina-portada.svg',
+  );
+  late final Future<String> _profile = ContentUpdateService.loadText(
+    'perfil/perfil-la-sana-doctrina.svg',
+    fallbackAssetPath: 'assets/brand/perfil-la-sana-doctrina.svg',
+  );
+
+  @override
+  Widget build(BuildContext context) => SizedBox(
+        width: double.infinity,
+        height: 176,
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(14),
+          child: Stack(
+            fit: StackFit.expand,
+            children: [
+              FutureBuilder<String>(
+                future: _cover,
+                builder: (context, snapshot) {
+                  if (snapshot.hasData) {
+                    return SvgPicture.string(
+                      snapshot.data!,
+                      fit: BoxFit.cover,
+                      width: double.infinity,
+                    );
+                  }
+                  return const ColoredBox(
+                    color: Color(0xFF081629),
+                    child: Center(
+                      child: Icon(Icons.menu_book_rounded,
+                          color: Color(0xFFD5B46A), size: 48),
+                    ),
+                  );
+                },
+              ),
+              Positioned(
+                left: 12,
+                bottom: 10,
+                child: Container(
+                  width: 82,
+                  height: 82,
+                  padding: const EdgeInsets.all(3),
+                  decoration: const BoxDecoration(
+                    color: Color(0xFFD5B46A),
+                    shape: BoxShape.circle,
+                  ),
+                  child: ClipOval(
+                    child: FutureBuilder<String>(
+                      future: _profile,
+                      builder: (context, snapshot) {
+                        if (snapshot.hasData) {
+                          return SvgPicture.string(
+                            snapshot.data!,
+                            fit: BoxFit.cover,
+                          );
+                        }
+                        return const ColoredBox(
+                          color: Color(0xFF14243A),
+                          child: Icon(Icons.menu_book_rounded,
+                              color: Color(0xFFD5B46A), size: 36),
+                        );
+                      },
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      );
+}
+
 class AboutPage extends StatelessWidget {
   const AboutPage({super.key});
 
@@ -1686,7 +1769,7 @@ class AboutPage extends StatelessWidget {
             child: const Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Icon(Icons.menu_book_rounded, color: _gold, size: 42),
+                BrandArtwork(),
                 SizedBox(height: 14),
                 Text(
                   'LA SANA DOCTRINA',
