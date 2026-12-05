@@ -293,7 +293,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     }
 
     final sentenceStarts = <int>[0];
-    for (final match in RegExp(r'[.!?](?=\\s|$)').allMatches(source)) {
+    for (final match in RegExp(r'[.!?](?=\s|$)').allMatches(source)) {
       sentenceStarts.add(match.end);
     }
     var current = sentenceStarts.lastIndexWhere((value) => value <= citationIndex);
@@ -319,7 +319,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     }
     parts.add('La relación entre la Biblia y el estudio queda delimitada: el pasaje debe sostener la afirmación citada en su sentido propio, y cualquier conclusión doctrinal debe armonizarse con el conjunto de la enseñanza bíblica sin exigirle a este versículo más de lo que expresa.');
     parts.add('Conclusión: esta referencia respalda la idea formulada en el estudio en la medida en que esa idea coincide con lo que el pasaje afirma. Lo explícito del texto se distingue de las inferencias y no se inventan autor, audiencia ni circunstancias históricas.');
-    return parts.join('\\n\\n');
+    return parts.join('\n\n');
   }
 
   @override
