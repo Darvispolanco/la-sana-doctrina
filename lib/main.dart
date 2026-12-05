@@ -44,13 +44,13 @@ class BibleReferenceText extends StatefulWidget {
 
 class _BibleReferenceTextState extends State<BibleReferenceText> {
   static final RegExp _referencePattern = RegExp(
-    r'(?<![A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
-    r'1\\s*Samuel|2\\s*Samuel|1\\s*Reyes|2\\s*Reyes|1\\s*Crónicas|2\\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
+    r'(?<![A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
+    r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
     r'Eclesiastés|Cantar de los Cantares|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|'
     r'Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|'
-    r'1\\s*Corintios|2\\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\\s*Tesalonicenses|2\\s*Tesalonicenses|'
-    r'1\\s*Timoteo|2\\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\\s*Pedro|2\\s*Pedro|1\\s*Juan|2\\s*Juan|3\\s*Juan|Judas|Apocalipsis)'
-    r'\\s+\\d{1,3}:\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?(?:,\\s*\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)?)(?![A-Za-z0-9])',
+    r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
+    r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
+    r'\s+\d{1,3}:\d{1,3}(?:\s*[-–]\s*\\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\\d{1,3})?)?)(?![A-Za-z0-9])',
     caseSensitive: false,
   );
 
@@ -936,8 +936,9 @@ letterSpacing: 1,
 ),
 ),
 const SizedBox(height: 8),
-Text(
-study.introduction,
+BibleReferenceText(
+text: study.introduction,
+contextText: study.introduction,
 style: const TextStyle(fontSize: 16, height: 1.65),
 ),
 const SizedBox(height: 24),
@@ -951,8 +952,9 @@ fontWeight: FontWeight.bold,
 ),
 ),
 const SizedBox(height: 9),
-Text(
-section.content,
+BibleReferenceText(
+text: section.content,
+contextText: section.content,
 style: const TextStyle(fontSize: 16, height: 1.65),
 ),
 const SizedBox(height: 12),
@@ -968,8 +970,9 @@ children: [
 const Icon(Icons.menu_book, color: navy),
 const SizedBox(width: 9),
 Expanded(
-child: Text(
-'Referencias bíblicas: ${section.references}',
+child: BibleReferenceText(
+text: 'Referencias bíblicas: ${section.references}',
+contextText: section.content,
 style: const TextStyle(
 color: navy,
 fontWeight: FontWeight.w600,
@@ -991,8 +994,9 @@ letterSpacing: 1,
 ),
 ),
 const SizedBox(height: 8),
-Text(
-study.conclusion,
+BibleReferenceText(
+text: study.conclusion,
+contextText: study.conclusion,
 style: const TextStyle(fontSize: 16, height: 1.65),
 ),
 const SizedBox(height: 30),
@@ -1617,7 +1621,7 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
                 children: [
                   Text(isCorrect ? '¡Respuesta correcta!' : 'Respuesta incorrecta', style: const TextStyle(fontWeight: FontWeight.bold)),
                   const SizedBox(height: 6),
-                  Text(question.explanation),
+                  BibleReferenceText(text: question.explanation, contextText: question.explanation),
                   const SizedBox(height: 8),
                   BibleReferenceText(text: 'Lee: ' + question.references, contextText: question.explanation, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF14243A))),
                 ],
