@@ -1,23 +1,326 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:typed_data';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/gestures.dart';
+import 'package:webview_flutter/webview_flutter.dart';
 import 'package:flutter/services.dart';
+import 'update_service.dart';
+import 'content_update_service.dart';
+import 'content_updates_tile.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dictionary_extra.dart';
-import 'dictionary_tranche_02.dart';
-import 'dictionary_tranche_03.dart';
-import 'dictionary_tranche_04.dart';
-import 'dictionary_tranche_05.dart';
-import 'dictionary_tranche_06.dart';
-import 'dictionary_tranche_07.dart';
-import 'dictionary_tranche_08.dart';
+import 'dictionary_data.dart';
 import 'quiz_data.dart';
 import 'study_data.dart';
 export 'study_data.dart';
+export 'dictionary_data.dart';
 export 'quiz_data.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 const bool adsEnabled = bool.fromEnvironment('ENABLE_ADS', defaultValue: true);
+const bool contentUpdatesEnabled = bool.fromEnvironment('ENABLE_CONTENT_UPDATES', defaultValue: true);
+
+/// Convierte las referencias bíblicas reconocidas en enlaces accesibles.
+/// La lectura íntegra se consulta en RVR1960 dentro de una ventana integrada.
+class BibleReferenceText extends StatefulWidget {
+  const BibleReferenceText({
+    super.key,
+    required this.text,
+    this.style,
+    this.contextText = '',
+    this.textAlign = TextAlign.start,
+  });
+
+  final String text;
+  final TextStyle? style;
+  final String contextText;
+  final TextAlign textAlign;
+
+  @override
+  State<BibleReferenceText> createState() => _BibleReferenceTextState();
+}
+
+class _BibleReferenceTextState extends State<BibleReferenceText> {
+  static final RegExp _referencePattern = RegExp(
+    r'(^|[^A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
+    r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
+    r'Eclesiastés|Cantar de los Cantares|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|'
+    r'Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|'
+    r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
+    r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
+    r'\s+\d{1,3}:\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)?)(?![A-Za-z0-9])',
+    caseSensitive: false,
+  );
+
+  final List<TapGestureRecognizer> _recognizers = [];
+
+  @override
+  void dispose() {
+    for (final recognizer in _recognizers) {
+      recognizer.dispose();
+    }
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    for (final recognizer in _recognizers) {
+      recognizer.dispose();
+    }
+    _recognizers.clear();
+
+    final spans = <TextSpan>[];
+    var cursor = 0;
+    for (final match in _referencePattern.allMatches(widget.text)) {
+      final prefix = match.group(1)!;
+      final referenceStart = match.start + prefix.length;
+      if (referenceStart > cursor) {
+        spans.add(TextSpan(text: widget.text.substring(cursor, referenceStart)));
+      }
+      final reference = match.group(2)!;
+      final recognizer = TapGestureRecognizer()
+        ..onTap = () => showDialog<void>(
+          context: context,
+          builder: (_) => BiblePassageDialog(
+            reference: reference,
+            contextText: widget.contextText,
+          ),
+        );
+      _recognizers.add(recognizer);
+      spans.add(TextSpan(
+        text: reference,
+        style: const TextStyle(
+          color: Color(0xFF8A6725),
+          decoration: TextDecoration.underline,
+          decorationStyle: TextDecorationStyle.dotted,
+          fontWeight: FontWeight.w700,
+        ),
+        recognizer: recognizer,
+      ));
+      cursor = match.end;
+    }
+    if (cursor < widget.text.length) {
+      spans.add(TextSpan(text: widget.text.substring(cursor)));
+    }
+
+    return RichText(
+      textAlign: widget.textAlign,
+      text: TextSpan(
+        style: widget.style ?? DefaultTextStyle.of(context).style,
+        children: spans,
+      ),
+    );
+  }
+}
+
+class BiblePassageDialog extends StatefulWidget {
+  const BiblePassageDialog({super.key, required this.reference, required this.contextText});
+  final String reference;
+  final String contextText;
+  @override
+  State<BiblePassageDialog> createState() => _BiblePassageDialogState();
+}
+
+class _BiblePassageDialogState extends State<BiblePassageDialog> {
+  static Future<Map<String, dynamic>>? _offlineBible;
+  late final WebViewController _onlineController;
+  bool _onlineLoading = true;
+  bool _onlineFailed = false;
+
+  Future<Map<String, dynamic>> _loadBible() => _offlineBible ??= rootBundle
+      .loadString('assets/bible/rv1909.json')
+      .then((source) => jsonDecode(source) as Map<String, dynamic>);
+
+  String _normalizeBook(String value) => value.toLowerCase()
+      .replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i')
+      .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u').trim();
+
+  Future<String> _readOfflinePassage(String reference) async {
+    final bible = await _loadBible();
+    final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
+    final normalized = _normalizeBook(reference);
+    Map<String, dynamic>? selectedBook;
+    String? passagePart;
+    final aliases = <String, String>{
+      'salmo': 'Salmos', 'salmos': 'Salmos',
+      'cantar de los cantares': 'Cantares', 'cantares': 'Cantares',
+    };
+    for (final book in books) {
+      final name = book['name'] as String;
+      if (normalized.startsWith(_normalizeBook(name) + ' ')) {
+        if (selectedBook == null || name.length > (selectedBook['name'] as String).length) {
+          selectedBook = book;
+          passagePart = reference.substring(name.length).trim();
+        }
+      }
+    }
+    if (selectedBook == null) {
+      for (final entry in aliases.entries) {
+        if (normalized.startsWith(entry.key + ' ')) {
+          selectedBook = books.firstWhere((book) => book['name'] == entry.value);
+          passagePart = reference.substring(entry.key.length).trim();
+          break;
+        }
+      }
+    }
+    if (selectedBook == null || passagePart == null) {
+      return 'No se pudo identificar el libro de esta referencia.';
+    }
+    final location = RegExp(r'^(\d{1,3}):(.+)$').firstMatch(passagePart);
+    if (location == null) return 'La referencia no tiene un formato válido.';
+    final chapterNo = int.tryParse(location.group(1)!);
+    if (chapterNo == null) return 'Capítulo no válido.';
+    final chapters = (selectedBook['chapters'] as List<dynamic>).cast<Map<String, dynamic>>();
+    Map<String, dynamic>? chapter;
+    for (final item in chapters) {
+      if (item['number'] == chapterNo) { chapter = item; break; }
+    }
+    if (chapter == null) return 'No se encontró ese capítulo en la RV1909.';
+    final wanted = <int>{};
+    for (final part in location.group(2)!.replaceAll('–', '-').split(',')) {
+      final range = RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
+      if (range == null) continue;
+      final first = int.parse(range.group(1)!);
+      final last = int.tryParse(range.group(2) ?? '') ?? first;
+      if (last >= first && last - first <= 100) {
+        for (var n = first; n <= last; n++) { wanted.add(n); }
+      }
+    }
+    final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
+    final selected = verses.where((v) => wanted.contains(v['number'] as int)).toList();
+    if (selected.isEmpty) return 'No se encontraron esos versículos en la RV1909.';
+    return selected.map((v) => v['number'].toString() + '. ' + (v['text'] as String)).join('\n\n');
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    final uri = Uri.https('www.biblegateway.com', '/passage/',
+        <String, String>{'search': widget.reference, 'version': 'RVR1960'});
+    _onlineController = WebViewController()
+      ..setJavaScriptMode(JavaScriptMode.unrestricted)
+      ..setNavigationDelegate(NavigationDelegate(
+        onNavigationRequest: (request) {
+          final host = Uri.tryParse(request.url)?.host.toLowerCase() ?? '';
+          return host == 'www.biblegateway.com' || host == 'biblegateway.com'
+              ? NavigationDecision.navigate : NavigationDecision.prevent;
+        },
+        onPageFinished: (_) { if (mounted) setState(() => _onlineLoading = false); },
+        onWebResourceError: (error) {
+          if (error.isForMainFrame == true && mounted) {
+            setState(() { _onlineLoading = false; _onlineFailed = true; });
+          }
+        },
+      ))
+      ..loadRequest(uri);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final height = MediaQuery.of(context).size.height;
+    return DefaultTabController(
+      length: 2,
+      child: AlertDialog(
+        insetPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 20),
+        titlePadding: const EdgeInsets.fromLTRB(20, 18, 12, 8),
+        contentPadding: const EdgeInsets.fromLTRB(12, 4, 12, 12),
+        title: Row(children: [
+          const Icon(Icons.menu_book_rounded, color: Color(0xFF14243A)),
+          const SizedBox(width: 9),
+          Expanded(child: Text(widget.reference,
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800))),
+          IconButton(tooltip: 'Cerrar', onPressed: () => Navigator.of(context).pop(),
+              icon: const Icon(Icons.close)),
+        ]),
+        content: SizedBox(
+          width: double.maxFinite, height: height * 0.76,
+          child: Column(children: [
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              decoration: BoxDecoration(color: const Color(0xFFEFE9DC),
+                  borderRadius: BorderRadius.circular(10)),
+              child: const Text('LECTURA BÍBLICA · ELIGE LA TRADUCCIÓN',
+                  style: TextStyle(color: Color(0xFF14243A), fontSize: 11,
+                      fontWeight: FontWeight.w800, letterSpacing: .5)),
+            ),
+            const SizedBox(height: 8),
+            const TabBar(
+              labelColor: Color(0xFF14243A), unselectedLabelColor: Colors.black54,
+              indicatorColor: Color(0xFFD5B46A),
+              tabs: [Tab(text: 'RV1909 · SIN INTERNET'), Tab(text: 'RVR1960 · EN LÍNEA')],
+            ),
+            const SizedBox(height: 8),
+            Expanded(child: TabBarView(children: [
+              Container(
+                padding: const EdgeInsets.all(14),
+                decoration: BoxDecoration(color: const Color(0xFFF7F5F0),
+                    borderRadius: BorderRadius.circular(10),
+                    border: Border.all(color: const Color(0xFFE3D9C5))),
+                child: FutureBuilder<String>(
+                  future: _readOfflinePassage(widget.reference),
+                  builder: (context, snapshot) {
+                    if (snapshot.connectionState != ConnectionState.done) {
+                      return const Center(child: CircularProgressIndicator());
+                    }
+                    if (snapshot.hasError) {
+                      return const Center(child: Text(
+                        'No se pudo abrir la Biblia sin conexión. Comprueba que el APK incluya los recursos bíblicos.',
+                        textAlign: TextAlign.center));
+                    }
+                    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      const Text('REINA-VALERA 1909 · DOMINIO PÚBLICO',
+                          style: TextStyle(color: Color(0xFF8A6725), fontSize: 11,
+                              fontWeight: FontWeight.w800, letterSpacing: .35)),
+                      const SizedBox(height: 12),
+                      Expanded(child: SingleChildScrollView(child: SelectableText(
+                        snapshot.data ?? 'Pasaje no disponible.',
+                        style: const TextStyle(fontSize: 16, height: 1.65)))),
+                    ]);
+                  },
+                ),
+              ),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(10),
+                child: Stack(children: [
+                  if (!_onlineFailed) WebViewWidget(controller: _onlineController),
+                  if (_onlineLoading) const ColoredBox(color: Color(0xFFF7F5F0),
+                      child: Center(child: CircularProgressIndicator())),
+                  if (_onlineFailed) Container(
+                    color: const Color(0xFFF7F5F0), alignment: Alignment.center,
+                    padding: const EdgeInsets.all(18),
+                    child: const Text('La RVR1960 requiere Internet. Puedes leer este pasaje en la pestaña RV1909 sin conexión.',
+                        textAlign: TextAlign.center)),
+                ]),
+              ),
+            ])),
+            if (widget.contextText.trim().isNotEmpty) ...[
+              const SizedBox(height: 10),
+              Container(
+                width: double.infinity,
+                constraints: BoxConstraints(maxHeight: height * 0.17),
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(color: const Color(0xFFF7F5F0),
+                    border: Border.all(color: const Color(0xFFE3D9C5)),
+                    borderRadius: BorderRadius.circular(10)),
+                child: SingleChildScrollView(child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    const Text('CONTEXTO Y EXPLICACIÓN DEL ESTUDIO',
+                        style: TextStyle(color: Color(0xFF14243A), fontSize: 11,
+                            fontWeight: FontWeight.w800, letterSpacing: .35)),
+                    const SizedBox(height: 6),
+                    Text(widget.contextText,
+                        style: const TextStyle(fontSize: 13, height: 1.45)),
+                  ])),
+              ),
+            ],
+          ]),
+        ),
+      ),
+    );
+  }
+}
 
 final ValueNotifier<bool> privacyOptionsRequired = ValueNotifier<bool>(false);
 
@@ -203,9 +506,27 @@ class _HomeScreenState extends State<HomeScreen> {
 int selectedIndex = 0;
 
 List<Widget> get pages => <Widget>[
-  InicioTab(onNavigate: (i) { if (mounted) setState(() => selectedIndex = i); }),
-  const EstudiosTab(), const DiccionarioTab(), const CuestionariosTab(), const GuardadosTab(),
+  _animatedPage(0, InicioTab(onNavigate: (i) { if (mounted) setState(() => selectedIndex = i); })),
+  _animatedPage(1, const EstudiosTab()),
+  _animatedPage(2, const DiccionarioTab()),
+  _animatedPage(3, const CuestionariosTab()),
+  _animatedPage(4, const GuardadosTab()),
 ];
+
+Widget _animatedPage(int index, Widget child) => IgnorePointer(
+  ignoring: selectedIndex != index,
+  child: AnimatedOpacity(
+    opacity: selectedIndex == index ? 1 : 0,
+    duration: const Duration(milliseconds: 260),
+    curve: Curves.easeOut,
+    child: AnimatedSlide(
+      offset: selectedIndex == index ? Offset.zero : const Offset(0.018, 0),
+      duration: const Duration(milliseconds: 300),
+      curve: Curves.easeOutCubic,
+      child: child,
+    ),
+  ),
+);
 
 static const titles = [
 'La Sana Doctrina',
@@ -274,48 +595,156 @@ label: 'Guardados',
 class InicioTab extends StatelessWidget {
   const InicioTab({super.key, required this.onNavigate});
   final ValueChanged<int> onNavigate;
+
   @override
-  Widget build(BuildContext context) => ListView(padding: const EdgeInsets.all(18), children: [
-    Container(
-      padding: const EdgeInsets.all(24),
-      decoration: BoxDecoration(
-        gradient: const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight,
-          colors: [Color(0xFF14243A), Color(0xFF243F5D)]),
-        borderRadius: BorderRadius.circular(24),
-        boxShadow: const [BoxShadow(color: Color(0x2414243A), blurRadius: 18, offset: Offset(0, 8))],
+  Widget build(BuildContext context) => ListView(
+    padding: const EdgeInsets.all(18),
+    children: [
+      TweenAnimationBuilder<double>(
+        tween: Tween<double>(begin: 0.965, end: 1),
+        duration: const Duration(milliseconds: 850),
+        curve: Curves.easeOutCubic,
+        builder: (context, scale, child) => Opacity(
+          opacity: ((scale - 0.965) / 0.035).clamp(0.0, 1.0),
+          child: Transform.scale(scale: scale, child: child),
+        ),
+        child: Container(
+          padding: const EdgeInsets.all(18),
+          decoration: BoxDecoration(
+            gradient: const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xFF14243A), Color(0xFF243F5D)],
+            ),
+            borderRadius: BorderRadius.circular(24),
+            boxShadow: const [
+              BoxShadow(
+                color: Color(0x2414243A),
+                blurRadius: 22,
+                offset: Offset(0, 9),
+              ),
+            ],
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: const [
+              BrandArtwork(),
+              SizedBox(height: 18),
+              Text(
+                'CONOCIENDO MÁS DE DIOS',
+                style: TextStyle(
+                  color: Color(0xFFD5B46A),
+                  fontSize: 12,
+                  letterSpacing: 1.5,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              SizedBox(height: 10),
+              Text(
+                'Crecer en la verdad de las Escrituras.',
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 25,
+                  height: 1.2,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              SizedBox(height: 14),
+              Text(
+                '“Pero tú habla lo que está de acuerdo con la sana doctrina”.',
+                style: TextStyle(
+                  color: Colors.white70,
+                  height: 1.45,
+                  fontStyle: FontStyle.italic,
+                ),
+              ),
+              SizedBox(height: 6),
+              Text(
+                'Tito 2:1',
+                style: TextStyle(
+                  color: Color(0xFFD5B46A),
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ],
+          ),
+        ),
       ),
-      child: const Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Icon(Icons.menu_book_rounded, color: Color(0xFFD5B46A), size: 38),
-        SizedBox(height: 16),
-        Text('CONOCIENDO MÁS DE DIOS', style: TextStyle(color: Color(0xFFD5B46A),
-          fontSize: 12, letterSpacing: 1.5, fontWeight: FontWeight.w800)),
-        SizedBox(height: 10),
-        Text('Crecer en la verdad de las Escrituras.', style: TextStyle(color: Colors.white,
-          fontSize: 25, height: 1.2, fontWeight: FontWeight.w800)),
-        SizedBox(height: 14),
-        Text('“Pero tú habla lo que está de acuerdo con la sana doctrina”.',
-          style: TextStyle(color: Colors.white70, height: 1.45, fontStyle: FontStyle.italic)),
-        SizedBox(height: 6),
-        Text('Tito 2:1', style: TextStyle(color: Color(0xFFD5B46A), fontWeight: FontWeight.bold)),
-      ]),
-    ),
-    const SizedBox(height: 26), const SectionHeading('Explora la aplicación'), const SizedBox(height: 8),
-    FeatureTile(icon: Icons.menu_book_rounded, title: 'Estudios bíblicos',
-      subtitle: 'Explora los 150 estudios y profundiza en cada tema.', onTap: () => onNavigate(1)),
-    FeatureTile(icon: Icons.shield_outlined, title: 'Defensa de la doctrina',
-      subtitle: 'Consulta los 100 estudios de defensa bíblica e histórica.', onTap: () =>
-        Navigator.push(context, MaterialPageRoute(builder: (_) => const DefensaDoctrinalPage()))),
-    FeatureTile(icon: Icons.search_rounded, title: 'Diccionario teológico',
-      subtitle: 'Busca conceptos y términos de la sana doctrina.', onTap: () => onNavigate(2)),
-    FeatureTile(icon: Icons.quiz_rounded, title: 'Evaluaciones bíblicas',
-      subtitle: 'Comprueba lo aprendido con preguntas explicadas.', onTap: () => onNavigate(3)),
-    FeatureTile(icon: Icons.bookmark_rounded, title: 'Mis guardados',
-      subtitle: 'Vuelve rápidamente a tus estudios favoritos.', onTap: () => onNavigate(4)),
-    const SizedBox(height: 12), const HomeBannerAd(), const SizedBox(height: 14),
-    const Text('Contenido de estudio fundamentado en las Escrituras.',
-      textAlign: TextAlign.center, style: TextStyle(color: Colors.black54, fontSize: 12)),
-  ]);
+      const SizedBox(height: 26),
+      const SectionHeading('Explora la aplicación'),
+      const SizedBox(height: 8),
+      FeatureTile(
+        icon: Icons.menu_book_rounded,
+        title: 'Estudios bíblicos',
+        subtitle: 'Explora los 150 estudios y profundiza en cada tema.',
+        onTap: () => onNavigate(1),
+      ),
+      FeatureTile(
+        icon: Icons.shield_outlined,
+        title: 'Defensa de la doctrina',
+        subtitle: 'Consulta los 100 estudios de defensa bíblica e histórica.',
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => const DefensaDoctrinalPage()),
+        ),
+      ),
+      FeatureTile(
+        icon: Icons.search_rounded,
+        title: 'Diccionario teológico',
+        subtitle: 'Busca conceptos y términos de la sana doctrina.',
+        onTap: () => onNavigate(2),
+      ),
+      FeatureTile(
+        icon: Icons.quiz_rounded,
+        title: 'Evaluaciones bíblicas',
+        subtitle: 'Comprueba lo aprendido con preguntas explicadas.',
+        onTap: () => onNavigate(3),
+      ),
+      FeatureTile(
+        icon: Icons.bookmark_rounded,
+        title: 'Mis guardados',
+        subtitle: 'Vuelve rápidamente a tus estudios favoritos.',
+        onTap: () => onNavigate(4),
+      ),
+      const SizedBox(height: 12),
+      const HomeBannerAd(),
+      const SizedBox(height: 14),
+      const Text(
+        'Contenido de estudio fundamentado en las Escrituras.',
+        textAlign: TextAlign.center,
+        style: TextStyle(color: Colors.black54, fontSize: 12),
+      ),
+    ],
+  );
 }
+class StudyCatalogStore {
+  static List<Study> current = List<Study>.of(studyCatalog);
+
+  static Future<List<Study>> loadUpdated() async {
+    final loaded = await Future.wait(studyCatalog.map((fallback) async {
+      try {
+        final raw = await ContentUpdateService.loadText(
+          'estudios/${fallback.number}.json',
+          fallbackAssetPath: 'assets/content/estudios/${fallback.number}.json',
+        );
+        final decoded = jsonDecode(raw);
+        if (decoded is! Map<String, dynamic>) return fallback;
+        final updated = Study.fromJson(decoded);
+        return updated.number == fallback.number &&
+                updated.title.trim().isNotEmpty &&
+                updated.sections.isNotEmpty
+            ? updated
+            : fallback;
+      } catch (error) {
+        debugPrint('Se conserva el estudio ${fallback.number}: $error');
+        return fallback;
+      }
+    }));
+    current = loaded;
+    return loaded;
+  }
+}
+
 class EstudiosTab extends StatefulWidget {
 const EstudiosTab({super.key});
 
@@ -325,12 +754,24 @@ State<EstudiosTab> createState() => _EstudiosTabState();
 }
 
 class _EstudiosTabState extends State<EstudiosTab> {
-String query = '';
+  String query = '';
+  List<Study> _studies = StudyCatalogStore.current;
 
-@override
-Widget build(BuildContext context) {
+  @override
+  void initState() {
+    super.initState();
+    _loadStudies();
+  }
+
+  Future<void> _loadStudies() async {
+    final updated = await StudyCatalogStore.loadUpdated();
+    if (mounted) setState(() => _studies = updated);
+  }
+
+  @override
+  Widget build(BuildContext context) {
 final normalizedQuery = _dictionarySortKey(query.trim());
-final filteredStudies = EstudiosTab.studies.where((study) {
+final filteredStudies = _studies.where((study) {
   final searchableText = _dictionarySortKey([
     study.number,
     study.title,
@@ -369,7 +810,7 @@ border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
 ),
 const SizedBox(height: 12),
 Text(
-  '${filteredStudies.length} de ${EstudiosTab.studies.length} estudios',
+  '${filteredStudies.length} de ${_studies.length} estudios',
   style: const TextStyle(color: Colors.black54),
 ),
 const SizedBox(height: 8),
@@ -539,8 +980,9 @@ letterSpacing: 1,
 ),
 ),
 const SizedBox(height: 8),
-Text(
-study.introduction,
+BibleReferenceText(
+text: study.introduction,
+contextText: study.introduction,
 style: const TextStyle(fontSize: 16, height: 1.65),
 ),
 const SizedBox(height: 24),
@@ -554,8 +996,9 @@ fontWeight: FontWeight.bold,
 ),
 ),
 const SizedBox(height: 9),
-Text(
-section.content,
+BibleReferenceText(
+text: section.content,
+contextText: section.content,
 style: const TextStyle(fontSize: 16, height: 1.65),
 ),
 const SizedBox(height: 12),
@@ -571,8 +1014,9 @@ children: [
 const Icon(Icons.menu_book, color: navy),
 const SizedBox(width: 9),
 Expanded(
-child: Text(
-'Referencias bíblicas: ${section.references}',
+child: BibleReferenceText(
+text: 'Referencias bíblicas: ${section.references}',
+contextText: section.content,
 style: const TextStyle(
 color: navy,
 fontWeight: FontWeight.w600,
@@ -594,8 +1038,9 @@ letterSpacing: 1,
 ),
 ),
 const SizedBox(height: 8),
-Text(
-study.conclusion,
+BibleReferenceText(
+text: study.conclusion,
+contextText: study.conclusion,
 style: const TextStyle(fontSize: 16, height: 1.65),
 ),
 const SizedBox(height: 30),
@@ -619,138 +1064,6 @@ letterSpacing: 1,
 
 String _dictionarySortKey(String value) => value.toLowerCase().replaceAll(RegExp('[áàä]'), 'a').replaceAll(RegExp('[éèë]'), 'e').replaceAll(RegExp('[íìï]'), 'i').replaceAll(RegExp('[óòö]'), 'o').replaceAll(RegExp('[úùü]'), 'u').replaceAll('ñ', 'n~');
 
-class DictionaryTerm {
-  final String term;
-  final String definition;
-  final String category;
-  final String references;
-  final String context;
-
-  const DictionaryTerm(
-    this.term,
-    this.definition,
-    this.category,
-    this.references, {
-    this.context = '',
-  });
-}
-
-final List<DictionaryTerm> dictionaryTerms = [
-  DictionaryTerm('Adopción', 'Acto de gracia por el que Dios recibe como hijos a quienes están unidos a Cristo.', 'Salvación', 'Romanos 8:15-17; Gálatas 4:4-7'),
-  DictionaryTerm('Adoración', 'Respuesta reverente de amor, honra y obediencia que se dirige a Dios.', 'Vida cristiana', 'Juan 4:23-24; Romanos 12:1'),
-  DictionaryTerm('Atributo divino', 'Perfección propia del ser y carácter de Dios, como su santidad, amor y eternidad.', 'Teología', 'Éxodo 34:6-7; Salmo 90:2'),
-  DictionaryTerm('Bautismo', 'Ordenanza de Cristo que expresa públicamente la fe y la identificación del creyente con Él.', 'Iglesia', 'Mateo 28:19; Romanos 6:3-4'),
-  DictionaryTerm('Biblia', 'Conjunto de los escritos del Antiguo y Nuevo Testamento recibidos por la Iglesia como Escritura inspirada.', 'Escritura', '2 Timoteo 3:16-17; 2 Pedro 1:20-21'),
-  DictionaryTerm('Canon bíblico', 'Conjunto de libros reconocidos como parte de las Sagradas Escrituras.', 'Escritura', 'Lucas 24:44; 2 Timoteo 3:16'),
-  DictionaryTerm('Cristo', 'Título que significa Ungido y designa a Jesús como el Mesías prometido.', 'Cristología', 'Mateo 16:16; Hechos 2:36'),
-  DictionaryTerm('Deidad', 'Naturaleza divina; la Escritura afirma que el Hijo posee plenamente la naturaleza de Dios.', 'Trinidad', 'Juan 1:1; Colosenses 2:9'),
-  DictionaryTerm('Dios', 'El único Creador y Señor eterno, infinito, santo y soberano sobre todo lo creado.', 'Teología', 'Deuteronomio 6:4; Isaías 45:5'),
-  DictionaryTerm('Doctrina', 'Enseñanza que debe formularse y evaluarse conforme al testimonio completo de las Escrituras.', 'Teología', 'Tito 2:1; 2 Timoteo 3:16'),
-  DictionaryTerm('Encarnación', 'Acto por el cual el Hijo eterno asumió verdadera naturaleza humana sin dejar de ser divino.', 'Cristología', 'Juan 1:14; Filipenses 2:6-8'),
-  DictionaryTerm('Espíritu Santo', 'Tercera persona divina, quien enseña, santifica, consuela y glorifica al Hijo.', 'Trinidad', 'Juan 14:16-17,26; Hechos 5:3-4'),
-  DictionaryTerm('Exégesis', 'Estudio cuidadoso de un pasaje para establecer su sentido según su contexto y lenguaje.', 'Hermenéutica', 'Nehemías 8:8; 2 Timoteo 2:15'),
-  DictionaryTerm('Fe', 'Confianza en Dios y en su promesa, que recibe a Cristo y se expresa en obediencia.', 'Salvación', 'Romanos 3:28; Hebreos 11:1,6'),
-  DictionaryTerm('Gracia', 'Favor inmerecido de Dios, manifestado en la salvación que concede por medio de Jesucristo.', 'Salvación', 'Efesios 2:8-9; Tito 2:11'),
-  DictionaryTerm('Herejía', 'Enseñanza que se aparta de la verdad apostólica y contradice el testimonio bíblico.', 'Doctrina', 'Gálatas 1:8-9; 2 Pedro 2:1'),
-  DictionaryTerm('Hijo de Dios', 'Designación bíblica de Jesucristo que expresa su relación única con el Padre y su identidad divina.', 'Trinidad', 'Juan 1:18; Juan 5:18-23'),
-  DictionaryTerm('Hermenéutica', 'Principios y métodos para interpretar responsablemente los textos bíblicos.', 'Hermenéutica', 'Lucas 24:27; 2 Pedro 3:16'),
-  DictionaryTerm('Inspiración', 'Obra del Espíritu por la que las Escrituras fueron dadas mediante autores humanos.', 'Escritura', '2 Timoteo 3:16; 2 Pedro 1:21'),
-  DictionaryTerm('Justificación', 'Declaración de Dios por la que considera justo al pecador que recibe a Cristo por la fe.', 'Salvación', 'Romanos 3:24-28; 5:1'),
-  DictionaryTerm('Logos', 'Término griego traducido como Verbo o Palabra, aplicado a Jesucristo en Juan 1.', 'Cristología', 'Juan 1:1-3,14'),
-  DictionaryTerm('Monoteísmo', 'Confesión de que existe un solo Dios verdadero.', 'Teología', 'Deuteronomio 6:4; Isaías 44:6'),
-  DictionaryTerm('Omnipotencia', 'Perfección divina por la que Dios puede realizar todo lo que corresponde a su voluntad santa.', 'Teología', 'Génesis 18:14; Lucas 1:37'),
-  DictionaryTerm('Omnipresencia', 'Perfección divina por la que Dios está presente en todo lugar y no está limitado por el espacio.', 'Teología', 'Salmo 139:7-10; Jeremías 23:23-24'),
-  DictionaryTerm('Omnisciencia', 'Conocimiento perfecto y completo que Dios posee de todas las cosas.', 'Teología', 'Salmo 147:5; Hebreos 4:13'),
-  DictionaryTerm('Padre', 'Primera persona de la Trinidad, distinta del Hijo y del Espíritu Santo, y plenamente Dios.', 'Trinidad', 'Mateo 3:16-17; Juan 17:1-5'),
-  DictionaryTerm('Pecado', 'Rebelión y transgresión contra Dios que afecta la relación humana con Él.', 'Salvación', 'Romanos 3:23; 1 Juan 3:4'),
-  DictionaryTerm('Persona divina', 'Distinción personal real en el único ser de Dios; Padre, Hijo y Espíritu Santo no son la misma persona.', 'Trinidad', 'Mateo 28:19; Juan 14:16-17'),
-  DictionaryTerm('Propiciación', 'Obra de Cristo que satisface la justicia divina y trata con el pecado mediante su sacrificio.', 'Salvación', 'Romanos 3:25; 1 Juan 2:2'),
-  DictionaryTerm('Redención', 'Liberación del pecado mediante el precio de la obra sacrificial de Jesucristo.', 'Salvación', 'Efesios 1:7; 1 Pedro 1:18-19'),
-  DictionaryTerm('Regeneración', 'Obra del Espíritu Santo por la que Dios da nueva vida al pecador.', 'Salvación', 'Juan 3:5-8; Tito 3:5'),
-  DictionaryTerm('Revelación', 'Acción por la que Dios se da a conocer mediante sus obras y, de manera culminante, en Jesucristo.', 'Escritura', 'Hebreos 1:1-3; Juan 1:18'),
-  DictionaryTerm('Santificación', 'Obra de Dios por la que el creyente es apartado para Él y crece en una vida conforme a Cristo.', 'Salvación', '1 Tesalonicenses 4:3; 5:23'),
-  DictionaryTerm('Soberanía', 'Autoridad suprema de Dios sobre la creación y la historia, ejercida con justicia y sabiduría.', 'Teología', 'Salmo 103:19; Daniel 4:35'),
-  DictionaryTerm('Trinidad', 'Doctrina bíblica que confiesa un solo Dios en tres personas distintas: Padre, Hijo y Espíritu Santo.', 'Trinidad', 'Mateo 28:19; 2 Corintios 13:14'),
-  DictionaryTerm('Unidad divina', 'Verdad de que Dios es uno en esencia y no existen tres dioses.', 'Trinidad', 'Deuteronomio 6:4; Isaías 45:5'),
-  DictionaryTerm('Verbo', 'Nombre con el que Juan presenta al Hijo eterno, quien estaba con Dios y era Dios.', 'Cristología', 'Juan 1:1-3,14'),
-  DictionaryTerm('Verdad', 'Aquello que corresponde plenamente a la realidad y al carácter de Dios; su Palabra es verdad.', 'Escritura', 'Juan 14:6; 17:17'),
-  DictionaryTerm('Vida eterna', 'Vida que procede de Dios y consiste en conocerle por medio de Jesucristo.', 'Salvación', 'Juan 17:3; 1 Juan 5:11-12'),
-  DictionaryTerm('Comunión', 'Participación y relación compartida entre Dios y los creyentes, y entre los miembros de la Iglesia.', 'Iglesia', '1 Corintios 1:9; 1 Juan 1:3'),
-  DictionaryTerm('Concupiscencia', 'Deseo desordenado que puede conducir al pecado cuando gobierna la voluntad.', 'Ética bíblica', 'Santiago 1:14-15; 1 Juan 2:16'),
-  DictionaryTerm('Discernimiento', 'Capacidad de evaluar enseñanzas y conductas a la luz de la verdad revelada.', 'Doctrina', 'Hebreos 5:14; 1 Juan 4:1'),
-  DictionaryTerm('Elección', 'Propósito soberano de Dios al escoger en Cristo conforme a su voluntad y gracia.', 'Salvación', 'Efesios 1:4-5; Romanos 8:29-30'),
-  DictionaryTerm('Evangelio', 'Buena noticia de la obra salvadora de Dios en la muerte y resurrección de Jesucristo.', 'Salvación', '1 Corintios 15:1-4; Romanos 1:16'),
-  DictionaryTerm('Expiación', 'Obra sacrificial de Cristo por la que se trata con el pecado y se abre el camino de reconciliación.', 'Salvación', 'Hebreos 9:26; 1 Pedro 2:24'),
-  DictionaryTerm('Fe apostólica', 'Contenido del evangelio entregado por los apóstoles y recibido por la Iglesia.', 'Doctrina', 'Judas 3; Hechos 2:42'),
-  DictionaryTerm('Glorificación', 'Consumación de la salvación cuando los creyentes serán transformados plenamente a semejanza de Cristo.', 'Salvación', 'Romanos 8:30; Filipenses 3:20-21'),
-  DictionaryTerm('Imputación', 'Atribución o reconocimiento legal; Pablo explica que la justicia es contada al que cree.', 'Salvación', 'Romanos 4:3-8; 2 Corintios 5:21'),
-  DictionaryTerm('Mediador', 'Aquel que interviene para reconciliar; Jesucristo es el único mediador entre Dios y los seres humanos.', 'Cristología', '1 Timoteo 2:5; Hebreos 8:6'),
-  DictionaryTerm('Mesías', 'Título de origen hebreo equivalente a Cristo: el Ungido prometido por Dios.', 'Cristología', 'Salmo 2:2; Juan 1:41'),
-  DictionaryTerm('Pacto', 'Compromiso establecido por Dios que expresa su relación y promesas hacia su pueblo.', 'Teología bíblica', 'Génesis 17:7; Lucas 22:20'),
-  DictionaryTerm('Presciencia', 'Conocimiento previo de Dios; debe interpretarse atendiendo al uso de cada pasaje.', 'Teología', 'Hechos 2:23; 1 Pedro 1:2'),
-  DictionaryTerm('Reconciliación', 'Restablecimiento de la relación con Dios por medio de la muerte de Jesucristo.', 'Salvación', 'Romanos 5:10-11; 2 Corintios 5:18-19'),
-  DictionaryTerm('Resurrección', 'Levantamiento de entre los muertos; Jesucristo resucitó corporalmente y es primicia de los creyentes.', 'Cristología', 'Lucas 24:39; 1 Corintios 15:20-22'),
-  DictionaryTerm('Unigénito', 'Término bíblico que expresa la singularidad de la relación del Hijo con el Padre.', 'Cristología', 'Juan 1:14,18; 3:16'),
-  DictionaryTerm('Paráclito', 'Término griego usado para el Consolador o Ayudador prometido por Jesús, referido al Espíritu Santo.', 'Trinidad', 'Juan 14:16,26; 15:26'),
-
-  ...additionalDictionaryEntries.map((entry) => DictionaryTerm(
-        entry['term']!,
-        entry['definition']!,
-        entry['category']!,
-        entry['references']!,
-        context: entry['context']!,
-      )),
-  ...dictionaryTranche02.map((entry) => DictionaryTerm(
-        entry['term']!,
-        entry['definition']!,
-        entry['category']!,
-        entry['references']!,
-        context: entry['context']!,
-      )),
-  ...dictionaryTranche03.map((entry) => DictionaryTerm(
-        entry['term']!,
-        entry['definition']!,
-        entry['category']!,
-        entry['references']!,
-        context: entry['context']!,
-      )),
-  ...dictionaryTranche04.map((entry) => DictionaryTerm(
-        entry['term']!,
-        entry['definition']!,
-        entry['category']!,
-        entry['references']!,
-        context: entry['context']!,
-      )),
-  ...dictionaryTranche05.map((entry) => DictionaryTerm(
-        entry['term']!,
-        entry['definition']!,
-        entry['category']!,
-        entry['references']!,
-        context: entry['context']!,
-      )),
-  ...dictionaryTranche06.map((entry) => DictionaryTerm(
-        entry['term']!,
-        entry['definition']!,
-        entry['category']!,
-        entry['references']!,
-        context: entry['context']!,
-      )),
-  ...dictionaryTranche07.map((entry) => DictionaryTerm(
-        entry['term']!,
-        entry['definition']!,
-        entry['category']!,
-        entry['references']!,
-        context: entry['context']!,
-      )),
-  ...dictionaryTranche08.map((entry) => DictionaryTerm(
-        entry['term']!,
-        entry['definition']!,
-        entry['category']!,
-        entry['references']!,
-        context: entry['context']!,
-      )),
-];
-
 class DiccionarioTab extends StatefulWidget {
   const DiccionarioTab({super.key});
 
@@ -761,9 +1074,35 @@ class DiccionarioTab extends StatefulWidget {
 class _DiccionarioTabState extends State<DiccionarioTab> {
   String query = '';
   String category = 'Todas';
+  List<DictionaryTerm> _terms = dictionaryTerms;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadDictionary();
+  }
+
+  Future<void> _loadDictionary() async {
+    try {
+      final raw = await ContentUpdateService.loadText(
+        'diccionario/terminos.json',
+        fallbackAssetPath: 'assets/content/diccionario/terminos.json',
+      );
+      final decoded = jsonDecode(raw) as Map<String, dynamic>;
+      final entries = (decoded['terms'] as List<dynamic>)
+          .map((entry) => DictionaryTerm.fromJson(
+                Map<String, dynamic>.from(entry as Map),
+              ))
+          .toList(growable: false);
+      if (entries.length < 600) throw const FormatException('Diccionario incompleto.');
+      if (mounted) setState(() => _terms = entries);
+    } catch (error) {
+      debugPrint('Se conserva el diccionario integrado: $error');
+    }
+  }
 
   List<String> get categories {
-    final values = dictionaryTerms.map((term) => term.category).toSet().toList()
+    final values = _terms.map((term) => term.category).toSet().toList()
       ..sort();
     return ['Todas', ...values];
   }
@@ -771,7 +1110,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
   @override
   Widget build(BuildContext context) {
     final normalized = _dictionarySortKey(query.trim());
-    final filtered = dictionaryTerms.where((term) {
+    final filtered = _terms.where((term) {
       final matchesCategory = category == 'Todas' || term.category == category;
       final searchableText = _dictionarySortKey([
         term.term,
@@ -795,8 +1134,8 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
         const SizedBox(height: 5),
         Text(
           normalized.isEmpty
-              ? '${dictionaryTerms.length} términos disponibles'
-              : '${filtered.length} resultados de ${dictionaryTerms.length} términos',
+              ? '${_terms.length} términos disponibles'
+              : '${filtered.length} resultados de ${_terms.length} términos',
           style: const TextStyle(color: Colors.black54),
         ),
         const SizedBox(height: 14),
@@ -856,7 +1195,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(term.definition),
+                        BibleReferenceText(text: term.definition, contextText: term.context, style: const TextStyle(fontSize: 14, height: 1.55)), 
                         if (term.context.isNotEmpty || baseDictionaryContexts.containsKey(term.term)) ...[
                           const SizedBox(height: 10),
                           const Text(
@@ -864,11 +1203,12 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                             style: TextStyle(fontWeight: FontWeight.w700),
                           ),
                           const SizedBox(height: 4),
-                          Text(term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!),
+                          BibleReferenceText(text: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!, contextText: term.definition),
                         ],
                         const SizedBox(height: 9),
-                        Text(
-                          'Referencias bíblicas: ' + term.references,
+                        BibleReferenceText(
+                          text: 'Referencias bíblicas: ' + term.references,
+                          contextText: term.definition + '\n' + term.context,
                           style: const TextStyle(
                             color: Color(0xFF14243A),
                             fontWeight: FontWeight.w600,
@@ -907,7 +1247,10 @@ class DefensaRepository {
     final docs = await Future.wait(entries.map((entry) async {
       final file = entry['file'] as String;
       final id = entry['id'] as String;
-      final content = await rootBundle.loadString('assets/defensa_doctrinal/$file');
+      final content = await ContentUpdateService.loadText(
+        'defensa/$file',
+        fallbackAssetPath: 'assets/defensa_doctrinal/$file',
+      );
       final firstLine = content.split('\n').first.trim();
       final title = firstLine.replaceFirst(RegExp(r'^#\s*(?:Estudio\s+\d+[.:]?\s*|D-\d{3}[.:]?\s*)', caseSensitive: false), '').trim();
       return DefensaDoc(id: id, title: title.isEmpty ? file : title, file: file, content: content);
@@ -1026,7 +1369,7 @@ class DefensaStudyDetailPage extends StatelessWidget {
             color: Color(0xFF14243A)))));
       } else {
         final paragraph = line.replaceAll('**','').replaceAll(RegExp(r'^[-*]\s+'), '• ');
-        widgets.add(SelectableText(paragraph, style: const TextStyle(fontSize: 15, height: 1.6)));
+        widgets.add(BibleReferenceText(text: paragraph, contextText: paragraph, style: const TextStyle(fontSize: 15, height: 1.6)));
       }
     }
     return widgets;
@@ -1067,6 +1410,40 @@ class CuestionariosTab extends StatefulWidget {
 }
 
 class _CuestionariosTabState extends State<CuestionariosTab> {
+  List<QuizPack> _packs = quizPacks;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadEvaluations();
+  }
+
+  Future<void> _loadEvaluations() async {
+    final loaded = await Future.wait(quizPacks.map((fallback) async {
+      final slug = quizContentSlug(fallback.title);
+      try {
+        final raw = await ContentUpdateService.loadText(
+          'evaluaciones/$slug.json',
+          fallbackAssetPath: 'assets/content/evaluaciones/$slug.json',
+        );
+        final decoded = jsonDecode(raw);
+        if (decoded is! Map<String, dynamic>) return fallback;
+        final updated = QuizPack.fromJson(decoded);
+        final unique = uniqueQuizQuestions(updated.questions);
+        if (updated.title != fallback.title ||
+            updated.questions.length != 20 ||
+            unique.length != 20) {
+          return fallback;
+        }
+        return updated;
+      } catch (error) {
+        debugPrint('Se conserva la evaluación ${fallback.title}: $error');
+        return fallback;
+      }
+    }));
+    if (mounted) setState(() => _packs = loaded);
+  }
+
   QuizPack? selectedPack;
   int questionIndex = 0;
   int? selectedAnswer;
@@ -1145,10 +1522,11 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
             Text('Tu respuesta: $selectedText'),
             Text('Respuesta correcta: ${question.options[question.correctIndex]}'),
             const SizedBox(height: 8),
-            Text(question.explanation),
+            BibleReferenceText(text: question.explanation, contextText: question.explanation),
             const SizedBox(height: 6),
-            Text(
-              'Lee: ${question.references}',
+            BibleReferenceText(
+              text: 'Lee: ${question.references}',
+              contextText: question.explanation,
               style: const TextStyle(
                 fontWeight: FontWeight.w600,
                 color: Color(0xFF14243A),
@@ -1171,7 +1549,7 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
           const SizedBox(height: 6),
           const Text('Selecciona una evaluación. Cada respuesta incluye explicación y referencias bíblicas.'),
           const SizedBox(height: 16),
-          for (final item in quizPacks)
+          for (final item in _packs)
             Card(
               child: ListTile(
                 leading: const CircleAvatar(
@@ -1287,9 +1665,9 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
                 children: [
                   Text(isCorrect ? '¡Respuesta correcta!' : 'Respuesta incorrecta', style: const TextStyle(fontWeight: FontWeight.bold)),
                   const SizedBox(height: 6),
-                  Text(question.explanation),
+                  BibleReferenceText(text: question.explanation, contextText: question.explanation),
                   const SizedBox(height: 8),
-                  Text('Lee: ' + question.references, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF14243A))),
+                  BibleReferenceText(text: 'Lee: ' + question.references, contextText: question.explanation, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF14243A))),
                 ],
               ),
             ),
@@ -1313,7 +1691,7 @@ class GuardadosTab extends StatelessWidget {
   Widget build(BuildContext context) => ValueListenableBuilder<Set<String>>(
     valueListenable: SavedStudyStore.saved,
     builder: (context, saved, _) {
-      final mainItems = EstudiosTab.studies
+      final mainItems = StudyCatalogStore.current
           .where((study) => saved.contains(study.number))
           .toList();
       final defenseIds = saved.where((id) => id.startsWith('D-')).toSet();
@@ -1406,12 +1784,12 @@ class GuardadosTab extends StatelessWidget {
   );
 }
 
-class FeatureTile extends StatelessWidget {
-const FeatureTile({
-super.key,
-required this.icon,
-required this.title,
-required this.subtitle,
+class FeatureTile extends StatefulWidget {
+  const FeatureTile({
+    super.key,
+    required this.icon,
+    required this.title,
+    required this.subtitle,
     required this.onTap,
   });
 
@@ -1420,25 +1798,58 @@ required this.subtitle,
   final String subtitle;
   final VoidCallback onTap;
 
-@override
-Widget build(BuildContext context) {
-return Card(
-child: ListTile(
-      onTap: onTap,
-      leading: Icon(
-icon,
-color: const Color(0xFF14243A),
-size: 28,
-),
-title: Text(
-title,
-style: const TextStyle(fontWeight: FontWeight.w600),
-),
-subtitle: Text(subtitle),
-trailing: const Icon(Icons.arrow_forward_ios, size: 15),
-),
-);
+  @override
+  State<FeatureTile> createState() => _FeatureTileState();
 }
+
+class _FeatureTileState extends State<FeatureTile> {
+  bool _pressed = false;
+
+  @override
+  Widget build(BuildContext context) => AnimatedScale(
+    scale: _pressed ? 0.985 : 1,
+    duration: const Duration(milliseconds: 130),
+    curve: Curves.easeOut,
+    child: Card(
+      clipBehavior: Clip.antiAlias,
+      elevation: _pressed ? 1 : 2,
+      child: InkWell(
+        onTap: widget.onTap,
+        onTapDown: (_) => setState(() => _pressed = true),
+        onTapCancel: () => setState(() => _pressed = false),
+        onTapUp: (_) => setState(() => _pressed = false),
+        child: ListTile(
+          contentPadding: const EdgeInsets.symmetric(
+            horizontal: 16,
+            vertical: 5,
+          ),
+          leading: Container(
+            width: 44,
+            height: 44,
+            decoration: BoxDecoration(
+              color: const Color(0xFFE9DFC8),
+              borderRadius: BorderRadius.circular(14),
+            ),
+            child: Icon(
+              widget.icon,
+              color: const Color(0xFF14243A),
+              size: 25,
+            ),
+          ),
+          title: Text(
+            widget.title,
+            style: const TextStyle(fontWeight: FontWeight.w700),
+          ),
+          subtitle: Text(widget.subtitle),
+          trailing: const Icon(
+            Icons.arrow_forward_ios,
+            size: 15,
+            color: Color(0xFF526174),
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 class SectionHeading extends StatelessWidget {
@@ -1549,6 +1960,121 @@ child: AdWidget(ad: _bannerAd!),
 }
 }
 
+class BrandArtwork extends StatefulWidget {
+  const BrandArtwork({super.key});
+
+  @override
+  State<BrandArtwork> createState() => _BrandArtworkState();
+}
+
+class _BrandArtworkState extends State<BrandArtwork>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _motionController = AnimationController(
+    vsync: this,
+    duration: const Duration(seconds: 7),
+  )..repeat(reverse: true);
+
+  late final Future<Uint8List> _cover = ContentUpdateService.loadBytes(
+    'perfil/la-sana-doctrina-portada.png',
+    fallbackAssetPath: 'assets/content/perfil/la-sana-doctrina-portada.png',
+  );
+
+  late final Future<Uint8List> _profile = ContentUpdateService.loadBytes(
+    'perfil/perfil-la-sana-doctrina.png',
+    fallbackAssetPath: 'assets/content/perfil/perfil-la-sana-doctrina.png',
+  );
+
+  @override
+  void dispose() {
+    _motionController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => AnimatedBuilder(
+    animation: _motionController,
+    builder: (context, child) {
+      final reduceMotion = MediaQuery.of(context).disableAnimations;
+      final phase = reduceMotion ? 0.5 : _motionController.value;
+      return Transform.translate(
+        offset: Offset(0, (phase - 0.5) * 3),
+        child: Transform.scale(
+          scale: 1 + (phase - 0.5).abs() * 0.018,
+          child: child,
+        ),
+      );
+    },
+    child: SizedBox(
+      width: double.infinity,
+      height: 176,
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(14),
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            FutureBuilder<Uint8List>(
+              future: _cover,
+              builder: (context, snapshot) {
+                if (snapshot.hasData) {
+                  return Image.memory(
+                    snapshot.data!,
+                    fit: BoxFit.cover,
+                    width: double.infinity,
+                  );
+                }
+                return const ColoredBox(
+                  color: Color(0xFF081629),
+                  child: Center(
+                    child: Icon(
+                      Icons.menu_book_rounded,
+                      color: Color(0xFFD5B46A),
+                      size: 48,
+                    ),
+                  ),
+                );
+              },
+            ),
+            Positioned(
+              left: 12,
+              bottom: 10,
+              child: Container(
+                width: 82,
+                height: 82,
+                padding: const EdgeInsets.all(3),
+                decoration: const BoxDecoration(
+                  color: Color(0xFFD5B46A),
+                  shape: BoxShape.circle,
+                ),
+                child: ClipOval(
+                  child: FutureBuilder<Uint8List>(
+                    future: _profile,
+                    builder: (context, snapshot) {
+                      if (snapshot.hasData) {
+                        return Image.memory(
+                          snapshot.data!,
+                          fit: BoxFit.cover,
+                        );
+                      }
+                      return const ColoredBox(
+                        color: Color(0xFF14243A),
+                        child: Icon(
+                          Icons.menu_book_rounded,
+                          color: Color(0xFFD5B46A),
+                          size: 36,
+                        ),
+                      );
+                    },
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
 class AboutPage extends StatelessWidget {
   const AboutPage({super.key});
 
@@ -1571,7 +2097,7 @@ class AboutPage extends StatelessWidget {
             child: const Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Icon(Icons.menu_book_rounded, color: _gold, size: 42),
+                BrandArtwork(),
                 SizedBox(height: 14),
                 Text(
                   'LA SANA DOCTRINA',
@@ -1623,6 +2149,13 @@ class AboutPage extends StatelessWidget {
             title: Text('Versión'),
             subtitle: Text('0.1.0'),
           ),
+          const SizedBox(height: 8),
+          const AppUpdateTile(),
+          const SizedBox(height: 10),
+          if (contentUpdatesEnabled)
+            const ContentUpdatesTile(
+              startNumber: 2,
+            ),
           const Divider(height: 28),
           Card(
             child: ListTile(
@@ -1724,7 +2257,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           const SizedBox(height: 4),
           const Text(
-            'Última actualización: 3 de diciembre de 2026',
+            'Última actualización: 4 de diciembre de 2026',
             style: TextStyle(color: Colors.black54, fontSize: 12),
           ),
           const SizedBox(height: 18),
@@ -1750,7 +2283,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '6. Conexión a Internet y terceros',
-            'El contenido de estudio incluido en la aplicación está disponible como recursos de la propia aplicación. Se requiere conexión a Internet para las funciones que dependan de servicios externos, como la carga de anuncios. Google Mobile Ads es un servicio de terceros y su tratamiento de datos se rige también por la política de privacidad de Google: https://policies.google.com/privacy.',
+            'El contenido incluido en la aplicación conserva una copia local para funcionar sin conexión. Cuando hay Internet, la aplicación puede comprobar actualizaciones de la aplicación y descargar documentos de contenido modificados de forma individual desde GitHub Pages. La sincronización actual cubre los documentos de Defensa de la doctrina; los estudios, evaluaciones y diccionario continúan incluidos en la aplicación. En la versión APK, la función «Actualizar aplicación» consulta la API pública de GitHub para comprobar si existe una versión nueva. Esa solicitud puede transmitir a GitHub la dirección IP y datos técnicos habituales de conexión. Si el usuario elige actualizar, la aplicación descarga el APK y un archivo de verificación desde los activos de una publicación del repositorio público. Las solicitudes de contenido pueden transmitir a GitHub Pages la dirección IP y datos técnicos habituales de conexión. No se envían los estudios guardados ni el contenido personal del dispositivo. GitHub trata los datos de sus servicios conforme a su política de privacidad: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement. Google Mobile Ads es un servicio de terceros y su tratamiento de datos se rige también por la política de privacidad de Google: https://policies.google.com/privacy.',
           ),
           _section(
             '7. Conservación y eliminación',

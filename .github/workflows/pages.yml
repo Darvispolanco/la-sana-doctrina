@@ -6,6 +6,13 @@ on:
       - main
     paths:
       - 'docs/**'
+      - 'assets/defensa_doctrinal/**'
+      - 'assets/brand/**'
+      - 'lib/**'
+      - 'pubspec.yaml'
+      - 'pubspec.lock'
+      - 'scripts/export_content.dart'
+      - 'scripts/publish_content.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -28,8 +35,28 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
+      - name: Install SVG renderer
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin
+
+      - name: Install Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Resolve app dependencies
+        run: flutter pub get
+
+      - name: Export app content catalogs
+        run: dart run scripts/export_content.dart
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+
+      - name: Build verified partial-content catalog
+        run: python3 scripts/publish_content.py
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4

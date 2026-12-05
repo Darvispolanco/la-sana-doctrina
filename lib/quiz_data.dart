@@ -1,6 +1,16 @@
 /// Banco de evaluaciones bíblicas y generadores de preguntas.
 /// Separado de main.dart para facilitar su mantenimiento y revisión doctrinal.
 
+String quizContentSlug(String value) {
+  const replacements = <String, String>{
+    'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ú': 'u', 'ü': 'u', 'ñ': 'n',
+  };
+  var result = value.toLowerCase();
+  replacements.forEach((from, to) => result = result.replaceAll(from, to));
+  result = result.replaceAll(RegExp(r'[^a-z0-9]+'), '_');
+  return result.replaceAll(RegExp(r'^_+|_+$'), '');
+}
+
 class QuizQuestion {
   final String question;
   final List<String> options;
@@ -15,10 +25,17 @@ class QuizQuestion {
     required this.explanation,
     required this.references,
   });
+
+  factory QuizQuestion.fromJson(Map<String, dynamic> json) => QuizQuestion(
+        question: json['question'] as String,
+        options: (json['options'] as List<dynamic>).cast<String>(),
+        correctIndex: json['correctIndex'] as int,
+        explanation: json['explanation'] as String,
+        references: json['references'] as String,
+      );
 }
 
-/// Normaliza el texto para comparar preguntas sin depender de mayúsculas,
-/// tildes, signos, espacios ni caracteres Unicode combinados.
+/// Normaliza el texto para comparar preguntas sin depender de formato.
 String normalizeQuizQuestionKey(String value) => value
     .toLowerCase()
     .replaceAll(RegExp(r'[áàä]'), 'a')
@@ -27,10 +44,9 @@ String normalizeQuizQuestionKey(String value) => value
     .replaceAll(RegExp(r'[óòö]'), 'o')
     .replaceAll(RegExp(r'[úùü]'), 'u')
     .replaceAll('ñ', 'n')
-    .replaceAll(RegExp(r'[\u0300-\u036f]'), '')
+    .replaceAll(RegExp(r'[\\u0300-\\u036f]'), '')
     .replaceAll(RegExp(r'[^a-z0-9]'), '');
 
-/// Conserva la primera versión de cada pregunta y descarta duplicados.
 List<QuizQuestion> uniqueQuizQuestions(Iterable<QuizQuestion> questions) {
   final seen = <String>{};
   final unique = <QuizQuestion>[];
@@ -63,6 +79,18 @@ class QuizPack {
     this.difficulty = 'Intermedio',
     this.source = 'Estudios bíblicos',
   });
+
+  factory QuizPack.fromJson(Map<String, dynamic> json) => QuizPack(
+        title: json['title'] as String,
+        description: json['description'] as String,
+        questions: (json['questions'] as List<dynamic>)
+            .map((item) => QuizQuestion.fromJson(
+                  Map<String, dynamic>.from(item as Map),
+                ))
+            .toList(growable: false),
+        difficulty: json['difficulty'] as String? ?? 'Intermedio',
+        source: json['source'] as String? ?? 'Estudios bíblicos',
+      );
 }
 
 const List<QuizPack> _baseQuizPacks = [

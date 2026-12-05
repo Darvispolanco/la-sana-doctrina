@@ -11,7 +11,7 @@ on:
       - main
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: android-${{ github.event.pull_request.number || github.ref }}
@@ -49,6 +49,24 @@ jobs:
 
             cp -R /tmp/la_sana_doctrina_android/android ./android
           fi
+
+      - name: Configure sideload updater only for distributed Debug APK
+        run: |
+          set -euo pipefail
+          mkdir -p android/app/src/debug android/app/src/release
+          cat > android/app/src/debug/AndroidManifest.xml <<'XML'
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+              <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+          </manifest>
+          XML
+          cat > android/app/src/release/AndroidManifest.xml <<'XML'
+          <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:tools="http://schemas.android.com/tools">
+              <uses-permission
+                  android:name="android.permission.REQUEST_INSTALL_PACKAGES"
+                  tools:node="remove" />
+          </manifest>
+          XML
 
       - name: Apply La Sana Doctrina launcher icon
         run: |
@@ -108,8 +126,17 @@ jobs:
           print('La Sana Doctrina custom launcher icons installed for all Android densities.')
           PY
 
+      - name: Prepare complete offline Bible (RV1909, public domain)
+        run: python3 scripts/build_offline_bible.py
+
       - name: Install dependencies
         run: flutter pub get
+
+      - name: Export studies, evaluations and dictionary
+        run: dart run scripts/export_content.dart
+
+      - name: Validate complete content update catalog
+        run: python3 scripts/publish_content.py
 
       - name: Configure Android AdMob App ID
         run: |
@@ -342,8 +369,12 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           set -euo pipefail
+          UPDATER_FLAG=false
+          if [ "${ANDROID_SIGNING_CONFIGURED:-false}" = "true" ]; then
+            UPDATER_FLAG=true
+          fi
           for attempt in 1 2 3; do
-            if flutter build apk --debug --dart-define=USE_PRODUCTION_ADS=true --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
+            if flutter build apk --debug --dart-define=USE_PRODUCTION_ADS=true --dart-define=ENABLE_GITHUB_UPDATER="${UPDATER_FLAG}" --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
               exit 0
             fi
             if [ "$attempt" -lt 3 ]; then
@@ -421,6 +452,34 @@ jobs:
               sha256sum "LaSanaDoctrina-${BUILD_TAG}-play-store.aab" > "LaSanaDoctrina-${BUILD_TAG}-play-store-SHA256SUM.txt"
             )
           fi
+
+      - name: Prepare APK for in-app updates
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        run: |
+          set -euo pipefail
+          OUT="build/app/outputs/flutter-apk"
+          cp "${OUT}"/LaSanaDoctrina-*-debug.apk "${OUT}/LaSanaDoctrina-latest.apk"
+          (
+            cd "${OUT}"
+            sha256sum "LaSanaDoctrina-latest.apk" > "LaSanaDoctrina-latest.apk.sha256"
+          )
+
+      - name: Publish in-app update on GitHub Releases
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1.0-build${{ github.run_number }}
+          name: La Sana Doctrina 0.1.0 (build ${{ github.run_number }})
+          body: |
+            Parche de aplicación de La Sana Doctrina.
+            Build: ${{ github.run_number }}
+            Incluye los cambios de código y funcionamiento validados en esta compilación.
+            Desde Acerca de, pulsa «Comprobar actualizaciones» y luego «Descargar parche y aplicar».
+          files: |
+            build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk
+            build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk.sha256
+          make_latest: true
+          fail_on_unmatched_files: true
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v6

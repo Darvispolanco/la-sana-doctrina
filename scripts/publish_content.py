@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Valida y publica el catálogo incremental de contenido de La Sana Doctrina."""
+from __future__ import annotations
+
+import hashlib
+import json
+import subprocess
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "assets" / "defensa_doctrinal"
+OUTPUT = ROOT / "docs" / "content"
+DEFENSE_OUTPUT = OUTPUT / "defensa"
+INDEX = SOURCE / "indice.json"
+MAX_BYTES = 2 * 1024 * 1024
+
+entries = json.loads(INDEX.read_text(encoding="utf-8"))
+if len(entries) != 100:
+    raise SystemExit(f"Se esperaban 100 documentos de Defensa; encontrados: {len(entries)}")
+
+OUTPUT.mkdir(parents=True, exist_ok=True)
+DEFENSE_OUTPUT.mkdir(parents=True, exist_ok=True)
+files: dict[str, dict[str, Any]] = {}
+seen: set[str] = set()
+
+
+def add_file(relative: str, data: bytes, item_id: str, category: str,
+             title: str, description: str) -> None:
+    if not data or len(data) > MAX_BYTES:
+        raise SystemExit(f"Tamaño no permitido para {relative}")
+    files[relative] = {
+        "id": item_id,
+        "category": category,
+        "title": title,
+        "description": description,
+        "sha256": hashlib.sha256(data).hexdigest(),
+        "size": len(data),
+    }
+
+
+for entry in entries:
+    filename = entry.get("file", "")
+    doc_id = str(entry.get("id", "")).strip()
+    if (not filename or Path(filename).name != filename
+            or not filename.endswith(".md") or not doc_id):
+        raise SystemExit(f"Nombre o ID de documento no válido: {filename!r}")
+    if filename in seen:
+        raise SystemExit(f"Documento duplicado en el índice: {filename}")
+    seen.add(filename)
+
+    source = SOURCE / filename
+    if not source.is_file():
+        raise SystemExit(f"Falta el documento declarado en el índice: {filename}")
+    data = source.read_bytes()
+    target = DEFENSE_OUTPUT / filename
+    target.write_bytes(data)
+    relative = f"defensa/{filename}"
+    add_file(relative, data, doc_id, "defensa",
+             entry.get("title") or Path(filename).stem.replace("_", " "),
+             "Documento de defensa doctrinal")
+
+
+def include_json_category(folder: str, category: str, minimum: int) -> int:
+    directory = OUTPUT / folder
+    if not directory.is_dir():
+        raise SystemExit(
+            f"No se generó {folder}. Ejecuta scripts/export_content.dart antes de publicar."
+        )
+    paths = sorted(directory.glob("*.json"))
+    if len(paths) < minimum:
+        raise SystemExit(f"Se esperaban al menos {minimum} archivos en {folder}; encontrados: {len(paths)}")
+    ids: set[str] = set()
+    for path in paths:
+        if path.is_symlink() or path.parent != directory or path.suffix != ".json":
+            raise SystemExit(f"Ruta no permitida en {folder}: {path.name}")
+        raw = path.read_bytes()
+        try:
+            payload = json.loads(raw)
+        except (UnicodeDecodeError, json.JSONDecodeError) as error:
+            raise SystemExit(f"JSON no válido en {path}: {error}") from error
+        if not isinstance(payload, dict):
+            raise SystemExit(f"El archivo {path} debe contener un objeto JSON")
+        item_id = str(payload.get("id", "")).strip()
+        if not item_id or item_id in ids:
+            raise SystemExit(f"ID vacío o duplicado en {folder}: {item_id!r}")
+        ids.add(item_id)
+        title = str(payload.get("title") or payload.get("term") or path.stem)
+        description = str(payload.get("description") or payload.get("definition") or "")
+        add_file(f"{folder}/{path.name}", raw, item_id, category, title, description)
+    return len(paths)
+
+
+study_count = include_json_category("estudios", "estudios", 150)
+quiz_count = include_json_category("evaluaciones", "evaluaciones", 50)
+
+dictionary_dir = OUTPUT / "diccionario"
+dictionary_file = dictionary_dir / "terminos.json"
+if not dictionary_file.is_file():
+    raise SystemExit("No se generó diccionario/terminos.json")
+dictionary_raw = dictionary_file.read_bytes()
+dictionary_payload = json.loads(dictionary_raw)
+terms = dictionary_payload.get("terms") if isinstance(dictionary_payload, dict) else None
+if not isinstance(terms, list) or len(terms) < 600:
+    raise SystemExit("El diccionario exportado debe contener al menos 600 términos")
+term_ids = [term.get("id") for term in terms if isinstance(term, dict)]
+if len(term_ids) != len(terms) or len(set(term_ids)) != len(term_ids):
+    raise SystemExit("El diccionario contiene términos inválidos o identificadores duplicados")
+add_file(
+    "diccionario/terminos.json",
+    dictionary_raw,
+    str(dictionary_payload.get("id", "dictionary_terms")),
+    "diccionario",
+    "Diccionario teológico",
+    f"{len(terms)} términos teológicos",
+)
+
+
+# Las piezas de perfil y portada se convierten a PNG para conservar el
+# diseño completo (tipografía, filtros y efectos) en Flutter.
+BRAND_SOURCE = ROOT / "assets" / "brand"
+PROFILE_OUTPUT = OUTPUT / "perfil"
+PROFILE_ASSETS = ROOT / "assets" / "content" / "perfil"
+PROFILE_OUTPUT.mkdir(parents=True, exist_ok=True)
+PROFILE_ASSETS.mkdir(parents=True, exist_ok=True)
+for source_name, target_name, width, height, title, description in [
+    (
+        "perfil-la-sana-doctrina.svg",
+        "perfil-la-sana-doctrina.png",
+        1024,
+        1024,
+        "Imagen de perfil",
+        "Emblema de identidad visual de La Sana Doctrina",
+    ),
+    (
+        "la-sana-doctrina-portada.svg",
+        "la-sana-doctrina-portada.png",
+        1600,
+        900,
+        "Portada de La Sana Doctrina",
+        "Portada editorial de la aplicación",
+    ),
+]:
+    source = BRAND_SOURCE / source_name
+    if not source.is_file():
+        raise SystemExit(f"Falta el recurso de identidad visual: {source_name}")
+    asset_target = PROFILE_ASSETS / target_name
+    subprocess.run(
+        [
+            "rsvg-convert",
+            "-w", str(width),
+            "-h", str(height),
+            str(source),
+            "-o", str(asset_target),
+        ],
+        check=True,
+    )
+    data = asset_target.read_bytes()
+    if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+        raise SystemExit(f"No se pudo generar el PNG de identidad visual: {target_name}")
+    (PROFILE_OUTPUT / target_name).write_bytes(data)
+    add_file(
+        f"perfil/{target_name}",
+        data,
+        f"profile_{target_name.removesuffix('.png')}",
+        "perfil",
+        title,
+        description,
+    )
+
+
+manifest = {
+    "schemaVersion": 2,
+    "contentVersion": hashlib.sha256(
+        json.dumps(files, sort_keys=True, ensure_ascii=False).encode("utf-8")
+    ).hexdigest(),
+    "files": files,
+}
+(OUTPUT / "manifest.json").write_text(
+    json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+    encoding="utf-8",
+)
+print(
+    f"Catálogo validado: {len(entries)} documentos de Defensa, "
+    f"{study_count} estudios, {quiz_count} evaluaciones y {len(terms)} términos."
+)
