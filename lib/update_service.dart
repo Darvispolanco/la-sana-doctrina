@@ -391,7 +391,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
       if (state == 'running' || state == 'pending' || state == 'paused') {
         setState(() {
           _downloading = true;
-          _progress = total > 0 ? (received / total).clamp(0.0, 1.0) : null;
+          _progress = total > 0 ? (received / total).clamp(0.0, 1.0).toDouble() : null;
           _message = state == 'paused'
               ? 'Descarga pausada por Android. Se reanudará cuando el sistema lo permita.'
               : total > 0
