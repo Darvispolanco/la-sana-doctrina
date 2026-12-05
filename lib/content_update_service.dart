@@ -276,6 +276,9 @@ class ContentUpdateService {
         client.close(force: true);
       }
     } catch (_) {
+      // No fijar un manifiesto vacío por toda la sesión: permitir reintentar
+      // cuando vuelva la conexión. Si existe caché, se conserva como respaldo.
+      _manifestFuture = null;
       return localManifest ??
           <String, dynamic>{
             'schemaVersion': 1,
