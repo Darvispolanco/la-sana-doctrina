@@ -53,39 +53,54 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 
   final List<TapGestureRecognizer> _recognizers = [];
 
-  // Devuelve únicamente la oración del estudio que contiene esta referencia.
-  // Si la cita no aparece literalmente en el texto asociado, no reutiliza
-  // el contexto de otra cita ni muestra el estudio completo como sustituto.
+  // Recupera el párrafo que contiene exactamente la referencia pulsada.
+  // Si el contenido no tiene párrafos separados, amplía la selección a varias
+  // oraciones anteriores y posteriores sin mezclar otra referencia.
   String _contextForReference(String reference) {
     final source = widget.contextText.trim();
     if (source.isEmpty) return '';
 
-    final sourceLower = source.toLowerCase();
-    final referenceLower = reference.toLowerCase();
-    final index = sourceLower.indexOf(referenceLower);
+    final index = source.toLowerCase().indexOf(reference.toLowerCase());
     if (index < 0) return '';
 
-    var start = index;
-    while (start > 0) {
-      final previous = source[start - 1];
-      if (previous == '.' || previous == '?' || previous == '!' ||
-          previous.codeUnitAt(0) == 10 || previous.codeUnitAt(0) == 13) {
-        break;
-      }
-      start--;
-    }
-
-    var end = index + reference.length;
-    while (end < source.length) {
-      final current = source[end];
-      end++;
-      if (current == '.' || current == '?' || current == '!' ||
-          current.codeUnitAt(0) == 10 || current.codeUnitAt(0) == 13) {
+    final paragraphBreak = RegExp(r'\\n\\s*\\n');
+    var start = 0;
+    var end = source.length;
+    for (final match in paragraphBreak.allMatches(source)) {
+      if (match.end <= index) {
+        start = match.end;
+      } else if (match.start > index) {
+        end = match.start;
         break;
       }
     }
 
-    return source.substring(start, end).trim();
+    var context = source.substring(start, end).trim();
+    if (context.length < 180) {
+      final boundaries = RegExp(r'[.!?](?=\\s|$)');
+      final sentenceStarts = <int>[0];
+      for (final match in boundaries.allMatches(source)) {
+        sentenceStarts.add(match.end);
+      }
+      var sentenceIndex = sentenceStarts.lastIndexWhere((value) => value <= index);
+      if (sentenceIndex < 0) sentenceIndex = 0;
+      final firstSentence = (sentenceIndex - 2).clamp(0, sentenceStarts.length - 1);
+      final lastSentence = (sentenceIndex + 3).clamp(0, sentenceStarts.length - 1);
+      final expandedStart = sentenceStarts[firstSentence];
+      final expandedEnd = lastSentence + 1 < sentenceStarts.length
+          ? sentenceStarts[lastSentence + 1]
+          : source.length;
+      context = source.substring(expandedStart, expandedEnd).trim();
+    }
+
+    if (context.length > 2200) {
+      final localIndex = index - start;
+      final windowStart = (localIndex - 900).clamp(0, context.length);
+      final windowEnd = (localIndex + 1300).clamp(0, context.length);
+      context = context.substring(windowStart, windowEnd).trim();
+      context = '…$context…';
+    }
+    return context;
   }
 
   @override
@@ -291,13 +306,13 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       ),
       content: SizedBox(
         width: double.maxFinite,
-        height: height * 0.78,
+        height: height * 0.86,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Container(
               width: double.infinity,
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
               decoration: BoxDecoration(
                 color: const Color(0xFFEFE9DC),
                 borderRadius: BorderRadius.circular(10),
@@ -306,17 +321,18 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                 'REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN',
                 style: TextStyle(
                   color: Color(0xFF14243A),
-                  fontSize: 11,
+                  fontSize: 10,
                   fontWeight: FontWeight.w800,
                   letterSpacing: .35,
                 ),
               ),
             ),
-            const SizedBox(height: 10),
-            Expanded(
+            const SizedBox(height: 8),
+            SizedBox(
+              height: height * 0.27,
               child: Container(
                 width: double.infinity,
-                padding: const EdgeInsets.all(14),
+                padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
                 decoration: BoxDecoration(
                   color: const Color(0xFFF7F5F0),
                   borderRadius: BorderRadius.circular(10),
@@ -342,8 +358,8 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                         snapshot.data ?? 'Pasaje no disponible.',
                         style: const TextStyle(
                           color: ink,
-                          fontSize: 16,
-                          height: 1.75,
+                          fontSize: 14,
+                          height: 1.55,
                         ),
                       ),
                     );
@@ -351,12 +367,11 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                 ),
               ),
             ),
-            if (widget.contextText.trim().isNotEmpty) ...[
-              const SizedBox(height: 10),
-              Container(
+            const SizedBox(height: 10),
+            Expanded(
+              child: Container(
                 width: double.infinity,
-                constraints: BoxConstraints(maxHeight: height * 0.28),
-                padding: const EdgeInsets.all(12),
+                padding: const EdgeInsets.all(13),
                 decoration: BoxDecoration(
                   color: const Color(0xFFF7F5F0),
                   border: Border.all(color: const Color(0xFFE3D9C5)),
@@ -367,27 +382,73 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const Text(
-                        'CONTEXTO DE ESTA CITA',
+                        'CONTEXTO AMPLIADO DE ESTA CITA',
                         style: TextStyle(
                           color: Color(0xFF14243A),
-                          fontSize: 11,
+                          fontSize: 12,
                           fontWeight: FontWeight.w800,
+                          letterSpacing: .25,
                         ),
                       ),
-                      const SizedBox(height: 6),
-                      Text(
-                        widget.contextText,
-                        style: const TextStyle(
-                          color: ink,
-                          fontSize: 13,
-                          height: 1.45,
+                      const SizedBox(height: 5),
+                      const Text(
+                        'Se muestra el párrafo del estudio donde aparece esta referencia y su desarrollo inmediato. Léelo junto con el pasaje bíblico para no separar la cita del argumento que la acompaña.',
+                        style: TextStyle(
+                          color: Color(0xFF526174),
+                          fontSize: 12,
+                          height: 1.4,
                         ),
                       ),
+                      const SizedBox(height: 12),
+                      if (widget.contextText.trim().isNotEmpty) ...[
+                        const Text(
+                          '1. MARCO INMEDIATO EN EL ESTUDIO',
+                          style: TextStyle(
+                            color: Color(0xFF14243A),
+                            fontSize: 11,
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        const SizedBox(height: 6),
+                        SelectableText(
+                          widget.contextText,
+                          style: const TextStyle(
+                            color: ink,
+                            fontSize: 14,
+                            height: 1.55,
+                          ),
+                        ),
+                        const SizedBox(height: 14),
+                        const Text(
+                          '2. CÓMO EXAMINAR EL PASAJE',
+                          style: TextStyle(
+                            color: Color(0xFF14243A),
+                            fontSize: 11,
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        const SizedBox(height: 6),
+                        const Text(
+                          '• Identifica quién habla, a quién se dirige y de quién se habla dentro del pasaje.\n\n'
+                          '• Lee los versículos anteriores y posteriores en el mismo capítulo; permiten reconocer el asunto que el autor está desarrollando.\n\n'
+                          '• Observa qué afirmación concreta aporta esta cita al párrafo del estudio y cómo se conecta con la enseñanza que se está explicando.\n\n'
+                          '• Distingue lo que el texto bíblico afirma expresamente de las conclusiones que se extraen al interpretarlo. No atribuyas al pasaje datos históricos o doctrinales que no aparecen en su contexto.',
+                          style: TextStyle(
+                            color: ink,
+                            fontSize: 13,
+                            height: 1.5,
+                          ),
+                        ),
+                      ] else
+                        const Text(
+                          'Esta referencia no aparece literalmente en el texto asociado. Para evitar atribuirle el contexto de otra cita, se muestra únicamente el pasaje bíblico.',
+                          style: TextStyle(color: ink, fontSize: 13, height: 1.5),
+                        ),
                     ],
                   ),
                 ),
               ),
-            ],
+            ),
           ],
         ),
       ),
