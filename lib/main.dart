@@ -69,7 +69,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     while (start > 0) {
       final previous = source[start - 1];
       if (previous == '.' || previous == '?' || previous == '!' ||
-          previous == '\\n' || previous == '\\r') {
+          previous.codeUnitAt(0) == 10 || previous.codeUnitAt(0) == 13) {
         break;
       }
       start--;
@@ -80,7 +80,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       final current = source[end];
       end++;
       if (current == '.' || current == '?' || current == '!' ||
-          current == '\\n' || current == '\\r') {
+          current.codeUnitAt(0) == 10 || current.codeUnitAt(0) == 13) {
         break;
       }
     }
