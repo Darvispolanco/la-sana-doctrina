@@ -513,6 +513,10 @@ secondary: gold,
 surface: const Color(0xFFF7F5F0),
 ),
 scaffoldBackgroundColor: const Color(0xFFF7F5F0),
+textTheme: ThemeData.light().textTheme.apply(
+  bodyColor: const Color(0xFF263445),
+  displayColor: navy,
+),
 appBarTheme: const AppBarTheme(
 backgroundColor: navy,
 foregroundColor: Colors.white,
