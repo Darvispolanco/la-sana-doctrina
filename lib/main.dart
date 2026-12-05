@@ -2378,6 +2378,8 @@ class AboutPage extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 8),
+          const AppUpdateTile(),
+          const SizedBox(height: 10),
           const ShorebirdPatchTile(),
           const SizedBox(height: 10),
           if (contentUpdatesEnabled)
