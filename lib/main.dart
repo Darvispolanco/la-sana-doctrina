@@ -338,6 +338,147 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       'commentary': curatedCommentary});
   }
 
+
+  Widget _buildExegesisContent(String contextualData) {
+    final data = jsonDecode(contextualData) as Map<String, dynamic>;
+    final curated = data['commentary'];
+    if (curated is! Map<String, dynamic>) {
+      return SelectableText(
+        _appliedContext(contextualData),
+        style: const TextStyle(color: Color(0xFF263445), fontSize: 13, height: 1.6),
+      );
+    }
+
+    final sections = curated['sections'] as List<dynamic>? ?? [];
+    final related = curated['biblicalReferences'] as List<dynamic>? ?? [];
+    final bibliography = curated['bibliography'] as List<dynamic>? ?? [];
+    final title = curated['title']?.toString() ?? widget.reference;
+    final genre = curated['genre']?.toString() ?? 'Comentario bíblico';
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Container(
+          width: double.infinity,
+          padding: const EdgeInsets.all(13),
+          decoration: BoxDecoration(
+            color: const Color(0xFFECE6D8),
+            borderRadius: BorderRadius.circular(10),
+            border: Border.all(color: const Color(0xFFD9CBAE)),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                'COMENTARIO EXEGÉTICO DOCUMENTADO',
+                style: TextStyle(
+                  color: Color(0xFF806126),
+                  fontSize: 10,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: .65,
+                ),
+              ),
+              const SizedBox(height: 7),
+              Text(
+                title,
+                style: const TextStyle(
+                  color: Color(0xFF14243A),
+                  fontSize: 17,
+                  height: 1.3,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                '${curated['scope'] ?? widget.reference} · $genre',
+                style: const TextStyle(
+                  color: Color(0xFF526174),
+                  fontSize: 11,
+                  height: 1.4,
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 12),
+        for (final rawSection in sections)
+          if (rawSection is List && rawSection.length >= 2)
+            Container(
+              width: double.infinity,
+              margin: const EdgeInsets.only(bottom: 9),
+              padding: const EdgeInsets.fromLTRB(13, 12, 13, 13),
+              decoration: BoxDecoration(
+                color: const Color(0xFFFFFEFB),
+                borderRadius: BorderRadius.circular(9),
+                border: Border.all(color: const Color(0xFFE3D9C5)),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    rawSection[0].toString(),
+                    style: const TextStyle(
+                      color: Color(0xFF14243A),
+                      fontSize: 13,
+                      height: 1.35,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                  const SizedBox(height: 7),
+                  SelectableText(
+                    rawSection[1].toString(),
+                    style: const TextStyle(
+                      color: Color(0xFF344255),
+                      fontSize: 13,
+                      height: 1.6,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+        if (related.isNotEmpty) ...[
+          const SizedBox(height: 5),
+          const Text(
+            'PASAJES BÍBLICOS RELACIONADOS',
+            style: TextStyle(
+              color: Color(0xFF14243A),
+              fontSize: 11,
+              fontWeight: FontWeight.w800,
+              letterSpacing: .35,
+            ),
+          ),
+          const SizedBox(height: 6),
+          SelectableText(
+            related.join(' · '),
+            style: const TextStyle(color: Color(0xFF526174), fontSize: 12, height: 1.5),
+          ),
+        ],
+        if (bibliography.isNotEmpty) ...[
+          const SizedBox(height: 14),
+          const Divider(color: Color(0xFFE3D9C5)),
+          const Text(
+            'BIBLIOGRAFÍA DE CONSULTA',
+            style: TextStyle(
+              color: Color(0xFF14243A),
+              fontSize: 11,
+              fontWeight: FontWeight.w800,
+              letterSpacing: .35,
+            ),
+          ),
+          const SizedBox(height: 6),
+          for (final item in bibliography)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 5),
+              child: SelectableText(
+                '• ${item.toString()}',
+                style: const TextStyle(color: Color(0xFF526174), fontSize: 11, height: 1.45),
+              ),
+            ),
+        ],
+      ],
+    );
+  }
+
   String _appliedContext(String contextualData) {
     final data = jsonDecode(contextualData) as Map<String, dynamic>;
     final book = data['book'] as String;
@@ -561,9 +702,8 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                                 style: TextStyle(color: ink, fontSize: 13, height: 1.5),
                               );
                             }
-                            return SelectableText(
-                              _appliedContext(snapshot.data ?? 'Pasaje no disponible.'),
-                              style: const TextStyle(color: ink, fontSize: 13, height: 1.6),
+                            return _buildExegesisContent(
+                              snapshot.data ?? 'Pasaje no disponible.',
                             );
                           },
                         ),
