@@ -157,90 +157,6 @@ jobs:
       - name: Validate complete content update catalog
         run: python3 scripts/publish_content.py
 
-      - name: Configure Android AdMob App ID
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-
-          p = Path('android/app/src/main/AndroidManifest.xml')
-
-          if not p.exists():
-              raise SystemExit("AndroidManifest.xml not found")
-
-          s = p.read_text()
-
-          marker = 'com.google.android.gms.ads.APPLICATION_ID'
-
-          if marker not in s:
-              meta = '''        <meta-data
-                  android:name="com.google.android.gms.ads.APPLICATION_ID"
-                  android:value="ca-app-pub-3642704038738168~6121712215"/>
-          '''
-              s = s.replace(
-                  '</application>',
-                  meta + '    </application>'
-              )
-
-          p.write_text(s)
-          PY
-
-      - name: Prevent native AdMob auto-start before Flutter is ready
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-
-          manifest = Path('android/app/src/main/AndroidManifest.xml')
-          source = manifest.read_text()
-          app_id = 'com.google.android.gms.ads.APPLICATION_ID'
-          ads_provider = 'com.google.android.gms.ads.MobileAdsInitProvider'
-          startup_provider = 'androidx.startup.InitializationProvider'
-          work_initializer = 'androidx.work.WorkManagerInitializer'
-
-          if app_id not in source:
-              raise SystemExit('AdMob App ID metadata is required and must remain in the manifest')
-
-          if 'xmlns:tools=' not in source:
-              source = source.replace(
-                  '<manifest ',
-                  '<manifest xmlns:tools="http://schemas.android.com/tools" ',
-                  1,
-              )
-
-          # El SDK de anuncios se inicializa desde Dart, después de que Flutter
-          # ya mostró la interfaz. Evita su ContentProvider automático.
-          ads_removal = '''
-                  <provider
-                      android:name="com.google.android.gms.ads.MobileAdsInitProvider"
-                      tools:node="remove" />
-          '''
-          if ads_provider not in source:
-              source = source.replace('</application>', ads_removal + '    </application>', 1)
-
-          # WorkManager no se utiliza directamente en la aplicación. Su
-          # inicializador automático crea WorkDatabase antes de ejecutar
-          # Flutter y provoca el cierre observado en algunos dispositivos.
-          # Se conserva AndroidX Startup para los demás inicializadores.
-          work_removal = '''
-                  <provider
-                      android:name="androidx.startup.InitializationProvider"
-                      android:authorities="${applicationId}.androidx-startup"
-                      android:exported="false"
-                      tools:node="merge">
-                      <meta-data
-                          android:name="androidx.work.WorkManagerInitializer"
-                          tools:node="remove" />
-                  </provider>
-          '''
-          if work_initializer not in source:
-              source = source.replace('</application>', work_removal + '    </application>', 1)
-
-          manifest.write_text(source)
-
-          if app_id not in source or ads_provider not in source or work_initializer not in source:
-              raise SystemExit('Safe Android startup configuration was not applied')
-          print('AdMob and WorkManager automatic startup are disabled; Flutter starts first.')
-          PY
-
       - name: Configure app identity and Android 16 target
         run: |
           python3 - <<'PY'
@@ -286,30 +202,6 @@ jobs:
 
           if not updated:
               raise SystemExit("Android Gradle file not found")
-          PY
-
-      - name: Verify production AdMob configuration
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-
-          dart = Path('lib/main.dart').read_text()
-          workflow = Path('.github/workflows/android.yml').read_text()
-          production_unit = 'ca-app-pub-3642704038738168/1480914570'
-          production_app = 'ca-app-pub-3642704038738168~6121712215'
-          debug_test_unit = 'ca-app-pub-3940256099942544/6300978111'
-
-          if production_unit not in dart or 'USE_PRODUCTION_ADS' not in dart:
-              raise SystemExit('Production banner ID or explicit production-ad switch is missing')
-          if debug_test_unit not in dart:
-              raise SystemExit('Local development must retain the official Google test banner')
-          if production_app not in workflow:
-              raise SystemExit('Production AdMob App ID is missing from Android configuration')
-          if workflow.count('--dart-define=USE_PRODUCTION_ADS=true') < 2:
-              raise SystemExit('Both distributed Debug and Play Store AAB builds must explicitly enable production ads')
-          if 'flutter build appbundle --release --dart-define=USE_PRODUCTION_ADS=true' not in workflow:
-              raise SystemExit('The Play Store AAB must explicitly enable the production ad configuration')
-          print('Verified: distributed Debug APK and Play Store AAB use the production banner; local builds retain test ads.')
           PY
 
       - name: Configure persistent Android signing key
@@ -393,7 +285,7 @@ jobs:
             UPDATER_FLAG=true
           fi
           for attempt in 1 2 3; do
-            if flutter build apk --debug --dart-define=USE_PRODUCTION_ADS=true --dart-define=ENABLE_GITHUB_UPDATER="${UPDATER_FLAG}" --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
+            if flutter build apk --debug --dart-define=ENABLE_GITHUB_UPDATER="${UPDATER_FLAG}" --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
               exit 0
             fi
             if [ "$attempt" -lt 3 ]; then
@@ -404,7 +296,7 @@ jobs:
           echo "Debug APK build failed after 3 attempts." >&2
           exit 1
 
-      - name: Build Play Store App Bundle with production AdMob
+      - name: Build Play Store App Bundle
         if: env.ANDROID_SIGNING_CONFIGURED == 'true'
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
@@ -413,7 +305,7 @@ jobs:
         run: |
           set -euo pipefail
           for attempt in 1 2 3; do
-            if flutter build appbundle --release --dart-define=USE_PRODUCTION_ADS=true --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
+            if flutter build appbundle --release --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
               break
             fi
             if [ "$attempt" -eq 3 ]; then
