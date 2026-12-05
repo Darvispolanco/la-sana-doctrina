@@ -282,7 +282,12 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
           children: [
             Row(
               children: [
-                const Icon(Icons.system_update_alt, color: navy, size: 26),
+                const CircleAvatar(
+                  radius: 15,
+                  backgroundColor: navy,
+                  foregroundColor: Colors.white,
+                  child: Text('1', style: TextStyle(fontSize: 13, fontWeight: FontWeight.bold)),
+                ),
                 const SizedBox(width: 12),
                 const Expanded(
                   child: Text(
