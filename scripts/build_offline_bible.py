@@ -33,6 +33,10 @@ BOOKS = [
 KNOWN = {code: name for code, name in BOOKS}
 
 def clean_usfm(value: str) -> str:
+    # USFM Strong's markup: retain the visible word, discard lemma/Strong metadata.
+    value = re.sub(r'\\w\s+([^|\\]+)\|[^\\]*\\w\*', r'\1', value)
+    value = re.sub(r'(?i)\b[GH]\d{1,5}\b', "", value)
+    value = re.sub(r'(?i)\b(?:strong|lemma|x-morph)="[^"]*"', "", value)
     value = re.sub(r"\\f\b.*?\\f\*", " ", value, flags=re.S)
     value = re.sub(r"\\x\b.*?\\x\*", " ", value, flags=re.S)
     value = re.sub(r"\\fig\b.*?\\fig\*", " ", value, flags=re.S)
