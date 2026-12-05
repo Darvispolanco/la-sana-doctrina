@@ -1,4 +1,3 @@
-import 'dart:core' as core;
 import 'dart:async';
 import 'dart:convert';
 import 'dart:typed_data';
@@ -42,7 +41,7 @@ class BibleReferenceText extends StatefulWidget {
 }
 
 class _BibleReferenceTextState extends State<BibleReferenceText> {
-  static final core.RegExp _referencePattern = core.RegExp(
+  static final RegExp _referencePattern = RegExp(
     r'(^|[^A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
     r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
     r'Eclesiastés|Cantar de los Cantares|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|'
@@ -187,7 +186,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       return 'No se pudo identificar el libro de esta referencia.';
     }
 
-    final location = core.RegExp(r'^(\d{1,3}):(.+)$').firstMatch(passagePart);
+    final location = RegExp(r'^(\d{1,3}):(.+)$').firstMatch(passagePart);
     if (location == null) return 'La referencia no tiene un formato válido.';
     final chapterNo = int.tryParse(location.group(1)!);
     if (chapterNo == null) return 'Capítulo no válido.';
@@ -206,7 +205,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final wanted = <int>{};
     for (final part in location.group(2)!.replaceAll('–', '-').split(',')) {
       final range =
-          core.RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
+          RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
       if (range == null) continue;
       final first = int.parse(range.group(1)!);
       final last = int.tryParse(range.group(2) ?? '') ?? first;
@@ -1106,7 +1105,7 @@ letterSpacing: 1,
 }
 }
 
-String _dictionarySortKey(String value) => value.toLowerCase().replaceAll(core.RegExp('[áàä]'), 'a').replaceAll(core.RegExp('[éèë]'), 'e').replaceAll(core.RegExp('[íìï]'), 'i').replaceAll(core.RegExp('[óòö]'), 'o').replaceAll(core.RegExp('[úùü]'), 'u').replaceAll('ñ', 'n~');
+String _dictionarySortKey(String value) => value.toLowerCase().replaceAll(RegExp('[áàä]'), 'a').replaceAll(RegExp('[éèë]'), 'e').replaceAll(RegExp('[íìï]'), 'i').replaceAll(RegExp('[óòö]'), 'o').replaceAll(RegExp('[úùü]'), 'u').replaceAll('ñ', 'n~');
 
 class DiccionarioTab extends StatefulWidget {
   const DiccionarioTab({super.key});
@@ -1296,7 +1295,7 @@ class DefensaRepository {
         fallbackAssetPath: 'assets/defensa_doctrinal/$file',
       );
       final firstLine = content.split('\n').first.trim();
-      final title = firstLine.replaceFirst(core.RegExp(r'^#\s*(?:Estudio\s+\d+[.:]?\s*|D-\d{3}[.:]?\s*)', caseSensitive: false), '').trim();
+      final title = firstLine.replaceFirst(RegExp(r'^#\s*(?:Estudio\s+\d+[.:]?\s*|D-\d{3}[.:]?\s*)', caseSensitive: false), '').trim();
       return DefensaDoc(id: id, title: title.isEmpty ? file : title, file: file, content: content);
     }));
     docs.sort((a,b) => a.id.compareTo(b.id));
@@ -1407,12 +1406,12 @@ class DefensaStudyDetailPage extends StatelessWidget {
       final line = raw.trim();
       if (line.isEmpty) { widgets.add(const SizedBox(height: 7)); continue; }
       if (line.startsWith('#')) {
-        final heading = line.replaceFirst(core.RegExp(r'^#+\s*'), '').replaceAll('**','');
+        final heading = line.replaceFirst(RegExp(r'^#+\s*'), '').replaceAll('**','');
         widgets.add(Padding(padding: const EdgeInsets.only(top: 12,bottom: 5),
           child: Text(heading, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold,
             color: Color(0xFF14243A)))));
       } else {
-        final paragraph = line.replaceAll('**','').replaceAll(core.RegExp(r'^[-*]\s+'), '• ');
+        final paragraph = line.replaceAll('**','').replaceAll(RegExp(r'^[-*]\s+'), '• ');
         widgets.add(BibleReferenceText(text: paragraph, contextText: paragraph, style: const TextStyle(color: Color(0xFF263445), fontSize: 15, height: 1.6)));
       }
     }
