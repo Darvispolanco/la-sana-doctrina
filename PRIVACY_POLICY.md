@@ -1,6 +1,6 @@
 # Política de privacidad — La Sana Doctrina
 
-**Última actualización: 4 de diciembre de 2026**
+**Última actualización: 5 de diciembre de 2026**
 
 ## 1. Responsable y contacto
 
@@ -22,15 +22,11 @@ La función **Guardados** almacena localmente identificadores de los estudios y 
 
 El código de la aplicación no envía esa lista a un servidor. Los datos locales pueden eliminarse borrando los datos de la aplicación desde los ajustes de Android o desinstalándola. También pueden quitarse elementos individualmente desde la sección Guardados.
 
-## 4. Publicidad y servicios de Google
+## 4. Publicidad y pagos
 
-La aplicación integra **Google Mobile Ads (AdMob)** para mostrar anuncios. El SDK de anuncios puede recopilar y compartir automáticamente datos como la dirección IP, interacciones con la aplicación y anuncios, información de diagnóstico y rendimiento, e identificadores del dispositivo o de publicidad. La dirección IP puede utilizarse para estimar una ubicación general.
+La versión actual de La Sana Doctrina no integra Google Mobile Ads, AdMob, Google User Messaging Platform ni otros SDK publicitarios. No muestra anuncios, no solicita identificadores publicitarios y no realiza seguimiento publicitario.
 
-Google trata estos datos para prestar, medir y proteger sus servicios publicitarios, de analítica y prevención del fraude, conforme a sus propias condiciones y políticas. Google indica que la transmisión de los datos recopilados por Google Mobile Ads se cifra en tránsito mediante TLS.
-
-La aplicación utiliza también el SDK de Google User Messaging Platform (UMP) para actualizar la información de consentimiento en cada inicio. Según la región y los mensajes de privacidad configurados en AdMob, UMP puede mostrar formularios de consentimiento y permitir revisar o modificar preferencias. Cuando UMP indica que se requiere un acceso a opciones de privacidad, este aparece en la sección Acerca de. La aplicación solicita anuncios únicamente cuando UMP indica que pueden solicitarse.
-
-La información concreta puede variar según la versión del SDK, la configuración de anuncios y las funciones habilitadas. El responsable de la aplicación debe revisar la documentación vigente de Google y reflejar la configuración final en la sección Seguridad de los datos de Google Play.
+La aplicación tampoco procesa pagos, donaciones ni transacciones financieras dentro de la app. Si en el futuro se habilitan medios externos de apoyo al proyecto, se informarán por separado y el usuario decidirá voluntariamente si desea utilizarlos.
 
 ## 5. Información que la aplicación no solicita
 
@@ -42,31 +38,29 @@ El contenido incluido en la aplicación conserva una copia local para funcionar 
 
 En la versión APK, la función «Actualizar aplicación» consulta la API pública de GitHub para comprobar si existe una versión nueva. Esa solicitud puede transmitir a GitHub la dirección IP y datos técnicos habituales de conexión. Si el usuario elige actualizar, la aplicación descarga el APK y un archivo de verificación desde los activos de una publicación del repositorio público. Las solicitudes de estudios, Defensa, evaluaciones, diccionario y recursos visuales pueden transmitir a GitHub Pages la dirección IP y datos técnicos habituales de conexión. No se envían los estudios guardados ni el contenido personal del dispositivo.
 
+Cuando se distribuya una compilación compatible con Shorebird, la aplicación también podrá consultar los servicios de Shorebird para comprobar y descargar parches de código Dart. Estas solicitudes pueden incluir datos técnicos necesarios para identificar la aplicación y la versión instalada, además de los datos habituales de conexión, como la dirección IP. No incluyen la lista de estudios guardados ni el contenido personal del dispositivo.
+
 GitHub trata los datos de sus servicios conforme a su política de privacidad:
 
 https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
 
-Google Mobile Ads es un servicio de terceros y su tratamiento de datos se rige también por la política de privacidad de Google:
-
-https://policies.google.com/privacy
+Shorebird trata los datos técnicos necesarios para prestar su servicio de actualización de código conforme a sus políticas y condiciones: https://shorebird.dev/
 
 ## 7. Conservación y eliminación
 
 Los identificadores de elementos guardados permanecen en el dispositivo hasta que el usuario los quite de Guardados, borre los datos de la aplicación o la desinstale.
 
-La aplicación no mantiene cuentas ni una base de datos propia en servidores. Los plazos de conservación de la información tratada por Google se rigen por las políticas y controles de Google.
+La aplicación no mantiene cuentas ni una base de datos propia en servidores. Los datos técnicos tratados por GitHub y, cuando se active, Shorebird, se rigen por las políticas de esos proveedores.
 
 ## 8. Seguridad
 
 Los datos de Guardados se almacenan en el espacio privado de la aplicación en el dispositivo. La aplicación no transmite esa lista a un servidor propio.
 
-Google indica que los datos recopilados por Google Mobile Ads se transmiten cifrados mediante TLS. Ningún método de almacenamiento o transmisión puede garantizar seguridad absoluta.
+La aplicación utiliza conexiones HTTPS para comunicarse con los servicios externos de actualización. Ningún método de almacenamiento o transmisión puede garantizar seguridad absoluta.
 
 ## 9. Privacidad de menores
 
-La aplicación no solicita datos personales para crear una cuenta. Google UMP gestiona los formularios y preferencias de consentimiento que correspondan según la configuración de AdMob y la región. La configuración de audiencia, publicidad y consentimiento debe cumplir las normas aplicables de Google Play, Google AdMob y las leyes de los territorios donde se distribuya.
-
-La información de esta política se actualizará si cambia el público objetivo o el tratamiento de datos. Antes de publicar, el responsable debe verificar que la configuración de anuncios y consentimiento sea adecuada para la audiencia declarada y los territorios de distribución.
+La aplicación no solicita datos personales para crear una cuenta y no integra publicidad. Si cambia el público objetivo o se incorpora un nuevo servicio que trate datos personales o técnicos, esta política se actualizará antes de habilitarlo.
 
 ## 10. Cambios en esta política
 
@@ -74,9 +68,9 @@ Esta política puede actualizarse cuando cambien las funciones de la aplicación
 
 ## 11. Documentación de terceros
 
-- [Política de privacidad de Google](https://policies.google.com/privacy)
-- [Información de Google Mobile Ads para la sección Seguridad de los datos de Google Play](https://developers.google.com/admob/android/privacy/play-data-disclosure)
+- [Declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)
+- [Shorebird](https://shorebird.dev/)
 
 ---
 
-Esta política describe la versión actual del proyecto. Antes de la publicación en Google Play, el responsable debe verificar que coincida con la configuración final de los SDK, los anuncios, el público objetivo y el formulario Seguridad de los datos.
+Esta política describe las funciones actuales del proyecto. Debe revisarse si se incorporan nuevos SDK, servicios, funciones de cuenta o mecanismos de pago.
