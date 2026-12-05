@@ -668,7 +668,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const Text(
-                        'CONTEXTO AMPLIADO DE ESTA CITA',
+                        'ANÁLISIS EXEGÉTICO Y CONTEXTUAL',
                         style: TextStyle(
                           color: Color(0xFF14243A),
                           fontSize: 12,
@@ -678,7 +678,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                       ),
                       const SizedBox(height: 5),
                       const Text(
-                        'Se muestra el párrafo del estudio donde aparece esta referencia y su desarrollo inmediato. Léelo junto con el pasaje bíblico para no separar la cita del argumento que la acompaña.',
+                        'Los comentarios documentados desarrollan el pasaje en su contexto literario, histórico y doctrinal. Cuando aún no existe una entrada especializada, se muestra únicamente el texto y su contexto inmediato, sin presentar inferencias automáticas como exégesis.',
                         style: TextStyle(
                           color: Color(0xFF526174),
                           fontSize: 12,
