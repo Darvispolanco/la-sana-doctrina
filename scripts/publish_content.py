@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-import shutil
+import subprocess
 from pathlib import Path
 from typing import Any
 
@@ -116,40 +116,57 @@ add_file(
 )
 
 
-# Las dos piezas editoriales que se muestran dentro de Acerca de pueden
-# actualizarse individualmente. El icono del launcher sigue requiriendo APK.
+# Las piezas de perfil y portada se convierten a PNG para conservar todo el
+# diseño (tipografía, filtros y efectos) en Flutter sin depender de un parser SVG.
 BRAND_SOURCE = ROOT / "assets" / "brand"
 PROFILE_OUTPUT = OUTPUT / "perfil"
+PROFILE_ASSETS = ROOT / "assets" / "content" / "perfil"
 PROFILE_OUTPUT.mkdir(parents=True, exist_ok=True)
-for filename, title, description in [
+PROFILE_ASSETS.mkdir(parents=True, exist_ok=True)
+for source_name, target_name, width, height, title, description in [
     (
         "perfil-la-sana-doctrina.svg",
+        "perfil-la-sana-doctrina.png",
+        1024,
+        1024,
         "Imagen de perfil",
         "Emblema de identidad visual de La Sana Doctrina",
     ),
     (
         "la-sana-doctrina-portada.svg",
+        "la-sana-doctrina-portada.png",
+        1600,
+        900,
         "Portada de La Sana Doctrina",
         "Portada editorial de la aplicación",
     ),
 ]:
-    source = BRAND_SOURCE / filename
+    source = BRAND_SOURCE / source_name
     if not source.is_file():
-        raise SystemExit(f"Falta el recurso de identidad visual: {filename}")
-    data = source.read_bytes()
-    if b"<svg" not in data[:512]:
-        raise SystemExit(f"El recurso de identidad visual no es un SVG válido: {filename}")
-    target = PROFILE_OUTPUT / filename
-    target.write_bytes(data)
+        raise SystemExit(f"Falta el recurso de identidad visual: {source_name}")
+    asset_target = PROFILE_ASSETS / target_name
+    subprocess.run(
+        [
+            "rsvg-convert",
+            "-w", str(width),
+            "-h", str(height),
+            str(source),
+            "-o", str(asset_target),
+        ],
+        check=True,
+    )
+    data = asset_target.read_bytes()
+    if not data.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
+        raise SystemExit(f"No se pudo generar el PNG de identidad visual: {target_name}")
+    (PROFILE_OUTPUT / target_name).write_bytes(data)
     add_file(
-        f"perfil/{filename}",
+        f"perfil/{target_name}",
         data,
-        f"profile_{filename.removesuffix('.svg')}",
+        f"profile_{target_name.removesuffix('.png')}",
         "perfil",
         title,
         description,
     )
-
 
 manifest = {
     "schemaVersion": 2,
