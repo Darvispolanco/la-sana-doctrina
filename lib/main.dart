@@ -204,9 +204,27 @@ class _HomeScreenState extends State<HomeScreen> {
 int selectedIndex = 0;
 
 List<Widget> get pages => <Widget>[
-  InicioTab(onNavigate: (i) { if (mounted) setState(() => selectedIndex = i); }),
-  const EstudiosTab(), const DiccionarioTab(), const CuestionariosTab(), const GuardadosTab(),
+  _animatedPage(0, InicioTab(onNavigate: (i) { if (mounted) setState(() => selectedIndex = i); })),
+  _animatedPage(1, const EstudiosTab()),
+  _animatedPage(2, const DiccionarioTab()),
+  _animatedPage(3, const CuestionariosTab()),
+  _animatedPage(4, const GuardadosTab()),
 ];
+
+Widget _animatedPage(int index, Widget child) => IgnorePointer(
+  ignoring: selectedIndex != index,
+  child: AnimatedOpacity(
+    opacity: selectedIndex == index ? 1 : 0,
+    duration: const Duration(milliseconds: 260),
+    curve: Curves.easeOut,
+    child: AnimatedSlide(
+      offset: selectedIndex == index ? Offset.zero : const Offset(0.018, 0),
+      duration: const Duration(milliseconds: 300),
+      curve: Curves.easeOutCubic,
+      child: child,
+    ),
+  ),
+);
 
 static const titles = [
 'La Sana Doctrina',
@@ -275,47 +293,127 @@ label: 'Guardados',
 class InicioTab extends StatelessWidget {
   const InicioTab({super.key, required this.onNavigate});
   final ValueChanged<int> onNavigate;
+
   @override
-  Widget build(BuildContext context) => ListView(padding: const EdgeInsets.all(18), children: [
-    Container(
-      padding: const EdgeInsets.all(24),
-      decoration: BoxDecoration(
-        gradient: const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight,
-          colors: [Color(0xFF14243A), Color(0xFF243F5D)]),
-        borderRadius: BorderRadius.circular(24),
-        boxShadow: const [BoxShadow(color: Color(0x2414243A), blurRadius: 18, offset: Offset(0, 8))],
+  Widget build(BuildContext context) => ListView(
+    padding: const EdgeInsets.all(18),
+    children: [
+      TweenAnimationBuilder<double>(
+        tween: Tween<double>(begin: 0.965, end: 1),
+        duration: const Duration(milliseconds: 850),
+        curve: Curves.easeOutCubic,
+        builder: (context, scale, child) => Opacity(
+          opacity: ((scale - 0.965) / 0.035).clamp(0.0, 1.0),
+          child: Transform.scale(scale: scale, child: child),
+        ),
+        child: Container(
+          padding: const EdgeInsets.all(18),
+          decoration: BoxDecoration(
+            gradient: const LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [Color(0xFF14243A), Color(0xFF243F5D)],
+            ),
+            borderRadius: BorderRadius.circular(24),
+            boxShadow: const [
+              BoxShadow(
+                color: Color(0x2414243A),
+                blurRadius: 22,
+                offset: Offset(0, 9),
+              ),
+            ],
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: const [
+              BrandArtwork(),
+              SizedBox(height: 18),
+              Text(
+                'CONOCIENDO MÁS DE DIOS',
+                style: TextStyle(
+                  color: Color(0xFFD5B46A),
+                  fontSize: 12,
+                  letterSpacing: 1.5,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              SizedBox(height: 10),
+              Text(
+                'Crecer en la verdad de las Escrituras.',
+                style: TextStyle(
+                  color: Colors.white,
+                  fontSize: 25,
+                  height: 1.2,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              SizedBox(height: 14),
+              Text(
+                '“Pero tú habla lo que está de acuerdo con la sana doctrina”.',
+                style: TextStyle(
+                  color: Colors.white70,
+                  height: 1.45,
+                  fontStyle: FontStyle.italic,
+                ),
+              ),
+              SizedBox(height: 6),
+              Text(
+                'Tito 2:1',
+                style: TextStyle(
+                  color: Color(0xFFD5B46A),
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ],
+          ),
+        ),
       ),
-      child: const Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Icon(Icons.menu_book_rounded, color: Color(0xFFD5B46A), size: 38),
-        SizedBox(height: 16),
-        Text('CONOCIENDO MÁS DE DIOS', style: TextStyle(color: Color(0xFFD5B46A),
-          fontSize: 12, letterSpacing: 1.5, fontWeight: FontWeight.w800)),
-        SizedBox(height: 10),
-        Text('Crecer en la verdad de las Escrituras.', style: TextStyle(color: Colors.white,
-          fontSize: 25, height: 1.2, fontWeight: FontWeight.w800)),
-        SizedBox(height: 14),
-        Text('“Pero tú habla lo que está de acuerdo con la sana doctrina”.',
-          style: TextStyle(color: Colors.white70, height: 1.45, fontStyle: FontStyle.italic)),
-        SizedBox(height: 6),
-        Text('Tito 2:1', style: TextStyle(color: Color(0xFFD5B46A), fontWeight: FontWeight.bold)),
-      ]),
-    ),
-    const SizedBox(height: 26), const SectionHeading('Explora la aplicación'), const SizedBox(height: 8),
-    FeatureTile(icon: Icons.menu_book_rounded, title: 'Estudios bíblicos',
-      subtitle: 'Explora los 150 estudios y profundiza en cada tema.', onTap: () => onNavigate(1)),
-    FeatureTile(icon: Icons.shield_outlined, title: 'Defensa de la doctrina',
-      subtitle: 'Consulta los 100 estudios de defensa bíblica e histórica.', onTap: () =>
-        Navigator.push(context, MaterialPageRoute(builder: (_) => const DefensaDoctrinalPage()))),
-    FeatureTile(icon: Icons.search_rounded, title: 'Diccionario teológico',
-      subtitle: 'Busca conceptos y términos de la sana doctrina.', onTap: () => onNavigate(2)),
-    FeatureTile(icon: Icons.quiz_rounded, title: 'Evaluaciones bíblicas',
-      subtitle: 'Comprueba lo aprendido con preguntas explicadas.', onTap: () => onNavigate(3)),
-    FeatureTile(icon: Icons.bookmark_rounded, title: 'Mis guardados',
-      subtitle: 'Vuelve rápidamente a tus estudios favoritos.', onTap: () => onNavigate(4)),
-    const SizedBox(height: 12), const HomeBannerAd(), const SizedBox(height: 14),
-    const Text('Contenido de estudio fundamentado en las Escrituras.',
-      textAlign: TextAlign.center, style: TextStyle(color: Colors.black54, fontSize: 12)),
-  ]);
+      const SizedBox(height: 26),
+      const SectionHeading('Explora la aplicación'),
+      const SizedBox(height: 8),
+      FeatureTile(
+        icon: Icons.menu_book_rounded,
+        title: 'Estudios bíblicos',
+        subtitle: 'Explora los 150 estudios y profundiza en cada tema.',
+        onTap: () => onNavigate(1),
+      ),
+      FeatureTile(
+        icon: Icons.shield_outlined,
+        title: 'Defensa de la doctrina',
+        subtitle: 'Consulta los 100 estudios de defensa bíblica e histórica.',
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => const DefensaDoctrinalPage()),
+        ),
+      ),
+      FeatureTile(
+        icon: Icons.search_rounded,
+        title: 'Diccionario teológico',
+        subtitle: 'Busca conceptos y términos de la sana doctrina.',
+        onTap: () => onNavigate(2),
+      ),
+      FeatureTile(
+        icon: Icons.quiz_rounded,
+        title: 'Evaluaciones bíblicas',
+        subtitle: 'Comprueba lo aprendido con preguntas explicadas.',
+        onTap: () => onNavigate(3),
+      ),
+      FeatureTile(
+        icon: Icons.bookmark_rounded,
+        title: 'Mis guardados',
+        subtitle: 'Vuelve rápidamente a tus estudios favoritos.',
+        onTap: () => onNavigate(4),
+      ),
+      const SizedBox(height: 12),
+      const HomeBannerAd(),
+      const SizedBox(height: 14),
+      const Text(
+        'Contenido de estudio fundamentado en las Escrituras.',
+        textAlign: TextAlign.center,
+        style: TextStyle(color: Colors.black54, fontSize: 12),
+      ),
+    ],
+  );
 }
 class StudyCatalogStore {
   static List<Study> current = List<Study>.of(studyCatalog);
@@ -1378,12 +1476,12 @@ class GuardadosTab extends StatelessWidget {
   );
 }
 
-class FeatureTile extends StatelessWidget {
-const FeatureTile({
-super.key,
-required this.icon,
-required this.title,
-required this.subtitle,
+class FeatureTile extends StatefulWidget {
+  const FeatureTile({
+    super.key,
+    required this.icon,
+    required this.title,
+    required this.subtitle,
     required this.onTap,
   });
 
@@ -1392,25 +1490,58 @@ required this.subtitle,
   final String subtitle;
   final VoidCallback onTap;
 
-@override
-Widget build(BuildContext context) {
-return Card(
-child: ListTile(
-      onTap: onTap,
-      leading: Icon(
-icon,
-color: const Color(0xFF14243A),
-size: 28,
-),
-title: Text(
-title,
-style: const TextStyle(fontWeight: FontWeight.w600),
-),
-subtitle: Text(subtitle),
-trailing: const Icon(Icons.arrow_forward_ios, size: 15),
-),
-);
+  @override
+  State<FeatureTile> createState() => _FeatureTileState();
 }
+
+class _FeatureTileState extends State<FeatureTile> {
+  bool _pressed = false;
+
+  @override
+  Widget build(BuildContext context) => AnimatedScale(
+    scale: _pressed ? 0.985 : 1,
+    duration: const Duration(milliseconds: 130),
+    curve: Curves.easeOut,
+    child: Card(
+      clipBehavior: Clip.antiAlias,
+      elevation: _pressed ? 1 : 2,
+      child: InkWell(
+        onTap: widget.onTap,
+        onTapDown: (_) => setState(() => _pressed = true),
+        onTapCancel: () => setState(() => _pressed = false),
+        onTapUp: (_) => setState(() => _pressed = false),
+        child: ListTile(
+          contentPadding: const EdgeInsets.symmetric(
+            horizontal: 16,
+            vertical: 5,
+          ),
+          leading: Container(
+            width: 44,
+            height: 44,
+            decoration: BoxDecoration(
+              color: const Color(0xFFE9DFC8),
+              borderRadius: BorderRadius.circular(14),
+            ),
+            child: Icon(
+              widget.icon,
+              color: const Color(0xFF14243A),
+              size: 25,
+            ),
+          ),
+          title: Text(
+            widget.title,
+            style: const TextStyle(fontWeight: FontWeight.w700),
+          ),
+          subtitle: Text(widget.subtitle),
+          trailing: const Icon(
+            Icons.arrow_forward_ios,
+            size: 15,
+            color: Color(0xFF526174),
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 class SectionHeading extends StatelessWidget {
@@ -1528,79 +1659,112 @@ class BrandArtwork extends StatefulWidget {
   State<BrandArtwork> createState() => _BrandArtworkState();
 }
 
-class _BrandArtworkState extends State<BrandArtwork> {
+class _BrandArtworkState extends State<BrandArtwork>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _motionController = AnimationController(
+    vsync: this,
+    duration: const Duration(seconds: 7),
+  )..repeat(reverse: true);
+
   late final Future<Uint8List> _cover = ContentUpdateService.loadBytes(
     'perfil/la-sana-doctrina-portada.png',
     fallbackAssetPath: 'assets/content/perfil/la-sana-doctrina-portada.png',
   );
+
   late final Future<Uint8List> _profile = ContentUpdateService.loadBytes(
     'perfil/perfil-la-sana-doctrina.png',
     fallbackAssetPath: 'assets/content/perfil/perfil-la-sana-doctrina.png',
   );
 
   @override
-  Widget build(BuildContext context) => SizedBox(
-        width: double.infinity,
-        height: 176,
-        child: ClipRRect(
-          borderRadius: BorderRadius.circular(14),
-          child: Stack(
-            fit: StackFit.expand,
-            children: [
-              FutureBuilder<Uint8List>(
-                future: _cover,
-                builder: (context, snapshot) {
-                  if (snapshot.hasData) {
-                    return Image.memory(
-                      snapshot.data!,
-                      fit: BoxFit.cover,
-                      width: double.infinity,
-                    );
-                  }
-                  return const ColoredBox(
-                    color: Color(0xFF081629),
-                    child: Center(
-                      child: Icon(Icons.menu_book_rounded,
-                          color: Color(0xFFD5B46A), size: 48),
-                    ),
+  void dispose() {
+    _motionController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => AnimatedBuilder(
+    animation: _motionController,
+    builder: (context, child) {
+      final reduceMotion = MediaQuery.of(context).disableAnimations;
+      final phase = reduceMotion ? 0.5 : _motionController.value;
+      return Transform.translate(
+        offset: Offset(0, (phase - 0.5) * 3),
+        child: Transform.scale(
+          scale: 1 + (phase - 0.5).abs() * 0.018,
+          child: child,
+        ),
+      );
+    },
+    child: SizedBox(
+      width: double.infinity,
+      height: 176,
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(14),
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            FutureBuilder<Uint8List>(
+              future: _cover,
+              builder: (context, snapshot) {
+                if (snapshot.hasData) {
+                  return Image.memory(
+                    snapshot.data!,
+                    fit: BoxFit.cover,
+                    width: double.infinity,
                   );
-                },
-              ),
-              Positioned(
-                left: 12,
-                bottom: 10,
-                child: Container(
-                  width: 82,
-                  height: 82,
-                  padding: const EdgeInsets.all(3),
-                  decoration: const BoxDecoration(
-                    color: Color(0xFFD5B46A),
-                    shape: BoxShape.circle,
-                  ),
-                  child: ClipOval(
-                    child: FutureBuilder<Uint8List>(
-                      future: _profile,
-                      builder: (context, snapshot) {
-                        if (snapshot.hasData) {
-                          return Image.memory(
-                            snapshot.data!,
-                            fit: BoxFit.cover,
-                          );
-                        }
-                        return const ColoredBox(
-                          color: Color(0xFF14243A),
-                          child: Icon(Icons.menu_book_rounded,
-                              color: Color(0xFFD5B46A), size: 36),
-                        );
-                      },
+                }
+                return const ColoredBox(
+                  color: Color(0xFF081629),
+                  child: Center(
+                    child: Icon(
+                      Icons.menu_book_rounded,
+                      color: Color(0xFFD5B46A),
+                      size: 48,
                     ),
+                  ),
+                );
+              },
+            ),
+            Positioned(
+              left: 12,
+              bottom: 10,
+              child: Container(
+                width: 82,
+                height: 82,
+                padding: const EdgeInsets.all(3),
+                decoration: const BoxDecoration(
+                  color: Color(0xFFD5B46A),
+                  shape: BoxShape.circle,
+                ),
+                child: ClipOval(
+                  child: FutureBuilder<Uint8List>(
+                    future: _profile,
+                    builder: (context, snapshot) {
+                      if (snapshot.hasData) {
+                        return Image.memory(
+                          snapshot.data!,
+                          fit: BoxFit.cover,
+                        );
+                      }
+                      return const ColoredBox(
+                        color: Color(0xFF14243A),
+                        child: Icon(
+                          Icons.menu_book_rounded,
+                          color: Color(0xFFD5B46A),
+                          size: 36,
+                        ),
+                      );
+                    },
                   ),
                 ),
               ),
-            ],
-          ),
+            ),
+          ],
         ),
-      );
+      ),
+    ),
+  );
 }
 
 class AboutPage extends StatelessWidget {
