@@ -330,19 +330,64 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final after = (data['after'] as String).trim();
     final study = widget.contextText.trim().replaceAll(RegExp(r'\s+'), ' ');
     final reference = widget.reference;
+    List<String> clean(String value) => value.split('\n')
+        .map((line) => line.replaceFirst(RegExp(r'^\d+:\s*'), '').trim())
+        .where((line) => line.isNotEmpty).toList();
+    final selectedLines = clean(selected), beforeLines = clean(before), afterLines = clean(after);
+    final selectedText = selectedLines.join(' '), lower = selectedText.toLowerCase();
+    final words = RegExp(r'[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{4,}').allMatches(selectedText).map((m) => m.group(0)!).toList();
+    const common = {'porque','cuando','donde','desde','hasta','sobre','entre','ellos','ellas','esto','esta','este','aquello','aquel','tambien','todas','todos','tiene','tienen','señor','Jehová','dijo','dice','seran','hacer','hecho','habia','hacia','como','para','pero','mas','pues','segun','vosotros'};
+    final keyWords = <String>[];
+    for (final word in words) {
+      if (!common.contains(word.toLowerCase()) && !keyWords.any((v) => v.toLowerCase() == word.toLowerCase())) keyWords.add(word);
+      if (keyWords.length == 7) break;
+    }
+    final speech = RegExp(r'\b(dijo|dice|habló|habla|respondió|contestó|declaró)\b', caseSensitive: false).firstMatch(selectedText);
+    final question = selectedText.contains('?') || selectedText.contains('¿');
+    final command = RegExp(r'\b(venid|id\b|mirad|oíd|haced|guarda|buscad|alabad|dad|amad|creed|sígueme)\b', caseSensitive: false).hasMatch(lower);
+    final negation = RegExp(r'\b(no|ni|nunca|jamás)\b').hasMatch(lower);
+    final cause = RegExp(r'\b(porque|por cuanto|pues)\b').hasMatch(lower);
+    final contrast = RegExp(r'\b(pero|mas|sino|aunque)\b').hasMatch(lower);
+    final purpose = RegExp(r'\b(para que|a fin de)\b').hasMatch(lower);
+    final future = RegExp(r'\b(haré|daré|será|serán|estaré|vendré|oiré|perdonaré)\b', caseSensitive: false).hasMatch(selectedText);
+    String joined(List<String> values) => values.isEmpty ? 'No hay versículos disponibles en este tramo del capítulo.' : values.join(' ');
+    final previous = joined(beforeLines), following = joined(afterLines);
+    final previousAnalysis = beforeLines.isEmpty
+      ? 'La lectura comienza en el pasaje seleccionado; no hay versículos anteriores de este capítulo para reconstruir aquí la transición.'
+      : 'La unidad viene precedida por: «$previous». Esta secuencia constituye el enlace inmediato. El pasaje seleccionado debe leerse como continuación del asunto que el texto acaba de presentar.';
+    final nextAnalysis = afterLines.isEmpty
+      ? 'No hay versículos posteriores disponibles en este capítulo. No se atribuye al texto una consecuencia que no esté presente en la lectura.'
+      : 'La continuación inmediata dice: «$following». Estas palabras permiten comprobar si el autor amplía, explica, aplica o cambia el asunto. La cita no debe separarse artificialmente de esta continuación.';
+    final voiceAnalysis = speech != null
+      ? 'El texto incluye la fórmula «\${speech.group(0)}», que introduce palabras pronunciadas o comunicadas. Debe distinguirse la voz citada de quien narra o transmite la escena. El hablante concreto solo se identifica cuando aparece nombrado en los versículos consultados. La declaración comunicada es: «$selectedText».'
+      : 'En los versículos seleccionados no aparece una fórmula explícita que identifique por sí sola al hablante. La voz debe establecerse con la unidad literaria más amplia y con las señales de los versículos anteriores y posteriores. La lectura disponible permite afirmar: «$selectedText». No se adjudica la declaración a un personaje sin evidencia textual suficiente.';
+    final audienceAnalysis = command
+      ? 'La forma exhortativa de «$selectedText» muestra que el pasaje contiene una instrucción y no solo una descripción. Los versículos disponibles deben determinar quién la recibe. Si no aparece un nombre o vocativo inequívoco, el destinatario concreto queda abierto.'
+      : question
+        ? 'La forma interrogativa de «$selectedText» plantea una pregunta dentro de una situación comunicativa. El destinatario debe identificarse por el diálogo o por los versículos que rodean la cita.'
+        : 'La cita presenta esta afirmación: «$selectedText». Su destinatario inmediato debe determinarse mediante nombres, pronombres y cambios de interlocutor presentes en la secuencia: antes «$previous»; después «$following».';
+    final relations = <String>[
+      if (negation) 'La negación («no», «ni», «nunca» o «jamás») delimita lo que el pasaje rechaza o prohíbe.',
+      if (contrast) 'El conector adversativo («pero», «mas», «sino» o «aunque») establece un contraste entre las afirmaciones.',
+      if (cause) 'La expresión causal («porque», «por cuanto» o «pues») introduce una razón que forma parte del argumento.',
+      if (purpose) 'La expresión «para que» o «a fin de» relaciona una acción con su finalidad.',
+      if (future) 'La forma verbal de futuro anuncia una acción; su sujeto y alcance se determinan por el contexto.'
+    ];
+    final relationAnalysis = relations.isEmpty
+      ? 'La relación entre las frases se establece por su sintaxis y por la secuencia de afirmaciones: «$selectedText». No se fuerza una relación lógica que el fragmento no expresa.'
+      : relations.join(' ');
     final parts = <String>[];
-    parts.add('1. MARCO LITERARIO E HISTÓRICO\n\nLa cita pertenece a $book, capítulo $chapter. Para interpretarla correctamente debe leerse dentro del argumento del capítulo y reconocerse el género del texto: narración, enseñanza, oración, exhortación, profecía o exposición doctrinal. La forma literaria determina cómo se comunica la verdad. Una narración presenta hechos y diálogos; una enseñanza desarrolla afirmaciones; una oración contiene palabras dirigidas a Dios. El texto permite ubicar la cita en su capítulo, pero los datos históricos que no aparecen en el pasaje no deben completarse mediante suposiciones.');
-    parts.add('2. CONTEXTO ANTERIOR: QUÉ PREPARA LA DECLARACIÓN\n\n' + (before.isEmpty ? 'No hay versículos anteriores disponibles en este capítulo. No se atribuye a la cita una introducción que no se ha podido consultar.' : 'Los versículos inmediatamente anteriores dicen:\n$before\n\nEste contenido constituye el marco inmediato de lectura. Permite observar qué asunto se venía tratando, qué personajes o ideas ya estaban presentes y qué afirmación prepara la cita. La relación debe establecerse a partir de las palabras y acciones de esos versículos, no de una idea añadida desde fuera. La cita debe leerse como parte de esa secuencia.'));
-    parts.add('3. VOZ DEL PASAJE: AUTOR, NARRADOR O INTERLOCUTOR\n\nDebe distinguirse quién habla en la escena y quién presenta la información. En una narración, el narrador puede describir lo sucedido y un personaje puede pronunciar las palabras citadas. En un discurso, carta u oración, la voz corresponde al autor o interlocutor que el contexto identifica. La referencia aislada no siempre permite establecer esos datos; cuando la identidad no queda demostrada por el capítulo, debe dejarse abierta y no adjudicar las palabras a una persona equivocada.');
-    parts.add('4. DESTINATARIOS Y SITUACIÓN COMUNICATIVA\n\nPara reconocer a quién se dirige el mensaje hay que observar nombres, pronombres, vocativos y cambios de interlocutor. No es lo mismo que un personaje hable a otro, que un autor se dirija a una congregación o que el narrador informe al lector. El destinatario inmediato se determina por las señales del texto y su escena. No debe confundirse automáticamente con todos los lectores posteriores: la aplicación actual de una enseñanza debe distinguirse de sus destinatarios originales.');
-    parts.add('5. EXPOSICIÓN DEL PASAJE: QUÉ AFIRMA REALMENTE\n\nEl texto seleccionado en la RV1909 dice:\n$selected\n\nLa lectura debe atender a la afirmación completa y a la conexión entre sus expresiones. Hay que identificar el sujeto del que se habla, lo que se afirma de él, las acciones descritas y las relaciones que el texto establece. Los contrastes, causas, propósitos, condiciones y consecuencias forman parte del sentido. Primero se expone lo que el pasaje afirma en su contexto y después se formulan sus implicaciones; no se debe reemplazar el texto por una conclusión doctrinal anticipada.');
-    parts.add('6. TÉRMINOS Y EXPRESIONES CLAVE\n\nLas palabras importantes deben explicarse según la función que cumplen en esta oración y en el argumento del capítulo. Debe observarse a qué persona o realidad se refiere cada pronombre, qué significado adquiere una expresión por el contraste con las frases cercanas y cómo se relacionan verbos y conectores. Una palabra no debe recibir automáticamente todos sus posibles significados ni una definición ajena al contexto. Cuando el pasaje no permite resolver una cuestión léxica con seguridad, debe reconocerse ese límite.');
-    parts.add('7. CONTEXTO POSTERIOR: CÓMO CONTINÚA EL ARGUMENTO\n\n' + (after.isEmpty ? 'No hay versículos posteriores disponibles dentro del capítulo consultado. La interpretación debe limitarse a lo presente y, si es necesario, consultar la continuación del libro antes de cerrar una conclusión.' : 'Los versículos que siguen inmediatamente dicen:\n$after\n\nEsta continuación permite comprobar qué consecuencia, explicación, respuesta o desarrollo da el propio autor o narrador a la declaración. Hay que observar si el texto amplía la idea, presenta una reacción o introduce otro asunto. Los versículos posteriores precisan cómo funciona la cita dentro de la unidad literaria.'));
-    parts.add('8. RELACIÓN CON EL ESTUDIO Y ALCANCE DOCTRINAL\n\nEl fragmento del estudio desde el que se abrió la referencia es:\n“$study”\n\nLa cita debe evaluarse frente a esa afirmación concreta: qué parte respalda directamente y qué parte requiere otros textos. Un pasaje puede enseñar explícitamente una verdad, aportar un elemento para una conclusión más amplia o servir de ejemplo; esas funciones no son idénticas. Al estudiar al Padre, al Hijo y al Espíritu Santo, debe respetarse lo que el texto revela sobre identidad, relación, acción y distinción personal. No se debe convertir una referencia aislada en demostración de aspectos que no menciona. La doctrina se formula integrando los testimonios pertinentes de toda la Escritura.');
-    parts.add('9. CONCLUSIÓN EXEGÉTICA\n\nLa conclusión debe mantener unidos tres niveles: lo que la cita afirma expresamente, lo que el contexto inmediato confirma y las implicaciones que pueden establecerse al compararla con el resto de la enseñanza bíblica. Por tanto, $reference debe interpretarse dentro de la unidad literaria de $book $chapter, atendiendo a lo que la precede y lo que la sigue. Lo que el texto dice con claridad puede afirmarse con claridad; lo que depende de una inferencia debe identificarse como tal; y lo que no puede demostrarse no debe presentarse como certeza. Así se evita utilizar la Biblia fuera de contexto y se fundamenta la conclusión doctrinal en el sentido real del pasaje.');
+    parts.add('1. MARCO LITERARIO E HISTÓRICO\n\n$reference se encuentra en $book $chapter. El contenido inmediato es: «$selectedText». Su forma observable es \${question ? 'interrogativa' : command ? 'exhortativa' : speech != null ? 'discursiva' : 'declarativa'}. Esta clasificación se basa en la redacción disponible; no se inventan fecha, circunstancia histórica ni autoría que no estén demostradas por el texto. La secuencia inmediata aporta este marco: $previousAnalysis');
+    parts.add('2. CONTEXTO ANTERIOR: QUÉ PREPARA LA DECLARACIÓN\n\n$previousAnalysis');
+    parts.add('3. VOZ DEL PASAJE: AUTOR, NARRADOR O INTERLOCUTOR\n\n$voiceAnalysis');
+    parts.add('4. DESTINATARIOS Y SITUACIÓN COMUNICATIVA\n\n$audienceAnalysis');
+    parts.add('5. EXPOSICIÓN DEL PASAJE: QUÉ AFIRMA REALMENTE\n\nTexto bíblico seleccionado (RV1909):\n$selected\n\nEl fragmento contiene \${selectedLines.length} versículos. Su desarrollo debe seguir el orden en que aparecen: $selectedText. Los sujetos, acciones y complementos expresan el contenido concreto de la cita. $relationAnalysis La idea central debe extraerse de la lectura conjunta: «$selectedText». Cualquier conclusión más amplia debe distinguirse de lo que estas palabras afirman expresamente.');
+    parts.add('6. TÉRMINOS Y EXPRESIONES CLAVE\n\nLos términos destacados que aparecen literalmente en el fragmento son: \${keyWords.isEmpty ? 'no se identificaron términos distintivos con suficiente seguridad' : keyWords.join(', ')}. Su función debe entenderse dentro de esta oración: «$selectedText». No se importan automáticamente definiciones de otros pasajes: cada término se interpreta por la relación que mantiene aquí con los verbos, sujetos y expresiones que lo acompañan. \${negation ? 'La negación detectada limita el alcance de la afirmación y no debe omitirse.' : 'La explicación conserva las afirmaciones y límites que la propia redacción presenta.'}');
+    parts.add('7. CONTEXTO POSTERIOR: CÓMO CONTINÚA EL ARGUMENTO\n\n$nextAnalysis');
+    parts.add('8. RELACIÓN CON EL ESTUDIO Y ALCANCE DOCTRINAL\n\nEl fragmento del contenido desde el que se abrió la referencia es: «$study». La cita bíblica dice: «$selectedText». La referencia respalda directamente solo aquello que expresa o que se desprende de su contexto inmediato. \${study.isEmpty ? 'No se recibió un fragmento explicativo de origen; no se atribuye al contenido una tesis no proporcionada.' : 'La relación entre ambos textos se evalúa por la coincidencia real de sus afirmaciones, no solo porque la referencia aparezca junto a una frase. Si el contenido formula una conclusión más amplia que el pasaje, esa conclusión requiere otros testimonios bíblicos.'} El análisis no fuerza una conclusión doctrinal previa: identifica primero lo que el pasaje dice sobre Dios, las personas, sus acciones y sus relaciones, cuando esos elementos aparecen expresamente.');
+    parts.add('9. CONCLUSIÓN EXEGÉTICA\n\nEn $reference, la afirmación directamente comprobable es: «$selectedText». El contexto anterior aporta: «$previous». La continuación aporta: «$following». Leídos en conjunto, estos elementos sitúan la cita dentro de su secuencia literaria y evitan aislarla. La conclusión se limita a lo que estas palabras y su contexto inmediato permiten afirmar; las inferencias doctrinales que excedan ese alcance necesitan demostrarse con otros pasajes.');
     return parts.join('\n\n');
   }
-
   @override
   Widget build(BuildContext context) {
     final height = MediaQuery.of(context).size.height;
