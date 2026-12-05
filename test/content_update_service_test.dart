@@ -25,6 +25,10 @@ void main() {
       isFalse,
     );
     expect(
+      ContentUpdateService.isAllowedContentPath('perfil/la-sana-doctrina-portada.svg'),
+      isFalse,
+    );
+    expect(
       ContentUpdateService.isAllowedContentPath('estudios/../../secrets.json'),
       isFalse,
     );
