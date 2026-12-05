@@ -34,7 +34,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: android-${{ github.event.pull_request.number || github.ref }}
+  group: android-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -89,12 +89,17 @@ jobs:
           from pathlib import Path
           manifest = Path('android/app/src/main/AndroidManifest.xml')
           source = manifest.read_text()
-          permission = '<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />'
-          if permission not in source:
-              source = source.replace('</manifest>', f'    {permission}\n</manifest>', 1)
+          permissions = [
+              '<uses-permission android:name="android.permission.INTERNET" />',
+              '<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />',
+          ]
+          for permission in permissions:
+              if permission not in source:
+                  source = source.replace('</manifest>', f'    {permission}\n</manifest>', 1)
           manifest.write_text(source)
-          if permission not in source:
-              raise SystemExit('Notification permission was not added to Android manifest')
+          for permission in permissions:
+              if permission not in source:
+                  raise SystemExit(f'Android manifest permission was not added: {permission}')
           print('Android DownloadManager bridge and progress notifications configured.')
           PY
 
