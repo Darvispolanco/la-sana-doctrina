@@ -381,8 +381,8 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
 
     final sourceContext = widget.contextText.trim();
     String plainText(String value) => value
-        .split('\\n')
-        .map((line) => line.replaceFirst(RegExp(r'^\\d+:\\s*'), '').trim())
+        .split('\n')
+        .map((line) => line.replaceFirst(RegExp(r'^\d+:\s*'), '').trim())
         .where((line) => line.isNotEmpty)
         .join(' ');
     final previousText = plainText(before);
