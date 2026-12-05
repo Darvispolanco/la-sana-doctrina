@@ -294,8 +294,41 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.resumed && _waitingForInstallPermission) {
+    if (state != AppLifecycleState.resumed) return;
+    if (_waitingForInstallPermission) {
       unawaited(_resumeInstallAfterPermission());
+    } else if (_installerOpened) {
+      unawaited(_handleInstallerReturn());
+    }
+  }
+
+  Future<void> _handleInstallerReturn() async {
+    final update = _update;
+    if (update == null || !mounted) return;
+    try {
+      final info = await PackageInfo.fromPlatform();
+      final installedBuild = int.tryParse(info.buildNumber) ?? 0;
+      if (installedBuild >= update.buildNumber) {
+        await AppUpdateService.clearPendingDownload(downloadId: _downloadId);
+        if (!mounted) return;
+        setState(() {
+          _installerOpened = false;
+          _downloadId = null;
+          _downloadReady = false;
+          _verifiedApk = null;
+          _update = null;
+          _message = 'Actualización instalada correctamente. La aplicación ya tiene la nueva versión.';
+          _installedVersion = '${info.version}+${info.buildNumber}';
+        });
+      } else {
+        _installerOpened = false;
+        setState(() {
+          _message = 'La instalación no se completó. El APK verificado sigue disponible; pulsa «Aplicar actualización» para volver a intentarlo.';
+        });
+      }
+    } catch (error) {
+      _installerOpened = false;
+      debugPrint('No se pudo verificar el resultado de la instalación: $error');
     }
   }
 
