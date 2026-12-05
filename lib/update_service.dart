@@ -75,7 +75,7 @@ class AppUpdateService {
       final payload = jsonDecode(await response.transform(utf8.decoder).join())
           as Map<String, dynamic>;
       final tag = (payload['tag_name'] as String? ?? '').trim();
-      final match = RegExp(r'build(\\d+)', caseSensitive: false).firstMatch(tag);
+      final match = RegExp(r'build(\d+)', caseSensitive: false).firstMatch(tag);
       final remoteBuild = int.tryParse(match?.group(1) ?? '');
       if (remoteBuild == null) {
         throw const FormatException(
@@ -198,7 +198,7 @@ class AppUpdateService {
       }
       final checksumText = await response.transform(utf8.decoder).join();
       final expectedHash =
-          checksumText.trim().split(RegExp(r'\\s+')).first.toLowerCase();
+          checksumText.trim().split(RegExp(r'\s+')).first.toLowerCase();
       if (!RegExp(r'^[a-f0-9]{64}$').hasMatch(expectedHash)) {
         throw const FormatException('La suma de verificación publicada no es válida.');
       }
