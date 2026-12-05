@@ -2004,7 +2004,7 @@ class AboutPage extends StatelessWidget {
             subtitle: Text('0.1.0'),
           ),
           const SizedBox(height: 8),
-          const AppUpdateTile(),
+          const ShorebirdPatchTile(),
           const SizedBox(height: 10),
           if (contentUpdatesEnabled)
             const ContentUpdatesTile(
