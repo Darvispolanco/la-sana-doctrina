@@ -1,4 +1,7 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import 'content_update_service.dart';
 
@@ -24,11 +27,39 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
   bool _checking = false;
   bool _hasChecked = false;
   String? _error;
+  List<String> _history = const [];
 
   @override
   void initState() {
     super.initState();
+    _loadHistory();
     _check();
+  }
+
+  Future<void> _loadHistory() async {
+    try {
+      final preferences = await SharedPreferences.getInstance();
+      final entries = preferences.getStringList('content_update_history') ?? const [];
+      if (mounted) setState(() => _history = entries);
+    } catch (error) {
+      debugPrint('No se pudo cargar el historial de actualizaciones: $error');
+    }
+  }
+
+  Future<void> _recordUpdate(ContentUpdateItem item) async {
+    final record = jsonEncode({
+      'title': item.title,
+      'category': _categoryLabel(item.category),
+      'date': DateTime.now().toIso8601String(),
+    });
+    final updated = [record, ..._history].take(20).toList();
+    if (mounted) setState(() => _history = updated);
+    try {
+      final preferences = await SharedPreferences.getInstance();
+      await preferences.setStringList('content_update_history', updated);
+    } catch (error) {
+      debugPrint('No se pudo guardar el historial de actualizaciones: $error');
+    }
   }
 
   Future<void> _check() async {
@@ -66,8 +97,9 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
       setState(() {
         _pending = _pending.where((entry) => entry.path != item.path).toList();
       });
+      await _recordUpdate(item);
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('${item.title} actualizado. Se aplicará al volver a abrir su sección.')),
+        SnackBar(content: Text('${item.title} actualizado. Se aplicará al reiniciar la aplicación.')),
       );
     } catch (error) {
       if (!mounted) return;
@@ -156,6 +188,38 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
                 ),
                 if (index < _pending.length - 1) const Divider(height: 1),
               ],
+            ],
+            if (_history.isNotEmpty) ...[
+              const Divider(height: 24),
+              const Text(
+                'Historial de actualizaciones',
+                style: TextStyle(fontWeight: FontWeight.w700),
+              ),
+              const SizedBox(height: 4),
+              for (final entry in _history.take(5))
+                Builder(builder: (context) {
+                  try {
+                    final record = jsonDecode(entry) as Map<String, dynamic>;
+                    final date = DateTime.tryParse(record['date'] as String? ?? '');
+                    final dateLabel = date == null
+                        ? ''
+                        : '${date.toLocal().day.toString().padLeft(2, '0')}/'
+                          '${date.toLocal().month.toString().padLeft(2, '0')}/'
+                          '${date.toLocal().year}';
+                    return ListTile(
+                      dense: true,
+                      contentPadding: EdgeInsets.zero,
+                      leading: const Icon(Icons.check_circle_outline, color: Colors.green),
+                      title: Text(record['title'] as String? ?? 'Contenido actualizado'),
+                      subtitle: Text([
+                        record['category'] as String? ?? '',
+                        dateLabel,
+                      ].where((value) => value.isNotEmpty).join(' · ')),
+                    );
+                  } catch (_) {
+                    return const SizedBox.shrink();
+                  }
+                }),
             ],
             if (_error != null) ...[
               const SizedBox(height: 8),
