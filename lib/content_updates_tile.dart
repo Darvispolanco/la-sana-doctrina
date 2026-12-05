@@ -6,7 +6,9 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'content_update_service.dart';
 
 class ContentUpdatesTile extends StatefulWidget {
-  const ContentUpdatesTile({super.key});
+  const ContentUpdatesTile({super.key, this.startNumber = 1});
+
+  final int startNumber;
 
   @override
   State<ContentUpdatesTile> createState() => _ContentUpdatesTileState();
@@ -166,7 +168,7 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
                   leading: CircleAvatar(
                     backgroundColor: const Color(0xFF14243A),
                     foregroundColor: Colors.white,
-                    child: Text('${index + 2}'),
+                    child: Text('${index + widget.startNumber}'),
                   ),
                   title: Text(_pending[index].title),
                   subtitle: Text(
