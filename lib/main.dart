@@ -293,7 +293,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
         break;
       }
     }
-    if (selectedBook == null) throw FormatException('No se identificó el libro: \${match.group(1)}');
+    if (selectedBook == null) throw FormatException('No se identificó el libro: ${match.group(1)}');
     final chapters = (selectedBook['chapters'] as List<dynamic>).cast<Map<String, dynamic>>();
     Map<String, dynamic>? chapter;
     for (final item in chapters) {
@@ -316,7 +316,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final lastNo = selected.map((v) => v['number'] as int).reduce((a, b) => a > b ? a : b);
     final before = verses.where((v) => (v['number'] as int) < firstNo && (v['number'] as int) >= firstNo - 3).toList();
     final after = verses.where((v) => (v['number'] as int) > lastNo && (v['number'] as int) <= lastNo + 3).toList();
-    String serialize(List<Map<String, dynamic>> items) => items.map((v) => '\${v['number']}: \${v['text']}').join('\n');
+    String serialize(List<Map<String, dynamic>> items) => items.map((v) => '${v['number']}: ${v['text']}').join('\n');
     return jsonEncode({'book': selectedBook['name'], 'chapter': chapterNo,
       'before': serialize(before), 'selected': serialize(selected), 'after': serialize(after)});
   }
