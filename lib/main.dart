@@ -128,11 +128,13 @@ class BiblePassageDialog extends StatefulWidget {
 }
 
 class _BiblePassageDialogState extends State<BiblePassageDialog> {
-  static Future<Map<String, dynamic>>? _offlineBible;
-
-  Future<Map<String, dynamic>> _loadBible() => _offlineBible ??= rootBundle
-      .loadString('assets/bible/rv1909.json')
-      .then((source) => jsonDecode(source) as Map<String, dynamic>);
+  Future<Map<String, dynamic>> _loadBible() async {
+    final source = await ContentUpdateService.loadText(
+      'biblia/rv1909.json',
+      fallbackAssetPath: 'assets/bible/rv1909.json',
+    );
+    return jsonDecode(source) as Map<String, dynamic>;
+  }
 
   String _normalizeBook(String value) => value.toLowerCase()
       .replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i')
