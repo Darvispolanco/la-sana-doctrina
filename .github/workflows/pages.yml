@@ -7,6 +7,7 @@ on:
     paths:
       - 'docs/**'
       - 'assets/defensa_doctrinal/**'
+      - 'assets/brand/**'
       - 'lib/**'
       - 'pubspec.yaml'
       - 'pubspec.lock'
