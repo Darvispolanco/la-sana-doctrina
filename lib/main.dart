@@ -19,9 +19,9 @@ export 'study_data.dart';
 export 'dictionary_data.dart';
 export 'quiz_data.dart';
 Future<void> _shareApp(BuildContext context) async {
-  const message = 'La Sana Doctrina\\n'
+  const message = 'La Sana Doctrina\n'
       'Una herramienta gratuita para estudiar las Escrituras, profundizar '
-      'en la doctrina cristiana y consultar recursos bíblicos sin conexión.\\n\\n'
+      'en la doctrina cristiana y consultar recursos bíblicos sin conexión.\n\n'
       'Conoce el proyecto y consulta sus novedades: '
       'https://github.com/Darvispolanco/la-sana-doctrina';
   try {
