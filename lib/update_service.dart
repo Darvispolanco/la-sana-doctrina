@@ -780,7 +780,6 @@ class _ShorebirdPatchTileState extends State<ShorebirdPatchTile> {
   bool _available = false;
   bool _restartRequired = false;
   int? _currentPatch;
-  int? _nextPatch;
   String _message = 'Comprueba si hay una actualización parcial disponible.';
 
   @override
@@ -804,7 +803,6 @@ class _ShorebirdPatchTileState extends State<ShorebirdPatchTile> {
       if (!mounted) return;
       setState(() {
         _currentPatch = current?.number;
-        _nextPatch = next?.number;
         _restartRequired = current?.number != next?.number;
         if (_restartRequired) {
           _message = 'El parche ${next?.number ?? 'base'} está preparado. Cierra completamente y vuelve a abrir la aplicación para aplicarlo.';
@@ -882,7 +880,6 @@ class _ShorebirdPatchTileState extends State<ShorebirdPatchTile> {
       if (!mounted) return;
       setState(() {
         _currentPatch = current?.number;
-        _nextPatch = next?.number;
         _available = false;
         _restartRequired = current?.number != next?.number;
         _message = _restartRequired
