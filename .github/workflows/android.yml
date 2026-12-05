@@ -62,7 +62,7 @@ jobs:
           source = manifest.read_text()
           permission = '<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />'
           if permission not in source:
-              source = source.replace('</manifest>', f'    {permission}\\n</manifest>', 1)
+              source = source.replace('</manifest>', f'    {permission}\n</manifest>', 1)
           manifest.write_text(source)
           if permission not in source:
               raise SystemExit('Notification permission was not added to Android manifest')
