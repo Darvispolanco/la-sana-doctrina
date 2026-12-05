@@ -405,7 +405,10 @@ jobs:
           SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
           BUILD_TOOLS="$(find "$SDK_ROOT/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)"
           test -x "$BUILD_TOOLS/apksigner"
-          "$BUILD_TOOLS/apksigner" verify --verbose --print-certs build/app/outputs/flutter-apk/app-debug.apk
+          APK="build/app/outputs/flutter-apk/app-debug.apk"
+          if [ "${SHOREBIRD_RELEASE_BUILD:-false}" = "true" ]; then APK="build/app/outputs/flutter-apk/app-release.apk"; fi
+          test -s "$APK"
+          "$BUILD_TOOLS/apksigner" verify --verbose --print-certs "$APK"
 
       - name: Verify APK package metadata
         if: (github.event_name != 'workflow_dispatch' || inputs.operation != 'patch') && env.ANDROID_SIGNING_CONFIGURED == 'true'
@@ -415,7 +418,10 @@ jobs:
           BUILD_TOOLS="$(find "$SDK_ROOT/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)"
           AAPT="$BUILD_TOOLS/aapt"
           test -x "$AAPT"
-          for APK in build/app/outputs/flutter-apk/app-debug.apk; do
+          APK="build/app/outputs/flutter-apk/app-debug.apk"
+          if [ "${SHOREBIRD_RELEASE_BUILD:-false}" = "true" ]; then APK="build/app/outputs/flutter-apk/app-release.apk"; fi
+          test -s "$APK"
+          for APK in "$APK"; do
             test -s "$APK"
             PACKAGE="$("$AAPT" dump badging "$APK" | sed -n "s/^package: name='\\([^']*\\)'.*/\\1/p" | head -n1)"
             if [ "$PACKAGE" != "com.lasanadoctrina.la_sana_doctrina" ]; then
