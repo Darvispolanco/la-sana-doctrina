@@ -473,7 +473,7 @@ jobs:
           fi
 
       - name: Prepare APK for in-app updates
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.ANDROID_SIGNING_CONFIGURED == 'true' && startsWith(github.event.head_commit.message, '[app-release]')
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.ANDROID_SIGNING_CONFIGURED == 'true' && startsWith(github.event.head_commit.message, '[app-release]') && startsWith(github.event.head_commit.message, '[app-release]')
         run: |
           set -euo pipefail
           OUT="build/app/outputs/flutter-apk"
@@ -484,7 +484,7 @@ jobs:
           )
 
       - name: Publish in-app update on GitHub Releases
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.ANDROID_SIGNING_CONFIGURED == 'true' && startsWith(github.event.head_commit.message, '[app-release]')
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v0.1.0-build${{ github.run_number }}
