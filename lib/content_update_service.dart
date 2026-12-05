@@ -117,7 +117,9 @@ class ContentUpdateService {
 
   /// Descarga y verifica un documento individual del manifiesto publicado.
   static bool _isAllowedContentPath(String path) =>
-      RegExp(r'^defensa/[A-Za-z0-9_-][A-Za-z0-9_.-]*\\.md
+      RegExp(r'^defensa/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.md$').hasMatch(path);
+
+  static Future<void> downloadUpdate(ContentUpdateItem item) async {
     if (!_isAllowedContentPath(item.path) ||
         !RegExp(r'^[a-f0-9]{64}$').hasMatch(item.sha256) ||
         item.size <= 0 || item.size > _maxDocumentBytes) {
