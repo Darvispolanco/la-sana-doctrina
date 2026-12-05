@@ -85,9 +85,10 @@ class ContentUpdateService {
     return rootBundle.loadString(fallbackAssetPath);
   }
 
-  static Future<List<ContentUpdateItem>> checkAvailableUpdates() async {
-    // Cada comprobación manual debe consultar la versión publicada más reciente.
-    _manifestFuture = null;
+  static Future<List<ContentUpdateItem>> checkAvailableUpdates({
+    bool forceRefresh = false,
+  }) async {
+    if (forceRefresh) _manifestFuture = null;
     final directory = await getApplicationSupportDirectory();
     final cacheDirectory = Directory('${directory.path}/content_updates');
     await cacheDirectory.create(recursive: true);
@@ -146,9 +147,18 @@ class ContentUpdateService {
         ));
       }
     }
+    const categoryOrder = <String, int>{
+      'estudios': 0,
+      'defensa': 1,
+      'evaluaciones': 2,
+      'diccionario': 3,
+      'perfil': 4,
+    };
     pending.sort((a, b) {
-      final categoryOrder = a.category.compareTo(b.category);
-      return categoryOrder != 0 ? categoryOrder : a.id.compareTo(b.id);
+      final orderA = categoryOrder[a.category] ?? 99;
+      final orderB = categoryOrder[b.category] ?? 99;
+      final order = orderA.compareTo(orderB);
+      return order != 0 ? order : a.id.compareTo(b.id);
     });
     return pending;
   }
