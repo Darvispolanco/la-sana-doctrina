@@ -313,7 +313,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final selected = verses.where((v) => wanted.contains(v['number'] as int)).toList();
     if (selected.isEmpty) throw FormatException('No se encontraron los versículos solicitados.');
     final normalizedReference = _normalizeBook(reference)
-        .replaceAll(RegExp(r'\\s+'), ' ')
+        .replaceAll(RegExp(r'\s+'), ' ')
         .replaceAll('–', '-')
         .trim();
     Map<String, dynamic>? curatedCommentary;
@@ -375,7 +375,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       if (bibliography.isNotEmpty) {
         output
           ..writeln('BIBLIOGRAFÍA DE CONSULTA')
-          ..writeln(bibliography.map((item) => '• $item').join('\\n'));
+          ..writeln(bibliography.map((item) => '• $item').join('\n'));
       }
       return output.toString().trim();
     }
@@ -429,7 +429,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       ? 'La relación entre las frases se establece por su sintaxis y por la secuencia de afirmaciones: «$selectedText». No se fuerza una relación lógica que el fragmento no expresa.'
       : relations.join(' ');
     final parts = <String>[];
-    parts.add('1. MARCO LITERARIO E HISTÓRICO\n\n$reference se encuentra en $book $chapter. El contenido inmediato es: «$selectedText». Su forma observable es ${question ? 'interrogativa' : command ? 'exhortativa' : speech != null ? 'discursiva' : 'declarativa'}. Esta clasificación se basa en la redacción disponible; no se inventan fecha, circunstancia histórica ni autoría que no estén demostradas por el texto. La secuencia inmediata aporta este marco: $previousAnalysis');
+    parts.add('ANÁLISIS CONTEXTUAL AUTOMATIZADO · COMENTARIO ESPECIALIZADO PENDIENTE\n\n1. MARCO LITERARIO E HISTÓRICO\n\n$reference se encuentra en $book $chapter. El contenido inmediato es: «$selectedText». Su forma observable es ${question ? 'interrogativa' : command ? 'exhortativa' : speech != null ? 'discursiva' : 'declarativa'}. Esta clasificación se basa en la redacción disponible; no se inventan fecha, circunstancia histórica ni autoría que no estén demostradas por el texto. La secuencia inmediata aporta este marco: $previousAnalysis');
     parts.add('2. CONTEXTO ANTERIOR: QUÉ PREPARA LA DECLARACIÓN\n\n$previousAnalysis');
     parts.add('3. VOZ DEL PASAJE: AUTOR, NARRADOR O INTERLOCUTOR\n\n$voiceAnalysis');
     parts.add('4. DESTINATARIOS Y SITUACIÓN COMUNICATIVA\n\n$audienceAnalysis');
