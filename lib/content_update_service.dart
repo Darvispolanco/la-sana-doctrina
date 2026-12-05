@@ -86,6 +86,8 @@ class ContentUpdateService {
   }
 
   static Future<List<ContentUpdateItem>> checkAvailableUpdates() async {
+    // Cada comprobación manual debe consultar la versión publicada más reciente.
+    _manifestFuture = null;
     final directory = await getApplicationSupportDirectory();
     final cacheDirectory = Directory('${directory.path}/content_updates');
     await cacheDirectory.create(recursive: true);
@@ -323,6 +325,22 @@ class ContentUpdateService {
         final cachedHash =
             (await sha256.bind(cachedFile.openRead()).first).toString();
         if (cachedHash == hash) return;
+      } else {
+        final asset = fallbackAssetPath(path);
+        if (asset != null) {
+          try {
+            final bundled = await rootBundle.load(asset);
+            final bundledHash = sha256.convert(
+              bundled.buffer.asUint8List(
+                bundled.offsetInBytes,
+                bundled.lengthInBytes,
+              ),
+            ).toString();
+            if (bundledHash == hash) return;
+          } catch (_) {
+            // Si no hay asset, se descargará la entrada nueva del manifiesto.
+          }
+        }
       }
       await _downloadAndVerify(path, cachedFile, hash, size);
     } catch (_) {
