@@ -50,6 +50,25 @@ jobs:
             cp -R /tmp/la_sana_doctrina_android/android ./android
           fi
 
+      - name: Install native Android background download bridge
+        run: |
+          set -euo pipefail
+          MAIN_ACTIVITY="android/app/src/main/kotlin/com/lasanadoctrina/la_sana_doctrina/MainActivity.kt"
+          mkdir -p "$(dirname "$MAIN_ACTIVITY")"
+          cp tool/AndroidMainActivity.kt "$MAIN_ACTIVITY"
+          python3 - <<'PY'
+          from pathlib import Path
+          manifest = Path('android/app/src/main/AndroidManifest.xml')
+          source = manifest.read_text()
+          permission = '<uses-permission android:name="android.permission.POST_NOTIFICATIONS" />'
+          if permission not in source:
+              source = source.replace('</manifest>', f'    {permission}\n</manifest>', 1)
+          manifest.write_text(source)
+          if permission not in source:
+              raise SystemExit('Notification permission was not added to Android manifest')
+          print('Android DownloadManager bridge and progress notifications configured.')
+          PY
+
       - name: Configure sideload updater only for distributed Debug APK
         run: |
           set -euo pipefail
