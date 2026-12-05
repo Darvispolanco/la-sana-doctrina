@@ -503,7 +503,6 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
   Widget build(BuildContext context) {
     const navy = Color(0xFF14243A);
     final hasUpdate = _update != null;
-    final busy = _checking || _downloading || _verifying;
     final buttonLabel = _checking
         ? 'Comprobando…'
         : _verifying
