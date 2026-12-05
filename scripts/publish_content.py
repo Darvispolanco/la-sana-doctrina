@@ -13,7 +13,7 @@ SOURCE = ROOT / "assets" / "defensa_doctrinal"
 OUTPUT = ROOT / "docs" / "content"
 DEFENSE_OUTPUT = OUTPUT / "defensa"
 INDEX = SOURCE / "indice.json"
-MAX_BYTES = 2 * 1024 * 1024
+MAX_BYTES = 12 * 1024 * 1024
 
 entries = json.loads(INDEX.read_text(encoding="utf-8"))
 if len(entries) != 100:
