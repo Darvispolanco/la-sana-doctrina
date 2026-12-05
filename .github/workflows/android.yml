@@ -85,7 +85,7 @@ jobs:
           PROPERTIES="android/gradle.properties"
           test -f "$PROPERTIES" || touch "$PROPERTIES"
           if ! grep -q '^android\.newDsl=' "$PROPERTIES"; then
-            printf '\\nandroid.newDsl=false\\n' >> "$PROPERTIES"
+            echo 'android.newDsl=false' >> "$PROPERTIES"
           else
             sed -i 's/^android\.newDsl=.*/android.newDsl=false/' "$PROPERTIES"
           fi
