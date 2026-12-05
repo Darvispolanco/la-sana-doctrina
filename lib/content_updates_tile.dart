@@ -88,11 +88,6 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
                     style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
                   ),
                 ),
-                IconButton(
-                  tooltip: 'Comprobar actualizaciones de contenido',
-                  onPressed: _checking || _downloading.isNotEmpty ? null : _check,
-                  icon: const Icon(Icons.refresh),
-                ),
               ],
             ),
             OutlinedButton.icon(
