@@ -44,7 +44,7 @@ class BibleReferenceText extends StatefulWidget {
 
 class _BibleReferenceTextState extends State<BibleReferenceText> {
   static final RegExp _referencePattern = RegExp(
-    r'(?<![A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
+    r'(^|[^A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
     r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
     r'Eclesiastés|Cantar de los Cantares|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|'
     r'Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|'
@@ -74,10 +74,11 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     final spans = <TextSpan>[];
     var cursor = 0;
     for (final match in _referencePattern.allMatches(widget.text)) {
-      if (match.start > cursor) {
-        spans.add(TextSpan(text: widget.text.substring(cursor, match.start)));
+      final referenceStart = match.start + prefix.length;
+      if (referenceStart > cursor) {
+        spans.add(TextSpan(text: widget.text.substring(cursor, referenceStart)));
       }
-      final reference = match.group(1)!;
+      final reference = match.group(2)!;
       final recognizer = TapGestureRecognizer()
         ..onTap = () => showDialog<void>(
           context: context,
@@ -146,6 +147,12 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     _controller = WebViewController()
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setNavigationDelegate(NavigationDelegate(
+        onNavigationRequest: (request) {
+          final host = Uri.tryParse(request.url)?.host.toLowerCase() ?? '';
+          return host == 'www.biblegateway.com' || host == 'biblegateway.com'
+              ? NavigationDecision.navigate
+              : NavigationDecision.prevent;
+        },
         onPageFinished: (_) {
           if (mounted) setState(() => _loading = false);
         },
