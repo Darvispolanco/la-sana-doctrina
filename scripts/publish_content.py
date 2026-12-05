@@ -169,6 +169,31 @@ for source_name, target_name, width, height, title, description in [
     )
 
 
+# Publicar la Biblia offline como contenido independiente y actualizable.
+BIBLE_SOURCE = ROOT / "assets" / "bible" / "rv1909.json"
+if not BIBLE_SOURCE.is_file():
+    raise SystemExit("No se generó assets/bible/rv1909.json")
+bible_raw = BIBLE_SOURCE.read_bytes()
+try:
+    bible_payload = json.loads(bible_raw)
+except (UnicodeDecodeError, json.JSONDecodeError) as error:
+    raise SystemExit(f"La Biblia RV1909 no contiene JSON válido: {error}") from error
+bible_books = bible_payload.get("books") if isinstance(bible_payload, dict) else None
+if not isinstance(bible_books, list) or len(bible_books) != 66:
+    raise SystemExit("La Biblia RV1909 debe contener exactamente 66 libros")
+bible_target = OUTPUT / "biblia" / "rv1909.json"
+bible_target.parent.mkdir(parents=True, exist_ok=True)
+bible_target.write_bytes(bible_raw)
+add_file(
+    "biblia/rv1909.json",
+    bible_raw,
+    "bible_rv1909",
+    "biblia",
+    "Limpieza de texto bíblico RV1909",
+    "Texto bíblico sin códigos Strong ni etiquetas técnicas",
+)
+
+
 manifest = {
     "schemaVersion": 2,
     "contentVersion": hashlib.sha256(
