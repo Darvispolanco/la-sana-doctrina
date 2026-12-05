@@ -106,7 +106,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     return RichText(
       textAlign: widget.textAlign,
       text: TextSpan(
-        style: widget.style ?? DefaultTextStyle.of(context).style,
+        style: widget.style ?? const TextStyle(color: Color(0xFF263445)),
         children: spans,
       ),
     );
@@ -1398,7 +1398,7 @@ class DefensaStudyDetailPage extends StatelessWidget {
             color: Color(0xFF14243A)))));
       } else {
         final paragraph = line.replaceAll('**','').replaceAll(RegExp(r'^[-*]\s+'), '• ');
-        widgets.add(BibleReferenceText(text: paragraph, contextText: paragraph, style: const TextStyle(fontSize: 15, height: 1.6)));
+        widgets.add(BibleReferenceText(text: paragraph, contextText: paragraph, style: const TextStyle(color: Color(0xFF263445), fontSize: 15, height: 1.6)));
       }
     }
     return widgets;
