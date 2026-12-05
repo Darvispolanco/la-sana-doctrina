@@ -157,6 +157,39 @@ jobs:
       - name: Validate complete content update catalog
         run: python3 scripts/publish_content.py
 
+      - name: Disable unused WorkManager auto-initializer
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          manifest = Path('android/app/src/main/AndroidManifest.xml')
+          source = manifest.read_text()
+          initializer = 'androidx.work.WorkManagerInitializer'
+          if initializer not in source:
+              if 'xmlns:tools=' not in source:
+                  source = source.replace(
+                      '<manifest ',
+                      '<manifest xmlns:tools="http://schemas.android.com/tools" ',
+                      1,
+                  )
+              removal = '''
+                      <provider
+                          android:name="androidx.startup.InitializationProvider"
+                          android:authorities="${applicationId}.androidx-startup"
+                          android:exported="false"
+                          tools:node="merge">
+                          <meta-data
+                              android:name="androidx.work.WorkManagerInitializer"
+                              tools:node="remove" />
+                      </provider>
+              '''
+              source = source.replace('</application>', removal + '    </application>', 1)
+          manifest.write_text(source)
+          if initializer not in source:
+              raise SystemExit('WorkManager initializer mitigation was not applied')
+          print('Unused WorkManager automatic initialization disabled.')
+          PY
+
       - name: Configure app identity and Android 16 target
         run: |
           python3 - <<'PY'
