@@ -5,16 +5,6 @@ import 'package:la_sana_doctrina/main.dart' as app;
 
 /// Exporta los modelos que ya utiliza la aplicación; no duplica ni reescribe
 /// el contenido editorial. Los identificadores se derivan de claves estables.
-String _slug(String value) {
-  const replacements = <String, String>{
-    'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ú': 'u', 'ü': 'u', 'ñ': 'n',
-  };
-  var result = value.toLowerCase();
-  replacements.forEach((from, to) => result = result.replaceAll(from, to));
-  result = result.replaceAll(RegExp(r'[^a-z0-9]+'), '_');
-  return result.replaceAll(RegExp(r'^_+|_+$'), '');
-}
-
 Future<void> _writeJson(Directory docsRoot, Directory assetsRoot,
     String relativePath, Object value) async {
   final encoded = '${const JsonEncoder.withIndent('  ').convert(value)}\n';
@@ -40,7 +30,7 @@ Map<String, Object?> _studyJson(app.Study study) => {
 };
 
 Map<String, Object?> _quizJson(app.QuizPack quiz) => {
-  'id': 'evaluation_${_slug(quiz.title)}',
+  'id': 'evaluation_${app.quizContentSlug(quiz.title)}',
   'title': quiz.title,
   'description': quiz.description,
   'difficulty': quiz.difficulty,
@@ -74,7 +64,7 @@ Future<void> main() async {
 
   final quizIds = <String>{};
   for (final quiz in app.quizPacks) {
-    final id = _slug(quiz.title);
+    final id = app.quizContentSlug(quiz.title);
     if (!quizIds.add(id)) throw StateError('Identificador de evaluación duplicado: $id');
     if (quiz.questions.length != 20) {
       throw StateError('La evaluación ${quiz.title} no contiene 20 preguntas.');
@@ -83,7 +73,7 @@ Future<void> main() async {
   }
 
   final dictionary = app.dictionaryTerms.map((term) => {
-    'id': 'term_${_slug(term.term)}',
+    'id': 'term_${app.quizContentSlug(term.term)}',
     'term': term.term,
     'definition': term.definition,
     'category': term.category,
