@@ -2,7 +2,6 @@ import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter/services.dart';
 import 'update_service.dart';
 import 'content_update_service.dart';
@@ -1528,13 +1527,13 @@ class BrandArtwork extends StatefulWidget {
 }
 
 class _BrandArtworkState extends State<BrandArtwork> {
-  late final Future<String> _cover = ContentUpdateService.loadText(
-    'perfil/la-sana-doctrina-portada.svg',
-    fallbackAssetPath: 'assets/brand/la-sana-doctrina-portada.svg',
+  late final Future<Uint8List> _cover = ContentUpdateService.loadBytes(
+    'perfil/la-sana-doctrina-portada.png',
+    fallbackAssetPath: 'assets/content/perfil/la-sana-doctrina-portada.png',
   );
-  late final Future<String> _profile = ContentUpdateService.loadText(
-    'perfil/perfil-la-sana-doctrina.svg',
-    fallbackAssetPath: 'assets/brand/perfil-la-sana-doctrina.svg',
+  late final Future<Uint8List> _profile = ContentUpdateService.loadBytes(
+    'perfil/perfil-la-sana-doctrina.png',
+    fallbackAssetPath: 'assets/content/perfil/perfil-la-sana-doctrina.png',
   );
 
   @override
@@ -1546,11 +1545,11 @@ class _BrandArtworkState extends State<BrandArtwork> {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              FutureBuilder<String>(
+              FutureBuilder<Uint8List>(
                 future: _cover,
                 builder: (context, snapshot) {
                   if (snapshot.hasData) {
-                    return SvgPicture.string(
+                    return Image.memory(
                       snapshot.data!,
                       fit: BoxFit.cover,
                       width: double.infinity,
@@ -1577,11 +1576,11 @@ class _BrandArtworkState extends State<BrandArtwork> {
                     shape: BoxShape.circle,
                   ),
                   child: ClipOval(
-                    child: FutureBuilder<String>(
+                    child: FutureBuilder<Uint8List>(
                       future: _profile,
                       builder: (context, snapshot) {
                         if (snapshot.hasData) {
-                          return SvgPicture.string(
+                          return Image.memory(
                             snapshot.data!,
                             fit: BoxFit.cover,
                           );
