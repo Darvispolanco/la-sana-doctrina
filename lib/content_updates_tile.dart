@@ -62,14 +62,14 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
     }
   }
 
-  Future<void> _check() async {
+  Future<void> _check({bool forceRefresh = false}) async {
     if (_checking || _downloading.isNotEmpty) return;
     setState(() {
       _checking = true;
       _error = null;
     });
     try {
-      final items = await ContentUpdateService.checkAvailableUpdates();
+      final items = await ContentUpdateService.checkAvailableUpdates(forceRefresh: forceRefresh);
       if (!mounted) return;
       setState(() {
         _pending = items;
@@ -132,7 +132,9 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
               ],
             ),
             OutlinedButton.icon(
-              onPressed: _checking || _downloading.isNotEmpty ? null : _check,
+              onPressed: _checking || _downloading.isNotEmpty
+                  ? null
+                  : () => _check(forceRefresh: true),
               icon: const Icon(Icons.refresh),
               label: const Text('Comprobar actualizaciones de contenido'),
             ),
