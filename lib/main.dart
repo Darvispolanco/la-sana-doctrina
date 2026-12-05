@@ -128,6 +128,14 @@ class BiblePassageDialog extends StatefulWidget {
 }
 
 class _BiblePassageDialogState extends State<BiblePassageDialog> {
+  late final Future<Map<String, dynamic>> _offlineBible;
+
+  @override
+  void initState() {
+    super.initState();
+    _offlineBible = _loadBible();
+  }
+
   Future<Map<String, dynamic>> _loadBible() async {
     final source = await ContentUpdateService.loadText(
       'biblia/rv1909.json',
@@ -141,7 +149,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u').trim();
 
   Future<String> _readOfflinePassage(String reference) async {
-    final bible = await _loadBible();
+    final bible = await _offlineBible;
     final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
     final normalized = _normalizeBook(reference);
     Map<String, dynamic>? selectedBook;
