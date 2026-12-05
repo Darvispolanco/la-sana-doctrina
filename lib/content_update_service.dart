@@ -156,7 +156,12 @@ class ContentUpdateService {
 
       final expectedHash = (entry['sha256'] as String? ?? '').toLowerCase();
       final expectedSize = entry['size'];
-      if (!RegExp(r'^[a-f0-9]{64}
+      if (!RegExp(r'^[a-f0-9]{64}$').hasMatch(expectedHash) ||
+          expectedSize is! int ||
+          expectedSize <= 0 ||
+          expectedSize > _maxDocumentBytes) {
+        return;
+      }
 
       if (await cachedFile.exists()) {
         final localHash = await sha256.bind(cachedFile.openRead()).first;
