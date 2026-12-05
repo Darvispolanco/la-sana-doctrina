@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'update_service.dart';
 import 'content_update_service.dart';
+import 'content_updates_tile.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dictionary_extra.dart';
 import 'dictionary_tranche_02.dart';
@@ -1630,7 +1631,11 @@ class AboutPage extends StatelessWidget {
             subtitle: Text('0.1.0'),
           ),
           const SizedBox(height: 8),
-          if (githubUpdaterEnabled) const AppUpdateTile(),
+          if (githubUpdaterEnabled) ...[
+            const AppUpdateTile(),
+            const SizedBox(height: 10),
+            const ContentUpdatesTile(),
+          ],
           const Divider(height: 28),
           Card(
             child: ListTile(
