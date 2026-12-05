@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:la_sana_doctrina/main.dart' as app;
+import 'package:la_sana_doctrina/dictionary_extra.dart' as dictionary;
 
 /// Exporta los modelos que ya utiliza la aplicación; no duplica ni reescribe
 /// el contenido editorial. Los identificadores se derivan de claves estables.
@@ -78,7 +79,9 @@ Future<void> main() async {
     'definition': term.definition,
     'category': term.category,
     'references': term.references,
-    'context': term.context,
+    'context': term.context.isNotEmpty
+        ? term.context
+        : dictionary.baseDictionaryContexts[term.term] ?? '',
   }).toList();
   final dictionaryIds = dictionary.map((entry) => entry['id']).toSet();
   if (dictionaryIds.length != dictionary.length) {
