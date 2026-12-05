@@ -278,47 +278,68 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     return selected.map((verse) => verse['text'] as String).join('\n\n');
   }
 
-  // Construye una explicación aplicada a la cita usando el párrafo real del estudio
-  // y el texto bíblico cargado desde la Biblia sin conexión.
-  String _appliedContext(String passage) {
-    final source = widget.contextText.trim();
-    if (source.isEmpty) {
-      return 'No se encontró el párrafo del estudio asociado a esta referencia. Por eso, la explicación se limita al pasaje bíblico y no atribuye al estudio una intención que no puede comprobarse.';
+  Future<String> _readContextualPassage(String reference) async {
+    final bible = await _offlineBible;
+    final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
+    final match = RegExp(r'^(.*?)\s+(\d{1,3}):(.+)$').firstMatch(reference.trim());
+    if (match == null) throw FormatException('Referencia no válida: $reference');
+    final rawBook = _normalizeBook(match.group(1)!);
+    final chapterNo = int.parse(match.group(2)!);
+    Map<String, dynamic>? selectedBook;
+    for (final book in books) {
+      final name = _normalizeBook(book['name'] as String);
+      if (rawBook == name || (rawBook == 'salmo' && name == 'salmos')) {
+        selectedBook = book;
+        break;
+      }
     }
-
-    final lowerSource = source.toLowerCase();
-    final citationIndex = lowerSource.indexOf(widget.reference.toLowerCase());
-    if (citationIndex < 0) {
-      return 'La referencia no aparece literalmente en el texto asociado. Se muestra el pasaje bíblico, pero no se le atribuye una función dentro de un argumento que no se ha podido localizar.';
+    if (selectedBook == null) throw FormatException('No se identificó el libro: \${match.group(1)}');
+    final chapters = (selectedBook['chapters'] as List<dynamic>).cast<Map<String, dynamic>>();
+    Map<String, dynamic>? chapter;
+    for (final item in chapters) {
+      if (item['number'] == chapterNo) chapter = item;
     }
-
-    final sentenceStarts = <int>[0];
-    for (final match in RegExp(r'[.!?](?=\s|$)').allMatches(source)) {
-      sentenceStarts.add(match.end);
+    if (chapter == null) throw FormatException('No se encontró el capítulo $chapterNo.');
+    final wanted = <int>{};
+    for (final part in match.group(3)!.replaceAll('–', '-').split(',')) {
+      final range = RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
+      if (range == null) throw FormatException('Tramo de versículos no válido: $part');
+      final first = int.parse(range.group(1)!);
+      final last = int.tryParse(range.group(2) ?? '') ?? first;
+      if (last < first || last - first > 100) throw FormatException('Rango de versículos no válido.');
+      for (var n = first; n <= last; n++) { wanted.add(n); }
     }
-    var current = sentenceStarts.lastIndexWhere((value) => value <= citationIndex);
-    if (current < 0) current = 0;
-    final previous = current > 0 ? source.substring(sentenceStarts[current - 1], sentenceStarts[current]).trim() : '';
-    final focalEnd = current + 1 < sentenceStarts.length ? sentenceStarts[current + 1] : source.length;
-    final focal = source.substring(sentenceStarts[current], focalEnd).trim();
-    final next = current + 2 < sentenceStarts.length ? source.substring(sentenceStarts[current + 1], sentenceStarts[current + 2]).trim() : '';
+    final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
+    final selected = verses.where((v) => wanted.contains(v['number'] as int)).toList();
+    if (selected.isEmpty) throw FormatException('No se encontraron los versículos solicitados.');
+    final firstNo = selected.map((v) => v['number'] as int).reduce((a, b) => a < b ? a : b);
+    final lastNo = selected.map((v) => v['number'] as int).reduce((a, b) => a > b ? a : b);
+    final before = verses.where((v) => (v['number'] as int) < firstNo && (v['number'] as int) >= firstNo - 3).toList();
+    final after = verses.where((v) => (v['number'] as int) > lastNo && (v['number'] as int) <= lastNo + 3).toList();
+    String serialize(List<Map<String, dynamic>> items) => items.map((v) => '\${v['number']}: \${v['text']}').join('\n');
+    return jsonEncode({'book': selectedBook['name'], 'chapter': chapterNo,
+      'before': serialize(before), 'selected': serialize(selected), 'after': serialize(after)});
+  }
 
+  String _appliedContext(String contextualData) {
+    final data = jsonDecode(contextualData) as Map<String, dynamic>;
+    final book = data['book'] as String;
+    final chapter = data['chapter'];
+    final before = (data['before'] as String).trim();
+    final selected = (data['selected'] as String).trim();
+    final after = (data['after'] as String).trim();
+    final study = widget.contextText.trim().replaceAll(RegExp(r'\s+'), ' ');
+    final reference = widget.reference;
     final parts = <String>[];
-    if (previous.isNotEmpty) {
-      parts.add('El desarrollo del estudio venía tratando lo siguiente: “$previous”. Esto establece el marco inmediato en el que debe leerse la referencia, en lugar de aislarla del argumento.');
-    } else {
-      parts.add('La referencia aparece al comienzo del fragmento disponible. No hay una oración anterior en este contexto que permita afirmar qué asunto se venía desarrollando.');
-    }
-    parts.add('La oración del estudio que incorpora esta cita dice: “$focal”. Esa es la afirmación concreta que el autor del estudio pretende respaldar con el pasaje.');
-    parts.add('El texto bíblico citado declara: “$passage”. La afirmación central debe extraerse de estas palabras. La voz que habla y el destinatario se identifican únicamente cuando el propio pasaje o su contexto inmediato los señala; no se asignan por suposición.');
-    parts.add('Al observar sus términos, deben conservarse las palabras y expresiones que llevan la idea del pasaje. No se debe introducir un significado técnico o una definición que el texto no aporte.');
-    if (next.isNotEmpty) {
-      parts.add('Después de la referencia, el estudio continúa así: “$next”. Esta continuación permite comprobar cómo conecta el autor la cita con el razonamiento que sigue.');
-    } else {
-      parts.add('En el fragmento disponible no aparece una oración posterior a la cita. Por tanto, no se atribuye al estudio una continuación que no está presente.');
-    }
-    parts.add('La relación entre la Biblia y el estudio queda delimitada: el pasaje debe sostener la afirmación citada en su sentido propio, y cualquier conclusión doctrinal debe armonizarse con el conjunto de la enseñanza bíblica sin exigirle a este versículo más de lo que expresa.');
-    parts.add('Conclusión: esta referencia respalda la idea formulada en el estudio en la medida en que esa idea coincide con lo que el pasaje afirma. Lo explícito del texto se distingue de las inferencias y no se inventan autor, audiencia ni circunstancias históricas.');
+    parts.add('1. MARCO LITERARIO E HISTÓRICO\n\nLa cita pertenece a $book, capítulo $chapter. Para interpretarla correctamente debe leerse dentro del argumento del capítulo y reconocerse el género del texto: narración, enseñanza, oración, exhortación, profecía o exposición doctrinal. La forma literaria determina cómo se comunica la verdad. Una narración presenta hechos y diálogos; una enseñanza desarrolla afirmaciones; una oración contiene palabras dirigidas a Dios. El texto permite ubicar la cita en su capítulo, pero los datos históricos que no aparecen en el pasaje no deben completarse mediante suposiciones.');
+    parts.add('2. CONTEXTO ANTERIOR: QUÉ PREPARA LA DECLARACIÓN\n\n' + (before.isEmpty ? 'No hay versículos anteriores disponibles en este capítulo. No se atribuye a la cita una introducción que no se ha podido consultar.' : 'Los versículos inmediatamente anteriores dicen:\n$before\n\nEste contenido constituye el marco inmediato de lectura. Permite observar qué asunto se venía tratando, qué personajes o ideas ya estaban presentes y qué afirmación prepara la cita. La relación debe establecerse a partir de las palabras y acciones de esos versículos, no de una idea añadida desde fuera. La cita debe leerse como parte de esa secuencia.'));
+    parts.add('3. VOZ DEL PASAJE: AUTOR, NARRADOR O INTERLOCUTOR\n\nDebe distinguirse quién habla en la escena y quién presenta la información. En una narración, el narrador puede describir lo sucedido y un personaje puede pronunciar las palabras citadas. En un discurso, carta u oración, la voz corresponde al autor o interlocutor que el contexto identifica. La referencia aislada no siempre permite establecer esos datos; cuando la identidad no queda demostrada por el capítulo, debe dejarse abierta y no adjudicar las palabras a una persona equivocada.');
+    parts.add('4. DESTINATARIOS Y SITUACIÓN COMUNICATIVA\n\nPara reconocer a quién se dirige el mensaje hay que observar nombres, pronombres, vocativos y cambios de interlocutor. No es lo mismo que un personaje hable a otro, que un autor se dirija a una congregación o que el narrador informe al lector. El destinatario inmediato se determina por las señales del texto y su escena. No debe confundirse automáticamente con todos los lectores posteriores: la aplicación actual de una enseñanza debe distinguirse de sus destinatarios originales.');
+    parts.add('5. EXPOSICIÓN DEL PASAJE: QUÉ AFIRMA REALMENTE\n\nEl texto seleccionado en la RV1909 dice:\n$selected\n\nLa lectura debe atender a la afirmación completa y a la conexión entre sus expresiones. Hay que identificar el sujeto del que se habla, lo que se afirma de él, las acciones descritas y las relaciones que el texto establece. Los contrastes, causas, propósitos, condiciones y consecuencias forman parte del sentido. Primero se expone lo que el pasaje afirma en su contexto y después se formulan sus implicaciones; no se debe reemplazar el texto por una conclusión doctrinal anticipada.');
+    parts.add('6. TÉRMINOS Y EXPRESIONES CLAVE\n\nLas palabras importantes deben explicarse según la función que cumplen en esta oración y en el argumento del capítulo. Debe observarse a qué persona o realidad se refiere cada pronombre, qué significado adquiere una expresión por el contraste con las frases cercanas y cómo se relacionan verbos y conectores. Una palabra no debe recibir automáticamente todos sus posibles significados ni una definición ajena al contexto. Cuando el pasaje no permite resolver una cuestión léxica con seguridad, debe reconocerse ese límite.');
+    parts.add('7. CONTEXTO POSTERIOR: CÓMO CONTINÚA EL ARGUMENTO\n\n' + (after.isEmpty ? 'No hay versículos posteriores disponibles dentro del capítulo consultado. La interpretación debe limitarse a lo presente y, si es necesario, consultar la continuación del libro antes de cerrar una conclusión.' : 'Los versículos que siguen inmediatamente dicen:\n$after\n\nEsta continuación permite comprobar qué consecuencia, explicación, respuesta o desarrollo da el propio autor o narrador a la declaración. Hay que observar si el texto amplía la idea, presenta una reacción o introduce otro asunto. Los versículos posteriores precisan cómo funciona la cita dentro de la unidad literaria.'));
+    parts.add('8. RELACIÓN CON EL ESTUDIO Y ALCANCE DOCTRINAL\n\nEl fragmento del estudio desde el que se abrió la referencia es:\n“$study”\n\nLa cita debe evaluarse frente a esa afirmación concreta: qué parte respalda directamente y qué parte requiere otros textos. Un pasaje puede enseñar explícitamente una verdad, aportar un elemento para una conclusión más amplia o servir de ejemplo; esas funciones no son idénticas. Al estudiar al Padre, al Hijo y al Espíritu Santo, debe respetarse lo que el texto revela sobre identidad, relación, acción y distinción personal. No se debe convertir una referencia aislada en demostración de aspectos que no menciona. La doctrina se formula integrando los testimonios pertinentes de toda la Escritura.');
+    parts.add('9. CONCLUSIÓN EXEGÉTICA\n\nLa conclusión debe mantener unidos tres niveles: lo que la cita afirma expresamente, lo que el contexto inmediato confirma y las implicaciones que pueden establecerse al compararla con el resto de la enseñanza bíblica. Por tanto, $reference debe interpretarse dentro de la unidad literaria de $book $chapter, atendiendo a lo que la precede y lo que la sigue. Lo que el texto dice con claridad puede afirmarse con claridad; lo que depende de una inferencia debe identificarse como tal; y lo que no puede demostrarse no debe presentarse como certeza. Así se evita utilizar la Biblia fuera de contexto y se fundamenta la conclusión doctrinal en el sentido real del pasaje.');
     return parts.join('\n\n');
   }
 
@@ -446,7 +467,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                       const SizedBox(height: 12),
                       if (widget.contextText.trim().isNotEmpty) ...[
                         FutureBuilder<String>(
-                          future: _readOfflinePassage(widget.reference),
+                          future: _readContextualPassage(widget.reference),
                           builder: (context, snapshot) {
                             if (snapshot.connectionState != ConnectionState.done) {
                               return const Padding(
