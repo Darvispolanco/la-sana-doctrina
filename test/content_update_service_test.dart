@@ -17,6 +17,10 @@ void main() {
       isTrue,
     );
     expect(
+      ContentUpdateService.isAllowedContentPath('perfil/la-sana-doctrina-portada.svg'),
+      isTrue,
+    );
+    expect(
       ContentUpdateService.isAllowedContentPath('perfil/portada.png'),
       isFalse,
     );
