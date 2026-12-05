@@ -93,6 +93,19 @@ class ContentUpdateService {
       var currentHash = '';
       if (await cachedFile.exists()) {
         currentHash = (await sha256.bind(cachedFile.openRead()).first).toString();
+      } else {
+        final filename = path.substring('defensa/'.length);
+        try {
+          final bundled = await rootBundle.load('assets/defensa_doctrinal/$filename');
+          currentHash = sha256.convert(
+            bundled.buffer.asUint8List(
+              bundled.offsetInBytes,
+              bundled.lengthInBytes,
+            ),
+          ).toString();
+        } catch (_) {
+          // Si no hay copia empaquetada, se considera pendiente de descarga.
+        }
       }
       if (currentHash != expectedHash) {
         pending.add(ContentUpdateItem(path: path, id: id, sha256: expectedHash, size: size));
