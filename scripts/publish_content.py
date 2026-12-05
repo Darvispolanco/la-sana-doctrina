@@ -116,8 +116,8 @@ add_file(
 )
 
 
-# Las piezas de perfil y portada se convierten a PNG para conservar todo el
-# diseño (tipografía, filtros y efectos) en Flutter sin depender de un parser SVG.
+# Las piezas de perfil y portada se convierten a PNG para conservar el
+# diseño completo (tipografía, filtros y efectos) en Flutter.
 BRAND_SOURCE = ROOT / "assets" / "brand"
 PROFILE_OUTPUT = OUTPUT / "perfil"
 PROFILE_ASSETS = ROOT / "assets" / "content" / "perfil"
@@ -156,7 +156,7 @@ for source_name, target_name, width, height, title, description in [
         check=True,
     )
     data = asset_target.read_bytes()
-    if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+    if not data.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
         raise SystemExit(f"No se pudo generar el PNG de identidad visual: {target_name}")
     (PROFILE_OUTPUT / target_name).write_bytes(data)
     add_file(
@@ -167,6 +167,7 @@ for source_name, target_name, width, height, title, description in [
         title,
         description,
     )
+
 
 manifest = {
     "schemaVersion": 2,
