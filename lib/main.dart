@@ -637,6 +637,14 @@ class DictionaryTerm {
     this.references, {
     this.context = '',
   });
+
+  factory DictionaryTerm.fromJson(Map<String, dynamic> json) => DictionaryTerm(
+        json['term'] as String,
+        json['definition'] as String,
+        json['category'] as String,
+        json['references'] as String,
+        context: json['context'] as String? ?? '',
+      );
 }
 
 final List<DictionaryTerm> dictionaryTerms = [
