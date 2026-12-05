@@ -17,8 +17,6 @@ import 'study_data.dart';
 export 'study_data.dart';
 export 'dictionary_data.dart';
 export 'quiz_data.dart';
-import 'package:google_mobile_ads/google_mobile_ads.dart';
-const bool adsEnabled = bool.fromEnvironment('ENABLE_ADS', defaultValue: true);
 const bool contentUpdatesEnabled = bool.fromEnvironment('ENABLE_CONTENT_UPDATES', defaultValue: true);
 
 /// Convierte las referencias bíblicas reconocidas en enlaces accesibles.
@@ -362,139 +360,10 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   }
 }
 
-final ValueNotifier<bool> privacyOptionsRequired = ValueNotifier<bool>(false);
-
-Future<void> _refreshPrivacyOptionsRequirement() async {
-  try {
-    final status = await ConsentInformation.instance
-        .getPrivacyOptionsRequirementStatus();
-    privacyOptionsRequired.value =
-        status == PrivacyOptionsRequirementStatus.required;
-  } catch (error) {
-    debugPrint('No se pudo consultar el requisito de opciones de privacidad: $error');
-  }
-}
-
-Future<bool> _requestAdConsent() async {
-  final completer = Completer<bool>();
-
-  Future<void> completeWithAvailableConsent() async {
-    try {
-      final canRequest = await ConsentInformation.instance.canRequestAds();
-      if (!completer.isCompleted) completer.complete(canRequest);
-    } catch (error) {
-      debugPrint('No se pudo comprobar el consentimiento publicitario: $error');
-      if (!completer.isCompleted) completer.complete(false);
-    }
-  }
-
-  ConsentInformation.instance.requestConsentInfoUpdate(
-    ConsentRequestParameters(),
-    () async {
-      try {
-        await ConsentForm.loadAndShowConsentFormIfRequired((formError) {
-          if (formError != null) {
-            debugPrint(
-              'No se pudo mostrar el formulario de consentimiento: '
-              '${formError.errorCode} ${formError.message}',
-            );
-          }
-        });
-        await _refreshPrivacyOptionsRequirement();
-      } catch (error, stackTrace) {
-        debugPrint('Error durante la recopilación del consentimiento: $error');
-        debugPrintStack(stackTrace: stackTrace);
-      }
-      await completeWithAvailableConsent();
-    },
-    (formError) async {
-      debugPrint(
-        'No se pudo actualizar la información de consentimiento: '
-        '${formError.errorCode} ${formError.message}',
-      );
-      await _refreshPrivacyOptionsRequirement();
-      // UMP permite utilizar el estado válido de la sesión anterior
-      // si la actualización falla por falta de conexión.
-      await completeWithAvailableConsent();
-    },
-  );
-
-  try {
-    return await completer.future.timeout(
-      const Duration(seconds: 30),
-      onTimeout: () {
-        // Ante un estado incierto no solicitar anuncios; se reintentará
-        // en el siguiente inicio de la aplicación.
-        debugPrint('Tiempo agotado al actualizar el consentimiento; se omiten anuncios.');
-        return false;
-      },
-    );
-  } catch (error, stackTrace) {
-    debugPrint('No se pudo completar la comprobación de consentimiento: $error');
-    debugPrintStack(stackTrace: stackTrace);
-    return false;
-  }
-}
-
-Future<bool>? _adsInitialization;
-
-Future<bool> _initializeAdsSafely() {
-  return _adsInitialization ??= () async {
-    // Mantener la interfaz disponible antes de iniciar los SDK publicitarios.
-    await Future<void>.delayed(const Duration(seconds: 30));
-
-    try {
-      final canRequestAds = await _requestAdConsent();
-      if (!canRequestAds) {
-        debugPrint('Anuncios omitidos: UMP no autorizó solicitudes publicitarias.');
-        return false;
-      }
-
-      await MobileAds.instance.initialize();
-      debugPrint('UMP verificó el consentimiento y AdMob se inicializó.');
-      return true;
-    } catch (error, stackTrace) {
-      debugPrint('No se pudieron inicializar los anuncios: $error');
-      debugPrintStack(stackTrace: stackTrace);
-      return false;
-    }
-  }();
-}
-
-Future<void> _showPrivacyOptions(BuildContext context) async {
-  try {
-    await ConsentForm.showPrivacyOptionsForm((formError) {
-      if (formError != null) {
-        debugPrint(
-          'No se pudieron mostrar las opciones de privacidad: '
-          '${formError.errorCode} ${formError.message}',
-        );
-      }
-    });
-    await _refreshPrivacyOptionsRequirement();
-  } catch (error, stackTrace) {
-    debugPrint('Error al abrir las opciones de privacidad: $error');
-    debugPrintStack(stackTrace: stackTrace);
-    if (context.mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('No se pudieron abrir las opciones de privacidad.'),
-        ),
-      );
-    }
-  }
-}
-
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Mostrar primero la aplicación y comenzar en segundo plano el temporizador
-  // único de AdMob. Los widgets de anuncios esperan esta misma inicialización.
   runApp(const SanaDoctrinaApp());
-
-  if (adsEnabled) {
-    unawaited(_initializeAdsSafely().then<void>((_) {}));
-  }
 
   try {
     await SavedStudyStore.load();
@@ -751,7 +620,6 @@ class InicioTab extends StatelessWidget {
         onTap: () => onNavigate(4),
       ),
       const SizedBox(height: 12),
-      const HomeBannerAd(),
       const SizedBox(height: 14),
       const Text(
         'Contenido de estudio fundamentado en las Escrituras.',
@@ -1911,99 +1779,6 @@ fontWeight: FontWeight.bold,
 );
 }
 
-class HomeBannerAd extends StatefulWidget {
-const HomeBannerAd({super.key});
-
-@override
-State<HomeBannerAd> createState() => _HomeBannerAdState();
-}
-
-class _HomeBannerAdState extends State<HomeBannerAd> {
-BannerAd? _bannerAd;
-bool _isLoaded = false;
-
-// El APK Debug oficial distribuido por CI puede habilitar anuncios reales
-// mediante --dart-define=USE_PRODUCTION_ADS=true. Las compilaciones locales
-// conservan anuncios de prueba para no generar tráfico publicitario inválido.
-static const bool _useProductionAds = bool.fromEnvironment(
-  'USE_PRODUCTION_ADS',
-  defaultValue: false,
-);
-static const String _bannerAdUnitId = _useProductionAds
-    ? 'ca-app-pub-3642704038738168/1480914570'
-    : 'ca-app-pub-3940256099942544/6300978111';
-
-Future<void> _loadBanner() async {
-  if (!adsEnabled) return;
-
-  final initialized = await _initializeAdsSafely();
-  if (!initialized || !mounted) return;
-
-  try {
-    final banner = BannerAd(
-      adUnitId: _bannerAdUnitId,
-      size: AdSize.banner,
-      request: const AdRequest(),
-      listener: BannerAdListener(
-        onAdLoaded: (ad) {
-          if (!mounted) {
-            ad.dispose();
-            return;
-          }
-          setState(() {
-            _bannerAd = ad as BannerAd;
-            _isLoaded = true;
-          });
-        },
-        onAdFailedToLoad: (ad, error) {
-          ad.dispose();
-          if (identical(_bannerAd, ad)) {
-            _bannerAd = null;
-            _isLoaded = false;
-          }
-          debugPrint('No se pudo cargar el anuncio: $error');
-        },
-      ),
-    );
-
-    _bannerAd = banner;
-    await banner.load();
-  } catch (error, stackTrace) {
-    _bannerAd?.dispose();
-    _bannerAd = null;
-    _isLoaded = false;
-    debugPrint('Se omitió el banner por un error de inicialización: $error');
-    debugPrintStack(stackTrace: stackTrace);
-  }
-}
-
-@override
-void initState() {
-super.initState();
-_loadBanner();
-}
-
-@override
-void dispose() {
-_bannerAd?.dispose();
-super.dispose();
-}
-
-@override
-Widget build(BuildContext context) {
-if (!_isLoaded || _bannerAd == null) {
-return const SizedBox.shrink();
-}
-
-return Container(
-alignment: Alignment.center,
-width: double.infinity,
-height: _bannerAd!.size.height.toDouble(),
-child: AdWidget(ad: _bannerAd!),
-);
-}
-}
-
 class BrandArtwork extends StatefulWidget {
   const BrandArtwork({super.key});
 
@@ -2220,29 +1995,6 @@ class AboutPage extends StatelessWidget {
               ),
             ),
           ),
-          ValueListenableBuilder<bool>(
-            valueListenable: privacyOptionsRequired,
-            builder: (context, isRequired, child) {
-              if (!isRequired) return const SizedBox.shrink();
-              return Card(
-                child: ListTile(
-                  leading: const Icon(
-                    Icons.tune_rounded,
-                    color: _navy,
-                  ),
-                  title: const Text(
-                    'Opciones de privacidad',
-                    style: TextStyle(fontWeight: FontWeight.w600),
-                  ),
-                  subtitle: const Text(
-                    'Revisa o modifica tus preferencias de consentimiento publicitario.',
-                  ),
-                  trailing: const Icon(Icons.chevron_right),
-                  onTap: () => _showPrivacyOptions(context),
-                ),
-              );
-            },
-          ),
           const SizedBox(height: 8),
           const Text(
             'Repositorio y canal de consultas:',
@@ -2318,8 +2070,8 @@ class PrivacyPolicyPage extends StatelessWidget {
             'La función Guardados almacena localmente identificadores de los estudios y documentos que el usuario marca como favoritos. Esta información se conserva en el almacenamiento privado de la aplicación mediante SharedPreferences y se utiliza para mostrar la lista de elementos guardados. El código de la aplicación no envía esa lista a un servidor. Los datos locales pueden eliminarse borrando los datos de la aplicación desde los ajustes de Android o desinstalándola.',
           ),
           _section(
-            '4. Publicidad y servicios de Google',
-            'La aplicación integra Google Mobile Ads (AdMob) para mostrar anuncios. El SDK de anuncios puede recopilar y compartir automáticamente datos como la dirección IP, interacciones con la aplicación y anuncios, información de diagnóstico y rendimiento, e identificadores del dispositivo o de publicidad. La dirección IP puede utilizarse para estimar una ubicación general. Google trata estos datos para prestar, medir y proteger sus servicios publicitarios, de analítica y prevención del fraude, conforme a sus propias condiciones y políticas. La transmisión de los datos del SDK se cifra en tránsito mediante TLS, según la documentación de Google. La aplicación utiliza también Google User Messaging Platform (UMP) para actualizar la información de consentimiento en cada inicio. Según la región y los mensajes de privacidad configurados en AdMob, UMP puede mostrar formularios y permitir revisar o modificar preferencias. Cuando UMP indica que se requiere un acceso a opciones de privacidad, este aparece en la sección Acerca de. La aplicación solicita anuncios únicamente cuando UMP indica que pueden solicitarse.',
+            '4. Publicidad y contribuciones voluntarias',
+            'La versión actual de La Sana Doctrina no integra publicidad, SDK publicitarios ni seguimiento publicitario. Tampoco procesa pagos ni solicita datos bancarios dentro de la aplicación. Cualquier mecanismo futuro de contribución voluntaria se describirá en esta política antes de activarse; donar nunca será requisito para utilizar las funciones educativas.',
           ),
           _section(
             '5. Información que la aplicación no solicita',
@@ -2327,19 +2079,19 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '6. Conexión a Internet y terceros',
-            'La lectura bíblica utiliza la Reina-Valera 1909 de dominio público, incluida dentro del APK y disponible sin conexión; la aplicación no incorpora una Biblia en línea ni depende de servicios externos para mostrar pasajes. El resto del contenido incluido también conserva una copia local. Cuando hay Internet, la aplicación puede comprobar actualizaciones de contenido para estudios, Defensa de la doctrina, evaluaciones, diccionario y recursos de perfil contemplados por la versión instalada. Cada recurso se descarga individualmente, se valida mediante tamaño y SHA-256 y se guarda en el almacenamiento privado de la aplicación; no se entrega como archivo suelto en la carpeta Descargas. La aplicación utiliza esa copia al volver a cargar el contenido y conserva el recurso integrado como respaldo sin conexión. En la versión APK, la función «Actualizar aplicación» consulta la API pública de GitHub para comprobar si existe una versión nueva. Esa solicitud puede transmitir a GitHub la dirección IP y datos técnicos habituales de conexión. Si el usuario elige actualizar, la aplicación descarga el APK y un archivo de verificación desde los activos de una publicación del repositorio público. Las solicitudes de contenido pueden transmitir a GitHub Pages la dirección IP y datos técnicos habituales de conexión. No se envían los estudios guardados ni el contenido personal del dispositivo. GitHub trata los datos de sus servicios conforme a su política de privacidad: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement. Google Mobile Ads es un servicio de terceros y su tratamiento de datos se rige también por la política de privacidad de Google: https://policies.google.com/privacy.',
+            'La lectura bíblica utiliza la Reina-Valera 1909 de dominio público, incluida dentro del APK y disponible sin conexión; la aplicación no incorpora una Biblia en línea ni depende de servicios externos para mostrar pasajes. El resto del contenido incluido también conserva una copia local. Cuando hay Internet, la aplicación puede comprobar actualizaciones de contenido para estudios, Defensa de la doctrina, evaluaciones, diccionario y recursos de perfil contemplados por la versión instalada. Cada recurso se descarga individualmente, se valida mediante tamaño y SHA-256 y se guarda en el almacenamiento privado de la aplicación; no se entrega como archivo suelto en la carpeta Descargas. La aplicación utiliza esa copia al volver a cargar el contenido y conserva el recurso integrado como respaldo sin conexión. En la versión APK, la función «Actualizar aplicación» consulta la API pública de GitHub para comprobar si existe una versión nueva. Esa solicitud puede transmitir a GitHub la dirección IP y datos técnicos habituales de conexión. Si el usuario elige actualizar, la aplicación descarga el APK y un archivo de verificación desde los activos de una publicación del repositorio público. Las solicitudes de contenido pueden transmitir a GitHub Pages la dirección IP y datos técnicos habituales de conexión. No se envían los estudios guardados ni el contenido personal del dispositivo. GitHub trata los datos de sus servicios conforme a su política de privacidad: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement.',
           ),
           _section(
             '7. Conservación y eliminación',
-            'Los identificadores de elementos guardados permanecen en el dispositivo hasta que el usuario los quite de Guardados, borre los datos de la aplicación o la desinstale. La aplicación no mantiene cuentas ni una base de datos propia en servidores. Los plazos de conservación de la información tratada por Google se rigen por las políticas y controles de Google.',
+            'Los identificadores de elementos guardados permanecen en el dispositivo hasta que el usuario los quite de Guardados, borre los datos de la aplicación o la desinstale. La aplicación no mantiene cuentas ni una base de datos propia en servidores. La aplicación no conserva información de pagos ni donaciones porque no procesa transacciones.',
           ),
           _section(
             '8. Seguridad',
-            'Los datos de Guardados se almacenan en el espacio privado de la aplicación en el dispositivo. La aplicación no transmite esa lista a un servidor propio. Google indica que los datos recopilados por Google Mobile Ads se transmiten cifrados mediante TLS. Ningún método de almacenamiento o transmisión puede garantizar seguridad absoluta.',
+            'Los datos de Guardados se almacenan en el espacio privado de la aplicación en el dispositivo. La aplicación no transmite esa lista a un servidor propio. Las conexiones a servicios externos se realizan mediante HTTPS. Ningún método de almacenamiento o transmisión puede garantizar seguridad absoluta.',
           ),
           _section(
             '9. Privacidad de menores',
-            'La aplicación no solicita datos personales para crear una cuenta. Google UMP gestiona los formularios y preferencias de consentimiento que correspondan según la configuración de AdMob y la región. La configuración de audiencia, publicidad y consentimiento debe cumplir las normas aplicables de Google Play, Google AdMob y las leyes de los territorios donde se distribuya. La información de esta política se actualizará si cambia el público objetivo o el tratamiento de datos.',
+            'La aplicación no solicita datos personales para crear una cuenta. No incorpora formularios publicitarios ni herramientas de seguimiento de anuncios. La información de esta política se actualizará si cambia el público objetivo o el tratamiento de datos.',
           ),
           _section(
             '10. Cambios en esta política',
@@ -2347,11 +2099,11 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '11. Documentación de terceros',
-            'Política de privacidad de Google: https://policies.google.com/privacy. Información de Google Mobile Ads para la sección Seguridad de los datos de Google Play: https://developers.google.com/admob/android/privacy/play-data-disclosure.',
+            'Política de privacidad de GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement.',
           ),
           const Divider(),
           const Text(
-            'Esta política describe la versión actual del proyecto. Antes de la publicación en Google Play, el responsable debe verificar que coincida con la configuración final de los SDK, los anuncios, el público objetivo y el formulario Seguridad de los datos.',
+            'Esta política describe la versión actual del proyecto. Antes de la publicación en Google Play, el responsable debe verificar que coincida con la configuración final de los servicios y datos que utilice la aplicación.',
             style: TextStyle(color: Colors.black54, fontSize: 12, height: 1.45),
           ),
         ],
