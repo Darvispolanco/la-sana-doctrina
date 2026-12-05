@@ -232,6 +232,18 @@ class AppUpdateService {
     await prefs.remove(_downloadIdKey);
   }
 
+  static Future<bool> canInstallPackages() async {
+    if (!Platform.isAndroid) return false;
+    return await _channel.invokeMethod<bool>('canInstallPackages') ?? false;
+  }
+
+  static Future<void> openInstallPermissionSettings() async {
+    if (!Platform.isAndroid) {
+      throw UnsupportedError('La instalación de APK solo está disponible en Android.');
+    }
+    await _channel.invokeMethod<void>('openInstallPermissionSettings');
+  }
+
   static Future<void> install(File apkFile) async {
     await InstallApk().installApk(apkFile.path);
   }
@@ -244,7 +256,7 @@ class AppUpdateTile extends StatefulWidget {
   State<AppUpdateTile> createState() => _AppUpdateTileState();
 }
 
-class _AppUpdateTileState extends State<AppUpdateTile> {
+class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserver {
   AppUpdateInfo? _update;
   String _installedVersion = 'consultando…';
   bool _checking = false;
@@ -252,6 +264,8 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
   bool _verifying = false;
   bool _downloadReady = false;
   bool _polling = false;
+  bool _waitingForInstallPermission = false;
+  bool _installerOpened = false;
   int? _downloadId;
   File? _verifiedApk;
   Timer? _pollTimer;
@@ -261,14 +275,62 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _loadInstalledVersion();
     _restorePendingDownload();
   }
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _pollTimer?.cancel();
     super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed && _waitingForInstallPermission) {
+      unawaited(_resumeInstallAfterPermission());
+    }
+  }
+
+  Future<void> _resumeInstallAfterPermission() async {
+    if (!_waitingForInstallPermission || _installerOpened || !mounted) return;
+    try {
+      final allowed = await AppUpdateService.canInstallPackages();
+      if (!mounted) return;
+      if (allowed) {
+        _waitingForInstallPermission = false;
+        await _launchVerifiedInstaller();
+      } else {
+        setState(() {
+          _message = 'El permiso sigue desactivado. Activa «Permitir desde esta fuente» y vuelve a la aplicación.';
+        });
+      }
+    } catch (error) {
+      debugPrint('No se pudo comprobar el permiso de instalación: $error');
+    }
+  }
+
+  Future<void> _launchVerifiedInstaller() async {
+    final apk = _verifiedApk;
+    if (apk == null || !await apk.exists() || _installerOpened) return;
+    _installerOpened = true;
+    setState(() => _message = 'APK verificado. Abriendo el instalador de Android…');
+    try {
+      await AppUpdateService.install(apk);
+      if (!mounted) return;
+      setState(() {
+        _message = 'Confirma «Instalar» en Android. Al terminar, Android cerrará la versión anterior y abrirá la aplicación actualizada.';
+      });
+    } catch (error) {
+      _installerOpened = false;
+      if (!mounted) return;
+      setState(() {
+        _message = 'Android no abrió el instalador. Pulsa «Aplicar actualización» para intentarlo de nuevo.';
+      });
+      debugPrint('Error al abrir el instalador APK: $error');
+    }
   }
 
   Future<void> _loadInstalledVersion() async {
@@ -456,8 +518,10 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
       setState(() {
         _verifiedApk = file;
         _downloadReady = true;
-        _message = 'Actualización descargada y verificada. Ya puedes aplicarla.';
+        _message = 'Actualización descargada y verificada. Preparando la instalación…';
       });
+      // Abrir automáticamente el permiso especial y después el instalador.
+      await _installVerifiedUpdate();
     } catch (error) {
       if (!mounted) return;
       setState(() {
@@ -473,17 +537,22 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
   Future<void> _installVerifiedUpdate() async {
     final apk = _verifiedApk;
     if (apk == null || !_downloadReady) return;
-    setState(() => _message = 'Abriendo el instalador de Android…');
     try {
-      await AppUpdateService.install(apk);
+      final allowed = await AppUpdateService.canInstallPackages();
       if (!mounted) return;
-      setState(() {
-        _message = 'Confirma la instalación en Android para aplicar el parche.';
-      });
+      if (!allowed) {
+        _waitingForInstallPermission = true;
+        setState(() {
+          _message = 'Para aplicar el parche, Android necesita autorización para instalar aplicaciones de esta fuente. Abriendo ajustes…';
+        });
+        await AppUpdateService.openInstallPermissionSettings();
+        return;
+      }
+      await _launchVerifiedInstaller();
     } catch (error) {
       if (!mounted) return;
       setState(() {
-        _message = 'No se pudo abrir el instalador. Revisa el permiso para instalar actualizaciones.';
+        _message = 'No se pudo abrir el permiso o el instalador de Android. Revisa los ajustes de instalación.';
       });
       debugPrint('Error al instalar actualización: $error');
     }
