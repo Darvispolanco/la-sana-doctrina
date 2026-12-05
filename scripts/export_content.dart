@@ -1,8 +1,10 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:la_sana_doctrina/main.dart' as app;
-import 'package:la_sana_doctrina/dictionary_extra.dart' as dictionary;
+import 'package:la_sana_doctrina/study_data.dart' as studyData;
+import 'package:la_sana_doctrina/quiz_data.dart' as quizData;
+import 'package:la_sana_doctrina/dictionary_data.dart' as dictionaryData;
+import 'package:la_sana_doctrina/dictionary_extra.dart' as dictionaryExtra;
 
 /// Exporta los modelos que ya utiliza la aplicación; no duplica ni reescribe
 /// el contenido editorial. Los identificadores se derivan de claves estables.
@@ -16,7 +18,7 @@ Future<void> _writeJson(Directory docsRoot, Directory assetsRoot,
   }
 }
 
-Map<String, Object?> _studyJson(app.Study study) => {
+Map<String, Object?> _studyJson(studyData.Study study) => {
   'id': 'study_${study.number}',
   'number': study.number,
   'title': study.title,
@@ -30,8 +32,8 @@ Map<String, Object?> _studyJson(app.Study study) => {
   'conclusion': study.conclusion,
 };
 
-Map<String, Object?> _quizJson(app.QuizPack quiz) => {
-  'id': 'evaluation_${app.quizContentSlug(quiz.title)}',
+Map<String, Object?> _quizJson(quizData.QuizPack quiz) => {
+  'id': 'evaluation_${quizData.quizContentSlug(quiz.title)}',
   'title': quiz.title,
   'description': quiz.description,
   'difficulty': quiz.difficulty,
@@ -56,7 +58,7 @@ Future<void> main() async {
   }
 
   final studyIds = <String>{};
-  for (final study in app.studyCatalog) {
+  for (final study in studyData.studyCatalog) {
     if (!studyIds.add(study.number)) {
       throw StateError('Identificador de estudio duplicado: ${study.number}');
     }
@@ -64,8 +66,8 @@ Future<void> main() async {
   }
 
   final quizIds = <String>{};
-  for (final quiz in app.quizPacks) {
-    final id = app.quizContentSlug(quiz.title);
+  for (final quiz in quizData.quizPacks) {
+    final id = quizData.quizContentSlug(quiz.title);
     if (!quizIds.add(id)) throw StateError('Identificador de evaluación duplicado: $id');
     if (quiz.questions.length != 20) {
       throw StateError('La evaluación ${quiz.title} no contiene 20 preguntas.');
@@ -73,15 +75,15 @@ Future<void> main() async {
     await _writeJson(output, bundled, 'evaluaciones/$id.json', _quizJson(quiz));
   }
 
-  final dictionary = app.dictionaryTerms.map((term) => {
-    'id': 'term_${app.quizContentSlug(term.term)}',
+  final dictionary = dictionaryData.dictionaryTerms.map((term) => {
+    'id': 'term_${quizData.quizContentSlug(term.term)}',
     'term': term.term,
     'definition': term.definition,
     'category': term.category,
     'references': term.references,
     'context': term.context.isNotEmpty
         ? term.context
-        : dictionary.baseDictionaryContexts[term.term] ?? '',
+        : dictionaryExtra.baseDictionaryContexts[term.term] ?? '',
   }).toList();
   final dictionaryIds = dictionary.map((entry) => entry['id']).toSet();
   if (dictionaryIds.length != dictionary.length) {
