@@ -15,14 +15,14 @@ String _slug(String value) {
   return result.replaceAll(RegExp(r'^_+|_+$'), '');
 }
 
-Future<void> _writeJson(Directory root, String relativePath, Object value) async {
-  final file = File('${root.path}/$relativePath');
-  await file.parent.create(recursive: true);
-  await file.writeAsString(
-    '${const JsonEncoder.withIndent('  ').convert(value)}\n',
-    encoding: utf8,
-    flush: true,
-  );
+Future<void> _writeJson(Directory docsRoot, Directory assetsRoot,
+    String relativePath, Object value) async {
+  final encoded = '${const JsonEncoder.withIndent('  ').convert(value)}\n';
+  for (final root in [docsRoot, assetsRoot]) {
+    final file = File('${root.path}/$relativePath');
+    await file.parent.create(recursive: true);
+    await file.writeAsString(encoded, encoding: utf8, flush: true);
+  }
 }
 
 Map<String, Object?> _studyJson(app.Study study) => {
@@ -56,9 +56,12 @@ Map<String, Object?> _quizJson(app.QuizPack quiz) => {
 
 Future<void> main() async {
   final output = Directory('docs/content');
-  for (final name in ['estudios', 'evaluaciones', 'diccionario']) {
-    final directory = Directory('${output.path}/$name');
-    if (await directory.exists()) await directory.delete(recursive: true);
+  final bundled = Directory('assets/content');
+  for (final root in [output, bundled]) {
+    for (final name in ['estudios', 'evaluaciones', 'diccionario']) {
+      final directory = Directory('${root.path}/$name');
+      if (await directory.exists()) await directory.delete(recursive: true);
+    }
   }
 
   final studyIds = <String>{};
@@ -66,7 +69,7 @@ Future<void> main() async {
     if (!studyIds.add(study.number)) {
       throw StateError('Identificador de estudio duplicado: ${study.number}');
     }
-    await _writeJson(output, 'estudios/${study.number}.json', _studyJson(study));
+    await _writeJson(output, bundled, 'estudios/${study.number}.json', _studyJson(study));
   }
 
   final quizIds = <String>{};
@@ -76,7 +79,7 @@ Future<void> main() async {
     if (quiz.questions.length != 20) {
       throw StateError('La evaluación ${quiz.title} no contiene 20 preguntas.');
     }
-    await _writeJson(output, 'evaluaciones/$id.json', _quizJson(quiz));
+    await _writeJson(output, bundled, 'evaluaciones/$id.json', _quizJson(quiz));
   }
 
   final dictionary = app.dictionaryTerms.map((term) => {
@@ -91,7 +94,7 @@ Future<void> main() async {
   if (dictionaryIds.length != dictionary.length) {
     throw StateError('El diccionario contiene identificadores duplicados.');
   }
-  await _writeJson(output, 'diccionario/terminos.json', {
+  await _writeJson(output, bundled, 'diccionario/terminos.json', {
     'id': 'dictionary_terms',
     'terms': dictionary,
   });
