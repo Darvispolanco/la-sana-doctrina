@@ -26,7 +26,7 @@ No se incluye una sección de enseñanzas en audio ni una traducción bíblica c
 ## Modelo de actualizaciones
 
 - **Parches de contenido:** el catálogo incremental permite descargar recursos individuales (estudios, Defensa, evaluaciones, diccionario, Biblia y recursos compatibles) sin reinstalar el APK. Cada archivo se valida por tamaño y SHA-256 y se conserva en el almacenamiento privado.
-- **Cambios de código Dart:** todavía no está habilitada la distribución OTA de código. Para activarla se debe preparar una versión base firmada con Shorebird y configurar su aplicación y credenciales de CI. Esa primera versión base sí requiere instalar una nueva versión completa; después, los cambios compatibles de Dart podrán llegar como parches.
+- **Cambios de código Dart:** el flujo de Shorebird ya está incorporado en GitHub Actions. La activación operativa requiere inicializar el identificador de la aplicación y configurar la credencial privada de CI. La primera APK base de Shorebird debe instalarse como una versión completa; después, los cambios compatibles de Dart podrán llegar como parches.
 - **Cambios nativos de Android, permisos, plugins nativos o recursos empaquetados:** requieren una nueva versión completa de la aplicación. Ningún sistema de parches Dart puede sustituir ese requisito.
 
 ## Contribuciones voluntarias
@@ -40,9 +40,19 @@ El proyecto se orienta a mantenerse gratuito y sin publicidad. La recepción de 
 
 ## Compilación desde GitHub Actions
 
-El flujo `.github/workflows/android.yml` instala Flutter y Java 21, genera el proyecto Android si todavía no existe en el repositorio, configura Android, ejecuta análisis y pruebas y publica APK con nombres únicos, número de compilación creciente y SHA-256.
+El flujo `.github/workflows/android.yml` instala Flutter y Java 21, genera el proyecto Android si todavía no existe en el repositorio, configura Android, ejecuta análisis y pruebas y publica APK con nombres únicos, número de compilación creciente y SHA-256. Cuando `shorebird.yaml`, `SHOREBIRD_TOKEN` y la firma persistente están disponibles, genera una APK de lanzamiento registrada en Shorebird; de lo contrario conserva la compilación de depuración habitual.
 
 El APK de depuración es exclusivamente para pruebas y no debe usarse como actualización de una instalación de producción. El APK de producción solo se genera cuando están configurados los cuatro GitHub Actions Secrets de firma persistente: `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` y `ANDROID_KEY_PASSWORD`. Si faltan, el flujo publica únicamente el APK de depuración y omite el APK de producción para evitar entregar una compilación firmada con una clave temporal que no pueda actualizar la instalación anterior. Todas las versiones de producción deben usar el mismo keystore. No se debe subir el keystore ni sus contraseñas al repositorio. La publicación en Google Play requiere además un AAB firmado y la configuración correspondiente de Play App Signing.
+
+
+### Activación de parches de código con Shorebird
+
+1. Un administrador autorizado de la cuenta Shorebird debe crear una clave de CI y guardarla en GitHub como Actions Secret con el nombre exacto `SHOREBIRD_TOKEN`. La clave no debe escribirse en archivos del repositorio, mensajes ni registros.
+2. Ejecutar manualmente el workflow **Initialize Shorebird** desde la pestaña Actions. Este crea el identificador de la app, registra `shorebird.yaml` en `pubspec.yaml` y confirma ambos archivos en la rama principal sin reemplazar un identificador existente.
+3. Verificar que estén configurados los cuatro secretos de firma Android indicados arriba y ejecutar **Build Android APK** con la operación `build`. La salida `*-shorebird.apk` es la primera versión base compatible con Code Push; debe instalarse completa en los dispositivos.
+4. Para enviar un cambio posterior de Dart, ejecutar **Build Android APK** con la operación `patch` e introducir la versión exacta de Shorebird que se quiere actualizar. El número de versión generado por el flujo es `0.1.0+<número de ejecución>`.
+
+La integración de CI queda preparada, pero no puede crear la aplicación ni publicar la primera versión hasta que la credencial privada esté configurada. Los parches solo actualizan código Dart; cambios nativos, plugins, permisos y recursos empaquetados siguen necesitando una nueva APK completa.
 
 ## Publicación en Google Play
 
@@ -52,4 +62,4 @@ El identificador Android configurado por el flujo es `com.lasanadoctrina.la_sana
 
 ## Estado
 
-El proyecto continúa en preparación para su publicación. La rama principal contiene la integración del trabajo del pull request #117. La publicación en Google Play todavía requiere completar las declaraciones de Play Console, la configuración de privacidad y consentimiento publicitario, y la revisión final de la ficha.
+El proyecto continúa en preparación para su publicación. La rama principal contiene la integración del trabajo del pull request #117. La publicación en Google Play todavía requiere completar las declaraciones de Play Console, la revisión de privacidad y la ficha final de la aplicación.
