@@ -4,7 +4,6 @@ import 'dart:typed_data';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/gestures.dart';
-import 'package:webview_flutter/webview_flutter.dart';
 import 'package:flutter/services.dart';
 import 'update_service.dart';
 import 'content_update_service.dart';
@@ -22,7 +21,7 @@ const bool adsEnabled = bool.fromEnvironment('ENABLE_ADS', defaultValue: true);
 const bool contentUpdatesEnabled = bool.fromEnvironment('ENABLE_CONTENT_UPDATES', defaultValue: true);
 
 /// Convierte las referencias bíblicas reconocidas en enlaces accesibles.
-/// La lectura íntegra se consulta en RVR1960 dentro de una ventana integrada.
+/// La lectura bíblica se consulta desde la traducción RV1909 integrada en el APK.
 class BibleReferenceText extends StatefulWidget {
   const BibleReferenceText({
     super.key,
@@ -115,18 +114,21 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 }
 
 class BiblePassageDialog extends StatefulWidget {
-  const BiblePassageDialog({super.key, required this.reference, required this.contextText});
+  const BiblePassageDialog({
+    super.key,
+    required this.reference,
+    required this.contextText,
+  });
+
   final String reference;
   final String contextText;
+
   @override
   State<BiblePassageDialog> createState() => _BiblePassageDialogState();
 }
 
 class _BiblePassageDialogState extends State<BiblePassageDialog> {
   static Future<Map<String, dynamic>>? _offlineBible;
-  late final WebViewController _onlineController;
-  bool _onlineLoading = true;
-  bool _onlineFailed = false;
 
   Future<Map<String, dynamic>> _loadBible() => _offlineBible ??= rootBundle
       .loadString('assets/bible/rv1909.json')
@@ -143,18 +145,23 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     Map<String, dynamic>? selectedBook;
     String? passagePart;
     final aliases = <String, String>{
-      'salmo': 'Salmos', 'salmos': 'Salmos',
-      'cantar de los cantares': 'Cantares', 'cantares': 'Cantares',
+      'salmo': 'Salmos',
+      'salmos': 'Salmos',
+      'cantar de los cantares': 'Cantares',
+      'cantares': 'Cantares',
     };
+
     for (final book in books) {
       final name = book['name'] as String;
       if (normalized.startsWith(_normalizeBook(name) + ' ')) {
-        if (selectedBook == null || name.length > (selectedBook['name'] as String).length) {
+        if (selectedBook == null ||
+            name.length > (selectedBook['name'] as String).length) {
           selectedBook = book;
           passagePart = reference.substring(name.length).trim();
         }
       }
     }
+
     if (selectedBook == null) {
       for (final entry in aliases.entries) {
         if (normalized.startsWith(entry.key + ' ')) {
@@ -164,100 +171,113 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
         }
       }
     }
+
     if (selectedBook == null || passagePart == null) {
       return 'No se pudo identificar el libro de esta referencia.';
     }
-    final location = RegExp(r'^(\d{1,3}):(.+)$').firstMatch(passagePart);
+
+    final location = RegExp(r'^(\\d{1,3}):(.+)$').firstMatch(passagePart);
     if (location == null) return 'La referencia no tiene un formato válido.';
     final chapterNo = int.tryParse(location.group(1)!);
     if (chapterNo == null) return 'Capítulo no válido.';
-    final chapters = (selectedBook['chapters'] as List<dynamic>).cast<Map<String, dynamic>>();
+
+    final chapters =
+        (selectedBook['chapters'] as List<dynamic>).cast<Map<String, dynamic>>();
     Map<String, dynamic>? chapter;
     for (final item in chapters) {
-      if (item['number'] == chapterNo) { chapter = item; break; }
+      if (item['number'] == chapterNo) {
+        chapter = item;
+        break;
+      }
     }
     if (chapter == null) return 'No se encontró ese capítulo en la RV1909.';
+
     final wanted = <int>{};
     for (final part in location.group(2)!.replaceAll('–', '-').split(',')) {
-      final range = RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
+      final range =
+          RegExp(r'^\\s*(\\d+)\\s*(?:-\\s*(\\d+))?\\s*$').firstMatch(part);
       if (range == null) continue;
       final first = int.parse(range.group(1)!);
       final last = int.tryParse(range.group(2) ?? '') ?? first;
       if (last >= first && last - first <= 100) {
-        for (var n = first; n <= last; n++) { wanted.add(n); }
+        for (var number = first; number <= last; number++) {
+          wanted.add(number);
+        }
       }
     }
-    final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
-    final selected = verses.where((v) => wanted.contains(v['number'] as int)).toList();
-    if (selected.isEmpty) return 'No se encontraron esos versículos en la RV1909.';
-    return selected.map((v) => v['number'].toString() + '. ' + (v['text'] as String)).join('\n\n');
-  }
 
-  @override
-  void initState() {
-    super.initState();
-    final uri = Uri.https('www.biblegateway.com', '/passage/',
-        <String, String>{'search': widget.reference, 'version': 'RVR1960'});
-    _onlineController = WebViewController()
-      ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..setNavigationDelegate(NavigationDelegate(
-        onNavigationRequest: (request) {
-          final host = Uri.tryParse(request.url)?.host.toLowerCase() ?? '';
-          return host == 'www.biblegateway.com' || host == 'biblegateway.com'
-              ? NavigationDecision.navigate : NavigationDecision.prevent;
-        },
-        onPageFinished: (_) { if (mounted) setState(() => _onlineLoading = false); },
-        onWebResourceError: (error) {
-          if (error.isForMainFrame == true && mounted) {
-            setState(() { _onlineLoading = false; _onlineFailed = true; });
-          }
-        },
-      ))
-      ..loadRequest(uri);
+    final verses =
+        (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
+    final selected =
+        verses.where((verse) => wanted.contains(verse['number'] as int)).toList();
+    if (selected.isEmpty) {
+      return 'No se encontraron esos versículos en la RV1909.';
+    }
+
+    // Los números se usan internamente para localizar el pasaje, pero no se
+    // imprimen junto al texto bíblico.
+    return selected.map((verse) => verse['text'] as String).join('\\n\\n');
   }
 
   @override
   Widget build(BuildContext context) {
     final height = MediaQuery.of(context).size.height;
-    return DefaultTabController(
-      length: 2,
-      child: AlertDialog(
-        insetPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 20),
-        titlePadding: const EdgeInsets.fromLTRB(20, 18, 12, 8),
-        contentPadding: const EdgeInsets.fromLTRB(12, 4, 12, 12),
-        title: Row(children: [
+    const ink = Color(0xFF263445);
+
+    return AlertDialog(
+      insetPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 20),
+      titlePadding: const EdgeInsets.fromLTRB(20, 18, 12, 8),
+      contentPadding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+      title: Row(
+        children: [
           const Icon(Icons.menu_book_rounded, color: Color(0xFF14243A)),
           const SizedBox(width: 9),
-          Expanded(child: Text(widget.reference,
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800))),
-          IconButton(tooltip: 'Cerrar', onPressed: () => Navigator.of(context).pop(),
-              icon: const Icon(Icons.close)),
-        ]),
-        content: SizedBox(
-          width: double.maxFinite, height: height * 0.76,
-          child: Column(children: [
+          Expanded(
+            child: Text(
+              widget.reference,
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+            ),
+          ),
+          IconButton(
+            tooltip: 'Cerrar',
+            onPressed: () => Navigator.of(context).pop(),
+            icon: const Icon(Icons.close),
+          ),
+        ],
+      ),
+      content: SizedBox(
+        width: double.maxFinite,
+        height: height * 0.62,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
             Container(
               width: double.infinity,
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-              decoration: BoxDecoration(color: const Color(0xFFEFE9DC),
-                  borderRadius: BorderRadius.circular(10)),
-              child: const Text('LECTURA BÍBLICA · ELIGE LA TRADUCCIÓN',
-                  style: TextStyle(color: Color(0xFF14243A), fontSize: 11,
-                      fontWeight: FontWeight.w800, letterSpacing: .5)),
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+              decoration: BoxDecoration(
+                color: const Color(0xFFEFE9DC),
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: const Text(
+                'REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN',
+                style: TextStyle(
+                  color: Color(0xFF14243A),
+                  fontSize: 11,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: .35,
+                ),
+              ),
             ),
-            const SizedBox(height: 8),
-            const TabBar(
-              labelColor: Color(0xFF14243A), unselectedLabelColor: Colors.black54,
-              indicatorColor: Color(0xFFD5B46A),
-              tabs: [Tab(text: 'RV1909 · SIN INTERNET'), Tab(text: 'RVR1960 · EN LÍNEA')],
-            ),
-            const SizedBox(height: 8),
-            Expanded(child: TabBarView(children: [
-              Container(
+            const SizedBox(height: 10),
+            Expanded(
+              child: Container(
+                width: double.infinity,
                 padding: const EdgeInsets.all(14),
-                decoration: BoxDecoration(color: const Color(0xFFF7F5F0),
-                    borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: const Color(0xFFE3D9C5))),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFF7F5F0),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: const Color(0xFFE3D9C5)),
+                ),
                 child: FutureBuilder<String>(
                   future: _readOfflinePassage(widget.reference),
                   builder: (context, snapshot) {
@@ -265,57 +285,66 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                       return const Center(child: CircularProgressIndicator());
                     }
                     if (snapshot.hasError) {
-                      return const Center(child: Text(
-                        'No se pudo abrir la Biblia sin conexión. Comprueba que el APK incluya los recursos bíblicos.',
-                        textAlign: TextAlign.center));
+                      return const Center(
+                        child: Text(
+                          'No se pudo abrir la Biblia sin conexión. Comprueba que el APK incluya los recursos bíblicos.',
+                          textAlign: TextAlign.center,
+                          style: TextStyle(color: ink),
+                        ),
+                      );
                     }
-                    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      const Text('REINA-VALERA 1909 · DOMINIO PÚBLICO',
-                          style: TextStyle(color: Color(0xFF8A6725), fontSize: 11,
-                              fontWeight: FontWeight.w800, letterSpacing: .35)),
-                      const SizedBox(height: 12),
-                      Expanded(child: SingleChildScrollView(child: SelectableText(
+                    return SingleChildScrollView(
+                      child: SelectableText(
                         snapshot.data ?? 'Pasaje no disponible.',
-                        style: const TextStyle(fontSize: 16, height: 1.65)))),
-                    ]);
+                        style: const TextStyle(
+                          color: ink,
+                          fontSize: 16,
+                          height: 1.75,
+                        ),
+                      ),
+                    );
                   },
                 ),
               ),
-              ClipRRect(
-                borderRadius: BorderRadius.circular(10),
-                child: Stack(children: [
-                  if (!_onlineFailed) WebViewWidget(controller: _onlineController),
-                  if (_onlineLoading) const ColoredBox(color: Color(0xFFF7F5F0),
-                      child: Center(child: CircularProgressIndicator())),
-                  if (_onlineFailed) Container(
-                    color: const Color(0xFFF7F5F0), alignment: Alignment.center,
-                    padding: const EdgeInsets.all(18),
-                    child: const Text('La RVR1960 requiere Internet. Puedes leer este pasaje en la pestaña RV1909 sin conexión.',
-                        textAlign: TextAlign.center)),
-                ]),
-              ),
-            ])),
+            ),
             if (widget.contextText.trim().isNotEmpty) ...[
               const SizedBox(height: 10),
               Container(
                 width: double.infinity,
-                constraints: BoxConstraints(maxHeight: height * 0.17),
+                constraints: BoxConstraints(maxHeight: height * 0.14),
                 padding: const EdgeInsets.all(12),
-                decoration: BoxDecoration(color: const Color(0xFFF7F5F0),
-                    border: Border.all(color: const Color(0xFFE3D9C5)),
-                    borderRadius: BorderRadius.circular(10)),
-                child: SingleChildScrollView(child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    const Text('CONTEXTO Y EXPLICACIÓN DEL ESTUDIO',
-                        style: TextStyle(color: Color(0xFF14243A), fontSize: 11,
-                            fontWeight: FontWeight.w800, letterSpacing: .35)),
-                    const SizedBox(height: 6),
-                    Text(widget.contextText,
-                        style: const TextStyle(fontSize: 13, height: 1.45)),
-                  ])),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFF7F5F0),
+                  border: Border.all(color: const Color(0xFFE3D9C5)),
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: SingleChildScrollView(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Text(
+                        'CONTEXTO DEL ESTUDIO',
+                        style: TextStyle(
+                          color: Color(0xFF14243A),
+                          fontSize: 11,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                      const SizedBox(height: 6),
+                      Text(
+                        widget.contextText,
+                        style: const TextStyle(
+                          color: ink,
+                          fontSize: 13,
+                          height: 1.45,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
               ),
             ],
-          ]),
+          ],
         ),
       ),
     );
@@ -983,7 +1012,7 @@ const SizedBox(height: 8),
 BibleReferenceText(
 text: study.introduction,
 contextText: study.introduction,
-style: const TextStyle(fontSize: 16, height: 1.65),
+style: const TextStyle(color: Color(0xFF263445), fontSize: 16, height: 1.65),
 ),
 const SizedBox(height: 24),
 for (final section in study.sections) ...[
@@ -999,7 +1028,7 @@ const SizedBox(height: 9),
 BibleReferenceText(
 text: section.content,
 contextText: section.content,
-style: const TextStyle(fontSize: 16, height: 1.65),
+style: const TextStyle(color: Color(0xFF263445), fontSize: 16, height: 1.65),
 ),
 const SizedBox(height: 12),
 Container(
@@ -1041,7 +1070,7 @@ const SizedBox(height: 8),
 BibleReferenceText(
 text: study.conclusion,
 contextText: study.conclusion,
-style: const TextStyle(fontSize: 16, height: 1.65),
+style: const TextStyle(color: Color(0xFF263445), fontSize: 16, height: 1.65),
 ),
 const SizedBox(height: 30),
 const Center(
