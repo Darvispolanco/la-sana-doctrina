@@ -10,6 +10,15 @@ class ContentUpdatesTile extends StatefulWidget {
 }
 
 class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
+  String _categoryLabel(String category) => switch (category) {
+        'estudios' => 'Estudios',
+        'defensa' => 'Defensa',
+        'evaluaciones' => 'Evaluaciones',
+        'diccionario' => 'Diccionario',
+        'perfil' => 'Perfil e identidad visual',
+        _ => category,
+      };
+
   List<ContentUpdateItem> _pending = const [];
   final Set<String> _downloading = <String>{};
   bool _checking = false;
@@ -58,7 +67,7 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
         _pending = _pending.where((entry) => entry.path != item.path).toList();
       });
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Documento ${item.id} actualizado. Se aplicará al volver a abrirlo.')),
+        SnackBar(content: Text('${item.title} actualizado. Se aplicará al volver a abrir su sección.')),
       );
     } catch (error) {
       if (!mounted) return;
@@ -113,7 +122,7 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
             if (_pending.isNotEmpty) ...[
               const SizedBox(height: 8),
               Text(
-                '${_pending.length} actualización(es) de Defensa disponibles',
+                '${_pending.length} actualización(es) disponibles',
                 style: const TextStyle(color: Colors.black54, fontSize: 12),
               ),
               const Divider(),
@@ -125,10 +134,13 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
                     foregroundColor: Colors.white,
                     child: Text('${index + 2}'),
                   ),
-                  title: Text('Documento ${_pending[index].id}'),
+                  title: Text(_pending[index].title),
                   subtitle: Text(
-                    _pending[index].path.split('/').last,
-                    maxLines: 1,
+                    [
+                      _categoryLabel(_pending[index].category),
+                      if (_pending[index].description.isNotEmpty) _pending[index].description,
+                    ].join(' · '),
+                    maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                   ),
                   trailing: _downloading.contains(_pending[index].path)
