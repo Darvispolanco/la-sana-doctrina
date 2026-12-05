@@ -7,6 +7,10 @@ on:
     paths:
       - 'docs/**'
       - 'assets/defensa_doctrinal/**'
+      - 'lib/**'
+      - 'pubspec.yaml'
+      - 'pubspec.lock'
+      - 'scripts/export_content.dart'
       - 'scripts/publish_content.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
@@ -29,6 +33,18 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
+
+      - name: Install Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Resolve app dependencies
+        run: flutter pub get
+
+      - name: Export app content catalogs
+        run: dart run scripts/export_content.dart
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
