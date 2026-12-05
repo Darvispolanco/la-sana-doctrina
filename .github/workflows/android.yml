@@ -79,6 +79,19 @@ jobs:
             cp -R /tmp/la_sana_doctrina_android/android ./android
           fi
 
+      - name: Disable incompatible Android Gradle Plugin 9 new DSL
+        run: |
+          set -euo pipefail
+          PROPERTIES="android/gradle.properties"
+          test -f "$PROPERTIES" || touch "$PROPERTIES"
+          if ! grep -q '^android\.newDsl=' "$PROPERTIES"; then
+            printf '\\nandroid.newDsl=false\\n' >> "$PROPERTIES"
+          else
+            sed -i 's/^android\.newDsl=.*/android.newDsl=false/' "$PROPERTIES"
+          fi
+          grep -qx 'android.newDsl=false' "$PROPERTIES"
+          echo "Android Gradle Plugin legacy DSL compatibility enabled for Flutter/AGP 9 build."
+
       - name: Install native Android background download bridge
         run: |
           set -euo pipefail
