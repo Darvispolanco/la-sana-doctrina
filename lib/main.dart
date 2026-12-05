@@ -312,13 +312,31 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
     final selected = verses.where((v) => wanted.contains(v['number'] as int)).toList();
     if (selected.isEmpty) throw FormatException('No se encontraron los versículos solicitados.');
+    final normalizedReference = _normalizeBook(reference)
+        .replaceAll(RegExp(r'\\s+'), ' ')
+        .replaceAll('–', '-')
+        .trim();
+    Map<String, dynamic>? curatedCommentary;
+    try {
+      final commentarySource = await ContentUpdateService.loadText(
+        'exegesis/passage_commentaries.json',
+        fallbackAssetPath: 'assets/exegesis/passage_commentaries.json',
+      );
+      final corpus = jsonDecode(commentarySource) as Map<String, dynamic>;
+      final commentaries = corpus['commentaries'] as Map<String, dynamic>;
+      final value = commentaries[normalizedReference];
+      if (value is Map<String, dynamic>) curatedCommentary = value;
+    } catch (error) {
+      debugPrint('No se pudo cargar el corpus exegético: $error');
+    }
     final firstNo = selected.map((v) => v['number'] as int).reduce((a, b) => a < b ? a : b);
     final lastNo = selected.map((v) => v['number'] as int).reduce((a, b) => a > b ? a : b);
     final before = verses.where((v) => (v['number'] as int) < firstNo && (v['number'] as int) >= firstNo - 3).toList();
     final after = verses.where((v) => (v['number'] as int) > lastNo && (v['number'] as int) <= lastNo + 3).toList();
     String serialize(List<Map<String, dynamic>> items) => items.map((v) => '${v['number']}: ${v['text']}').join('\n');
     return jsonEncode({'book': selectedBook['name'], 'chapter': chapterNo,
-      'before': serialize(before), 'selected': serialize(selected), 'after': serialize(after)});
+      'before': serialize(before), 'selected': serialize(selected), 'after': serialize(after),
+      'commentary': curatedCommentary});
   }
 
   String _appliedContext(String contextualData) {
@@ -328,6 +346,40 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final before = (data['before'] as String).trim();
     final selected = (data['selected'] as String).trim();
     final after = (data['after'] as String).trim();
+    final curated = data['commentary'];
+    if (curated is Map<String, dynamic>) {
+      final sections = curated['sections'] as List<dynamic>;
+      final output = StringBuffer()
+        ..writeln('EXÉGESIS ESPECIALIZADA · COMENTARIO DOCUMENTADO')
+        ..writeln(curated['title'] ?? widget.reference)
+        ..writeln('Pasaje: ${curated['scope'] ?? widget.reference}')
+        ..writeln('Género: ${curated['genre'] ?? 'No especificado'}')
+        ..writeln();
+      for (var index = 0; index < sections.length; index++) {
+        final section = sections[index] as List<dynamic>;
+        if (section.length < 2) continue;
+        output
+          ..writeln('${index + 1}. ${section[0]}')
+          ..writeln()
+          ..writeln(section[1])
+          ..writeln();
+      }
+      final biblicalReferences = curated['biblicalReferences'] as List<dynamic>? ?? [];
+      final bibliography = curated['bibliography'] as List<dynamic>? ?? [];
+      if (biblicalReferences.isNotEmpty) {
+        output
+          ..writeln('PASAJES RELACIONADOS')
+          ..writeln(biblicalReferences.join(' · '))
+          ..writeln();
+      }
+      if (bibliography.isNotEmpty) {
+        output
+          ..writeln('BIBLIOGRAFÍA DE CONSULTA')
+          ..writeln(bibliography.map((item) => '• $item').join('\\n'));
+      }
+      return output.toString().trim();
+    }
+
     final study = widget.contextText.trim().replaceAll(RegExp(r'\s+'), ' ');
     final reference = widget.reference;
     List<String> clean(String value) => value.split('\n')
@@ -492,7 +544,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const Text(
-                        'CONTEXTO AMPLIADO DE ESTA CITA',
+                        'ANÁLISIS EXEGÉTICO Y CONTEXTUAL',
                         style: TextStyle(
                           color: Color(0xFF14243A),
                           fontSize: 12,
@@ -502,7 +554,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                       ),
                       const SizedBox(height: 5),
                       const Text(
-                        'Se muestra el párrafo del estudio donde aparece esta referencia y su desarrollo inmediato. Léelo junto con el pasaje bíblico para no separar la cita del argumento que la acompaña.',
+                        'El comentario documentado desarrolla el pasaje en su contexto literario, histórico y doctrinal. Cuando no existe una entrada especializada, la aplicación muestra un análisis contextual automatizado y lo identifica expresamente.',
                         style: TextStyle(
                           color: Color(0xFF526174),
                           fontSize: 12,
