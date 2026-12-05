@@ -1,0 +1,87 @@
+name: Initialize Shorebird
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorebird-initialize
+  cancel-in-progress: false
+
+jobs:
+  initialize:
+    name: Initialize Code Push
+    runs-on: ubuntu-latest
+    env:
+      SHOREBIRD_TOKEN: \${{ secrets.SHOREBIRD_TOKEN }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: true
+
+      - name: Require private Shorebird authentication
+        run: |
+          set -euo pipefail
+          if [ -z "$SHOREBIRD_TOKEN" ]; then
+            echo "::error::Add the private GitHub Actions secret SHOREBIRD_TOKEN before running this workflow."
+            exit 1
+          fi
+
+      - name: Install Java
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Install Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Prepare Android project for Shorebird initialization
+        run: |
+          set -euo pipefail
+          if [ ! -d android ]; then
+            flutter create \
+              --platforms=android \
+              --org com.lasanadoctrina \
+              --project-name la_sana_doctrina \
+              /tmp/la_sana_doctrina_android
+            cp -R /tmp/la_sana_doctrina_android/android ./android
+          fi
+
+      - name: Install Shorebird CLI
+        uses: shorebirdtech/setup-shorebird@v1
+        with:
+          cache: true
+
+      - name: Initialize Shorebird app without replacing an existing ID
+        run: |
+          set -euo pipefail
+          if [ -s shorebird.yaml ]; then
+            echo "shorebird.yaml already exists; preserving the existing Shorebird app ID."
+          else
+            flutter pub get
+            shorebird init --display-name "La Sana Doctrina"
+          fi
+          test -s shorebird.yaml
+          grep -Eq '^app_id: [0-9a-fA-F-]{36}$' shorebird.yaml
+          grep -q 'shorebird.yaml' pubspec.yaml
+          git diff --check
+
+      - name: Commit Shorebird app ID and Flutter asset registration
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add shorebird.yaml pubspec.yaml
+          if git diff --cached --quiet; then
+            echo "Shorebird configuration is already committed."
+            exit 0
+          fi
+          git commit -m "Initialize Shorebird Code Push"
+          git push
