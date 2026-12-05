@@ -215,7 +215,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
       });
     } catch (error) {
       if (!mounted) return;
-      setState(() => _message = 'No se pudo comprobar la actualización. Revisa tu conexión e inténtalo de nuevo.');
+      setState(() => _message = 'No se pudo comprobar si hay parches. Revisa tu conexión e inténtalo de nuevo.');
       debugPrint('Error al comprobar actualizaciones: $error');
     } finally {
       if (mounted) setState(() => _checking = false);
@@ -239,7 +239,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
             _progress = total > 0 ? received / total : null;
             _message = total > 0
                 ? 'Descargando parche: ${(received / total * 100).toStringAsFixed(0)}%'
-                : 'Descargando actualización…';
+                : 'Descargando parche de aplicación…';
           });
         },
       );
@@ -250,7 +250,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> {
       setState(() => _message = 'Confirma la instalación en Android para aplicar el parche.');
     } catch (error) {
       if (!mounted) return;
-      setState(() => _message = 'No se pudo instalar la actualización. Si Android solicita permiso, permite instalar aplicaciones desde La Sana Doctrina y vuelve a intentarlo.');
+      setState(() => _message = 'No se pudo aplicar el parche. Si Android solicita permiso, permite instalar aplicaciones desde La Sana Doctrina y vuelve a intentarlo.');
       debugPrint('Error al instalar actualización: $error');
     } finally {
       if (mounted) {
