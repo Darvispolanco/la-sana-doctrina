@@ -41,7 +41,8 @@ class ContentUpdateService {
 
   static bool isAllowedContentPath(String path) {
     return path == 'biblia/rv1909.json' ||
-        RegExp(r'^defensa/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.md
+        RegExp(r'^defensa/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.md$')
+            .hasMatch(path) ||
         RegExp(r'^estudios/[0-9]{2,3}\.json$').hasMatch(path) ||
         RegExp(r'^evaluaciones/[a-z0-9_]+\.json$').hasMatch(path) ||
         path == 'diccionario/terminos.json' ||
