@@ -101,7 +101,7 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
       });
       await _recordUpdate(item);
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('${item.title} actualizado. Se aplicará al reiniciar la aplicación.')),
+        SnackBar(content: Text('${item.title} se guardó dentro de La Sana Doctrina. Reinicia la aplicación para cargar la versión actualizada.')),
       );
     } catch (error) {
       if (!mounted) return;
