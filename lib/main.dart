@@ -429,10 +429,15 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                         ),
                         const SizedBox(height: 6),
                         const Text(
-                          '• Identifica quién habla, a quién se dirige y de quién se habla dentro del pasaje.\n\n'
-                          '• Lee los versículos anteriores y posteriores en el mismo capítulo; permiten reconocer el asunto que el autor está desarrollando.\n\n'
-                          '• Observa qué afirmación concreta aporta esta cita al párrafo del estudio y cómo se conecta con la enseñanza que se está explicando.\n\n'
-                          '• Distingue lo que el texto bíblico afirma expresamente de las conclusiones que se extraen al interpretarlo. No atribuyas al pasaje datos históricos o doctrinales que no aparecen en su contexto.',
+                          '1. ANTES DE LA CITA: revisa qué asunto se venía tratando en las frases y versículos anteriores.\n\n'
+                          '2. QUIÉN HABLA: identifica al hablante según el propio pasaje; no atribuyas sus palabras a otro personaje.\n\n'
+                          '3. A QUIÉN SE DIRIGE: distingue el destinatario original de las personas mencionadas dentro del relato o argumento.\n\n'
+                          '4. AFIRMACIÓN PRINCIPAL: determina qué declara realmente el versículo, atendiendo a sus palabras y no a una frase aislada.\n\n'
+                          '5. TÉRMINOS IMPORTANTES: observa las palabras que sostienen la idea del pasaje y cómo se usan en las frases cercanas.\n\n'
+                          '6. DESPUÉS DE LA CITA: lee los versículos siguientes para comprobar cómo continúa o se aclara el argumento.\n\n'
+                          '7. RELACIÓN CON EL PÁRRAFO: explica qué parte de la idea desarrollada en el estudio respalda esta referencia concreta.\n\n'
+                          '8. ALCANCE DOCTRINAL: compara la enseñanza con el conjunto de los textos bíblicos relacionados, sin hacer que un versículo contradiga su propio contexto.\n\n'
+                          '9. CONCLUSIÓN RESPONSABLE: separa lo que el pasaje afirma expresamente de las deducciones. No inventes autoría, audiencia, circunstancias históricas ni significados que no estén comprobados.',
                           style: TextStyle(
                             color: ink,
                             fontSize: 13,
