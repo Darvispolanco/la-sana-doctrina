@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/services.dart';
+import 'package:share_plus/share_plus.dart';
 import 'update_service.dart';
 import 'content_update_service.dart';
 import 'content_updates_tile.dart';
@@ -17,6 +18,31 @@ import 'study_data.dart';
 export 'study_data.dart';
 export 'dictionary_data.dart';
 export 'quiz_data.dart';
+Future<void> _shareApp(BuildContext context) async {
+  const message = 'La Sana Doctrina\\n'
+      'Una herramienta gratuita para estudiar las Escrituras, profundizar '
+      'en la doctrina cristiana y consultar recursos bíblicos sin conexión.\\n\\n'
+      'Conoce el proyecto y consulta sus novedades: '
+      'https://github.com/Darvispolanco/la-sana-doctrina';
+  try {
+    await SharePlus.instance.share(
+      ShareParams(
+        text: message,
+        subject: 'La Sana Doctrina',
+      ),
+    );
+  } catch (error, stackTrace) {
+    debugPrint('No se pudo compartir la aplicación: $error');
+    debugPrintStack(stackTrace: stackTrace);
+    if (!context.mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(
+        content: Text('No se pudo abrir el menú para compartir.'),
+      ),
+    );
+  }
+}
+
 const bool contentUpdatesEnabled = bool.fromEnvironment('ENABLE_CONTENT_UPDATES', defaultValue: true);
 
 /// Convierte las referencias bíblicas reconocidas en enlaces accesibles.
@@ -829,6 +855,11 @@ onPressed: () => Navigator.push(
 context,
 MaterialPageRoute(builder: (_) => const AboutPage()),
 ),
+),
+IconButton(
+tooltip: 'Compartir aplicación',
+icon: const Icon(Icons.share_outlined),
+onPressed: () => _shareApp(context),
 ),
 ],
 ),
@@ -2331,6 +2362,20 @@ class AboutPage extends StatelessWidget {
             leading: Icon(Icons.info_outline, color: _navy),
             title: Text('Versión'),
             subtitle: Text('0.1.0'),
+          ),
+          const SizedBox(height: 8),
+          SizedBox(
+            width: double.infinity,
+            child: FilledButton.icon(
+              onPressed: () => _shareApp(context),
+              icon: const Icon(Icons.share_outlined),
+              label: const Text('Compartir La Sana Doctrina'),
+              style: FilledButton.styleFrom(
+                backgroundColor: _navy,
+                foregroundColor: Colors.white,
+                padding: const EdgeInsets.symmetric(vertical: 13),
+              ),
+            ),
           ),
           const SizedBox(height: 8),
           const ShorebirdPatchTile(),
