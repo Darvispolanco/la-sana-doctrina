@@ -95,6 +95,11 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
                 ),
               ],
             ),
+            OutlinedButton.icon(
+              onPressed: _checking || _downloading.isNotEmpty ? null : _check,
+              icon: const Icon(Icons.refresh),
+              label: const Text('Comprobar actualizaciones de contenido'),
+            ),
             if (_checking) ...[
               const SizedBox(height: 8),
               const LinearProgressIndicator(),
@@ -123,7 +128,7 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
                   leading: CircleAvatar(
                     backgroundColor: const Color(0xFF14243A),
                     foregroundColor: Colors.white,
-                    child: Text('${index + 1}'),
+                    child: Text('${index + 2}'),
                   ),
                   title: Text('Documento ${_pending[index].id}'),
                   subtitle: Text(
