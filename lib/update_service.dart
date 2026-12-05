@@ -232,6 +232,11 @@ class AppUpdateService {
     await prefs.remove(_downloadIdKey);
   }
 
+  static Future<bool> requestNotificationPermission() async {
+    if (!Platform.isAndroid) return false;
+    return await _channel.invokeMethod<bool>('requestNotificationPermission') ?? false;
+  }
+
   static Future<bool> canInstallPackages() async {
     if (!Platform.isAndroid) return false;
     return await _channel.invokeMethod<bool>('canInstallPackages') ?? false;
@@ -414,6 +419,13 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
     });
 
     try {
+      // Android no tiene un permiso especial para que DownloadManager trabaje
+      // en segundo plano. Este permiso solo habilita las notificaciones.
+      try {
+        await AppUpdateService.requestNotificationPermission();
+      } catch (permissionError) {
+        debugPrint('Permiso de notificaciones no concedido: $permissionError');
+      }
       final id = await AppUpdateService.enqueueBackgroundDownload(update);
       if (!mounted) return;
       setState(() => _downloadId = id);
