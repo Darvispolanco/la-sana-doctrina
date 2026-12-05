@@ -25,3 +25,6 @@ flutter:
   uses-material-design: true
   assets:
     - assets/defensa_doctrinal/
+    - assets/content/estudios/
+    - assets/content/evaluaciones/
+    - assets/content/diccionario/
