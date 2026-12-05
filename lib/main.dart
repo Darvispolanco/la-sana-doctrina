@@ -320,6 +320,34 @@ class InicioTab extends StatelessWidget {
       textAlign: TextAlign.center, style: TextStyle(color: Colors.black54, fontSize: 12)),
   ]);
 }
+class StudyCatalogStore {
+  static List<Study> current = List<Study>.of(studyCatalog);
+
+  static Future<List<Study>> loadUpdated() async {
+    final loaded = await Future.wait(studyCatalog.map((fallback) async {
+      try {
+        final raw = await ContentUpdateService.loadText(
+          'estudios/${fallback.number}.json',
+          fallbackAssetPath: 'assets/content/estudios/${fallback.number}.json',
+        );
+        final decoded = jsonDecode(raw);
+        if (decoded is! Map<String, dynamic>) return fallback;
+        final updated = Study.fromJson(decoded);
+        return updated.number == fallback.number &&
+                updated.title.trim().isNotEmpty &&
+                updated.sections.isNotEmpty
+            ? updated
+            : fallback;
+      } catch (error) {
+        debugPrint('Se conserva el estudio ${fallback.number}: $error');
+        return fallback;
+      }
+    }));
+    current = loaded;
+    return loaded;
+  }
+}
+
 class EstudiosTab extends StatefulWidget {
 const EstudiosTab({super.key});
 
@@ -329,12 +357,24 @@ State<EstudiosTab> createState() => _EstudiosTabState();
 }
 
 class _EstudiosTabState extends State<EstudiosTab> {
-String query = '';
+  String query = '';
+  List<Study> _studies = StudyCatalogStore.current;
 
-@override
-Widget build(BuildContext context) {
+  @override
+  void initState() {
+    super.initState();
+    _loadStudies();
+  }
+
+  Future<void> _loadStudies() async {
+    final updated = await StudyCatalogStore.loadUpdated();
+    if (mounted) setState(() => _studies = updated);
+  }
+
+  @override
+  Widget build(BuildContext context) {
 final normalizedQuery = _dictionarySortKey(query.trim());
-final filteredStudies = EstudiosTab.studies.where((study) {
+final filteredStudies = _studies.where((study) {
   final searchableText = _dictionarySortKey([
     study.number,
     study.title,
@@ -373,7 +413,7 @@ border: OutlineInputBorder(borderRadius: BorderRadius.circular(14)),
 ),
 const SizedBox(height: 12),
 Text(
-  '${filteredStudies.length} de ${EstudiosTab.studies.length} estudios',
+  '${filteredStudies.length} de ${_studies.length} estudios',
   style: const TextStyle(color: Colors.black54),
 ),
 const SizedBox(height: 8),
@@ -773,9 +813,35 @@ class DiccionarioTab extends StatefulWidget {
 class _DiccionarioTabState extends State<DiccionarioTab> {
   String query = '';
   String category = 'Todas';
+  List<DictionaryTerm> _terms = dictionaryTerms;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadDictionary();
+  }
+
+  Future<void> _loadDictionary() async {
+    try {
+      final raw = await ContentUpdateService.loadText(
+        'diccionario/terminos.json',
+        fallbackAssetPath: 'assets/content/diccionario/terminos.json',
+      );
+      final decoded = jsonDecode(raw) as Map<String, dynamic>;
+      final entries = (decoded['terms'] as List<dynamic>)
+          .map((entry) => DictionaryTerm.fromJson(
+                Map<String, dynamic>.from(entry as Map),
+              ))
+          .toList(growable: false);
+      if (entries.length < 600) throw const FormatException('Diccionario incompleto.');
+      if (mounted) setState(() => _terms = entries);
+    } catch (error) {
+      debugPrint('Se conserva el diccionario integrado: $error');
+    }
+  }
 
   List<String> get categories {
-    final values = dictionaryTerms.map((term) => term.category).toSet().toList()
+    final values = _terms.map((term) => term.category).toSet().toList()
       ..sort();
     return ['Todas', ...values];
   }
@@ -783,7 +849,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
   @override
   Widget build(BuildContext context) {
     final normalized = _dictionarySortKey(query.trim());
-    final filtered = dictionaryTerms.where((term) {
+    final filtered = _terms.where((term) {
       final matchesCategory = category == 'Todas' || term.category == category;
       final searchableText = _dictionarySortKey([
         term.term,
@@ -807,8 +873,8 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
         const SizedBox(height: 5),
         Text(
           normalized.isEmpty
-              ? '${dictionaryTerms.length} términos disponibles'
-              : '${filtered.length} resultados de ${dictionaryTerms.length} términos',
+              ? '${_terms.length} términos disponibles'
+              : '${filtered.length} resultados de ${_terms.length} términos',
           style: const TextStyle(color: Colors.black54),
         ),
         const SizedBox(height: 14),
@@ -1082,6 +1148,40 @@ class CuestionariosTab extends StatefulWidget {
 }
 
 class _CuestionariosTabState extends State<CuestionariosTab> {
+  List<QuizPack> _packs = quizPacks;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadEvaluations();
+  }
+
+  Future<void> _loadEvaluations() async {
+    final loaded = await Future.wait(quizPacks.map((fallback) async {
+      final slug = quizContentSlug(fallback.title);
+      try {
+        final raw = await ContentUpdateService.loadText(
+          'evaluaciones/$slug.json',
+          fallbackAssetPath: 'assets/content/evaluaciones/$slug.json',
+        );
+        final decoded = jsonDecode(raw);
+        if (decoded is! Map<String, dynamic>) return fallback;
+        final updated = QuizPack.fromJson(decoded);
+        final unique = uniqueQuizQuestions(updated.questions);
+        if (updated.title != fallback.title ||
+            updated.questions.length != 20 ||
+            unique.length != 20) {
+          return fallback;
+        }
+        return updated;
+      } catch (error) {
+        debugPrint('Se conserva la evaluación ${fallback.title}: $error');
+        return fallback;
+      }
+    }));
+    if (mounted) setState(() => _packs = loaded);
+  }
+
   QuizPack? selectedPack;
   int questionIndex = 0;
   int? selectedAnswer;
@@ -1186,7 +1286,7 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
           const SizedBox(height: 6),
           const Text('Selecciona una evaluación. Cada respuesta incluye explicación y referencias bíblicas.'),
           const SizedBox(height: 16),
-          for (final item in quizPacks)
+          for (final item in _packs)
             Card(
               child: ListTile(
                 leading: const CircleAvatar(
@@ -1328,7 +1428,7 @@ class GuardadosTab extends StatelessWidget {
   Widget build(BuildContext context) => ValueListenableBuilder<Set<String>>(
     valueListenable: SavedStudyStore.saved,
     builder: (context, saved, _) {
-      final mainItems = EstudiosTab.studies
+      final mainItems = StudyCatalogStore.current
           .where((study) => saved.contains(study.number))
           .toList();
       final defenseIds = saved.where((id) => id.startsWith('D-')).toSet();
