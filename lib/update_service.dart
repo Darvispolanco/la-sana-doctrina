@@ -9,6 +9,7 @@ import 'package:flutter/services.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:shorebird_code_push/shorebird_code_push.dart';
 
 class AppUpdateInfo {
   const AppUpdateInfo({
@@ -748,6 +749,210 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
                         ? Icons.download
                         : Icons.refresh,
               ),
+              label: Text(buttonLabel),
+              style: FilledButton.styleFrom(
+                backgroundColor: navy,
+                foregroundColor: Colors.white,
+                padding: const EdgeInsets.symmetric(vertical: 13),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+
+/// Comprueba y descarga parches Dart publicados para la versión Shorebird instalada.
+/// No descarga APK ni solicita reinstalar la aplicación.
+class ShorebirdPatchTile extends StatefulWidget {
+  const ShorebirdPatchTile({super.key});
+
+  @override
+  State<ShorebirdPatchTile> createState() => _ShorebirdPatchTileState();
+}
+
+class _ShorebirdPatchTileState extends State<ShorebirdPatchTile> {
+  final ShorebirdUpdater _updater = ShorebirdUpdater();
+  bool _checking = false;
+  bool _downloading = false;
+  bool _available = false;
+  bool _restartRequired = false;
+  int? _currentPatch;
+  int? _nextPatch;
+  String _message = 'Comprueba si hay una actualización parcial disponible.';
+
+  @override
+  void initState() {
+    super.initState();
+    _readPatchState();
+  }
+
+  Future<void> _readPatchState() async {
+    if (!_updater.isAvailable) {
+      if (mounted) {
+        setState(() {
+          _message = 'Esta instalación todavía no incluye el actualizador Shorebird. Se necesita instalar una vez la versión base compatible; después recibirá parches parciales sin reinstalar el APK.';
+        });
+      }
+      return;
+    }
+    try {
+      final current = await _updater.readCurrentPatch();
+      final next = await _updater.readNextPatch();
+      if (!mounted) return;
+      setState(() {
+        _currentPatch = current?.number;
+        _nextPatch = next?.number;
+        _restartRequired = current?.number != next?.number;
+        if (_restartRequired) {
+          _message = 'El parche ${next?.number ?? 'base'} está preparado. Cierra completamente y vuelve a abrir la aplicación para aplicarlo.';
+        }
+      });
+    } catch (error) {
+      debugPrint('No se pudo leer el estado del parche Shorebird: $error');
+    }
+  }
+
+  Future<void> _checkPatch() async {
+    if (_checking || _downloading) return;
+    if (!_updater.isAvailable) {
+      setState(() {
+        _message = 'Esta instalación no es compatible con parches parciales. Instala una vez la versión base compatible de La Sana Doctrina.';
+      });
+      return;
+    }
+    setState(() {
+      _checking = true;
+      _message = 'Comprobando parches parciales…';
+      _available = false;
+    });
+    try {
+      final status = await _updater.checkForUpdate();
+      if (!mounted) return;
+      switch (status) {
+        case UpdateStatus.outdated:
+          setState(() {
+            _available = true;
+            _message = 'Hay una actualización parcial disponible. Puedes descargarla ahora.';
+          });
+          break;
+        case UpdateStatus.restartRequired:
+          await _readPatchState();
+          if (mounted) {
+            setState(() {
+              _restartRequired = true;
+              _message = 'Hay un parche descargado y listo. Cierra completamente y vuelve a abrir la aplicación para aplicarlo.';
+            });
+          }
+          break;
+        case UpdateStatus.upToDate:
+          setState(() {
+            _message = 'La aplicación está actualizada. No hay parches parciales pendientes.';
+          });
+          break;
+        case UpdateStatus.unavailable:
+          setState(() {
+            _message = 'El actualizador no está disponible en esta instalación. Instala una vez la versión base compatible.';
+          });
+          break;
+      }
+    } catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _message = 'No se pudo comprobar el parche. Verifica tu conexión e inténtalo de nuevo.';
+      });
+      debugPrint('Error comprobando parche Shorebird: $error');
+    } finally {
+      if (mounted) setState(() => _checking = false);
+    }
+  }
+
+  Future<void> _downloadPatch() async {
+    if (_downloading || !_available) return;
+    setState(() {
+      _downloading = true;
+      _message = 'Descargando y verificando la actualización parcial…';
+    });
+    try {
+      await _updater.update();
+      final current = await _updater.readCurrentPatch();
+      final next = await _updater.readNextPatch();
+      if (!mounted) return;
+      setState(() {
+        _currentPatch = current?.number;
+        _nextPatch = next?.number;
+        _available = false;
+        _restartRequired = current?.number != next?.number;
+        _message = _restartRequired
+            ? 'Parche descargado correctamente. Cierra completamente y vuelve a abrir la aplicación para aplicar los cambios.'
+            : 'La comprobación terminó. No hay un parche nuevo pendiente de reinicio.';
+      });
+    } catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _message = 'No se pudo descargar el parche. La aplicación conserva su versión actual; inténtalo de nuevo con conexión.';
+      });
+      debugPrint('Error descargando parche Shorebird: $error');
+    } finally {
+      if (mounted) setState(() => _downloading = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    const navy = Color(0xFF14243A);
+    final buttonLabel = _checking
+        ? 'Comprobando…'
+        : _downloading
+            ? 'Descargando parche…'
+            : _available
+                ? 'Descargar actualización parcial'
+                : _restartRequired
+                    ? 'Comprobar estado del parche'
+                    : 'Comprobar actualizaciones parciales';
+
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Row(
+              children: [
+                const Icon(Icons.system_update_alt, color: navy, size: 27),
+                const SizedBox(width: 10),
+                const Expanded(
+                  child: Text(
+                    'Parche parcial de código',
+                    style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+                  ),
+                ),
+                if (_currentPatch != null)
+                  Text(
+                    'Parche $_currentPatch',
+                    style: const TextStyle(fontSize: 12, color: Colors.black54),
+                  ),
+              ],
+            ),
+            const SizedBox(height: 10),
+            Text(
+              _message,
+              style: const TextStyle(fontSize: 13, color: Colors.black54),
+            ),
+            if (_downloading) ...[
+              const SizedBox(height: 10),
+              const LinearProgressIndicator(),
+            ],
+            const SizedBox(height: 12),
+            FilledButton.icon(
+              onPressed: _checking || _downloading
+                  ? null
+                  : _available
+                      ? _downloadPatch
+                      : _checkPatch,
+              icon: Icon(_available ? Icons.download : Icons.refresh),
               label: Text(buttonLabel),
               style: FilledButton.styleFrom(
                 backgroundColor: navy,
