@@ -74,6 +74,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     final spans = <TextSpan>[];
     var cursor = 0;
     for (final match in _referencePattern.allMatches(widget.text)) {
+      final prefix = match.group(1)!;
       final referenceStart = match.start + prefix.length;
       if (referenceStart > cursor) {
         spans.add(TextSpan(text: widget.text.substring(cursor, referenceStart)));
