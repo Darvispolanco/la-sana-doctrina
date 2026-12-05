@@ -306,7 +306,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       ),
       content: SizedBox(
         width: double.maxFinite,
-        height: height * 0.86,
+        height: height * 0.74,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -329,7 +329,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
             ),
             const SizedBox(height: 8),
             SizedBox(
-              height: height * 0.27,
+              height: height * 0.22,
               child: Container(
                 width: double.infinity,
                 padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
