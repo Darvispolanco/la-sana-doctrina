@@ -115,6 +115,42 @@ add_file(
     f"{len(terms)} términos teológicos",
 )
 
+
+# Las dos piezas editoriales que se muestran dentro de Acerca de pueden
+# actualizarse individualmente. El icono del launcher sigue requiriendo APK.
+BRAND_SOURCE = ROOT / "assets" / "brand"
+PROFILE_OUTPUT = OUTPUT / "perfil"
+PROFILE_OUTPUT.mkdir(parents=True, exist_ok=True)
+for filename, title, description in [
+    (
+        "perfil-la-sana-doctrina.svg",
+        "Imagen de perfil",
+        "Emblema de identidad visual de La Sana Doctrina",
+    ),
+    (
+        "la-sana-doctrina-portada.svg",
+        "Portada de La Sana Doctrina",
+        "Portada editorial de la aplicación",
+    ),
+]:
+    source = BRAND_SOURCE / filename
+    if not source.is_file():
+        raise SystemExit(f"Falta el recurso de identidad visual: {filename}")
+    data = source.read_bytes()
+    if b"<svg" not in data[:512]:
+        raise SystemExit(f"El recurso de identidad visual no es un SVG válido: {filename}")
+    target = PROFILE_OUTPUT / filename
+    target.write_bytes(data)
+    add_file(
+        f"perfil/{filename}",
+        data,
+        f"profile_{filename.removesuffix('.svg')}",
+        "perfil",
+        title,
+        description,
+    )
+
+
 manifest = {
     "schemaVersion": 2,
     "contentVersion": hashlib.sha256(
