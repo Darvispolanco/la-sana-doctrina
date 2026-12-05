@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'dart:typed_data';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/gestures.dart';
+import 'package:webview_flutter/webview_flutter.dart';
 import 'package:flutter/services.dart';
 import 'update_service.dart';
 import 'content_update_service.dart';
@@ -19,6 +21,262 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 const bool adsEnabled = bool.fromEnvironment('ENABLE_ADS', defaultValue: true);
 const bool githubUpdaterEnabled = bool.fromEnvironment('ENABLE_GITHUB_UPDATER', defaultValue: false);
 const bool contentUpdatesEnabled = bool.fromEnvironment('ENABLE_CONTENT_UPDATES', defaultValue: true);
+
+/// Convierte las referencias bíblicas reconocidas en enlaces accesibles.
+/// La lectura íntegra se consulta en RVR1960 dentro de una ventana integrada.
+class BibleReferenceText extends StatefulWidget {
+  const BibleReferenceText({
+    super.key,
+    required this.text,
+    this.style,
+    this.contextText = '',
+    this.textAlign = TextAlign.start,
+  });
+
+  final String text;
+  final TextStyle? style;
+  final String contextText;
+  final TextAlign textAlign;
+
+  @override
+  State<BibleReferenceText> createState() => _BibleReferenceTextState();
+}
+
+class _BibleReferenceTextState extends State<BibleReferenceText> {
+  static final RegExp _referencePattern = RegExp(
+    r'(?<![A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
+    r'1\\s*Samuel|2\\s*Samuel|1\\s*Reyes|2\\s*Reyes|1\\s*Crónicas|2\\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
+    r'Eclesiastés|Cantar de los Cantares|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|'
+    r'Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|'
+    r'1\\s*Corintios|2\\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\\s*Tesalonicenses|2\\s*Tesalonicenses|'
+    r'1\\s*Timoteo|2\\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\\s*Pedro|2\\s*Pedro|1\\s*Juan|2\\s*Juan|3\\s*Juan|Judas|Apocalipsis)'
+    r'\\s+\\d{1,3}:\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?(?:,\\s*\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)?)(?![A-Za-z0-9])',
+    caseSensitive: false,
+  );
+
+  final List<TapGestureRecognizer> _recognizers = [];
+
+  @override
+  void dispose() {
+    for (final recognizer in _recognizers) {
+      recognizer.dispose();
+    }
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    for (final recognizer in _recognizers) {
+      recognizer.dispose();
+    }
+    _recognizers.clear();
+
+    final spans = <TextSpan>[];
+    var cursor = 0;
+    for (final match in _referencePattern.allMatches(widget.text)) {
+      if (match.start > cursor) {
+        spans.add(TextSpan(text: widget.text.substring(cursor, match.start)));
+      }
+      final reference = match.group(1)!;
+      final recognizer = TapGestureRecognizer()
+        ..onTap = () => showDialog<void>(
+          context: context,
+          builder: (_) => BiblePassageDialog(
+            reference: reference,
+            contextText: widget.contextText,
+          ),
+        );
+      _recognizers.add(recognizer);
+      spans.add(TextSpan(
+        text: reference,
+        style: const TextStyle(
+          color: Color(0xFF8A6725),
+          decoration: TextDecoration.underline,
+          decorationStyle: TextDecorationStyle.dotted,
+          fontWeight: FontWeight.w700,
+        ),
+        recognizer: recognizer,
+      ));
+      cursor = match.end;
+    }
+    if (cursor < widget.text.length) {
+      spans.add(TextSpan(text: widget.text.substring(cursor)));
+    }
+
+    return RichText(
+      textAlign: widget.textAlign,
+      text: TextSpan(
+        style: widget.style ?? DefaultTextStyle.of(context).style,
+        children: spans,
+      ),
+    );
+  }
+}
+
+class BiblePassageDialog extends StatefulWidget {
+  const BiblePassageDialog({
+    super.key,
+    required this.reference,
+    required this.contextText,
+  });
+
+  final String reference;
+  final String contextText;
+
+  @override
+  State<BiblePassageDialog> createState() => _BiblePassageDialogState();
+}
+
+class _BiblePassageDialogState extends State<BiblePassageDialog> {
+  late final WebViewController _controller;
+  bool _loading = true;
+  bool _failed = false;
+
+  @override
+  void initState() {
+    super.initState();
+    final passageUri = Uri.https(
+      'www.biblegateway.com',
+      '/passage/',
+      <String, String>{
+        'search': widget.reference,
+        'version': 'RVR1960',
+      },
+    );
+    _controller = WebViewController()
+      ..setJavaScriptMode(JavaScriptMode.unrestricted)
+      ..setNavigationDelegate(NavigationDelegate(
+        onPageFinished: (_) {
+          if (mounted) setState(() => _loading = false);
+        },
+        onWebResourceError: (error) {
+          if (error.isForMainFrame == true && mounted) {
+            setState(() {
+              _loading = false;
+              _failed = true;
+            });
+          }
+        },
+      ))
+      ..loadRequest(passageUri);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final height = MediaQuery.of(context).size.height;
+    return AlertDialog(
+      insetPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 20),
+      titlePadding: const EdgeInsets.fromLTRB(20, 18, 12, 8),
+      contentPadding: const EdgeInsets.fromLTRB(12, 4, 12, 12),
+      title: Row(
+        children: [
+          const Icon(Icons.menu_book_rounded, color: Color(0xFF14243A)),
+          const SizedBox(width: 9),
+          Expanded(
+            child: Text(
+              widget.reference,
+              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+            ),
+          ),
+          IconButton(
+            tooltip: 'Cerrar',
+            onPressed: () => Navigator.of(context).pop(),
+            icon: const Icon(Icons.close),
+          ),
+        ],
+      ),
+      content: SizedBox(
+        width: double.maxFinite,
+        height: height * 0.72,
+        child: Column(
+          children: [
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              decoration: BoxDecoration(
+                color: const Color(0xFFEFE9DC),
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: const Text(
+                'LECTURA BÍBLICA · REINA-VALERA 1960',
+                style: TextStyle(
+                  color: Color(0xFF14243A),
+                  fontSize: 11,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: .5,
+                ),
+              ),
+            ),
+            const SizedBox(height: 8),
+            Expanded(
+              flex: 6,
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(10),
+                child: Stack(
+                  children: [
+                    if (!_failed) WebViewWidget(controller: _controller),
+                    if (_loading)
+                      const ColoredBox(
+                        color: Color(0xFFF7F5F0),
+                        child: Center(child: CircularProgressIndicator()),
+                      ),
+                    if (_failed)
+                      Container(
+                        color: const Color(0xFFF7F5F0),
+                        alignment: Alignment.center,
+                        padding: const EdgeInsets.all(18),
+                        child: const Text(
+                          'No se pudo cargar el pasaje. Comprueba tu conexión e inténtalo de nuevo.',
+                          textAlign: TextAlign.center,
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            ),
+            if (widget.contextText.trim().isNotEmpty) ...[
+              const SizedBox(height: 10),
+              Expanded(
+                flex: 4,
+                child: Container(
+                  width: double.infinity,
+                  padding: const EdgeInsets.all(12),
+                  decoration: BoxDecoration(
+                    color: const Color(0xFFF7F5F0),
+                    border: Border.all(color: const Color(0xFFE3D9C5)),
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: SingleChildScrollView(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const Text(
+                          'CONTEXTO Y EXPLICACIÓN DEL ESTUDIO',
+                          style: TextStyle(
+                            color: Color(0xFF14243A),
+                            fontSize: 11,
+                            fontWeight: FontWeight.w800,
+                            letterSpacing: .35,
+                          ),
+                        ),
+                        const SizedBox(height: 6),
+                        Text(
+                          widget.contextText,
+                          style: const TextStyle(fontSize: 13, height: 1.45),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 
 final ValueNotifier<bool> privacyOptionsRequired = ValueNotifier<bool>(false);
 
@@ -889,7 +1147,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(term.definition),
+                        BibleReferenceText(text: term.definition, contextText: term.context, style: const TextStyle(fontSize: 14, height: 1.55)), 
                         if (term.context.isNotEmpty || baseDictionaryContexts.containsKey(term.term)) ...[
                           const SizedBox(height: 10),
                           const Text(
@@ -897,11 +1155,12 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                             style: TextStyle(fontWeight: FontWeight.w700),
                           ),
                           const SizedBox(height: 4),
-                          Text(term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!),
+                          BibleReferenceText(text: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!, contextText: term.definition),
                         ],
                         const SizedBox(height: 9),
-                        Text(
-                          'Referencias bíblicas: ' + term.references,
+                        BibleReferenceText(
+                          text: 'Referencias bíblicas: ' + term.references,
+                          contextText: term.definition + '\n' + term.context,
                           style: const TextStyle(
                             color: Color(0xFF14243A),
                             fontWeight: FontWeight.w600,
@@ -1062,7 +1321,7 @@ class DefensaStudyDetailPage extends StatelessWidget {
             color: Color(0xFF14243A)))));
       } else {
         final paragraph = line.replaceAll('**','').replaceAll(RegExp(r'^[-*]\s+'), '• ');
-        widgets.add(SelectableText(paragraph, style: const TextStyle(fontSize: 15, height: 1.6)));
+        widgets.add(BibleReferenceText(text: paragraph, contextText: paragraph, style: const TextStyle(fontSize: 15, height: 1.6)));
       }
     }
     return widgets;
@@ -1215,10 +1474,11 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
             Text('Tu respuesta: $selectedText'),
             Text('Respuesta correcta: ${question.options[question.correctIndex]}'),
             const SizedBox(height: 8),
-            Text(question.explanation),
+            BibleReferenceText(text: question.explanation, contextText: question.explanation),
             const SizedBox(height: 6),
-            Text(
-              'Lee: ${question.references}',
+            BibleReferenceText(
+              text: 'Lee: ${question.references}',
+              contextText: question.explanation,
               style: const TextStyle(
                 fontWeight: FontWeight.w600,
                 color: Color(0xFF14243A),
@@ -1359,7 +1619,7 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
                   const SizedBox(height: 6),
                   Text(question.explanation),
                   const SizedBox(height: 8),
-                  Text('Lee: ' + question.references, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF14243A))),
+                  BibleReferenceText(text: 'Lee: ' + question.references, contextText: question.explanation, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF14243A))),
                 ],
               ),
             ),
