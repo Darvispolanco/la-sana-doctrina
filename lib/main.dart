@@ -318,9 +318,8 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
         .trim();
     Map<String, dynamic>? curatedCommentary;
     try {
-      final commentarySource = await ContentUpdateService.loadText(
-        'exegesis/passage_commentaries.json',
-        fallbackAssetPath: 'assets/exegesis/passage_commentaries.json',
+      final commentarySource = await rootBundle.loadString(
+        'assets/exegesis/passage_commentaries.json',
       );
       final corpus = jsonDecode(commentarySource) as Map<String, dynamic>;
       final commentaries = corpus['commentaries'] as Map<String, dynamic>;
