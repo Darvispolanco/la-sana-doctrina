@@ -75,4 +75,33 @@ void main() {
     );
   });
 
+
+  testWidgets('Cantar de los Cantares abre también el contexto inmediato',
+      (tester) async {
+    tester.view.physicalSize = const Size(1080, 1920);
+    tester.view.devicePixelRatio = 1;
+
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: Center(
+            child: BibleReferenceText(
+              text: 'Consulta Cantar de los Cantares 2:1.',
+              contextText: 'Cantar de los Cantares 2:1 describe una imagen poética.',
+            ),
+          ),
+        ),
+      ),
+    );
+
+    await tester.tap(find.textContaining('Consulta Cantar de los Cantares 2:1'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Cantar de los Cantares 2:1'), findsOneWidget);
+    expect(
+      find.text('No se pudo completar el análisis contextual de esta cita.'),
+      findsNothing,
+    );
+  });
+
 }
