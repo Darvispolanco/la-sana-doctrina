@@ -71,7 +71,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
     r'Eclesiastés|Cantar de los Cantares|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|'
     r'Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|'
-    r'Gn|Gen|Ex|Lv|Nm|Num|Dt|Jos|Jue|Rt|1\\s*S|2\\s*S|1\\s*R|2\\s*R|1\\s*Cr|2\\s*Cr|Neh|Est|Sal|Pr|Prov|Ec|Cnt|Is|Jer|Ez|Dn|Os|Jl|Am|Abd|Jon|Mi|Nah|Hab|Sof|Hag|Zac|Mal|Mt|Mr|Lc|Jn|Hch|Ro|1\\s*Co|2\\s*Co|Ga|Gá|Ef|Fil|Flp|Col|1\\s*Ts|2\\s*Ts|1\\s*Ti|2\\s*Ti|Tit|Flm|He|Stg|1\\s*P|2\\s*P|1\\s*Jn|2\\s*Jn|3\\s*Jn|Jud|Ap|'
+    r'Gn|Gen|Ex|Lv|Nm|Num|Dt|Jos|Jue|Rt|1\s*S|2\s*S|1\s*R|2\s*R|1\s*Cr|2\s*Cr|Neh|Est|Sal|Pr|Prov|Ec|Cnt|Is|Jer|Ez|Dn|Os|Jl|Am|Abd|Jon|Mi|Nah|Hab|Sof|Hag|Zac|Mal|Mt|Mr|Lc|Jn|Hch|Ro|1\s*Co|2\s*Co|Ga|Gá|Ef|Fil|Flp|Col|1\s*Ts|2\s*Ts|1\s*Ti|2\s*Ti|Tit|Flm|He|Stg|1\s*P|2\s*P|1\s*Jn|2\s*Jn|3\s*Jn|Jud|Ap|'
     r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
     r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
     r'\s+\d{1,3}:\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*)(?![A-Za-z0-9])',
@@ -223,7 +223,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   String _normalizeBook(String value) => value.toLowerCase()
       .replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i')
       .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u')
-      .replaceAll(RegExp(r'\\s+'), ' ').trim();
+      .replaceAll(RegExp(r'\s+'), ' ').trim();
 
   String _canonicalBookAlias(String value) {
     final key = _normalizeBook(value);
