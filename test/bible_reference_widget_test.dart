@@ -40,4 +40,39 @@ void main() {
       reason: 'La referencia Juan 1:1-3 debe mostrar el texto de Juan 1.',
     );
   });
+
+  testWidgets('reconoce listas de versículos con varias comas',
+      (tester) async {
+    await tester.view.physicalSize = const Size(1080, 1920);
+    await tester.view.devicePixelRatio = 1;
+
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: Center(
+            child: BibleReferenceText(
+              text: 'Consulta Juan 14:16-17,26,28-29.',
+              contextText: 'Juan 14:16-17,26,28-29 reúne varias promesas de Jesús.',
+            ),
+          ),
+        ),
+      ),
+    );
+
+    await tester.tap(find.textContaining('Consulta Juan 14:16-17,26,28-29'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Juan 14:16-17,26,28-29'), findsOneWidget);
+    final passageTexts = tester.widgetList<SelectableText>(
+      find.byType(SelectableText),
+    );
+    expect(
+      passageTexts.any((widget) =>
+          (widget.data ?? '').contains('Consolador') &&
+          (widget.data ?? '').contains('antes que se haga')),
+      isTrue,
+      reason: 'Debe incluir los versículos enumerados después de cada coma.',
+    );
+  });
+
 }
