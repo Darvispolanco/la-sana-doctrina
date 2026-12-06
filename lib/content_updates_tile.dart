@@ -23,7 +23,6 @@ class _ContentUpdatesTileState extends State<ContentUpdatesTile> {
         'perfil' => 'Perfil e identidad visual',
         'exegesis' => 'Exégesis bíblica',
         'biblia' => 'Biblia sin conexión',
-        'biblia' => 'Biblia sin conexión',
         _ => category,
       };
 
