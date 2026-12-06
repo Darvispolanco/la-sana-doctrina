@@ -22,47 +22,36 @@ export 'quiz_data.dart';
 const MethodChannel _appSharingChannel =
     MethodChannel('com.lasanadoctrina/app_updates');
 
-Future<void> _shareInstalledApp(BuildContext context) async {
+Future<void> _downloadLatestApk(BuildContext context) async {
   try {
-    final paths = await _appSharingChannel.invokeListMethod<String>('getInstalledApkPaths');
-    if (paths == null || paths.isEmpty) {
-      throw PlatformException(code: 'APK_NOT_FOUND', message: 'Android no devolvió los archivos de instalación.');
-    }
-    final files = paths.where((path) => path.isNotEmpty && path.endsWith('.apk'))
-        .map((path) => XFile(path, mimeType: 'application/vnd.android.package-archive'))
-        .toList(growable: false);
-    if (files.isEmpty) {
-      throw PlatformException(code: 'APK_NOT_FOUND', message: 'No se encontraron archivos APK instalados.');
-    }
-    await SharePlus.instance.share(ShareParams(
-      files: files,
-      subject: 'La Sana Doctrina · Aplicación instalada',
-      text: files.length == 1
-          ? 'Instalador de La Sana Doctrina.'
-          : 'Instalación dividida de La Sana Doctrina. Comparte todos los archivos juntos para conservar el paquete completo.',
-    ));
-  } catch (error, stackTrace) {
-    debugPrint('No se pudo compartir la aplicación instalada: $error');
-    debugPrintStack(stackTrace: stackTrace);
+    await _appSharingChannel.invokeMethod<void>('openLatestApkDownload');
+  } on PlatformException catch (error) {
+    debugPrint('No se pudo abrir la descarga de la APK: $error');
     if (!context.mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(content: Text('No se pudo preparar el instalador de la aplicación.')),
+      const SnackBar(content: Text('No se pudo abrir la descarga directa.')),
     );
   }
 }
 
-Future<void> _shareApp(BuildContext context) async {
+Future<void> _installApp(BuildContext context) async {
   await showModalBottomSheet<void>(
     context: context,
     showDragHandle: true,
     builder: (sheetContext) => SafeArea(
       child: Column(mainAxisSize: MainAxisSize.min, children: [
-        const ListTile(title: Text('Compartir La Sana Doctrina'), subtitle: Text('Elige cómo obtener o enviar la aplicación.')),
+        const ListTile(
+          title: Text('Instalar La Sana Doctrina'),
+          subtitle: Text('Descarga el instalador completo de la aplicación.'),
+        ),
         ListTile(
-          leading: const Icon(Icons.ios_share_rounded),
-          title: const Text('Compartir aplicación instalada'),
-          subtitle: const Text('Envía los archivos de instalación mediante una aplicación compatible.'),
-          onTap: () { Navigator.of(sheetContext).pop(); _shareInstalledApp(context); },
+          leading: const Icon(Icons.download_rounded),
+          title: const Text('Descargar APK directa'),
+          subtitle: const Text('Obtén la versión completa desde GitHub.'),
+          onTap: () {
+            Navigator.of(sheetContext).pop();
+            _downloadLatestApk(context);
+          },
         ),
         const SizedBox(height: 8),
       ]),
@@ -903,8 +892,8 @@ MaterialPageRoute(builder: (_) => const AboutPage()),
 ),
 IconButton(
 tooltip: 'Compartir aplicación',
-icon: const Icon(Icons.share_outlined),
-onPressed: () => _shareApp(context),
+icon: const Icon(Icons.download_rounded),
+onPressed: () => _installApp(context),
 ),
 ],
 ),
@@ -2414,7 +2403,7 @@ class AboutPage extends StatelessWidget {
             child: FilledButton.icon(
               onPressed: () => _shareApp(context),
               icon: const Icon(Icons.share_outlined),
-              label: const Text('Compartir La Sana Doctrina'),
+              label: const Text('Instalar La Sana Doctrina'),
               style: FilledButton.styleFrom(
                 backgroundColor: _navy,
                 foregroundColor: Colors.white,
