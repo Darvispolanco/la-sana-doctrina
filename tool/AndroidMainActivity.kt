@@ -56,16 +56,6 @@ class MainActivity : FlutterActivity() {
                         }
                     }
 
-                    "openLatestApkDownload" -> {
-                        try {
-                            val uri = Uri.parse("https://github.com/Darvispolanco/la-sana-doctrina/releases/latest/download/LaSanaDoctrina-latest.apk")
-                            startActivity(Intent(Intent.ACTION_VIEW, uri))
-                            result.success(null)
-                        } catch (error: Exception) {
-                            result.error("APK_DOWNLOAD_FAILED", error.message, null)
-                        }
-                    }
-
                     "canInstallPackages" -> {
                         result.success(
                             Build.VERSION.SDK_INT < Build.VERSION_CODES.O ||
