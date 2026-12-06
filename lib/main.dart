@@ -303,7 +303,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     }
 
     if (selectedBook == null) {
-      for (final entry of aliases.entries) {
+      for (final entry in aliases.entries) {
         if (normalized.startsWith(entry.key + ' ')) {
           selectedBook = books.firstWhere((book) => book['name'] == entry.value);
           passagePart = reference.substring(entry.key.length).trim();
@@ -350,7 +350,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
         (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
     final selected =
         verses.where((verse) => wanted.contains(verse['number'] as int)).toList();
-    if (selected.isEmpty) {
+    if (selected.isEmpty || selected.length != wanted.length) {
       return 'No se encontraron esos versículos en la RV1909.';
     }
 
@@ -394,7 +394,9 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     }
     final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
     final selected = verses.where((v) => wanted.contains(v['number'] as int)).toList();
-    if (selected.isEmpty) throw FormatException('No se encontraron los versículos solicitados.');
+    if (selected.isEmpty || selected.length != wanted.length) {
+      throw FormatException('La referencia contiene versículos inexistentes o incompletos en la RV1909.');
+    }
     final normalizedReference = _normalizeBook(reference)
         .replaceAll(RegExp(r'\s+'), ' ')
         .replaceAll('–', '-')
