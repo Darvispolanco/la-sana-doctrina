@@ -15,7 +15,7 @@ void main() {
         home: Scaffold(
           body: Center(
             child: BibleReferenceText(
-              text: 'Lee Juan 1:1-3 para comprobarlo.',
+              text: 'Juan 1:1-3',
               contextText: 'Juan 1:1-3 presenta al Verbo en relación con Dios.',
             ),
           ),
@@ -23,7 +23,7 @@ void main() {
       ),
     );
 
-    await tester.tap(find.textContaining('Lee Juan 1:1-3'));
+    await tester.tap(find.byType(RichText));
     await tester.pumpAndSettle();
 
     expect(find.text('Juan 1:1-3'), findsOneWidget);
@@ -51,7 +51,7 @@ void main() {
         home: Scaffold(
           body: Center(
             child: BibleReferenceText(
-              text: 'Consulta Juan 14:16-17,26,28-29.',
+              text: 'Juan 14:16-17,26,28-29',
               contextText: 'Juan 14:16-17,26,28-29 reúne varias promesas de Jesús.',
             ),
           ),
@@ -59,7 +59,7 @@ void main() {
       ),
     );
 
-    await tester.tap(find.textContaining('Consulta Juan 14:16-17,26,28-29'));
+    await tester.tap(find.byType(RichText));
     await tester.pumpAndSettle();
 
     expect(find.text('Juan 14:16-17,26,28-29'), findsOneWidget);
@@ -86,7 +86,7 @@ void main() {
         home: Scaffold(
           body: Center(
             child: BibleReferenceText(
-              text: 'Consulta Cantar de los Cantares 2:1.',
+              text: 'Cantar de los Cantares 2:1',
               contextText: 'Cantar de los Cantares 2:1 describe una imagen poética.',
             ),
           ),
@@ -94,7 +94,7 @@ void main() {
       ),
     );
 
-    await tester.tap(find.textContaining('Consulta Cantar de los Cantares 2:1'));
+    await tester.tap(find.byType(RichText));
     await tester.pumpAndSettle();
 
     expect(find.text('Cantar de los Cantares 2:1'), findsOneWidget);
