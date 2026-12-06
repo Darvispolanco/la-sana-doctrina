@@ -22,18 +22,6 @@ export 'quiz_data.dart';
 const MethodChannel _appSharingChannel =
     MethodChannel('com.lasanadoctrina/app_updates');
 
-Future<void> _downloadLatestApk(BuildContext context) async {
-  try {
-    await _appSharingChannel.invokeMethod<void>('openLatestApkDownload');
-  } on PlatformException catch (error) {
-    debugPrint('No se pudo abrir la descarga de la APK: $error');
-    if (!context.mounted) return;
-    ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(content: Text('No se pudo abrir la descarga directa.')),
-    );
-  }
-}
-
 Future<void> _shareInstalledApp(BuildContext context) async {
   try {
     final paths = await _appSharingChannel.invokeListMethod<String>('getInstalledApkPaths');
@@ -70,12 +58,6 @@ Future<void> _shareApp(BuildContext context) async {
     builder: (sheetContext) => SafeArea(
       child: Column(mainAxisSize: MainAxisSize.min, children: [
         const ListTile(title: Text('Compartir La Sana Doctrina'), subtitle: Text('Elige cómo obtener o enviar la aplicación.')),
-        ListTile(
-          leading: const Icon(Icons.download_rounded),
-          title: const Text('Descargar APK directa'),
-          subtitle: const Text('Abre la descarga de la versión completa.'),
-          onTap: () { Navigator.of(sheetContext).pop(); _downloadLatestApk(context); },
-        ),
         ListTile(
           leading: const Icon(Icons.ios_share_rounded),
           title: const Text('Compartir aplicación instalada'),
