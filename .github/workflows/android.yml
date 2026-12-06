@@ -62,7 +62,7 @@ jobs:
           cache: true
 
       - name: Setup Shorebird when the app is initialized
-        if: hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != ''
+        if: github.event_name == 'workflow_dispatch' && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != ''
         uses: shorebirdtech/setup-shorebird@v1
         with:
           cache: true
