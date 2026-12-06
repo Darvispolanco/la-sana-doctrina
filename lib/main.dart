@@ -2399,8 +2399,8 @@ class AboutPage extends StatelessWidget {
           SizedBox(
             width: double.infinity,
             child: FilledButton.icon(
-              onPressed: () => _shareApp(context),
-              icon: const Icon(Icons.share_outlined),
+              onPressed: () => _installApp(context),
+              icon: const Icon(Icons.download_rounded),
               label: const Text('Instalar La Sana Doctrina'),
               style: FilledButton.styleFrom(
                 backgroundColor: _navy,
