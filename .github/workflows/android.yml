@@ -422,7 +422,6 @@ jobs:
           BUILD_TOOLS="$(find "$SDK_ROOT/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)"
           test -x "$BUILD_TOOLS/apksigner"
           APK="build/app/outputs/flutter-apk/app-debug.apk"
-          if [ "${SHOREBIRD_RELEASE_BUILD:-false}" = "true" ]; then APK="build/app/outputs/flutter-apk/app-release.apk"; fi
           test -s "$APK"
           "$BUILD_TOOLS/apksigner" verify --verbose --print-certs "$APK"
 
@@ -435,7 +434,6 @@ jobs:
           AAPT="$BUILD_TOOLS/aapt"
           test -x "$AAPT"
           APK="build/app/outputs/flutter-apk/app-debug.apk"
-          if [ "${SHOREBIRD_RELEASE_BUILD:-false}" = "true" ]; then APK="build/app/outputs/flutter-apk/app-release.apk"; fi
           test -s "$APK"
           for APK in "$APK"; do
             test -s "$APK"
@@ -468,8 +466,8 @@ jobs:
             )
           fi
 
-      - name: Upload distributable APK
-        if: github.event_name != 'workflow_dispatch' || inputs.operation != 'patch'
+      - name: Upload distributable APK (PR validation only)
+        if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v6
         with:
           name: LaSanaDoctrina-v0.1.0-build${{ github.run_number }}-${{ github.run_id }}-apk
