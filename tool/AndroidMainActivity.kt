@@ -40,6 +40,32 @@ class MainActivity : FlutterActivity() {
                         }
                     }
 
+                    "getInstalledApkPaths" -> {
+                        try {
+                            val appInfo = packageManager.getApplicationInfo(packageName, 0)
+                            val paths = mutableListOf<String>()
+                            if (appInfo.sourceDir.isNotBlank()) paths.add(appInfo.sourceDir)
+                            appInfo.splitSourceDirs?.filter { it.isNotBlank() }?.let { paths.addAll(it) }
+                            if (paths.isEmpty()) {
+                                result.error("APK_NOT_FOUND", "No se encontraron archivos APK instalados.", null)
+                            } else {
+                                result.success(paths.distinct())
+                            }
+                        } catch (error: Exception) {
+                            result.error("APK_EXPORT_FAILED", error.message, null)
+                        }
+                    }
+
+                    "openLatestApkDownload" -> {
+                        try {
+                            val uri = Uri.parse("https://github.com/Darvispolanco/la-sana-doctrina/releases/latest/download/LaSanaDoctrina-latest.apk")
+                            startActivity(Intent(Intent.ACTION_VIEW, uri))
+                            result.success(null)
+                        } catch (error: Exception) {
+                            result.error("APK_DOWNLOAD_FAILED", error.message, null)
+                        }
+                    }
+
                     "canInstallPackages" -> {
                         result.success(
                             Build.VERSION.SDK_INT < Build.VERSION_CODES.O ||

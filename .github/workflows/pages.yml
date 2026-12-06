@@ -8,6 +8,7 @@ on:
       - 'docs/**'
       - 'assets/defensa_doctrinal/**'
       - 'assets/brand/**'
+      - 'assets/exegesis/**'
       - 'lib/**'
       - 'pubspec.yaml'
       - 'pubspec.lock'
