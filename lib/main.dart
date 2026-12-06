@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/services.dart';
+import 'package:share_plus/share_plus.dart';
 import 'update_service.dart';
 import 'content_update_service.dart';
 import 'content_updates_tile.dart';
@@ -17,6 +18,31 @@ import 'study_data.dart';
 export 'study_data.dart';
 export 'dictionary_data.dart';
 export 'quiz_data.dart';
+Future<void> _shareApp(BuildContext context) async {
+  const message = 'La Sana Doctrina\n'
+      'Una herramienta gratuita para estudiar las Escrituras, profundizar '
+      'en la doctrina cristiana y consultar recursos bíblicos sin conexión.\n\n'
+      'Conoce el proyecto y consulta sus novedades: '
+      'https://github.com/Darvispolanco/la-sana-doctrina';
+  try {
+    await SharePlus.instance.share(
+      ShareParams(
+        text: message,
+        subject: 'La Sana Doctrina',
+      ),
+    );
+  } catch (error, stackTrace) {
+    debugPrint('No se pudo compartir la aplicación: $error');
+    debugPrintStack(stackTrace: stackTrace);
+    if (!context.mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(
+        content: Text('No se pudo abrir el menú para compartir.'),
+      ),
+    );
+  }
+}
+
 const bool contentUpdatesEnabled = bool.fromEnvironment('ENABLE_CONTENT_UPDATES', defaultValue: true);
 
 /// Convierte las referencias bíblicas reconocidas en enlaces accesibles.
@@ -312,13 +338,171 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
     final selected = verses.where((v) => wanted.contains(v['number'] as int)).toList();
     if (selected.isEmpty) throw FormatException('No se encontraron los versículos solicitados.');
+    final normalizedReference = _normalizeBook(reference)
+        .replaceAll(RegExp(r'\s+'), ' ')
+        .replaceAll('–', '-')
+        .trim();
+    Map<String, dynamic>? curatedCommentary;
+    try {
+      final commentarySource = await rootBundle.loadString(
+        'assets/exegesis/passage_commentaries.json',
+      );
+      final corpus = jsonDecode(commentarySource) as Map<String, dynamic>;
+      final commentaries = corpus['commentaries'] as Map<String, dynamic>;
+      final value = commentaries[normalizedReference];
+      if (value is Map<String, dynamic>) curatedCommentary = value;
+    } catch (error) {
+      debugPrint('No se pudo cargar el corpus exegético: $error');
+    }
     final firstNo = selected.map((v) => v['number'] as int).reduce((a, b) => a < b ? a : b);
     final lastNo = selected.map((v) => v['number'] as int).reduce((a, b) => a > b ? a : b);
     final before = verses.where((v) => (v['number'] as int) < firstNo && (v['number'] as int) >= firstNo - 3).toList();
     final after = verses.where((v) => (v['number'] as int) > lastNo && (v['number'] as int) <= lastNo + 3).toList();
     String serialize(List<Map<String, dynamic>> items) => items.map((v) => '${v['number']}: ${v['text']}').join('\n');
     return jsonEncode({'book': selectedBook['name'], 'chapter': chapterNo,
-      'before': serialize(before), 'selected': serialize(selected), 'after': serialize(after)});
+      'before': serialize(before), 'selected': serialize(selected), 'after': serialize(after),
+      'commentary': curatedCommentary});
+  }
+
+
+  Widget _buildExegesisContent(String contextualData) {
+    final data = jsonDecode(contextualData) as Map<String, dynamic>;
+    final curated = data['commentary'];
+    if (curated is! Map<String, dynamic>) {
+      return SelectableText(
+        _appliedContext(contextualData),
+        style: const TextStyle(color: Color(0xFF263445), fontSize: 13, height: 1.6),
+      );
+    }
+
+    final sections = curated['sections'] as List<dynamic>? ?? [];
+    final related = curated['biblicalReferences'] as List<dynamic>? ?? [];
+    final bibliography = curated['bibliography'] as List<dynamic>? ?? [];
+    final title = curated['title']?.toString() ?? widget.reference;
+    final genre = curated['genre']?.toString() ?? 'Comentario bíblico';
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Container(
+          width: double.infinity,
+          padding: const EdgeInsets.all(13),
+          decoration: BoxDecoration(
+            color: const Color(0xFFECE6D8),
+            borderRadius: BorderRadius.circular(10),
+            border: Border.all(color: const Color(0xFFD9CBAE)),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text(
+                'COMENTARIO EXEGÉTICO DOCUMENTADO',
+                style: TextStyle(
+                  color: Color(0xFF806126),
+                  fontSize: 10,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: .65,
+                ),
+              ),
+              const SizedBox(height: 7),
+              Text(
+                title,
+                style: const TextStyle(
+                  color: Color(0xFF14243A),
+                  fontSize: 17,
+                  height: 1.3,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                '${curated['scope'] ?? widget.reference} · $genre',
+                style: const TextStyle(
+                  color: Color(0xFF526174),
+                  fontSize: 11,
+                  height: 1.4,
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 12),
+        for (final rawSection in sections)
+          if (rawSection is List && rawSection.length >= 2)
+            Container(
+              width: double.infinity,
+              margin: const EdgeInsets.only(bottom: 9),
+              padding: const EdgeInsets.fromLTRB(13, 12, 13, 13),
+              decoration: BoxDecoration(
+                color: const Color(0xFFFFFEFB),
+                borderRadius: BorderRadius.circular(9),
+                border: Border.all(color: const Color(0xFFE3D9C5)),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    rawSection[0].toString(),
+                    style: const TextStyle(
+                      color: Color(0xFF14243A),
+                      fontSize: 13,
+                      height: 1.35,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                  const SizedBox(height: 7),
+                  SelectableText(
+                    rawSection[1].toString(),
+                    style: const TextStyle(
+                      color: Color(0xFF344255),
+                      fontSize: 13,
+                      height: 1.6,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+        if (related.isNotEmpty) ...[
+          const SizedBox(height: 5),
+          const Text(
+            'PASAJES BÍBLICOS RELACIONADOS',
+            style: TextStyle(
+              color: Color(0xFF14243A),
+              fontSize: 11,
+              fontWeight: FontWeight.w800,
+              letterSpacing: .35,
+            ),
+          ),
+          const SizedBox(height: 6),
+          SelectableText(
+            related.join(' · '),
+            style: const TextStyle(color: Color(0xFF526174), fontSize: 12, height: 1.5),
+          ),
+        ],
+        if (bibliography.isNotEmpty) ...[
+          const SizedBox(height: 14),
+          const Divider(color: Color(0xFFE3D9C5)),
+          const Text(
+            'BIBLIOGRAFÍA DE CONSULTA',
+            style: TextStyle(
+              color: Color(0xFF14243A),
+              fontSize: 11,
+              fontWeight: FontWeight.w800,
+              letterSpacing: .35,
+            ),
+          ),
+          const SizedBox(height: 6),
+          for (final item in bibliography)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 5),
+              child: SelectableText(
+                '• ${item.toString()}',
+                style: const TextStyle(color: Color(0xFF526174), fontSize: 11, height: 1.45),
+              ),
+            ),
+        ],
+      ],
+    );
   }
 
   String _appliedContext(String contextualData) {
@@ -328,66 +512,84 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final before = (data['before'] as String).trim();
     final selected = (data['selected'] as String).trim();
     final after = (data['after'] as String).trim();
-    final study = widget.contextText.trim().replaceAll(RegExp(r'\s+'), ' ');
-    final reference = widget.reference;
-    List<String> clean(String value) => value.split('\n')
-        .map((line) => line.replaceFirst(RegExp(r'^\d+:\s*'), '').trim())
-        .where((line) => line.isNotEmpty).toList();
-    final selectedLines = clean(selected), beforeLines = clean(before), afterLines = clean(after);
-    final selectedText = selectedLines.join(' '), lower = selectedText.toLowerCase();
-    final words = RegExp(r'[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]{4,}').allMatches(selectedText).map((m) => m.group(0)!).toList();
-    const common = {'porque','cuando','donde','desde','hasta','sobre','entre','ellos','ellas','esto','esta','este','aquello','aquel','tambien','todas','todos','tiene','tienen','señor','Jehová','dijo','dice','seran','hacer','hecho','habia','hacia','como','para','pero','mas','pues','segun','vosotros'};
-    final keyWords = <String>[];
-    for (final word in words) {
-      if (!common.contains(word.toLowerCase()) && !keyWords.any((v) => v.toLowerCase() == word.toLowerCase())) keyWords.add(word);
-      if (keyWords.length == 7) break;
+    final curated = data['commentary'];
+    if (curated is Map<String, dynamic>) {
+      final sections = curated['sections'] as List<dynamic>;
+      final output = StringBuffer()
+        ..writeln('EXÉGESIS ESPECIALIZADA · COMENTARIO DOCUMENTADO')
+        ..writeln(curated['title'] ?? widget.reference)
+        ..writeln('Pasaje: ${curated['scope'] ?? widget.reference}')
+        ..writeln('Género: ${curated['genre'] ?? 'No especificado'}')
+        ..writeln();
+      for (var index = 0; index < sections.length; index++) {
+        final section = sections[index] as List<dynamic>;
+        if (section.length < 2) continue;
+        output
+          ..writeln('${index + 1}. ${section[0]}')
+          ..writeln()
+          ..writeln(section[1])
+          ..writeln();
+      }
+      final biblicalReferences = curated['biblicalReferences'] as List<dynamic>? ?? [];
+      final bibliography = curated['bibliography'] as List<dynamic>? ?? [];
+      if (biblicalReferences.isNotEmpty) {
+        output
+          ..writeln('PASAJES RELACIONADOS')
+          ..writeln(biblicalReferences.join(' · '))
+          ..writeln();
+      }
+      if (bibliography.isNotEmpty) {
+        output
+          ..writeln('BIBLIOGRAFÍA DE CONSULTA')
+          ..writeln(bibliography.map((item) => '• $item').join('\n'));
+      }
+      return output.toString().trim();
     }
-    final speech = RegExp(r'\b(dijo|dice|habló|habla|respondió|contestó|declaró)\b', caseSensitive: false).firstMatch(selectedText);
-    final question = selectedText.contains('?') || selectedText.contains('¿');
-    final command = RegExp(r'\b(venid|id\b|mirad|oíd|haced|guarda|buscad|alabad|dad|amad|creed|sígueme)\b', caseSensitive: false).hasMatch(lower);
-    final negation = RegExp(r'\b(no|ni|nunca|jamás)\b').hasMatch(lower);
-    final cause = RegExp(r'\b(porque|por cuanto|pues)\b').hasMatch(lower);
-    final contrast = RegExp(r'\b(pero|mas|sino|aunque)\b').hasMatch(lower);
-    final purpose = RegExp(r'\b(para que|a fin de)\b').hasMatch(lower);
-    final future = RegExp(r'\b(haré|daré|será|serán|estaré|vendré|oiré|perdonaré)\b', caseSensitive: false).hasMatch(selectedText);
-    String joined(List<String> values) => values.isEmpty ? 'No hay versículos disponibles en este tramo del capítulo.' : values.join(' ');
-    final previous = joined(beforeLines), following = joined(afterLines);
-    final previousAnalysis = beforeLines.isEmpty
-      ? 'La lectura comienza en el pasaje seleccionado; no hay versículos anteriores de este capítulo para reconstruir aquí la transición.'
-      : 'La unidad viene precedida por: «$previous». Esta secuencia constituye el enlace inmediato. El pasaje seleccionado debe leerse como continuación del asunto que el texto acaba de presentar.';
-    final nextAnalysis = afterLines.isEmpty
-      ? 'No hay versículos posteriores disponibles en este capítulo. No se atribuye al texto una consecuencia que no esté presente en la lectura.'
-      : 'La continuación inmediata dice: «$following». Estas palabras permiten comprobar si el autor amplía, explica, aplica o cambia el asunto. La cita no debe separarse artificialmente de esta continuación.';
-    final voiceAnalysis = speech != null
-      ? 'El texto incluye la fórmula «${speech.group(0)}», que introduce palabras pronunciadas o comunicadas. Debe distinguirse la voz citada de quien narra o transmite la escena. El hablante concreto solo se identifica cuando aparece nombrado en los versículos consultados. La declaración comunicada es: «$selectedText».'
-      : 'En los versículos seleccionados no aparece una fórmula explícita que identifique por sí sola al hablante. La voz debe establecerse con la unidad literaria más amplia y con las señales de los versículos anteriores y posteriores. La lectura disponible permite afirmar: «$selectedText». No se adjudica la declaración a un personaje sin evidencia textual suficiente.';
-    final audienceAnalysis = command
-      ? 'La forma exhortativa de «$selectedText» muestra que el pasaje contiene una instrucción y no solo una descripción. Los versículos disponibles deben determinar quién la recibe. Si no aparece un nombre o vocativo inequívoco, el destinatario concreto queda abierto.'
-      : question
-        ? 'La forma interrogativa de «$selectedText» plantea una pregunta dentro de una situación comunicativa. El destinatario debe identificarse por el diálogo o por los versículos que rodean la cita.'
-        : 'La cita presenta esta afirmación: «$selectedText». Su destinatario inmediato debe determinarse mediante nombres, pronombres y cambios de interlocutor presentes en la secuencia: antes «$previous»; después «$following».';
-    final relations = <String>[
-      if (negation) 'La negación («no», «ni», «nunca» o «jamás») delimita lo que el pasaje rechaza o prohíbe.',
-      if (contrast) 'El conector adversativo («pero», «mas», «sino» o «aunque») establece un contraste entre las afirmaciones.',
-      if (cause) 'La expresión causal («porque», «por cuanto» o «pues») introduce una razón que forma parte del argumento.',
-      if (purpose) 'La expresión «para que» o «a fin de» relaciona una acción con su finalidad.',
-      if (future) 'La forma verbal de futuro anuncia una acción; su sujeto y alcance se determinan por el contexto.'
-    ];
-    final relationAnalysis = relations.isEmpty
-      ? 'La relación entre las frases se establece por su sintaxis y por la secuencia de afirmaciones: «$selectedText». No se fuerza una relación lógica que el fragmento no expresa.'
-      : relations.join(' ');
-    final parts = <String>[];
-    parts.add('1. MARCO LITERARIO E HISTÓRICO\n\n$reference se encuentra en $book $chapter. El contenido inmediato es: «$selectedText». Su forma observable es ${question ? 'interrogativa' : command ? 'exhortativa' : speech != null ? 'discursiva' : 'declarativa'}. Esta clasificación se basa en la redacción disponible; no se inventan fecha, circunstancia histórica ni autoría que no estén demostradas por el texto. La secuencia inmediata aporta este marco: $previousAnalysis');
-    parts.add('2. CONTEXTO ANTERIOR: QUÉ PREPARA LA DECLARACIÓN\n\n$previousAnalysis');
-    parts.add('3. VOZ DEL PASAJE: AUTOR, NARRADOR O INTERLOCUTOR\n\n$voiceAnalysis');
-    parts.add('4. DESTINATARIOS Y SITUACIÓN COMUNICATIVA\n\n$audienceAnalysis');
-    parts.add('5. EXPOSICIÓN DEL PASAJE: QUÉ AFIRMA REALMENTE\n\nTexto bíblico seleccionado (RV1909):\n$selected\n\nEl fragmento contiene ${selectedLines.length} versículos. Su desarrollo debe seguir el orden en que aparecen: $selectedText. Los sujetos, acciones y complementos expresan el contenido concreto de la cita. $relationAnalysis La idea central debe extraerse de la lectura conjunta: «$selectedText». Cualquier conclusión más amplia debe distinguirse de lo que estas palabras afirman expresamente.');
-    parts.add('6. TÉRMINOS Y EXPRESIONES CLAVE\n\nLos términos destacados que aparecen literalmente en el fragmento son: ${keyWords.isEmpty ? 'no se identificaron términos distintivos con suficiente seguridad' : keyWords.join(', ')}. Su función debe entenderse dentro de esta oración: «$selectedText». No se importan automáticamente definiciones de otros pasajes: cada término se interpreta por la relación que mantiene aquí con los verbos, sujetos y expresiones que lo acompañan. ${negation ? 'La negación detectada limita el alcance de la afirmación y no debe omitirse.' : 'La explicación conserva las afirmaciones y límites que la propia redacción presenta.'}');
-    parts.add('7. CONTEXTO POSTERIOR: CÓMO CONTINÚA EL ARGUMENTO\n\n$nextAnalysis');
-    parts.add('8. RELACIÓN CON EL ESTUDIO Y ALCANCE DOCTRINAL\n\nEl fragmento del contenido desde el que se abrió la referencia es: «$study». La cita bíblica dice: «$selectedText». La referencia respalda directamente solo aquello que expresa o que se desprende de su contexto inmediato. ${study.isEmpty ? 'No se recibió un fragmento explicativo de origen; no se atribuye al contenido una tesis no proporcionada.' : 'La relación entre ambos textos se evalúa por la coincidencia real de sus afirmaciones, no solo porque la referencia aparezca junto a una frase. Si el contenido formula una conclusión más amplia que el pasaje, esa conclusión requiere otros testimonios bíblicos.'} El análisis no fuerza una conclusión doctrinal previa: identifica primero lo que el pasaje dice sobre Dios, las personas, sus acciones y sus relaciones, cuando esos elementos aparecen expresamente.');
-    parts.add('9. CONCLUSIÓN EXEGÉTICA\n\nEn $reference, la afirmación directamente comprobable es: «$selectedText». El contexto anterior aporta: «$previous». La continuación aporta: «$following». Leídos en conjunto, estos elementos sitúan la cita dentro de su secuencia literaria y evitan aislarla. La conclusión se limita a lo que estas palabras y su contexto inmediato permiten afirmar; las inferencias doctrinales que excedan ese alcance necesitan demostrarse con otros pasajes.');
-    return parts.join('\n\n');
+
+    final sourceContext = widget.contextText.trim();
+    String plainText(String value) => value
+        .split('\n')
+        .map((line) => line.replaceFirst(RegExp(r'^\d+:\s*'), '').trim())
+        .where((line) => line.isNotEmpty)
+        .join(' ');
+    final previousText = plainText(before);
+    final selectedText = plainText(selected);
+    final followingText = plainText(after);
+    final output = StringBuffer()
+      ..writeln('ANÁLISIS CONTEXTUAL AUTOMATIZADO · COMENTARIO ESPECIALIZADO PENDIENTE')
+      ..writeln()
+      ..writeln('Este pasaje todavía no cuenta con una entrada de exégesis editorial revisada. Para evitar presentar inferencias automáticas como investigación especializada, se ofrece únicamente el texto bíblico y su contexto inmediato.')
+      ..writeln()
+      ..writeln('UBICACIÓN BÍBLICA')
+      ..writeln('${widget.reference} · ${book} ${chapter}')
+      ..writeln()
+      ..writeln('TEXTO SELECCIONADO (RV1909)')
+      ..writeln(selectedText);
+    if (previousText.isNotEmpty) {
+      output
+        ..writeln()
+        ..writeln('CONTEXTO ANTERIOR INMEDIATO')
+        ..writeln(previousText);
+    }
+    if (followingText.isNotEmpty) {
+      output
+        ..writeln()
+        ..writeln('CONTEXTO POSTERIOR INMEDIATO')
+        ..writeln(followingText);
+    }
+    if (sourceContext.isNotEmpty) {
+      output
+        ..writeln()
+        ..writeln('PÁRRAFO DEL CONTENIDO DESDE EL QUE SE ABRIÓ LA CITA')
+        ..writeln(sourceContext);
+    }
+    output
+      ..writeln()
+      ..writeln('LÍMITE DEL ANÁLISIS')
+      ..writeln('Esta vista no atribuye autoría, fecha, destinatarios, circunstancias históricas ni significados del hebreo o del griego cuando no han sido documentados para este pasaje. Tampoco formula una conclusión doctrinal automática. El comentario especializado se incorporará cuando exista una investigación textual suficiente.');
+    return output.toString().trim();
   }
+
   @override
   Widget build(BuildContext context) {
     final height = MediaQuery.of(context).size.height;
@@ -492,7 +694,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const Text(
-                        'CONTEXTO AMPLIADO DE ESTA CITA',
+                        'ANÁLISIS EXEGÉTICO Y CONTEXTUAL',
                         style: TextStyle(
                           color: Color(0xFF14243A),
                           fontSize: 12,
@@ -502,7 +704,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                       ),
                       const SizedBox(height: 5),
                       const Text(
-                        'Se muestra el párrafo del estudio donde aparece esta referencia y su desarrollo inmediato. Léelo junto con el pasaje bíblico para no separar la cita del argumento que la acompaña.',
+                        'Los comentarios documentados desarrollan el pasaje en su contexto literario, histórico y doctrinal. Cuando aún no existe una entrada especializada, se muestra únicamente el texto y su contexto inmediato, sin presentar inferencias automáticas como exégesis.',
                         style: TextStyle(
                           color: Color(0xFF526174),
                           fontSize: 12,
@@ -526,9 +728,8 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                                 style: TextStyle(color: ink, fontSize: 13, height: 1.5),
                               );
                             }
-                            return SelectableText(
-                              _appliedContext(snapshot.data ?? 'Pasaje no disponible.'),
-                              style: const TextStyle(color: ink, fontSize: 13, height: 1.6),
+                            return _buildExegesisContent(
+                              snapshot.data ?? 'Pasaje no disponible.',
                             );
                           },
                         ),
@@ -654,6 +855,11 @@ onPressed: () => Navigator.push(
 context,
 MaterialPageRoute(builder: (_) => const AboutPage()),
 ),
+),
+IconButton(
+tooltip: 'Compartir aplicación',
+icon: const Icon(Icons.share_outlined),
+onPressed: () => _shareApp(context),
 ),
 ],
 ),
@@ -2158,6 +2364,22 @@ class AboutPage extends StatelessWidget {
             subtitle: Text('0.1.0'),
           ),
           const SizedBox(height: 8),
+          SizedBox(
+            width: double.infinity,
+            child: FilledButton.icon(
+              onPressed: () => _shareApp(context),
+              icon: const Icon(Icons.share_outlined),
+              label: const Text('Compartir La Sana Doctrina'),
+              style: FilledButton.styleFrom(
+                backgroundColor: _navy,
+                foregroundColor: Colors.white,
+                padding: const EdgeInsets.symmetric(vertical: 13),
+              ),
+            ),
+          ),
+          const SizedBox(height: 8),
+          const AppUpdateTile(),
+          const SizedBox(height: 10),
           const ShorebirdPatchTile(),
           const SizedBox(height: 10),
           if (contentUpdatesEnabled)

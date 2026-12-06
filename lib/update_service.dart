@@ -477,16 +477,16 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
         _downloadReady = false;
         _verifiedApk = null;
         _message = update == null
-            ? 'La aplicación está actualizada. No hay parches pendientes.'
-            : 'Hay un parche disponible: ${update.version}.';
+            ? 'La aplicación está actualizada. No hay una actualización completa pendiente.'
+            : 'Hay una actualización completa disponible: ${update.version}.';
       });
     } catch (error) {
       if (!mounted) return;
       setState(() {
         _message =
-            'No se pudo comprobar si hay parches. Revisa tu conexión e inténtalo de nuevo.';
+            'No se pudo comprobar si hay una actualización completa. Revisa tu conexión e inténtalo de nuevo.';
       });
-      debugPrint('Error al comprobar actualizaciones: $error');
+      debugPrint('Error al comprobar actualización completa: $error');
     } finally {
       if (mounted) setState(() => _checking = false);
     }
@@ -622,7 +622,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
     } catch (error) {
       if (!mounted) return;
       setState(() {
-        _message = 'No se pudo verificar el archivo descargado. El parche no se instalará.';
+        _message = 'No se pudo verificar el archivo descargado. La actualización no se instalará.';
         _downloadReady = false;
       });
       debugPrint('Error verificando APK descargado: $error');
@@ -640,7 +640,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
       if (!allowed) {
         _waitingForInstallPermission = true;
         setState(() {
-          _message = 'Para aplicar el parche, Android necesita autorización para instalar aplicaciones de esta fuente. Abriendo ajustes…';
+          _message = 'Para instalar la actualización completa, Android necesita autorización para instalar aplicaciones de esta fuente. Abriendo ajustes…';
         });
         await AppUpdateService.openInstallPermissionSettings();
         return;
@@ -701,7 +701,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
                 const SizedBox(width: 12),
                 const Expanded(
                   child: Text(
-                    'Parche de aplicación',
+                    'Actualización completa de la aplicación',
                     style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
                   ),
                 ),
@@ -714,7 +714,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
             const SizedBox(height: 12),
             if (hasUpdate) ...[
               Text(
-                'Hay un parche de aplicación disponible: ${_update!.version}',
+                'Hay una actualización completa disponible: ${_update!.version}',
                 style: const TextStyle(fontWeight: FontWeight.w600),
               ),
               if (_update!.releaseNotes.isNotEmpty) ...[
