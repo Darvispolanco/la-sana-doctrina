@@ -71,6 +71,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
     r'Eclesiastés|Cantar de los Cantares|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|'
     r'Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|'
+    r'Gn|Gen|Ex|Lv|Nm|Num|Dt|Jos|Jue|Rt|1\\s*S|2\\s*S|1\\s*R|2\\s*R|1\\s*Cr|2\\s*Cr|Neh|Est|Sal|Pr|Prov|Ec|Cnt|Is|Jer|Ez|Dn|Os|Jl|Am|Abd|Jon|Mi|Nah|Hab|Sof|Hag|Zac|Mal|Mt|Mr|Lc|Jn|Hch|Ro|1\\s*Co|2\\s*Co|Ga|Gá|Ef|Fil|Flp|Col|1\\s*Ts|2\\s*Ts|1\\s*Ti|2\\s*Ti|Tit|Flm|He|Stg|1\\s*P|2\\s*P|1\\s*Jn|2\\s*Jn|3\\s*Jn|Jud|Ap|'
     r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
     r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
     r'\s+\d{1,3}:\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*)(?![A-Za-z0-9])',
@@ -221,7 +222,32 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
 
   String _normalizeBook(String value) => value.toLowerCase()
       .replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i')
-      .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u').trim();
+      .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u')
+      .replaceAll(RegExp(r'\\s+'), ' ').trim();
+
+  String _canonicalBookAlias(String value) {
+    final key = _normalizeBook(value);
+    const aliases = <String, String>{
+      'gn': 'Génesis', 'gen': 'Génesis', 'ex': 'Éxodo', 'lv': 'Levítico',
+      'nm': 'Números', 'num': 'Números', 'dt': 'Deuteronomio', 'jos': 'Josué',
+      'jue': 'Jueces', 'rt': 'Rut', '1 s': '1 Samuel', '2 s': '2 Samuel',
+      '1 r': '1 Reyes', '2 r': '2 Reyes', '1 cr': '1 Crónicas', '2 cr': '2 Crónicas',
+      'neh': 'Nehemías', 'est': 'Ester', 'sal': 'Salmos', 'pr': 'Proverbios',
+      'prov': 'Proverbios', 'ec': 'Eclesiastés', 'cnt': 'Cantares', 'is': 'Isaías',
+      'jer': 'Jeremías', 'ez': 'Ezequiel', 'dn': 'Daniel', 'os': 'Oseas', 'jl': 'Joel',
+      'am': 'Amós', 'abd': 'Abdías', 'jon': 'Jonás', 'mi': 'Miqueas', 'nah': 'Nahúm',
+      'hab': 'Habacuc', 'sof': 'Sofonías', 'hag': 'Hageo', 'zac': 'Zacarías',
+      'mal': 'Malaquías', 'mt': 'Mateo', 'mr': 'Marcos', 'lc': 'Lucas', 'jn': 'Juan',
+      'hch': 'Hechos', 'ro': 'Romanos', '1 co': '1 Corintios', '2 co': '2 Corintios',
+      'ga': 'Gálatas', 'gá': 'Gálatas', 'ef': 'Efesios', 'fil': 'Filipenses',
+      'flp': 'Filipenses', 'col': 'Colosenses', '1 ts': '1 Tesalonicenses',
+      '2 ts': '2 Tesalonicenses', '1 ti': '1 Timoteo', '2 ti': '2 Timoteo',
+      'tit': 'Tito', 'flm': 'Filemón', 'he': 'Hebreos', 'stg': 'Santiago',
+      '1 p': '1 Pedro', '2 p': '2 Pedro', '1 jn': '1 Juan', '2 jn': '2 Juan',
+      '3 jn': '3 Juan', 'jud': 'Judas', 'ap': 'Apocalipsis',
+    };
+    return aliases[key] ?? value;
+  }
 
   Future<String> _readOfflinePassage(String reference) async {
     final bible = await _offlineBible;
@@ -234,6 +260,25 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       'salmos': 'Salmos',
       'cantar de los cantares': 'Cantares',
       'cantares': 'Cantares',
+      ...<String, String>{
+        'gn': 'Génesis', 'gen': 'Génesis', 'ex': 'Éxodo', 'lv': 'Levítico',
+        'nm': 'Números', 'num': 'Números', 'dt': 'Deuteronomio', 'jos': 'Josué',
+        'jue': 'Jueces', 'rt': 'Rut', '1 s': '1 Samuel', '2 s': '2 Samuel',
+        '1 r': '1 Reyes', '2 r': '2 Reyes', '1 cr': '1 Crónicas', '2 cr': '2 Crónicas',
+        'neh': 'Nehemías', 'est': 'Ester', 'sal': 'Salmos', 'pr': 'Proverbios',
+        'prov': 'Proverbios', 'ec': 'Eclesiastés', 'cnt': 'Cantares', 'is': 'Isaías',
+        'jer': 'Jeremías', 'ez': 'Ezequiel', 'dn': 'Daniel', 'os': 'Oseas', 'jl': 'Joel',
+        'am': 'Amós', 'abd': 'Abdías', 'jon': 'Jonás', 'mi': 'Miqueas', 'nah': 'Nahúm',
+        'hab': 'Habacuc', 'sof': 'Sofonías', 'hag': 'Hageo', 'zac': 'Zacarías',
+        'mal': 'Malaquías', 'mt': 'Mateo', 'mr': 'Marcos', 'lc': 'Lucas', 'jn': 'Juan',
+        'hch': 'Hechos', 'ro': 'Romanos', '1 co': '1 Corintios', '2 co': '2 Corintios',
+        'ga': 'Gálatas', 'gá': 'Gálatas', 'ef': 'Efesios', 'fil': 'Filipenses',
+        'flp': 'Filipenses', 'col': 'Colosenses', '1 ts': '1 Tesalonicenses',
+        '2 ts': '2 Tesalonicenses', '1 ti': '1 Timoteo', '2 ti': '2 Timoteo',
+        'tit': 'Tito', 'flm': 'Filemón', 'he': 'Hebreos', 'stg': 'Santiago',
+        '1 p': '1 Pedro', '2 p': '2 Pedro', '1 jn': '1 Juan', '2 jn': '2 Juan',
+        '3 jn': '3 Juan', 'jud': 'Judas', 'ap': 'Apocalipsis',
+      },
     };
 
     for (final book in books) {
@@ -248,7 +293,17 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     }
 
     if (selectedBook == null) {
-      for (final entry in aliases.entries) {
+      final separator = reference.lastIndexOf(' ');
+      final rawBook = separator < 0 ? reference : reference.substring(0, separator);
+      final canonical = _canonicalBookAlias(rawBook);
+      if (canonical != rawBook) {
+        selectedBook = books.firstWhere((book) => _normalizeBook(book['name'] as String) == _normalizeBook(canonical));
+        passagePart = reference.substring(separator + 1).trim();
+      }
+    }
+
+    if (selectedBook == null) {
+      for (final entry of aliases.entries) {
         if (normalized.startsWith(entry.key + ' ')) {
           selectedBook = books.firstWhere((book) => book['name'] == entry.value);
           passagePart = reference.substring(entry.key.length).trim();
@@ -309,7 +364,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
     final match = RegExp(r'^(.*?)\s+(\d{1,3}):(.+)$').firstMatch(reference.trim());
     if (match == null) throw FormatException('Referencia no válida: $reference');
-    final rawBook = _normalizeBook(match.group(1)!);
+    final rawBook = _normalizeBook(_canonicalBookAlias(match.group(1)!));
     final chapterNo = int.parse(match.group(2)!);
     Map<String, dynamic>? selectedBook;
     for (final book in books) {
