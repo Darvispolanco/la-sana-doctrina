@@ -7,8 +7,8 @@ void main() {
 
   testWidgets('al pulsar una referencia se abre el pasaje bíblico correcto',
       (tester) async {
-    await tester.view.physicalSize = const Size(1080, 1920);
-    await tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(1080, 1920);
+    tester.view.devicePixelRatio = 1;
 
     await tester.pumpWidget(
       const MaterialApp(
@@ -43,8 +43,8 @@ void main() {
 
   testWidgets('reconoce listas de versículos con varias comas',
       (tester) async {
-    await tester.view.physicalSize = const Size(1080, 1920);
-    await tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(1080, 1920);
+    tester.view.devicePixelRatio = 1;
 
     await tester.pumpWidget(
       const MaterialApp(
