@@ -1326,7 +1326,7 @@ const SizedBox(width: 9),
 Expanded(
 child: BibleReferenceText(
 text: 'Referencias bíblicas: ${section.references}',
-contextText: section.content,
+contextText: section.references,
 style: const TextStyle(
 color: navy,
 fontWeight: FontWeight.w600,
@@ -1518,7 +1518,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                         const SizedBox(height: 9),
                         BibleReferenceText(
                           text: 'Referencias bíblicas: ' + term.references,
-                          contextText: term.definition + '\n' + term.context,
+                          contextText: term.references,
                           style: const TextStyle(
                             color: Color(0xFF14243A),
                             fontWeight: FontWeight.w600,
@@ -1836,7 +1836,7 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
             const SizedBox(height: 6),
             BibleReferenceText(
               text: 'Lee: ${question.references}',
-              contextText: question.explanation,
+              contextText: question.references,
               style: const TextStyle(
                 fontWeight: FontWeight.w600,
                 color: Color(0xFF14243A),
@@ -1977,7 +1977,7 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
                   const SizedBox(height: 6),
                   BibleReferenceText(text: question.explanation, contextText: question.explanation),
                   const SizedBox(height: 8),
-                  BibleReferenceText(text: 'Lee: ' + question.references, contextText: question.explanation, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF14243A))),
+                  BibleReferenceText(text: 'Lee: ' + question.references, contextText: question.references, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF14243A))),
                 ],
               ),
             ),
