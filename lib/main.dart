@@ -74,7 +74,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     r'Gn|Gen|Ex|Lv|Nm|Num|Dt|Jos|Jue|Rt|1\s*S|2\s*S|1\s*R|2\s*R|1\s*Cr|2\s*Cr|Neh|Est|Sal|Pr|Prov|Ec|Cnt|Is|Jer|Ez|Dn|Os|Jl|Am|Abd|Jon|Mi|Nah|Hab|Sof|Hag|Zac|Mal|Mt|Mr|Lc|Jn|Hch|Ro|1\s*Co|2\s*Co|Ga|Gá|Ef|Fil|Flp|Col|1\s*Ts|2\s*Ts|1\s*Ti|2\s*Ti|Tit|Flm|He|Stg|1\s*P|2\s*P|1\s*Jn|2\s*Jn|3\s*Jn|Jud|Ap|'
     r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
     r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
-    r'\s+(?:\d{1,3}:\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*|\d{1,3}(?:\s*[-–]\s*\d{1,3})?))(?![A-Za-z0-9])',
+    r'\s+(?:\d{1,3}:\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*|\d{1,3}(?:\s*[-–]\s*\d{1,3})?)(?:;\s*\d{1,3}:\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*(?![A-Za-z0-9])',
     caseSensitive: false,
   );
 
@@ -325,42 +325,64 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       return null;
     }
     final selectedByChapter = <int, Set<int>>{};
+    final selectedByChapter = <int, Set<int>>{};
     final location = RegExp(r'^(\d{1,3}):(.+)$').firstMatch(passagePart);
     if (location != null) {
       final firstChapter = int.parse(location.group(1)!);
       final detail = location.group(2)!.replaceAll('–', '-').trim();
-      final cross = RegExp(r'^(\d+)\s*-\s*(?:(\d+):)?(\d+)$').firstMatch(detail);
-      if (cross != null) {
-        final firstVerse = int.parse(cross.group(1)!);
-        final lastChapter = int.tryParse(cross.group(2) ?? '') ?? firstChapter;
-        final lastVerse = int.parse(cross.group(3)!);
-        if (lastChapter < firstChapter || lastChapter - firstChapter > 10 ||
-            (lastChapter == firstChapter && lastVerse < firstVerse)) {
-          return 'El rango de capítulos o versículos no es válido.';
-        }
-        for (var n = firstChapter; n <= lastChapter; n++) {
-          final chapter = findChapter(n);
-          if (chapter == null) return 'No se encontró el capítulo $n en la RV1909.';
-          final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
-          final from = n == firstChapter ? firstVerse : 1;
-          final to = n == lastChapter ? lastVerse :
-              verses.map((v) => v['number'] as int).fold<int>(0, (x, y) => x > y ? x : y);
-          selectedByChapter[n] = {for (var v = from; v <= to; v++) v};
+      if (detail.contains(';')) {
+        for (final segment in detail.split(';')) {
+          final item = RegExp(r'^(\d{1,3}):(.+)$').firstMatch(segment.trim());
+          if (item == null) return 'La referencia abreviada contiene un tramo no válido.';
+          final chapterNo = int.parse(item.group(1)!);
+          final chapter = findChapter(chapterNo);
+          if (chapter == null) return 'No se encontró el capítulo ' + chapterNo.toString() + ' en la RV1909.';
+          final wanted = <int>{};
+          for (final part in item.group(2)!.split(',')) {
+            final range = RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
+            if (range == null) return 'La referencia abreviada contiene un rango no válido.';
+            final from = int.parse(range.group(1)!);
+            final to = int.tryParse(range.group(2) ?? '') ?? from;
+            if (to < from || to - from > 100) return 'El rango de versículos no es válido.';
+            for (var v = from; v <= to; v++) { wanted.add(v); }
+          }
+          selectedByChapter.putIfAbsent(chapterNo, () => <int>{}).addAll(wanted);
         }
       } else {
-        if (findChapter(firstChapter) == null) return 'No se encontró el capítulo $firstChapter en la RV1909.';
-        final wanted = <int>{};
-        var invalid = false;
-        for (final part in detail.split(',')) {
-          final range = RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
-          if (range == null) { invalid = true; continue; }
-          final from = int.parse(range.group(1)!);
-          final to = int.tryParse(range.group(2) ?? '') ?? from;
-          if (to < from || to - from > 100) { invalid = true; continue; }
-          for (var v = from; v <= to; v++) { wanted.add(v); }
+        final cross = RegExp(r'^(\d+)\s*-\s*(?:(\d+):)?(\d+)$').firstMatch(detail);
+        if (cross != null) {
+          final firstVerse = int.parse(cross.group(1)!);
+          final lastChapter = int.tryParse(cross.group(2) ?? '') ?? firstChapter;
+          final lastVerse = int.parse(cross.group(3)!);
+          if (lastChapter < firstChapter || lastChapter - firstChapter > 10 ||
+              (lastChapter == firstChapter && lastVerse < firstVerse)) {
+            return 'El rango de capítulos o versículos no es válido.';
+          }
+          for (var n = firstChapter; n <= lastChapter; n++) {
+            final chapter = findChapter(n);
+            if (chapter == null) return 'No se encontró el capítulo ' + n.toString() + ' en la RV1909.';
+            final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
+            final from = n == firstChapter ? firstVerse : 1;
+            final to = n == lastChapter ? lastVerse :
+                verses.map((v) => v['number'] as int).fold<int>(0, (x, y) => x > y ? x : y);
+            selectedByChapter[n] = {for (var v = from; v <= to; v++) v};
+          }
+        } else {
+          final chapter = findChapter(firstChapter);
+          if (chapter == null) return 'No se encontró el capítulo ' + firstChapter.toString() + ' en la RV1909.';
+          final wanted = <int>{};
+          var invalid = false;
+          for (final part in detail.split(',')) {
+            final range = RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
+            if (range == null) { invalid = true; continue; }
+            final from = int.parse(range.group(1)!);
+            final to = int.tryParse(range.group(2) ?? '') ?? from;
+            if (to < from || to - from > 100) { invalid = true; continue; }
+            for (var v = from; v <= to; v++) { wanted.add(v); }
+          }
+          if (invalid || wanted.isEmpty) return 'La referencia contiene un tramo de versículos no válido.';
+          selectedByChapter[firstChapter] = wanted;
         }
-        if (invalid || wanted.isEmpty) return 'La referencia contiene un tramo de versículos no válido.';
-        selectedByChapter[firstChapter] = wanted;
       }
     } else {
       final range = RegExp(r'^(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?$').firstMatch(passagePart);
@@ -378,7 +400,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       } else {
         for (var n = from; n <= to; n++) {
           final chapter = findChapter(n);
-          if (chapter == null) return 'No se encontró el capítulo $n en la RV1909.';
+          if (chapter == null) return 'No se encontró el capítulo ' + n.toString() + ' en la RV1909.';
           final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
           selectedByChapter[n] = verses.map((v) => v['number'] as int).toSet();
         }
