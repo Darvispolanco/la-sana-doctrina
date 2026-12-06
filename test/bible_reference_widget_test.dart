@@ -55,6 +55,23 @@ void main() {
     }
   });
 
+  testWidgets('reconoce capítulos completos, libros de un capítulo y rangos entre capítulos',
+      (tester) async {
+    for (final reference in [
+      'Romanos 1-3',
+      'Judas 20-21',
+      '2 Juan 7-9',
+      'Isaías 52:13-53:12',
+      'Juan 7:53-8:11',
+    ]) {
+      await openReference(tester, reference);
+      expect(find.text(reference), findsOneWidget, reason: reference);
+      expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget,
+          reason: reference);
+      await tester.pumpWidget(const SizedBox.shrink());
+    }
+  });
+
   testWidgets('Cantar de los Cantares abre el diálogo contextual',
       (tester) async {
     await openReference(tester, 'Cantar de los Cantares 2:1');
