@@ -73,7 +73,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     r'Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|'
     r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
     r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
-    r'\s+\d{1,3}:\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)?)(?![A-Za-z0-9])',
+    r'\s+\d{1,3}:\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*)(?![A-Za-z0-9])',
     caseSensitive: false,
   );
 
@@ -314,7 +314,9 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     Map<String, dynamic>? selectedBook;
     for (final book in books) {
       final name = _normalizeBook(book['name'] as String);
-      if (rawBook == name || (rawBook == 'salmo' && name == 'salmos')) {
+      if (rawBook == name ||
+          (rawBook == 'salmo' && name == 'salmos') ||
+          (rawBook == 'cantar de los cantares' && name == 'cantares')) {
         selectedBook = book;
         break;
       }
@@ -1324,7 +1326,7 @@ const SizedBox(width: 9),
 Expanded(
 child: BibleReferenceText(
 text: 'Referencias bíblicas: ${section.references}',
-contextText: section.content,
+contextText: '${section.content}\n${section.references}',
 style: const TextStyle(
 color: navy,
 fontWeight: FontWeight.w600,
@@ -1503,7 +1505,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        BibleReferenceText(text: term.definition, contextText: term.context, style: const TextStyle(fontSize: 14, height: 1.55)), 
+                        BibleReferenceText(text: term.definition, contextText: term.definition, style: const TextStyle(fontSize: 14, height: 1.55)), 
                         if (term.context.isNotEmpty || baseDictionaryContexts.containsKey(term.term)) ...[
                           const SizedBox(height: 10),
                           const Text(
@@ -1511,12 +1513,12 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                             style: TextStyle(fontWeight: FontWeight.w700),
                           ),
                           const SizedBox(height: 4),
-                          BibleReferenceText(text: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!, contextText: term.definition),
+                          BibleReferenceText(text: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!, contextText: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!),
                         ],
                         const SizedBox(height: 9),
                         BibleReferenceText(
                           text: 'Referencias bíblicas: ' + term.references,
-                          contextText: term.definition + '\n' + term.context,
+                          contextText: '${term.definition}\n${term.context}\n${term.references}',
                           style: const TextStyle(
                             color: Color(0xFF14243A),
                             fontWeight: FontWeight.w600,
@@ -1834,7 +1836,7 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
             const SizedBox(height: 6),
             BibleReferenceText(
               text: 'Lee: ${question.references}',
-              contextText: question.explanation,
+              contextText: '${question.explanation}\n${question.references}',
               style: const TextStyle(
                 fontWeight: FontWeight.w600,
                 color: Color(0xFF14243A),
@@ -1975,7 +1977,7 @@ class _CuestionariosTabState extends State<CuestionariosTab> {
                   const SizedBox(height: 6),
                   BibleReferenceText(text: question.explanation, contextText: question.explanation),
                   const SizedBox(height: 8),
-                  BibleReferenceText(text: 'Lee: ' + question.references, contextText: question.explanation, style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF14243A))),
+                  BibleReferenceText(text: 'Lee: ' + question.references, contextText: '${question.explanation}\n${question.references}', style: const TextStyle(fontWeight: FontWeight.w600, color: Color(0xFF14243A))),
                 ],
               ),
             ),
