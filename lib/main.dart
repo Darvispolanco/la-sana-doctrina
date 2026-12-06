@@ -1503,7 +1503,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        BibleReferenceText(text: term.definition, contextText: term.context, style: const TextStyle(fontSize: 14, height: 1.55)), 
+                        BibleReferenceText(text: term.definition, contextText: term.definition, style: const TextStyle(fontSize: 14, height: 1.55)), 
                         if (term.context.isNotEmpty || baseDictionaryContexts.containsKey(term.term)) ...[
                           const SizedBox(height: 10),
                           const Text(
@@ -1511,7 +1511,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                             style: TextStyle(fontWeight: FontWeight.w700),
                           ),
                           const SizedBox(height: 4),
-                          BibleReferenceText(text: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!, contextText: term.definition),
+                          BibleReferenceText(text: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!, contextText: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!),
                         ],
                         const SizedBox(height: 9),
                         BibleReferenceText(
