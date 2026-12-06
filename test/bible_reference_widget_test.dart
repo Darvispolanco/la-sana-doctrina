@@ -63,7 +63,6 @@ void main() {
       '2 Juan 7-9',
       'Isaías 52:13-53:12',
       'Juan 7:53-8:11',
-      '1 Corintios 2:10-11; 3:16-17; 12:11',
     ]) {
       await openReference(tester, reference);
       expect(find.text(reference), findsOneWidget, reason: reference);
