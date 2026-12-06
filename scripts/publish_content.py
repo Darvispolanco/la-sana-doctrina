@@ -181,6 +181,34 @@ except (UnicodeDecodeError, json.JSONDecodeError) as error:
 bible_books = bible_payload.get("books") if isinstance(bible_payload, dict) else None
 if not isinstance(bible_books, list) or len(bible_books) != 66:
     raise SystemExit("La Biblia RV1909 debe contener exactamente 66 libros")
+# Publicar el corpus exegético como contenido independiente actualizable.
+EXEGESIS_SOURCE = ROOT / "assets" / "exegesis" / "passage_commentaries.json"
+if not EXEGESIS_SOURCE.is_file():
+    raise SystemExit("Falta el corpus exegético assets/exegesis/passage_commentaries.json")
+exegesis_raw = EXEGESIS_SOURCE.read_bytes()
+try:
+    exegesis_payload = json.loads(exegesis_raw)
+except (UnicodeDecodeError, json.JSONDecodeError) as error:
+    raise SystemExit(f"El corpus exegético no contiene JSON válido: {error}") from error
+commentaries = exegesis_payload.get("commentaries") if isinstance(exegesis_payload, dict) else None
+if not isinstance(commentaries, dict) or not commentaries:
+    raise SystemExit("El corpus exegético debe contener comentarios identificados por referencia")
+for reference, commentary in commentaries.items():
+    if not str(reference).strip() or not isinstance(commentary, dict):
+        raise SystemExit(f"Entrada exegética inválida: {reference!r}")
+    sections = commentary.get("sections")
+    if not isinstance(sections, list) or len(sections) < 9:
+        raise SystemExit(f"La referencia {reference!r} debe contener al menos nueve secciones exegéticas")
+    if not isinstance(commentary.get("bibliography"), list) or not commentary["bibliography"]:
+        raise SystemExit(f"La referencia {reference!r} no contiene bibliografía")
+exegesis_target = OUTPUT / "exegesis" / "passage_commentaries.json"
+exegesis_target.parent.mkdir(parents=True, exist_ok=True)
+exegesis_target.write_bytes(exegesis_raw)
+add_file("exegesis/passage_commentaries.json", exegesis_raw,
+         "exegesis_passage_commentaries", "exegesis",
+         "Análisis exegético y contextual",
+         f"{len(commentaries)} comentarios bíblicos documentados")
+
 bible_target = OUTPUT / "biblia" / "rv1909.json"
 bible_target.parent.mkdir(parents=True, exist_ok=True)
 bible_target.write_bytes(bible_raw)
