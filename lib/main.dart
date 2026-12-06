@@ -314,7 +314,9 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     Map<String, dynamic>? selectedBook;
     for (final book in books) {
       final name = _normalizeBook(book['name'] as String);
-      if (rawBook == name || (rawBook == 'salmo' && name == 'salmos')) {
+      if (rawBook == name ||
+          (rawBook == 'salmo' && name == 'salmos') ||
+          (rawBook == 'cantar de los cantares' && name == 'cantares')) {
         selectedBook = book;
         break;
       }
