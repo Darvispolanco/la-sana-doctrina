@@ -333,16 +333,22 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     if (chapter == null) return 'No se encontró ese capítulo en la RV1909.';
 
     final wanted = <int>{};
+    var invalidPart = false;
     for (final part in location.group(2)!.replaceAll('–', '-').split(',')) {
       final range =
           RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
-      if (range == null) continue;
+      if (range == null) {
+        invalidPart = true;
+        continue;
+      }
       final first = int.parse(range.group(1)!);
       final last = int.tryParse(range.group(2) ?? '') ?? first;
-      if (last >= first && last - first <= 100) {
-        for (var number = first; number <= last; number++) {
-          wanted.add(number);
-        }
+      if (last < first || last - first > 100) {
+        invalidPart = true;
+        continue;
+      }
+      for (var number = first; number <= last; number++) {
+        wanted.add(number);
       }
     }
 
@@ -350,7 +356,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
         (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
     final selected =
         verses.where((verse) => wanted.contains(verse['number'] as int)).toList();
-    if (selected.isEmpty || selected.length != wanted.length) {
+    if (invalidPart || wanted.isEmpty || selected.isEmpty || selected.length != wanted.length) {
       return 'No se encontraron esos versículos en la RV1909.';
     }
 
