@@ -45,6 +45,16 @@ void main() {
     expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
   });
 
+  testWidgets('las abreviaturas bíblicas comunes abren el pasaje correcto',
+      (tester) async {
+    for (final reference in ['Gn 1:1', 'Is 55:8-9', 'Hch 17:24-25', '1 Co 12:4-6']) {
+      await openReference(tester, reference);
+      expect(find.text(reference), findsOneWidget, reason: reference);
+      expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget, reason: reference);
+      await tester.pumpWidget(const SizedBox.shrink());
+    }
+  });
+
   testWidgets('Cantar de los Cantares abre el diálogo contextual',
       (tester) async {
     await openReference(tester, 'Cantar de los Cantares 2:1');
