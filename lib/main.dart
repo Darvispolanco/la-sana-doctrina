@@ -75,7 +75,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
     r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
     r'\s+(?:\d{1,3}:\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*|\d{1,3}(?:\s*[-–]\s*\d{1,3})?)'
-    r'(?:\s*;\s*(?:\d{1,3}:)?\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*)*(?![A-Za-z0-9])',
+    r'(?:\s*;\s*(?:\d{1,3}:)?\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*)*)(?![A-Za-z0-9])',
     caseSensitive: false,
   );
 
