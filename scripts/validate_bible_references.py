@@ -269,6 +269,10 @@ def build_pattern(names: dict[str, str]) -> re.Pattern[str]:
 
 def source_texts() -> list[tuple[str, str]]:
     items: list[tuple[str, str]] = []
+    study_data_path = ROOT / "lib" / "study_data.dart"
+    if study_data_path.is_file():
+        items.append((str(study_data_path.relative_to(ROOT)),
+                      study_data_path.read_text(encoding="utf-8")))
     for path in sorted(CONTENT_ROOT.rglob("*.json")):
         try:
             payload = json.loads(path.read_text(encoding="utf-8"))
