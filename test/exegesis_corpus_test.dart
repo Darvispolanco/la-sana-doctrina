@@ -124,6 +124,7 @@ void main() {
         'Síntesis exegética',
         'Conclusión y aplicación contextual',
       ];
+      // Incluye el grupo legado normalizado en el lote de mantenimiento actual.
       const strictlyStructuredPassages = <String>{
         'filipenses 3:20-21',
         'juan 14:28',
