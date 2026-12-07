@@ -110,6 +110,7 @@ def main() -> int:
 
     occurrences = 0
     locations: dict[str, set[str]] = defaultdict(set)
+    frequency: dict[str, int] = defaultdict(int)
     for source, content in sources:
         for match in pattern.finditer(content):
             occurrences += 1
@@ -118,6 +119,7 @@ def main() -> int:
                 match.group("chain"), names
             ):
                 locations[reference].add(source)
+                frequency[reference] += 1
 
     missing = {
         reference: sorted(paths)
@@ -132,8 +134,15 @@ def main() -> int:
         "covered_passages": len(locations) - len(missing),
         "missing_passages": len(missing),
         "missing": [
-            {"reference": reference, "source_count": len(paths), "sources": paths[:8]}
-            for reference, paths in sorted(missing.items())
+            {
+                "reference": reference,
+                "occurrences": frequency[reference],
+                "source_count": len(paths),
+                "sources": paths[:8],
+            }
+            for reference, paths in sorted(
+                missing.items(), key=lambda item: (-frequency[item[0]], item[0])
+            )
         ],
     }
     if args.json:
@@ -141,12 +150,15 @@ def main() -> int:
     else:
         print(f"Archivos examinados: {report['source_files']}")
         print(f"Coincidencias de citas: {occurrences}")
-        print(f"Pasajes únicos: {report['unique_passages']}")
+        print(f"Referencias únicas (formas normalizadas): {report['unique_passages']}")
         print(f"Comentarios curados: {report['curated_commentaries']}")
         print(f"Pasajes cubiertos: {report['covered_passages']}")
         print(f"Pasajes pendientes: {report['missing_passages']}")
         for item in report["missing"][:100]:
-            print(f"PENDIENTE: {item['reference']} ({item['source_count']} archivos)")
+            print(
+                f"PENDIENTE: {item['reference']} "
+                f"({item['occurrences']} menciones; {item['source_count']} archivos)"
+            )
         if report["missing_passages"] > 100:
             print(f"... y {report['missing_passages'] - 100} pasajes pendientes adicionales.")
     return 1 if args.fail_on_missing and missing else 0
