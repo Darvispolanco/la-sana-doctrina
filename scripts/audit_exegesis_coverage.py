@@ -2,8 +2,8 @@
 """Reporta la cobertura del corpus exegético frente a las citas de Estudios y Defensa.
 
 No genera comentarios automáticamente. Identifica pasajes que requieren revisión
-editorial y permite que una entrada de alcance más amplio cubra una cita contenida
-en el mismo capítulo.
+editorial y permite que el campo scope cubra referencias dentro del rango declarado,
+incluidos rangos que atraviesan más de un capítulo.
 """
 from __future__ import annotations
 
