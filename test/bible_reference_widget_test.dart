@@ -114,6 +114,19 @@ void main() {
       expandChainedBibleReferences('Juan 14:16-17; 26'),
       equals(['Juan 14:16-17', 'Juan 14:26']),
     );
+    expect(
+      expandChainedBibleReferences(
+        'Job 1:1-5; 2:1-13; 3–31; 32–37; 38–42',
+        bookChapterCount: 42,
+      ),
+      equals([
+        'Job 1:1-5',
+        'Job 2:1-13',
+        'Job 3–31',
+        'Job 32–37',
+        'Job 38–42',
+      ]),
+    );
   });
 
   testWidgets('una referencia encadenada abre el diálogo como una sola cita',
