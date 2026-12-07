@@ -811,55 +811,6 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   }
 
   String _appliedContext(String contextualData) {
-    final data = jsonDecode(contextualData) as Map<String, dynamic>;
-    final book = data['book'] as String;
-    final chapter = data['chapter'];
-    final before = (data['before'] as String).trim();
-    final selected = (data['selected'] as String).trim();
-    final after = (data['after'] as String).trim();
-    final curated = data['commentary'];
-    if (curated is Map<String, dynamic>) {
-      final sections = curated['sections'] as List<dynamic>;
-      final output = StringBuffer()
-        ..writeln('EXÉGESIS ESPECIALIZADA · COMENTARIO DOCUMENTADO')
-        ..writeln(curated['title'] ?? widget.reference)
-        ..writeln('Pasaje: ${curated['scope'] ?? widget.reference}')
-        ..writeln('Género: ${curated['genre'] ?? 'No especificado'}')
-        ..writeln();
-      for (var index = 0; index < sections.length; index++) {
-        final section = sections[index] as List<dynamic>;
-        if (section.length < 2) continue;
-        output
-          ..writeln('${index + 1}. ${section[0]}')
-          ..writeln()
-          ..writeln(section[1])
-          ..writeln();
-      }
-      final biblicalReferences = curated['biblicalReferences'] as List<dynamic>? ?? [];
-      final bibliography = curated['bibliography'] as List<dynamic>? ?? [];
-      if (biblicalReferences.isNotEmpty) {
-        output
-          ..writeln('PASAJES RELACIONADOS')
-          ..writeln(biblicalReferences.join(' · '))
-          ..writeln();
-      }
-      if (bibliography.isNotEmpty) {
-        output
-          ..writeln('BIBLIOGRAFÍA DE CONSULTA')
-          ..writeln(bibliography.map((item) => '• $item').join('\n'));
-      }
-      return output.toString().trim();
-    }
-
-    final sourceContext = widget.contextText.trim();
-    String plainText(String value) => value
-        .split('\n')
-        .map((line) => line.replaceFirst(RegExp(r'^\d+:\s*'), '').trim())
-        .where((line) => line.isNotEmpty)
-        .join(' ');
-    final previousText = plainText(before);
-    final selectedText = plainText(selected);
-    final followingText = plainText(after);
     // No se fabrica una exégesis automática a partir de unos pocos versículos.
     // Si el corpus no contiene una entrada revisada, se informa brevemente al lector.
     return 'El pasaje bíblico está disponible en la RV1909. El comentario exegético especializado de esta referencia aún no se ha incorporado al corpus editorial.';
