@@ -37,6 +37,23 @@ ALIASES = {
     "3 juan": "3 Juan", "jud": "Judas", "ap": "Apocalipsis",
     "salmo": "Salmos", "salmos": "Salmos",
     "cantar de los cantares": "Cantares",
+    "gé": "Génesis", "exo": "Éxodo", "lev": "Levítico",
+    "deut": "Deuteronomio", "juec": "Jueces",
+    "1 sam": "1 Samuel", "2 sam": "2 Samuel",
+    "1 rey": "1 Reyes", "2 rey": "2 Reyes",
+    "1 cro": "1 Crónicas", "2 cro": "2 Crónicas", "esd": "Esdras",
+    "ne": "Nehemías", "ecl": "Eclesiastés", "can": "Cantares",
+    "isa": "Isaías", "lam": "Lamentaciones", "eze": "Ezequiel",
+    "dan": "Daniel", "ose": "Oseas", "amos": "Amós",
+    "mique": "Miqueas", "so": "Sofonías",
+    "mat": "Mateo", "mc": "Marcos", "mar": "Marcos", "luc": "Lucas",
+    "jua": "Juan", "hech": "Hechos", "rom": "Romanos",
+    "1 cor": "1 Corintios", "2 cor": "2 Corintios", "gal": "Gálatas",
+    "efe": "Efesios", "fp": "Filipenses",
+    "1 tes": "1 Tesalonicenses", "2 tes": "2 Tesalonicenses",
+    "1 tim": "1 Timoteo", "2 tim": "2 Timoteo", "file": "Filemón",
+    "heb": "Hebreos", "sant": "Santiago", "1 pe": "1 Pedro", "2 pe": "2 Pedro",
+    "1 ju": "1 Juan", "2 ju": "2 Juan", "3 ju": "3 Juan", "apoc": "Apocalipsis",
 }
 
 def norm(value: str) -> str:
