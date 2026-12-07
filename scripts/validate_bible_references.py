@@ -31,6 +31,8 @@ ALIASES = {
     "tit": "Tito", "flm": "Filemón", "he": "Hebreos", "stg": "Santiago",
     "1 p": "1 Pedro", "2 p": "2 Pedro", "1 jn": "1 Juan", "2 jn": "2 Juan",
     "3 jn": "3 Juan", "jud": "Judas", "ap": "Apocalipsis",
+    "salmo": "Salmos", "salmos": "Salmos",
+    "cantar de los cantares": "Cantares",
 }
 
 def norm(value: str) -> str:
@@ -100,12 +102,16 @@ def validate_location(book_name: str, location: str,
         if last_chapter == chapter:
             check_verses(chapters, chapter, first_verse, last_verse)
             return
-        check_verses(chapters, chapter, first_verse, max(chapters.get(chapter, {0})))
+        if chapter not in chapters or first_verse not in chapters[chapter]:
+            raise ValueError(f"no existe el versículo inicial {chapter}:{first_verse}")
+        check_verses(chapters, chapter, first_verse, max(chapters[chapter]))
         for current in range(chapter + 1, last_chapter):
             if current not in chapters:
                 raise ValueError(f"no existe el capítulo {current}")
             check_verses(chapters, current, min(chapters[current]), max(chapters[current]))
-        check_verses(chapters, last_chapter, min(chapters.get(last_chapter, {0})), last_verse)
+        if last_chapter not in chapters or last_verse not in chapters[last_chapter]:
+            raise ValueError(f"no existe el versículo final {last_chapter}:{last_verse}")
+        check_verses(chapters, last_chapter, min(chapters[last_chapter]), last_verse)
         return
 
     for item in detail.split(","):
@@ -140,7 +146,8 @@ def collect_strings(value: Any):
             yield from collect_strings(child)
 
 def build_pattern(names: dict[str, str]) -> re.Pattern[str]:
-    labels = sorted(names.keys(), key=len, reverse=True)
+    labels = sorted(set(names.keys()) | set(names.values()) | set(ALIASES.keys()),
+                    key=len, reverse=True)
     book_expression = "|".join(re.escape(label).replace(r"\ ", r"\s+") for label in labels)
     verse_item = r"\d{1,3}(?:\s*[-–]\s*\d{1,3})?"
     location = (
