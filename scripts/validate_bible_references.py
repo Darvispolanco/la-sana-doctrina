@@ -48,7 +48,12 @@ def load_bible() -> tuple[dict[str, dict[int, set[int]]], dict[str, str]]:
         canonical = book["name"]
         chapters = {
             int(chapter["number"]): {
-                int(verse["number"]) for verse in chapter["verses"]
+                number
+                for verse in chapter["verses"]
+                for number in range(
+                    int(verse["number"]),
+                    int(verse.get("endNumber", verse["number"])) + 1,
+                )
             }
             for chapter in book["chapters"]
         }
@@ -118,22 +123,71 @@ def validate_location(book_name: str, location: str,
         first, last = parse_range(item)
         check_verses(chapters, chapter, first, last)
 
+def map_rv1909_location(book_name: str, location: str) -> str:
+    """Ajusta diferencias conocidas de numeración entre RVR1960 y RV1909."""
+    location = location.strip().replace("–", "-")
+    if book_name == "2 Corintios":
+        match = re.fullmatch(r"13:(\d+)(?:-(\d+))?", location)
+        if match:
+            first = int(match.group(1))
+            last = int(match.group(2) or first)
+            if first <= 14 <= last:
+                if first == 14 and last == 14:
+                    return "13:13"
+                return f"13:{first}-13"
+    if book_name == "Jonás" and location == "1:17":
+        return "2:1"
+    return location
+
 def validate_reference(book_label: str, location: str, chain: str,
                        books: dict[str, dict[int, set[int]]],
                        names: dict[str, str]) -> None:
     canonical = names.get(norm(book_label))
     if canonical is None or canonical not in books:
         raise ValueError(f"libro no reconocido: {book_label}")
+    chapters = books[canonical]
+    location = map_rv1909_location(canonical, location)
     validate_location(canonical, location, books)
-    initial_chapter = int(location.split(":", 1)[0]) if ":" in location else None
+    current_chapter = int(location.split(":", 1)[0]) if ":" in location else None
+    max_chapter = max(chapters)
     for segment in re.findall(r";\s*([^;]+)", chain or ""):
         segment = segment.strip()
         if not segment:
             raise ValueError("tramo vacío después de punto y coma")
-        if re.match(r"^\d", segment):
-            if ":" not in segment and initial_chapter is not None:
-                segment = f"{initial_chapter}:{segment}"
+        if not re.match(r"^\d", segment):
+            continue
+        segment = map_rv1909_location(canonical, segment)
+        if ":" in segment:
             validate_location(canonical, segment, books)
+            current_chapter = int(segment.split(":", 1)[0])
+            continue
+        first, last = parse_range(segment)
+        chapter_candidate = (
+            current_chapter is not None
+            and first > current_chapter
+            and last <= max_chapter
+            and last - first <= 150
+        )
+        if chapter_candidate:
+            try:
+                validate_location(canonical, segment, books)
+                current_chapter = last
+                continue
+            except ValueError:
+                pass
+        if current_chapter is not None:
+            verse_candidate = f"{current_chapter}:{segment}"
+            try:
+                validate_location(canonical, verse_candidate, books)
+                continue
+            except ValueError:
+                if chapter_candidate:
+                    validate_location(canonical, segment, books)
+                    current_chapter = last
+                    continue
+                raise
+        validate_location(canonical, segment, books)
+        current_chapter = last if last <= max_chapter else current_chapter
 
 def collect_strings(value: Any):
     if isinstance(value, str):
@@ -160,7 +214,7 @@ def build_pattern(names: dict[str, str]) -> re.Pattern[str]:
         rf"(?:,\s*{verse_item})*)*"
     )
     return re.compile(
-        rf"(?<![A-Za-zÁÉÍÓÚÜÑ])(?P<book>{book_expression})\s+"
+        rf"(?<![A-Za-zÁÉÍÓÚÜÑ])(?<!\\d\\s)(?P<book>{book_expression})\s+"
         rf"(?P<location>{location})(?P<chain>{chained})(?![A-Za-z0-9])",
         re.IGNORECASE,
     )
