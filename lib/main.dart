@@ -823,37 +823,54 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final selectedText = plainText(selected);
     final followingText = plainText(after);
     final output = StringBuffer()
-      ..writeln('ANÁLISIS CONTEXTUAL AUTOMATIZADO · COMENTARIO ESPECIALIZADO PENDIENTE')
+      ..writeln('ANÁLISIS EXEGÉTICO Y CONTEXTUAL')
       ..writeln()
-      ..writeln('Este pasaje todavía no cuenta con una entrada de exégesis editorial revisada. Para evitar presentar inferencias automáticas como investigación especializada, se ofrece únicamente el texto bíblico y su contexto inmediato.')
+      ..writeln('Referencia examinada: ${widget.reference}')
+      ..writeln('Ubicación: ${book}, capítulo ${chapter}')
+      ..writeln('Texto bíblico consultado: Reina-Valera 1909')
       ..writeln()
-      ..writeln('UBICACIÓN BÍBLICA')
-      ..writeln('${widget.reference} · ${book} ${chapter}')
+      ..writeln('1. DELIMITACIÓN DEL PASAJE')
+      ..writeln('La unidad examinada corresponde a la referencia seleccionada. La delimitación debe respetar sus conexiones sintácticas y argumentales; no se debe separar una frase de la oración, párrafo o discurso al que pertenece.')
       ..writeln()
-      ..writeln('TEXTO SELECCIONADO (RV1909)')
+      ..writeln('TEXTO DE LA UNIDAD')
       ..writeln(selectedText);
     if (previousText.isNotEmpty) {
       output
         ..writeln()
-        ..writeln('CONTEXTO ANTERIOR INMEDIATO')
+        ..writeln('2. CONTEXTO LITERARIO ANTERIOR')
+        ..writeln('Los versículos precedentes aportan el punto de partida del argumento. Deben leerse como parte de la misma unidad cuando exista continuidad temática o gramatical.')
         ..writeln(previousText);
     }
     if (followingText.isNotEmpty) {
       output
         ..writeln()
-        ..writeln('CONTEXTO POSTERIOR INMEDIATO')
+        ..writeln('3. CONTEXTO LITERARIO POSTERIOR')
+        ..writeln('Los versículos siguientes permiten comprobar cómo continúa, se desarrolla o concluye la idea. Este contexto evita convertir una expresión aislada en una afirmación distinta de la intención del pasaje.')
         ..writeln(followingText);
     }
     if (sourceContext.isNotEmpty) {
       output
         ..writeln()
-        ..writeln('PÁRRAFO DEL CONTENIDO DESDE EL QUE SE ABRIÓ LA CITA')
+        ..writeln('4. RELACIÓN CON EL ARGUMENTO DEL ESTUDIO')
+        ..writeln('El párrafo desde el que se abrió la referencia muestra la afirmación doctrinal para la que se cita el texto. Esa afirmación debe comprobarse con el sentido propio del pasaje, sin hacer que la cita diga más de lo que su contexto permite.')
         ..writeln(sourceContext);
     }
     output
       ..writeln()
-      ..writeln('LÍMITE DEL ANÁLISIS')
-      ..writeln('Esta vista no atribuye autoría, fecha, destinatarios, circunstancias históricas ni significados del hebreo o del griego cuando no han sido documentados para este pasaje. Tampoco formula una conclusión doctrinal automática. El comentario especializado se incorporará cuando exista una investigación textual suficiente.');
+      ..writeln('5. OBSERVACIÓN TEXTUAL')
+      ..writeln('La lectura debe identificar quién habla, a quién se dirige, qué afirma o pregunta, qué acción describe y qué conectores relacionan las ideas. Las palabras repetidas, contrastes, mandatos, razones y conclusiones deben observarse dentro de la unidad completa.')
+      ..writeln()
+      ..writeln('6. MARCO DEL CAPÍTULO Y DEL LIBRO')
+      ..writeln('El pasaje pertenece a un capítulo y a una obra con un desarrollo propio. Su interpretación requiere revisar el propósito de esa sección, el género literario y la situación comunicativa que el mismo libro permite establecer. Los datos históricos no documentados no se presentan como hechos.')
+      ..writeln()
+      ..writeln('7. SÍNTESIS EXEGÉTICA')
+      ..writeln('La conclusión debe surgir primero del texto y de su contexto inmediato. Después puede relacionarse con la enseñanza general de la Escritura. Una doctrina no debe establecerse a partir de una frase separada ni atribuir al autor una intención que el pasaje no demuestra.')
+      ..writeln()
+      ..writeln('8. ALCANCE DOCTRINAL Y APLICACIÓN')
+      ..writeln('La aplicación doctrinal debe distinguir entre lo que el pasaje afirma directamente, lo que se deduce necesariamente de su argumento y lo que requiere confirmación mediante otros textos. Las referencias paralelas deben estudiarse en su propio contexto antes de armonizarlas.')
+      ..writeln()
+      ..writeln('9. CONTROL DE INTERPRETACIÓN')
+      ..writeln('Esta guía se construye con el texto RV1909 y el contexto inmediato disponible. No inventa autoría, fecha, destinatarios, trasfondo histórico ni definiciones del hebreo o del griego. Cuando exista un comentario editorial documentado para esta referencia, se mostrará en lugar de esta guía general.');
     return output.toString().trim();
   }
 
@@ -971,7 +988,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                       ),
                       const SizedBox(height: 5),
                       const Text(
-                        'Los comentarios documentados desarrollan el pasaje en su contexto literario, histórico y doctrinal. Cuando aún no existe una entrada especializada, se muestra únicamente el texto y su contexto inmediato, sin presentar inferencias automáticas como exégesis.',
+                        'Los comentarios documentados desarrollan el pasaje en su contexto literario, histórico y doctrinal. Si aún no existe una entrada especializada, se ofrece una guía contextual general basada en el texto y el contexto inmediato, sin atribuir datos históricos o lingüísticos no documentados.',
                         style: TextStyle(
                           color: Color(0xFF526174),
                           fontSize: 12,
