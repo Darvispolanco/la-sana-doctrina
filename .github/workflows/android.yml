@@ -192,6 +192,9 @@ jobs:
       - name: Audit Bible references against the integrated RV1909
         run: python3 scripts/validate_bible_references.py --strict
 
+      - name: Audit exegesis corpus coverage across Studies and Defense
+        run: python3 scripts/audit_exegesis_coverage.py
+
       - name: Validate complete content update catalog
         run: python3 scripts/publish_content.py
 
