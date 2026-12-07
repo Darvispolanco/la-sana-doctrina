@@ -45,6 +45,103 @@ void main() {
     expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
   });
 
+  testWidgets('las abreviaturas bíblicas comunes abren el pasaje correcto',
+      (tester) async {
+    for (final reference in ['Gn 1:1', 'Is 55:8-9', 'Hch 17:24-25', '1 Co 12:4-6']) {
+      await openReference(tester, reference);
+      expect(find.text(reference), findsOneWidget, reason: reference);
+      expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget, reason: reference);
+      await tester.pumpWidget(const SizedBox.shrink());
+    }
+  });
+
+  testWidgets('reconoce capítulos completos, libros de un capítulo y rangos entre capítulos',
+      (tester) async {
+    for (final reference in [
+      'Romanos 1-3',
+      'Judas 20-21',
+      '2 Juan 7-9',
+      'Isaías 52:13-53:12',
+      'Juan 7:53-8:11',
+    ]) {
+      await openReference(tester, reference);
+      expect(find.text(reference), findsOneWidget, reason: reference);
+      expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget,
+          reason: reference);
+      await tester.pumpWidget(const SizedBox.shrink());
+    }
+  });
+
+  test('normaliza diferencias conocidas entre RVR1960 y RV1909', () {
+    expect(
+      normalizeRv1909Location('2 Corintios', '13:14'),
+      '13:13',
+    );
+    expect(
+      normalizeRv1909Location('2 Corintios', '13:11-14'),
+      '13:11-13',
+    );
+    expect(
+      normalizeRv1909Location('Jonás', '1:17'),
+      '2:1',
+    );
+    expect(
+      normalizeRv1909Location('Jonás', '2:1-10'),
+      '2:2-10',
+    );
+    expect(
+      normalizeRv1909Location('Juan', '3:16'),
+      '3:16',
+    );
+  });
+
+  testWidgets('reconoce primera de Juan sin perder el número del libro',
+      (tester) async {
+    await openReference(tester, '1 Juan 2:20,27');
+
+    expect(find.text('1 Juan 2:20,27'), findsOneWidget);
+    expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
+  });
+
+  test('expande referencias encadenadas heredando el libro y el capítulo', () {
+    expect(
+      expandChainedBibleReferences(
+        '1 Corintios 2:10-11; 3:16-17; 12:11',
+      ),
+      equals([
+        '1 Corintios 2:10-11',
+        '1 Corintios 3:16-17',
+        '1 Corintios 12:11',
+      ]),
+    );
+    expect(
+      expandChainedBibleReferences('Juan 14:16-17; 26'),
+      equals(['Juan 14:16-17', 'Juan 14:26']),
+    );
+    expect(
+      expandChainedBibleReferences(
+        'Job 1:1-5; 2:1-13; 3–31; 32–37; 38–42',
+        bookChapterCount: 42,
+      ),
+      equals([
+        'Job 1:1-5',
+        'Job 2:1-13',
+        'Job 3–31',
+        'Job 32–37',
+        'Job 38–42',
+      ]),
+    );
+  });
+
+  testWidgets('una referencia encadenada abre el diálogo como una sola cita',
+      (tester) async {
+    const reference = '1 Corintios 2:10-11; 3:16-17; 12:11';
+    await openReference(tester, reference);
+
+    expect(find.text(reference), findsOneWidget);
+    expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
+  });
+
   testWidgets('Cantar de los Cantares abre el diálogo contextual',
       (tester) async {
     await openReference(tester, 'Cantar de los Cantares 2:1');
