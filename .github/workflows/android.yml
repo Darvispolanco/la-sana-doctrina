@@ -189,6 +189,9 @@ jobs:
       - name: Export studies, evaluations and dictionary
         run: dart run scripts/export_content.dart
 
+      - name: Validate Python content audit scripts
+        run: python3 -m py_compile scripts/validate_bible_references.py scripts/audit_exegesis_coverage.py
+
       - name: Audit Bible references against the integrated RV1909
         run: python3 scripts/validate_bible_references.py --strict
 
