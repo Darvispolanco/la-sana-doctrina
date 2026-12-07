@@ -45,6 +45,16 @@ void main() {
       'romanos 12:1-2',
       'galatas 5:22-23',
       'galatas 1:6-9',
+      'juan 17',
+      'santiago 1:17',
+      'apocalipsis 21:1-5',
+      'efesios 4:4-6',
+      'efesios 4:11-16',
+      'hebreos 1:1-12',
+      'hebreos 4:14-16',
+      'tito 3:4-7',
+      'galatas 4:4-7',
+      'hechos 1:8',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
