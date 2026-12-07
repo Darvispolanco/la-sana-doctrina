@@ -859,7 +859,8 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                       const SizedBox(height: 12),
                       if (widget.contextText.trim().isNotEmpty &&
                           !widget.reference.contains(';') &&
-                          RegExp(r'^.+\\s+\\d{1,3}:\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?(?:,\\s*\\d{1,3}(?:\\s*[-–]\\s*\\d{1,3})?)*
+                          RegExp(r'^.+\s+\d{1,3}:\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*$')
+                              .hasMatch(widget.reference.trim())) ...[
                         FutureBuilder<String>(
                           future: _readContextualPassage(widget.reference),
                           builder: (context, snapshot) {
