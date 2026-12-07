@@ -14,6 +14,8 @@ void main() {
     final commentaries = corpus['commentaries'] as Map<String, dynamic>;
 
     expect(commentaries, isNotEmpty);
+    expect(commentaries.length, greaterThanOrEqualTo(86),
+        reason: 'El corpus debe conservar los comentarios ya incorporados.');
     expect(commentaries, contains('2 timoteo 2:15'));
     for (final requiredPassage in <String>[
       'juan 1:1-18',
