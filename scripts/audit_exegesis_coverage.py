@@ -66,7 +66,7 @@ def parse_reference(
     """Convierte una referencia en límites comparables, incluso entre capítulos."""
     normalized = bible_refs.norm(reference).replace("–", "-")
     match = re.fullmatch(
-        r"(.+?) (\\d+)(?::(\\d+)(?:-(?:(\\d+):)?(\\d+))?)?",
+        r"(.+?) (\d+)(?::(\d+)(?:-(?:(\d+):)?(\d+))?)?",
         normalized,
     )
     if not match:
