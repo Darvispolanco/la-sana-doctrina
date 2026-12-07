@@ -382,7 +382,7 @@ jobs:
           test -s shorebird.yaml || { echo 'shorebird.yaml is missing; initialize Shorebird first.' >&2; exit 1; }
           test -n "$SHOREBIRD_TOKEN" || { echo 'GitHub secret SHOREBIRD_TOKEN is missing.' >&2; exit 1; }
           test -n "$RELEASE_VERSION" || { echo 'Enter the exact Shorebird release version.' >&2; exit 1; }
-          shorebird patch android --release-version="$RELEASE_VERSION"
+          shorebird patch android --release-version="$RELEASE_VERSION" --allow-asset-diffs
 
       - name: Verify signed Shorebird release APK
         if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') && env.ANDROID_SIGNING_CONFIGURED == 'true'
