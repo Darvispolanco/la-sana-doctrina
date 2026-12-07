@@ -71,13 +71,17 @@ def main() -> None:
                     end = chapter_matches[ci + 1].start() if ci + 1 < len(chapter_matches) else len(raw)
                     section = raw[chapter_match.end():end]
                     verse_matches = list(re.finditer(r"\\v\s+(\d+)(?:-(\d+))?\s*", section))
-                    verses: dict[int, str] = {}
+                    verses: dict[int, dict[str, object]] = {}
                     for vi, verse_match in enumerate(verse_matches):
                         verse_no = int(verse_match.group(1))
+                        verse_end = int(verse_match.group(2) or verse_no)
                         vend = verse_matches[vi + 1].start() if vi + 1 < len(verse_matches) else len(section)
                         text = clean_usfm(section[verse_match.end():vend])
                         if text:
-                            verses[verse_no] = text
+                            verses[verse_no] = {
+                                **({"endNumber": verse_end} if verse_end > verse_no else {}),
+                                "text": text,
+                            }
                     if verses:
                         chapters[chapter_no] = verses
                 if chapters:
@@ -86,8 +90,8 @@ def main() -> None:
                         "name": KNOWN[code],
                         "chapters": [
                             {"number": ch, "verses": [
-                                {"number": vn, "text": text}
-                                for vn, text in sorted(vs.items())
+                                {"number": vn, **({"endNumber": value["endNumber"]} if "endNumber" in value else {}), "text": value["text"]}
+                                for vn, value in sorted(vs.items())
                             ]}
                             for ch, vs in sorted(chapters.items())
                         ],

@@ -265,7 +265,7 @@ La enseñanza también exige prudencia hermenéutica. El relato no describe todo
 - Proverbios 28:13.
 - Isaías 55:6–7.
 - 2 Reyes 5:15–27.
-- Mateo 10:7–8; 10:40–42; 3:8; 10:42–45.
+- Mateo 10:7–8; 10:40–42; 3:8.
 - Marcos 10:42–45.
 - Lucas 10:1–12.
 - Juan 4:9, 19–24.
