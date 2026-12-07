@@ -30,7 +30,8 @@ ALIASES = {
     "2 ts": "2 Tesalonicenses", "1 ti": "1 Timoteo", "2 ti": "2 Timoteo",
     "tit": "Tito", "flm": "Filemón", "he": "Hebreos", "stg": "Santiago",
     "1 p": "1 Pedro", "2 p": "2 Pedro", "1 jn": "1 Juan", "2 jn": "2 Juan",
-    "3 jn": "3 Juan", "jud": "Judas", "ap": "Apocalipsis",
+    "3 jn": "3 Juan", "1 juan": "1 Juan", "2 juan": "2 Juan",
+    "3 juan": "3 Juan", "jud": "Judas", "ap": "Apocalipsis",
     "salmo": "Salmos", "salmos": "Salmos",
     "cantar de los cantares": "Cantares",
 }
@@ -124,7 +125,7 @@ def validate_location(book_name: str, location: str,
         check_verses(chapters, chapter, first, last)
 
 def map_rv1909_location(book_name: str, location: str) -> str:
-    """Ajusta diferencias conocidas de numeración entre RVR1960 y RV1909."""
+    """Convierte referencias RVR1960 a la versificación de la RV1909."""
     location = location.strip().replace("–", "-")
     if book_name == "2 Corintios":
         match = re.fullmatch(r"13:(\d+)(?:-(\d+))?", location)
@@ -142,6 +143,28 @@ def map_rv1909_location(book_name: str, location: str) -> str:
         if match:
             last = int(match.group(1) or 1)
             return "2:2" if last == 1 else f"2:2-{last}"
+    # En RV1909, Job 38:39-41 se numera como Job 39:1-3.
+    if book_name == "Job":
+        match = re.fullmatch(r"38:(\d+)(?:-(\d+))?", location)
+        if match:
+            first = int(match.group(1))
+            last = int(match.group(2) or first)
+            if last >= 39:
+                if first >= 39:
+                    start = first - 38
+                    end = last - 38
+                    return f"39:{start}" if start == end else f"39:{start}-{end}"
+                return f"38:{first}-39:{last - 38}"
+    # En RV1909, Números 29:40 corresponde a Números 30:1.
+    if book_name == "Números":
+        match = re.fullmatch(r"29:(\d+)(?:-(\d+))?", location)
+        if match:
+            first = int(match.group(1))
+            last = int(match.group(2) or first)
+            if last >= 40:
+                if first >= 40:
+                    return f"30:{first - 39}" if first == last else f"30:{first - 39}-{last - 39}"
+                return f"29:{first}-30:{last - 39}"
     return location
 
 def validate_reference(book_label: str, location: str, chain: str,
@@ -219,7 +242,7 @@ def build_pattern(names: dict[str, str]) -> re.Pattern[str]:
         rf"(?:,\s*{verse_item})*)*"
     )
     return re.compile(
-        rf"(?<![A-Za-zÁÉÍÓÚÜÑ])(?<!\\d\\s)(?P<book>{book_expression})\s+"
+        rf"(?<![A-Za-zÁÉÍÓÚÜÑ])(?<!\d\s)(?P<book>{book_expression})\s+"
         rf"(?P<location>{location})(?P<chain>{chained})(?![A-Za-z0-9])",
         re.IGNORECASE,
     )
