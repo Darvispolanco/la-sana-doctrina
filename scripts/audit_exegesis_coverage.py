@@ -43,13 +43,13 @@ def split_reference(book: str, location: str, chain: str, names: dict[str, str])
                 for item in detail.split(","):
                     item = item.strip()
                     if item:
-                        found.append(f"{book_key} {current_chapter}:{re.sub(r'\\s+', '', item)}")
+                        found.append(f"{book_key} {current_chapter}:{re.sub(r'\s+', '', item)}")
                 return
-        if inherited_chapter is not None and re.fullmatch(r"\\d+(?:\\s*-\\s*\\d+)?", part):
+        if inherited_chapter is not None and re.fullmatch(r"\d+(?:\s*-\s*\d+)?", part):
             current_chapter = inherited_chapter
-            found.append(f"{book_key} {inherited_chapter}:{re.sub(r'\\s+', '', part)}")
+            found.append(f"{book_key} {inherited_chapter}:{re.sub(r'\s+', '', part)}")
         else:
-            found.append(f"{book_key} {re.sub(r'\\s+', '', part)}")
+            found.append(f"{book_key} {re.sub(r'\s+', '', part)}")
 
     add(location)
     for segment in (chain or "").split(";"):
@@ -60,7 +60,7 @@ def split_reference(book: str, location: str, chain: str, names: dict[str, str])
 
 
 def verse_span(reference: str) -> tuple[str, int, int, int] | None:
-    match = re.fullmatch(r"(.+?) (\\d+):(\\d+)(?:-(\\d+))?", reference)
+    match = re.fullmatch(r"(.+?) (\d+):(\d+)(?:-(\d+))?", reference)
     if not match:
         return None
     return (match.group(1), int(match.group(2)), int(match.group(3)),
