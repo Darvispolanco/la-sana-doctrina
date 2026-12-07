@@ -153,7 +153,7 @@ const List<Map<String, String>> dictionaryTranche08 = [
     'category': "Historia bíblica",
     'references': "Lucas 1:1-4; 2 Timoteo 3:16",
     'context': "Es relevante para la historia de las traducciones de la Reforma. Debe compararse con otros testigos manuscritos y no confundirse con un manuscrito original.",
-  },,
+  },
   {
     'term': "Análisis léxico",
     'definition': "Examen del significado y uso de las palabras en su lengua, época y contexto, sin atribuirles sentidos que no admite el pasaje.",
