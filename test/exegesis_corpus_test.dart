@@ -44,6 +44,7 @@ void main() {
       'romanos 5:1',
       'romanos 12:1-2',
       'galatas 5:22-23',
+      'galatas 1:6-9',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
