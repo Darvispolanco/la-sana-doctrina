@@ -33,6 +33,11 @@ void main() {
       'hebreos 2:14-18',
       'hechos 17:11',
       'juan 3:16-17',
+      'juan 17:24',
+      'hechos 13:2',
+      'efesios 2:18',
+      'genesis 1:1',
+      'hechos 17:24-25',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
