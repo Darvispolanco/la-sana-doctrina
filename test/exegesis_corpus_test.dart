@@ -42,7 +42,7 @@ void main() {
       'romanos 8:26-27',
       'juan 5:19-23',
       'romanos 5:1',
-      'romanos 12:1',
+      'romanos 12:1-2',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
