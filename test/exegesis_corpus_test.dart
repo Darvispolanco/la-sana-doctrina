@@ -14,6 +14,7 @@ void main() {
     final commentaries = corpus['commentaries'] as Map<String, dynamic>;
 
     expect(commentaries, isNotEmpty);
+    expect(commentaries, contains('2 timoteo 2:15'));
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
       final sections = commentary['sections'] as List<dynamic>;
