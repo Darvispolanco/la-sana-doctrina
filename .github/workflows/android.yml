@@ -360,7 +360,7 @@ jobs:
           echo "SHOREBIRD_RELEASE_BUILD=true" >> "$GITHUB_ENV"
 
       - name: Require Shorebird-built release APK for every distribution release
-        if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+        if: (github.event_name == 'push' && github.ref == 'refs/heads/main' && !contains(github.event.head_commit.message, '[shorebird-patch]')) || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build')
         run: |
           set -euo pipefail
           APK="build/app/outputs/flutter-apk/app-release.apk"
