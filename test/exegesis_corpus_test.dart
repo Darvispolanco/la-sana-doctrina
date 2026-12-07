@@ -55,6 +55,16 @@ void main() {
       'tito 3:4-7',
       'galatas 4:4-7',
       'hechos 1:8',
+      'juan 10:17-18',
+      'juan 10:30',
+      'hechos 5:1',
+      '1 corintios 12:11',
+      'romanos 8:2',
+      'salmos 90:2',
+      'isaias 45:5-6',
+      'jeremias 31:31-34',
+      'tito 2:11-14',
+      'romanos 8:18-25',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
