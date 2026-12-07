@@ -2833,8 +2833,7 @@ class PrivacyPolicyPage extends StatelessWidget {
 ).firstMatch(reference.trim());
     final normalizedReference = referenceParts == null
         ? _normalizeBook(reference).replaceAll('–', '-').trim()
-        : '${_normalizeBook(_canonicalBookAlias(referenceParts.group(1)!))} '
-            '${referenceParts.group(2)!.replaceAll('–', '-').replaceAll(RegExp(r'\s+'), '')}';
+        : '${_normalizeBook(_canonicalBookAlias(referenceParts.group(1)!))} ${referenceParts.group(2)!.replaceAll('–', '-').replaceAll(RegExp(r'\s+'), '')}';
     Map<String, dynamic>? curatedCommentary;
     try {
       final commentarySource = await ContentUpdateService.loadText(
