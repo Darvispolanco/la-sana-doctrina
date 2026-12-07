@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "title": "Apoyar el proyecto",
+  "heroTitle": "APOYAR EL PROYECTO",
+  "heroSubtitle": "Ayúdanos a seguir compartiendo recursos bíblicos.",
+  "intro": "La Sana Doctrina ofrece herramientas de estudio bíblico gratuitas. Tu apoyo voluntario contribuye al desarrollo y mantenimiento del proyecto.",
+  "methodsTitle": "Formas de contribuir",
+  "lafiseEnabled": true,
+  "lafiseTitle": "LAFISE Digital",
+  "lafiseStatus": "Disponible",
+  "lafiseDescription": "Abre el portal externo de LAFISE para consultar los datos y completar la contribución. Verifica la información mostrada por el banco antes de confirmar cualquier operación.",
+  "lafiseUrl": "https://digital.lafise.com/",
+  "lafiseButton": "Realizar una contribución",
+  "remittanceEnabled": true,
+  "remittanceTitle": "Remesa",
+  "remittanceStatus": "Por coordinación",
+  "remittanceDescription": "Para evitar que la remesa se pierda o llegue a un destinatario incorrecto, sigue estos pasos antes de enviarla:",
+  "whatsappNumber": "50578880664",
+  "whatsappMessage": "Hola, deseo apoyar el proyecto La Sana Doctrina mediante una remesa. Antes de enviar, ¿pueden confirmarme el nombre legal exacto del destinatario, si debe coincidir con el titular de la cuenta LAFISE y qué datos exige el servicio?",
+  "whatsappButton": "Coordinar remesa por WhatsApp",
+  "remittanceSteps": [
+    "Confirma primero por WhatsApp con el titular de la cuenta y con LAFISE el nombre legal exacto que debe figurar como destinatario y los datos requeridos para recibir la remesa. Si el dinero se abonará a una cuenta bancaria, el destinatario debe coincidir con el titular, salvo que LAFISE confirme expresamente otra modalidad. No envíes dinero hasta verificarlo directamente con el banco o proveedor.",
+    "Realiza el envío únicamente mediante el servicio confirmado por LAFISE. Comprueba que el nombre del destinatario coincide con el registro aceptado por el banco y revisa los datos antes de confirmar la operación.",
+    "Después del envío, informa por el chat privado de WhatsApp: banco o empresa desde la que enviaste; país y ciudad de origen; nombre del remitente; nombre del destinatario; cantidad y moneda; y número de referencia o código de retiro, si el servicio lo requiere.",
+    "Conserva el comprobante y espera la confirmación de recepción antes de considerar completada la contribución. Si algún dato no coincide, detén el proceso y verifica con el proveedor de remesas."
+  ],
+  "securityText": "Seguridad: verifica que estás escribiendo al contacto correcto. Nunca compartas contraseñas, PIN, códigos de inicio de sesión o verificación, ni números completos de tarjetas. El código de retiro es sensible: compártelo solo en la conversación privada con el destinatario confirmado, nunca en comentarios o espacios públicos.",
+  "footerText": "Toda contribución es voluntaria. Todas las funciones educativas de La Sana Doctrina seguirán siendo gratuitas. La aplicación no recibe ni almacena credenciales, datos bancarios o códigos de retiro. Las operaciones se coordinan fuera de la aplicación mediante servicios externos.",
+  "thankYouText": "Gracias por valorar este trabajo y ayudar a compartir el estudio de las Escrituras."
+}

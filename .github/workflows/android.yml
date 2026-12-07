@@ -13,7 +13,7 @@ on:
           - patch
         default: build
       release_version:
-        description: Versión exacta de Shorebird que recibirá el parche (ej. 0.1.0+123)
+        description: Versión exacta de Shorebird que recibirá el parche (ej. 0.1.1+123)
         required: false
         type: string
   push:
@@ -116,21 +116,15 @@ jobs:
           print('Android DownloadManager bridge and progress notifications configured.')
           PY
 
-      - name: Configure sideload updater only for distributed Debug APK
+      - name: Configure Android package installer for the distributed Release APK
         run: |
           set -euo pipefail
-          mkdir -p android/app/src/debug android/app/src/release
-          cat > android/app/src/debug/AndroidManifest.xml <<'XML'
+          mkdir -p android/app/src/main
+          rm -rf android/app/src/debug
+          mkdir -p android/app/src/release
+          cat > android/app/src/release/AndroidManifest.xml <<'XML'
           <manifest xmlns:android="http://schemas.android.com/apk/res/android">
               <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
-          </manifest>
-          XML
-          cat > android/app/src/release/AndroidManifest.xml <<'XML'
-          <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-              xmlns:tools="http://schemas.android.com/tools">
-              <uses-permission
-                  android:name="android.permission.REQUEST_INSTALL_PACKAGES"
-                  tools:node="remove" />
           </manifest>
           XML
 
@@ -284,7 +278,7 @@ jobs:
               raise SystemExit("Android Gradle file not found")
           PY
 
-      - name: Configure persistent Android signing key
+      - name: Configure persistent Release APK signing key
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
@@ -324,7 +318,7 @@ jobs:
           '''
               if 'create("persistent")' not in source:
                   source = source.replace('    buildTypes {', config + '    buildTypes {', 1)
-              source = source.replace('    buildTypes {', '    buildTypes {\n        getByName("debug") { signingConfig = signingConfigs.getByName("persistent") }', 1)
+              source = source.replace('    buildTypes {', '    buildTypes {\n        getByName("release") { signingConfig = signingConfigs.getByName("persistent") }', 1)
               source = source.replace('signingConfig = signingConfigs.getByName("debug")', 'signingConfig = signingConfigs.getByName("persistent")')
           else:
               config = '''    signingConfigs {
@@ -338,12 +332,12 @@ jobs:
           '''
               if 'persistent {' not in source:
                   source = source.replace('    buildTypes {', config + '    buildTypes {', 1)
-              source = source.replace('    buildTypes {', '    buildTypes {\n        debug { signingConfig signingConfigs.persistent }', 1)
+              source = source.replace('    buildTypes {', '    buildTypes {\n        release { signingConfig signingConfigs.persistent }', 1)
               source = source.replace('signingConfig signingConfigs.debug', 'signingConfig signingConfigs.persistent')
           if 'persistent' not in source:
               raise SystemExit('Persistent signing configuration was not applied')
           gradle.write_text(source)
-          print('Persistent signing configured for debug and release builds.')
+          print('Persistent signing configured for the Release APK only.')
           PY
           echo "ANDROID_SIGNING_CONFIGURED=true" >> "$GITHUB_ENV"
 
@@ -353,7 +347,7 @@ jobs:
       - name: Run tests
         run: flutter test
 
-      - name: Publish Shorebird release AAB (Google Play compatible base for future patches)
+      - name: Publish Shorebird release APK (Uptodown and future Dart patches)
         if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '' && env.ANDROID_SIGNING_CONFIGURED == 'true'
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
@@ -361,43 +355,22 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           set -euo pipefail
-          shorebird release android --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"
-          test -s build/app/outputs/bundle/release/app-release.aab
-          jarsigner -verify build/app/outputs/bundle/release/app-release.aab
+          shorebird release android --artifact apk --build-name=0.1.1 --build-number="${GITHUB_RUN_NUMBER}"
+          test -s build/app/outputs/flutter-apk/app-release.apk || { echo 'Missing Shorebird-built release APK; refusing to distribute a non-patchable APK.' >&2; exit 1; }
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
+          BUILD_TOOLS="$(find "$SDK_ROOT/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)"
+          "$BUILD_TOOLS/apksigner" verify --verbose build/app/outputs/flutter-apk/app-release.apk
           echo "SHOREBIRD_RELEASE_BUILD=true" >> "$GITHUB_ENV"
 
-      - name: Build debug APK with a unique Android version code
-        if: github.event_name == 'pull_request'
-        env:
-          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: |
-          set -euo pipefail
-          UPDATER_FLAG=false
-          if [ "${ANDROID_SIGNING_CONFIGURED:-false}" = "true" ]; then
-            UPDATER_FLAG=true
-          fi
-          for attempt in 1 2 3; do
-            if flutter build apk --debug --dart-define=ENABLE_GITHUB_UPDATER="${UPDATER_FLAG}" --build-name=0.1.0 --build-number="${GITHUB_RUN_NUMBER}"; then
-              exit 0
-            fi
-            if [ "$attempt" -lt 3 ]; then
-              echo "Debug build failed; retrying after transient dependency/network failure (attempt $attempt/3)."
-              sleep $((attempt * 20))
-            fi
-          done
-          echo "Debug APK build failed after 3 attempts." >&2
-          exit 1
-
-      - name: Require Shorebird-built AAB for every main distribution release
+      - name: Require Shorebird-built release APK for every distribution release
         if: (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
         run: |
           set -euo pipefail
-          test -s build/app/outputs/bundle/release/app-release.aab || { echo 'Missing Shorebird AAB. Refusing to publish a standard Flutter bundle that cannot receive Shorebird patches.' >&2; exit 1; }
-          mkdir -p build/app/outputs/flutter-apk
-          jarsigner -verify build/app/outputs/bundle/release/app-release.aab
-          mv build/app/outputs/bundle/release/app-release.aab build/app/outputs/flutter-apk/app-release.aab
+          APK="build/app/outputs/flutter-apk/app-release.apk"
+          test -s "$APK" || { echo 'Missing Shorebird release APK. Refusing to publish an ordinary Flutter APK.' >&2; exit 1; }
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
+          BUILD_TOOLS="$(find "$SDK_ROOT/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)"
+          "$BUILD_TOOLS/apksigner" verify --verbose "$APK"
 
       - name: Apply Shorebird patch to the installed base release
         if: github.event_name == 'workflow_dispatch' && inputs.operation == 'patch'
@@ -414,93 +387,68 @@ jobs:
           test -n "$RELEASE_VERSION" || { echo 'Enter the exact Shorebird release version.' >&2; exit 1; }
           shorebird patch android --release-version="$RELEASE_VERSION"
 
-      - name: Verify Android APK signatures
-        if: github.event_name == 'pull_request' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+      - name: Verify signed Shorebird release APK
+        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && env.ANDROID_SIGNING_CONFIGURED == 'true'
         run: |
           set -euo pipefail
           SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
           BUILD_TOOLS="$(find "$SDK_ROOT/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)"
-          test -x "$BUILD_TOOLS/apksigner"
-          APK="build/app/outputs/flutter-apk/app-debug.apk"
+          APK="build/app/outputs/flutter-apk/app-release.apk"
           test -s "$APK"
           "$BUILD_TOOLS/apksigner" verify --verbose --print-certs "$APK"
 
       - name: Verify APK package metadata
-        if: github.event_name == 'pull_request' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && env.ANDROID_SIGNING_CONFIGURED == 'true'
         run: |
           set -euo pipefail
           SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
           BUILD_TOOLS="$(find "$SDK_ROOT/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)"
           AAPT="$BUILD_TOOLS/aapt"
-          test -x "$AAPT"
-          APK="build/app/outputs/flutter-apk/app-debug.apk"
+          APK="build/app/outputs/flutter-apk/app-release.apk"
           test -s "$APK"
-          for APK in "$APK"; do
-            test -s "$APK"
-            PACKAGE="$("$AAPT" dump badging "$APK" | sed -n "s/^package: name='\\([^']*\\)'.*/\\1/p" | head -n1)"
-            if [ "$PACKAGE" != "com.lasanadoctrina.la_sana_doctrina" ]; then
-              echo "Unexpected package in $APK: $PACKAGE" >&2
-              exit 1
-            fi
-            echo "Verified package $PACKAGE in $APK"
-          done
+          PACKAGE="$("$AAPT" dump badging "$APK" | sed -n "s/^package: name='\\([^']*\\)'.*/\\1/p" | head -n1)"
+          test "$PACKAGE" = "com.lasanadoctrina.la_sana_doctrina" || { echo "Unexpected package: $PACKAGE" >&2; exit 1; }
+          echo "Verified package $PACKAGE"
 
-      - name: Give every download a unique filename and checksum
+      - name: Name distributable APK and generate checksum
         if: github.event_name != 'workflow_dispatch' || inputs.operation != 'patch'
         run: |
           set -euo pipefail
-          BUILD_TAG="v0.1.0-build${GITHUB_RUN_NUMBER}-${GITHUB_SHA::7}-run${GITHUB_RUN_ID}"
           OUT="build/app/outputs/flutter-apk"
-          if [ -f "${OUT}/app-debug.apk" ]; then
-            mv "${OUT}/app-debug.apk" "${OUT}/LaSanaDoctrina-${BUILD_TAG}-debug.apk"
-            (
-              cd "${OUT}"
-              sha256sum "LaSanaDoctrina-${BUILD_TAG}-debug.apk" > "LaSanaDoctrina-${BUILD_TAG}-debug-SHA256SUM.txt"
-            )
-          fi
-          if [ -f "${OUT}/app-release.aab" ]; then
-            mv "${OUT}/app-release.aab" "${OUT}/LaSanaDoctrina-${BUILD_TAG}-play-store.aab"
-            (
-              cd "${OUT}"
-              sha256sum "LaSanaDoctrina-${BUILD_TAG}-play-store.aab" > "LaSanaDoctrina-${BUILD_TAG}-play-store-SHA256SUM.txt"
-            )
+          APK="$OUT/app-release.apk"
+          if [ -s "$APK" ]; then
+            mv "$APK" "$OUT/LaSanaDoctrina-v0.1.1-build${GITHUB_RUN_NUMBER}-shorebird.apk"
+            (cd "$OUT" && sha256sum "LaSanaDoctrina-v0.1.1-build${GITHUB_RUN_NUMBER}-shorebird.apk" > "LaSanaDoctrina-v0.1.1-build${GITHUB_RUN_NUMBER}-shorebird-SHA256SUM.txt")
           fi
 
-      - name: Upload distributable APK (PR validation only)
-        if: github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v6
-        with:
-          name: LaSanaDoctrina-v0.1.0-build${{ github.run_number }}-${{ github.run_id }}-apk
-          path: |
-            build/app/outputs/flutter-apk/LaSanaDoctrina-*.apk
-            build/app/outputs/flutter-apk/LaSanaDoctrina-*-SHA256SUM.txt
-          if-no-files-found: error
-          retention-days: 14
+      - name: Prepare stable APK and checksum for in-app updates
+        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        run: |
+          set -euo pipefail
+          OUT="build/app/outputs/flutter-apk"
+          APK="$(find "$OUT" -maxdepth 1 -type f -name 'LaSanaDoctrina-*-shorebird.apk' -print -quit)"
+          test -n "$APK" && test -s "$APK" || { echo 'The Shorebird-compatible distributable APK was not generated.' >&2; exit 1; }
+          cp "$APK" "$OUT/LaSanaDoctrina-latest.apk"
+          (
+            cd "$OUT"
+            sha256sum LaSanaDoctrina-latest.apk > LaSanaDoctrina-latest.apk.sha256
+          )
 
-      - name: Publish Play Store AAB as a direct GitHub Release download
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+      - name: Publish full APK for in-app updates
+        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && env.ANDROID_SIGNING_CONFIGURED == 'true'
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: aab-v0.1.0-build${{ github.run_number }}
-          name: La Sana Doctrina — AAB build ${{ github.run_number }}
+          tag_name: v0.1.1-build${{ github.run_number }}-run${{ github.run_id }}-attempt${{ github.run_attempt }}
+          name: La Sana Doctrina — APK build ${{ github.run_number }}
           body: |
-            Paquete Android App Bundle firmado de La Sana Doctrina.
-            Descarga directamente el archivo .aab y su suma SHA-256.
-            Este paquete corresponde a una actualización completa, no a un parche Shorebird.
+            Actualización completa de La Sana Doctrina para Android.
+            Este APK fue generado por Shorebird y es la base compatible con parches de código Dart de esta versión.
+            Los cambios nativos, plugins nativos y recursos Android requieren una APK completa nueva.
+            El archivo incluye una suma SHA-256 para verificar su integridad.
           files: |
-            build/app/outputs/flutter-apk/LaSanaDoctrina-*-play-store.aab
-            build/app/outputs/flutter-apk/LaSanaDoctrina-*-play-store-SHA256SUM.txt
-          make_latest: false
+            build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk
+            build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk.sha256
+          make_latest: true
           fail_on_unmatched_files: true
 
-      - name: Upload Play Store AAB
-        if: github.event_name != 'pull_request' && (github.event_name != 'workflow_dispatch' || inputs.operation != 'patch') && env.ANDROID_SIGNING_CONFIGURED == 'true'
-        uses: actions/upload-artifact@v6
-        with:
-          name: LaSanaDoctrina-v0.1.0-build${{ github.run_number }}-${{ github.run_id }}-aab
-          path: |
-            build/app/outputs/flutter-apk/LaSanaDoctrina-*-play-store.aab
-            build/app/outputs/flutter-apk/LaSanaDoctrina-*-play-store-SHA256SUM.txt
-          if-no-files-found: error
-          retention-days: 14
 

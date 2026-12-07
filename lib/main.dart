@@ -10,6 +10,7 @@ import 'package:share_plus/share_plus.dart';
 import 'update_service.dart';
 import 'content_update_service.dart';
 import 'content_updates_tile.dart';
+import 'donations_page.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dictionary_extra.dart';
 import 'dictionary_data.dart';
@@ -756,6 +757,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
+  unawaited(ShorebirdPatchService.checkAndDownload());
   runApp(const SanaDoctrinaApp());
 
   try {
@@ -851,6 +853,14 @@ titles[selectedIndex],
 style: const TextStyle(fontWeight: FontWeight.w700),
 ),
 actions: [
+IconButton(
+tooltip: 'Apoyar el proyecto',
+icon: const Icon(Icons.volunteer_activism_outlined),
+onPressed: () => Navigator.push(
+context,
+MaterialPageRoute(builder: (_) => const DonationsPage()),
+),
+),
 IconButton(
 tooltip: 'Acerca de y privacidad',
 icon: const Icon(Icons.info_outline),
@@ -1016,6 +1026,15 @@ class InicioTab extends StatelessWidget {
         title: 'Mis guardados',
         subtitle: 'Vuelve rápidamente a tus estudios favoritos.',
         onTap: () => onNavigate(4),
+      ),
+      FeatureTile(
+        icon: Icons.volunteer_activism_outlined,
+        title: 'Apoyar el proyecto',
+        subtitle: 'Contribuciones voluntarias mediante LAFISE o remesa.',
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => const DonationsPage()),
+        ),
       ),
       const SizedBox(height: 12),
       const SizedBox(height: 14),
@@ -2361,10 +2380,20 @@ class AboutPage extends StatelessWidget {
             title: Text('Proyecto y desarrollo'),
             subtitle: Text('La Sana Doctrina · Darvis Polanco'),
           ),
+          ListTile(
+            leading: const Icon(Icons.volunteer_activism_outlined, color: _navy),
+            title: const Text('Apoyar el proyecto'),
+            subtitle: const Text('Contribuciones voluntarias mediante LAFISE o remesa.'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => Navigator.push(
+              context,
+              MaterialPageRoute(builder: (_) => const DonationsPage()),
+            ),
+          ),
           const ListTile(
             leading: Icon(Icons.info_outline, color: _navy),
             title: Text('Versión'),
-            subtitle: Text('0.1.0'),
+            subtitle: Text('0.1.1'),
           ),
           const SizedBox(height: 8),
           SizedBox(
@@ -2467,7 +2496,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           const SizedBox(height: 4),
           const Text(
-            'Última actualización: 4 de diciembre de 2026',
+            'Última actualización: 6 de diciembre de 2026',
             style: TextStyle(color: Colors.black54, fontSize: 12),
           ),
           const SizedBox(height: 18),
@@ -2485,7 +2514,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '4. Publicidad y contribuciones voluntarias',
-            'La versión actual de La Sana Doctrina no integra publicidad, SDK publicitarios ni seguimiento publicitario. Tampoco procesa pagos ni solicita datos bancarios dentro de la aplicación. Cualquier mecanismo futuro de contribución voluntaria se describirá en esta política antes de activarse; donar nunca será requisito para utilizar las funciones educativas.',
+            'La versión actual de La Sana Doctrina no integra publicidad, SDK publicitarios ni seguimiento publicitario. La sección «Apoyar el proyecto» ofrece un enlace externo a LAFISE Digital y un acceso a WhatsApp para coordinar contribuciones mediante remesa. La aplicación no procesa ni almacena pagos, credenciales, datos bancarios o códigos de retiro. Al abrir LAFISE o WhatsApp, el usuario pasa a servicios externos sujetos a sus propios términos y políticas. El número de WhatsApp de contacto se muestra públicamente en la aplicación; al pulsar el botón, WhatsApp recibe el mensaje que el usuario decida enviar. Las contribuciones son voluntarias y nunca son requisito para utilizar las funciones educativas.',
           ),
           _section(
             '5. Información que la aplicación no solicita',
@@ -2497,7 +2526,7 @@ class PrivacyPolicyPage extends StatelessWidget {
           ),
           _section(
             '7. Conservación y eliminación',
-            'Los identificadores de elementos guardados permanecen en el dispositivo hasta que el usuario los quite de Guardados, borre los datos de la aplicación o la desinstale. La aplicación no mantiene cuentas ni una base de datos propia en servidores. La aplicación no conserva información de pagos ni donaciones porque no procesa transacciones.',
+            'Los identificadores de elementos guardados permanecen en el dispositivo hasta que el usuario los quite de Guardados, borre los datos de la aplicación o la desinstale. La aplicación no mantiene cuentas ni una base de datos propia en servidores. La aplicación no conserva información de pagos, donaciones ni códigos de retiro porque no procesa transacciones.',
           ),
           _section(
             '8. Seguridad',

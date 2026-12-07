@@ -1,6 +1,6 @@
 # Política de privacidad — La Sana Doctrina
 
-**Última actualización: 5 de diciembre de 2026**
+**Última actualización: 6 de diciembre de 2026**
 
 ## 1. Responsable y contacto
 
@@ -22,11 +22,11 @@ La función **Guardados** almacena localmente identificadores de los estudios y 
 
 El código de la aplicación no envía esa lista a un servidor. Los datos locales pueden eliminarse borrando los datos de la aplicación desde los ajustes de Android o desinstalándola. También pueden quitarse elementos individualmente desde la sección Guardados.
 
-## 4. Publicidad y pagos
+## 4. Publicidad y contribuciones voluntarias
 
 La versión actual de La Sana Doctrina no integra Google Mobile Ads, AdMob, Google User Messaging Platform ni otros SDK publicitarios. No muestra anuncios, no solicita identificadores publicitarios y no realiza seguimiento publicitario.
 
-La aplicación tampoco procesa pagos, donaciones ni transacciones financieras dentro de la app. Si en el futuro se habilitan medios externos de apoyo al proyecto, se informarán por separado y el usuario decidirá voluntariamente si desea utilizarlos.
+La sección **Apoyar el proyecto** incluye un enlace que abre LAFISE Digital fuera de la aplicación y un botón para contactar por WhatsApp y coordinar una contribución mediante remesa. El número de WhatsApp de contacto se muestra públicamente en la aplicación. Al pulsar el botón, WhatsApp se abre con un mensaje inicial preparado; el usuario decide si lo envía. Antes de enviar una remesa, se indica al usuario que confirme con el titular de la cuenta y directamente con LAFISE el nombre legal exacto que debe figurar como destinatario y los datos requeridos. Si el dinero se abonará a una cuenta bancaria, el destinatario debe coincidir con el titular, salvo que LAFISE confirme expresamente otra modalidad. No debe enviarse dinero hasta verificarlo con el banco o proveedor. Después del envío, puede compartir voluntariamente por esa conversación privada el banco o empresa de origen, país y ciudad de origen, nombre del remitente y destinatario, cantidad, moneda y referencia o código de retiro cuando sea necesario para verificar la operación. Se recomienda conservar el comprobante y esperar confirmación de recepción. No deben compartirse contraseñas, PIN, códigos de inicio de sesión o verificación ni números completos de tarjetas. El código de retiro es información sensible y solo debe compartirse en privado con el destinatario confirmado, nunca en espacios públicos. La aplicación no lee, procesa ni almacena mensajes, pagos, credenciales, datos bancarios o códigos de retiro. LAFISE y WhatsApp son servicios externos sujetos a sus propios términos y políticas. Antes de confirmar una operación, el usuario debe verificar los datos con el proveedor correspondiente. Toda contribución es voluntaria y nunca es requisito para utilizar las funciones educativas.
 
 ## 5. Información que la aplicación no solicita
 
@@ -50,7 +50,7 @@ Shorebird trata los datos técnicos necesarios para prestar su servicio de actua
 
 Los identificadores de elementos guardados permanecen en el dispositivo hasta que el usuario los quite de Guardados, borre los datos de la aplicación o la desinstale.
 
-La aplicación no mantiene cuentas ni una base de datos propia en servidores. Los datos técnicos tratados por GitHub y, cuando se active, Shorebird, se rigen por las políticas de esos proveedores.
+La aplicación no mantiene cuentas ni una base de datos propia en servidores. No almacena pagos ni códigos de retiro. Los datos técnicos tratados por GitHub y, cuando se active, Shorebird, se rigen por las políticas de esos proveedores. Si el usuario inicia una conversación por WhatsApp, el tratamiento de los mensajes corresponde a WhatsApp y se rige por sus políticas.
 
 ## 8. Seguridad
 

@@ -17,6 +17,14 @@ void main() {
       isTrue,
     );
     expect(
+      ContentUpdateService.isAllowedContentPath('config/donations.json'),
+      isTrue,
+    );
+    expect(
+      ContentUpdateService.isAllowedContentPath('config/../../secrets.json'),
+      isFalse,
+    );
+    expect(
       ContentUpdateService.isAllowedContentPath('perfil/la-sana-doctrina-portada.png'),
       isTrue,
     );

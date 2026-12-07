@@ -615,10 +615,8 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
       setState(() {
         _verifiedApk = file;
         _downloadReady = true;
-        _message = 'Actualización descargada y verificada. Preparando la instalación…';
+        _message = 'Actualización descargada y verificada. Pulsa «Instalar actualización» para abrir el instalador seguro de Android.';
       });
-      // Abrir automáticamente el permiso especial y después el instalador.
-      await _installVerifiedUpdate();
     } catch (error) {
       if (!mounted) return;
       setState(() {
@@ -676,7 +674,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
             : _downloading
                 ? 'Descargando en segundo plano…'
                 : _downloadReady
-                    ? 'Aplicar actualización'
+                    ? 'Instalar actualización'
                     : hasUpdate
                         ? 'Descargar actualización'
                         : 'Comprobar actualizaciones';
@@ -763,6 +761,27 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
   }
 }
 
+
+/// Busca y descarga automáticamente parches compatibles al iniciar la app.
+class ShorebirdPatchService {
+  static final ShorebirdUpdater _updater = ShorebirdUpdater();
+
+  static Future<void> checkAndDownload() async {
+    if (!_updater.isAvailable) return;
+    try {
+      final status = await _updater.checkForUpdate();
+      if (status == UpdateStatus.outdated) {
+        await _updater.update();
+        debugPrint('Parche Shorebird descargado; se aplicará al próximo inicio.');
+      } else if (status == UpdateStatus.restartRequired) {
+        debugPrint('Hay un parche Shorebird preparado para aplicarse al reiniciar.');
+      }
+    } catch (error, stackTrace) {
+      debugPrint('La comprobación automática de Shorebird no se pudo completar: $error');
+      debugPrintStack(stackTrace: stackTrace);
+    }
+  }
+}
 
 /// Comprueba y descarga parches Dart publicados para la versión Shorebird instalada.
 /// No descarga APK ni solicita reinstalar la aplicación.
