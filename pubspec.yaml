@@ -1,7 +1,7 @@
 name: la_sana_doctrina
 description: Aplicación educativa de estudios bíblicos y sana doctrina.
 publish_to: 'none'
-version: 0.1.0+1
+version: 0.1.1+1
 
 environment:
   sdk: '>=3.10.0 <4.0.0'
@@ -16,6 +16,7 @@ dependencies:
   shared_preferences: ^2.5.3
   shorebird_code_push: ^2.0.7
   share_plus: ^13.3.1
+  url_launcher: ^6.3.2
 
 dev_dependencies:
   flutter_test:
@@ -27,6 +28,7 @@ flutter:
   assets:
     - assets/defensa_doctrinal/
     - assets/content/perfil/
+    - assets/content/donations.json
     - assets/content/estudios/
     - assets/content/evaluaciones/
     - assets/content/diccionario/

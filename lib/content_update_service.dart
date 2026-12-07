@@ -47,11 +47,13 @@ class ContentUpdateService {
         RegExp(r'^estudios/[0-9]{2,3}\.json$').hasMatch(path) ||
         RegExp(r'^evaluaciones/[a-z0-9_]+\.json$').hasMatch(path) ||
         path == 'diccionario/terminos.json' ||
+        path == 'config/donations.json' ||
         RegExp(r'^perfil/(perfil-la-sana-doctrina|la-sana-doctrina-portada)\.png$')
             .hasMatch(path);
   }
 
   static String? fallbackAssetPath(String path) {
+    if (path == 'config/donations.json') return 'assets/content/donations.json';
     if (path == 'biblia/rv1909.json') return 'assets/bible/rv1909.json';
     if (path == 'exegesis/passage_commentaries.json') return 'assets/exegesis/passage_commentaries.json';
     if (RegExp(r'^defensa/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.md$')
@@ -92,6 +94,11 @@ class ContentUpdateService {
     }
     return rootBundle.loadString(fallbackAssetPath);
   }
+
+  static Future<String> loadTextLatest(
+    String path, {
+    required String fallbackAssetPath,
+  }) => loadText(path, fallbackAssetPath: fallbackAssetPath);
 
   static Future<Uint8List> loadBytes(
     String path, {

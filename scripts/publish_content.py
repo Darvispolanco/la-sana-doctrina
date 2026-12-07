@@ -222,6 +222,39 @@ add_file(
 )
 
 
+# La configuración de donaciones se publica como contenido remoto independiente.
+DONATIONS_SOURCE = ROOT / "assets" / "content" / "donations.json"
+if not DONATIONS_SOURCE.is_file():
+    raise SystemExit("Falta la configuración assets/content/donations.json")
+donations_raw = DONATIONS_SOURCE.read_bytes()
+try:
+    donations_payload = json.loads(donations_raw)
+except (UnicodeDecodeError, json.JSONDecodeError) as error:
+    raise SystemExit(f"La configuración de donaciones no contiene JSON válido: {error}") from error
+required_donation_fields = [
+    "schemaVersion", "lafiseEnabled", "lafiseUrl", "remittanceEnabled",
+    "whatsappNumber", "whatsappMessage", "remittanceSteps",
+]
+if (not isinstance(donations_payload, dict)
+        or donations_payload.get("schemaVersion") != 1
+        or any(field not in donations_payload for field in required_donation_fields)
+        or not isinstance(donations_payload.get("remittanceSteps"), list)
+        or not donations_payload.get("remittanceSteps")):
+    raise SystemExit("La configuración de donaciones tiene una estructura incompleta")
+if donations_payload.get("lafiseEnabled") and not str(donations_payload.get("lafiseUrl", "")).startswith("https://"):
+    raise SystemExit("El enlace LAFISE debe utilizar HTTPS")
+if donations_payload.get("remittanceEnabled") and not str(donations_payload.get("whatsappNumber", "")).isdigit():
+    raise SystemExit("El número de WhatsApp debe contener solo dígitos internacionales")
+add_file(
+    "config/donations.json",
+    donations_raw,
+    "donations_configuration",
+    "configuracion",
+    "Configuración de donaciones",
+    "Métodos, enlaces e instrucciones de contribución",
+)
+
+
 manifest = {
     "schemaVersion": 2,
     "contentVersion": hashlib.sha256(

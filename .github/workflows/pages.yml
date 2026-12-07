@@ -9,6 +9,7 @@ on:
       - 'assets/defensa_doctrinal/**'
       - 'assets/brand/**'
       - 'assets/exegesis/**'
+      - 'assets/content/donations.json'
       - 'lib/**'
       - 'pubspec.yaml'
       - 'pubspec.lock'

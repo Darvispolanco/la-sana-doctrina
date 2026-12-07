@@ -764,6 +764,27 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
 }
 
 
+/// Busca y descarga automáticamente parches compatibles al iniciar la app.
+class ShorebirdPatchService {
+  static final ShorebirdUpdater _updater = ShorebirdUpdater();
+
+  static Future<void> checkAndDownload() async {
+    if (!_updater.isAvailable) return;
+    try {
+      final status = await _updater.checkForUpdate();
+      if (status == UpdateStatus.outdated) {
+        await _updater.update();
+        debugPrint('Parche Shorebird descargado; se aplicará al próximo inicio.');
+      } else if (status == UpdateStatus.restartRequired) {
+        debugPrint('Hay un parche Shorebird preparado para aplicarse al reiniciar.');
+      }
+    } catch (error, stackTrace) {
+      debugPrint('La comprobación automática de Shorebird no se pudo completar: $error');
+      debugPrintStack(stackTrace: stackTrace);
+    }
+  }
+}
+
 /// Comprueba y descarga parches Dart publicados para la versión Shorebird instalada.
 /// No descarga APK ni solicita reinstalar la aplicación.
 class ShorebirdPatchTile extends StatefulWidget {
