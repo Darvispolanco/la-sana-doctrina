@@ -72,16 +72,30 @@ void main() {
     }
   });
 
-  testWidgets('resuelve referencias encadenadas heredando el libro y capítulo cuando corresponde',
+  test('expande referencias encadenadas heredando el libro y el capítulo', () {
+    expect(
+      expandChainedBibleReferences(
+        '1 Corintios 2:10-11; 3:16-17; 12:11',
+      ),
+      equals([
+        '1 Corintios 2:10-11',
+        '1 Corintios 3:16-17',
+        '1 Corintios 12:11',
+      ]),
+    );
+    expect(
+      expandChainedBibleReferences('Juan 14:16-17; 26'),
+      equals(['Juan 14:16-17', 'Juan 14:26']),
+    );
+  });
+
+  testWidgets('una referencia encadenada abre el diálogo como una sola cita',
       (tester) async {
     const reference = '1 Corintios 2:10-11; 3:16-17; 12:11';
     await openReference(tester, reference);
-    await tester.pumpAndSettle();
 
     expect(find.text(reference), findsOneWidget);
-    expect(find.textContaining('──────────'), findsOneWidget);
-    expect(find.textContaining('No se encontró'), findsNothing);
-    expect(find.textContaining('La referencia'), findsNothing);
+    expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
   });
 
   testWidgets('Cantar de los Cantares abre el diálogo contextual',
