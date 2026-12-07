@@ -65,6 +65,16 @@ void main() {
       'juan 6:38',
       'lucas 24:36-43',
       'efesios 4:30',
+      'filipenses 3:20-21',
+      'juan 14:28',
+      'hechos 2:1-4',
+      '2 timoteo 3:14-17',
+      'marcos 10:42-45',
+      'romanos 3:21-26',
+      'romanos 8:14-17',
+      'lucas 1:35',
+      'judas 3',
+      'hechos 17:30-31',
       'juan 10:17-18',
       'juan 10:27-30',
       'hechos 5:1-11',
@@ -85,6 +95,33 @@ void main() {
       expect(commentary['title'], isA<String>(), reason: entry.key);
       expect(commentary['scope'], isA<String>(), reason: entry.key);
       expect(sections, hasLength(9), reason: entry.key);
+      const requiredHeadings = <String>[
+        'Marco literario e histórico',
+        'Contexto anterior',
+        'Voz y destinatarios',
+        'Exposición del versículo o pasaje',
+        'Términos y expresiones clave',
+        'Contexto posterior',
+        'Alcance doctrinal y cautelas',
+        'Síntesis exegética',
+        'Conclusión y aplicación contextual',
+      ];
+      const strictlyStructuredPassages = <String>{
+        'filipenses 3:20-21',
+        'juan 14:28',
+        'hechos 2:1-4',
+        '2 timoteo 3:14-17',
+        'marcos 10:42-45',
+        'romanos 3:21-26',
+        'romanos 8:14-17',
+        'lucas 1:35',
+        'judas 3',
+        'hechos 17:30-31',
+      };
+      if (strictlyStructuredPassages.contains(entry.key)) {
+        expect(sections.map((section) => section[0]), requiredHeadings,
+            reason: 'La estructura editorial debe respetar los nueve apartados requeridos.');
+      }
       for (final section in sections) {
         expect(section, isA<List<dynamic>>(), reason: entry.key);
         expect(section, hasLength(2), reason: entry.key);
