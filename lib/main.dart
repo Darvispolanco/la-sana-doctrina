@@ -194,7 +194,36 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 List<String> expandChainedBibleReferences(String reference) {
   final parts = reference.split(';').map((part) => part.trim()).toList();
   if (parts.length == 1) return parts;
-  final first = RegExp(r'^(.*?)\s+(\d{1,3}(?::|$).*)
+  final first =
+      RegExp(r'^(.*?)\s+(\d{1,3}(?::|$).*)$').firstMatch(parts.first);
+  if (first == null) {
+    throw const FormatException(
+      'La referencia encadenada no tiene un libro o capítulo inicial válido.',
+    );
+  }
+  final book = first.group(1)!.trim();
+  final initialLocation = first.group(2)!.trim();
+  final initialChapter =
+      RegExp(r'^(\d{1,3}):').firstMatch(initialLocation)?.group(1);
+  final expanded = <String>[parts.first];
+  for (final part in parts.skip(1)) {
+    if (part.isEmpty) {
+      throw const FormatException(
+        'La referencia contiene un tramo vacío después del punto y coma.',
+      );
+    }
+    if (RegExp(r'^\d').hasMatch(part)) {
+      expanded.add(initialChapter != null && !part.contains(':')
+          ? '$book $initialChapter:$part'
+          : '$book $part');
+    } else {
+      expanded.add(part);
+    }
+  }
+  return expanded;
+}
+
+class BiblePassageDialog extends StatefulWidget {
   const BiblePassageDialog({
     super.key,
     required this.reference,
