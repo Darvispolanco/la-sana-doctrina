@@ -190,8 +190,29 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
   }
 }
 
+/// Ajusta diferencias conocidas de numeración entre RVR1960 y RV1909.
+String normalizeRv1909Location(String bookName, String location) {
+  final book = bookName.toLowerCase().replaceAll('á', 'a');
+  final normalized = location.trim().replaceAll('–', '-');
+  if (book == '2 corintios') {
+    final match = RegExp(r'^13:(\d+)(?:-(\d+))?$').firstMatch(normalized);
+    if (match != null) {
+      final first = int.parse(match.group(1)!);
+      final last = int.tryParse(match.group(2) ?? '') ?? first;
+      if (first <= 14 && last >= 14) {
+        return first == 14 && last == 14 ? '13:13' : '13:$first-13';
+      }
+    }
+  }
+  if (book == 'jonas' && normalized == '1:17') return '2:1';
+  return normalized;
+}
+
 /// Expande una cita encadenada que omite el libro después del primer tramo.
-List<String> expandChainedBibleReferences(String reference) {
+List<String> expandChainedBibleReferences(
+  String reference, {
+  int? bookChapterCount,
+}) {
   final parts = reference.split(';').map((part) => part.trim()).toList();
   if (parts.length == 1) return parts;
   final first =
@@ -203,8 +224,8 @@ List<String> expandChainedBibleReferences(String reference) {
   }
   final book = first.group(1)!.trim();
   final initialLocation = first.group(2)!.trim();
-  final initialChapter =
-      RegExp(r'^(\d{1,3}):').firstMatch(initialLocation)?.group(1);
+  var currentChapter =
+      int.tryParse(RegExp(r'^(\d{1,3}):').firstMatch(initialLocation)?.group(1) ?? '');
   final expanded = <String>[parts.first];
   for (final part in parts.skip(1)) {
     if (part.isEmpty) {
@@ -212,17 +233,34 @@ List<String> expandChainedBibleReferences(String reference) {
         'La referencia contiene un tramo vacío después del punto y coma.',
       );
     }
-    if (RegExp(r'^\d').hasMatch(part)) {
-      expanded.add(initialChapter != null && !part.contains(':')
-          ? '$book $initialChapter:$part'
-          : '$book $part');
-    } else {
+    if (!RegExp(r'^\d').hasMatch(part)) {
       expanded.add(part);
+      continue;
     }
+    if (part.contains(':')) {
+      expanded.add('$book $part');
+      currentChapter = int.tryParse(part.split(':').first);
+      continue;
+    }
+    final chapterRange =
+        RegExp(r'^(\d+)\s*[-–]\s*(\d+)$').firstMatch(part);
+    if (chapterRange != null && currentChapter != null) {
+      final firstChapter = int.parse(chapterRange.group(1)!);
+      final lastChapter = int.parse(chapterRange.group(2)!);
+      if (firstChapter > currentChapter &&
+          bookChapterCount != null &&
+          lastChapter <= bookChapterCount) {
+        expanded.add('$book $part');
+        currentChapter = lastChapter;
+        continue;
+      }
+    }
+    expanded.add(currentChapter == null
+        ? '$book $part'
+        : '$book $currentChapter:$part');
   }
   return expanded;
 }
-
 class BiblePassageDialog extends StatefulWidget {
   const BiblePassageDialog({
     super.key,
@@ -284,9 +322,28 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   }
 
   Future<String> _readOfflinePassage(String reference) async {
+    final bible = await _offlineBible;
+    final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
+    final firstReference =
+        RegExp(r'^(.*?)\s+(\d{1,3}(?::|$).*)$').firstMatch(reference.trim());
+    int? bookChapterCount;
+    if (firstReference != null) {
+      final canonical = _normalizeBook(
+        _canonicalBookAlias(firstReference.group(1)!.trim()),
+      );
+      for (final book in books) {
+        if (_normalizeBook(book['name'] as String) == canonical) {
+          bookChapterCount = (book['chapters'] as List<dynamic>).length;
+          break;
+        }
+      }
+    }
     final List<String> expanded;
     try {
-      expanded = expandChainedBibleReferences(reference);
+      expanded = expandChainedBibleReferences(
+        reference,
+        bookChapterCount: bookChapterCount,
+      );
     } on FormatException catch (error) {
       return error.message;
     }
@@ -306,8 +363,6 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       return passages.join('\n\n──────────\n\n');
     }
 
-    final bible = await _offlineBible;
-    final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
     final normalized = _normalizeBook(reference);
     Map<String, dynamic>? selectedBook;
     String? passagePart;
@@ -371,6 +426,10 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     if (selectedBook == null || passagePart == null) {
       return 'No se pudo identificar el libro de esta referencia.';
     }
+    passagePart = normalizeRv1909Location(
+      selectedBook['name'] as String,
+      passagePart,
+    );
 
     final chapters =
         (selectedBook['chapters'] as List<dynamic>).cast<Map<String, dynamic>>();
@@ -400,7 +459,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
           final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
           final from = n == firstChapter ? firstVerse : 1;
           final to = n == lastChapter ? lastVerse :
-              verses.map((v) => v['number'] as int).fold<int>(0, (x, y) => x > y ? x : y);
+              verses.map((v) => (v['endNumber'] as int?) ?? (v['number'] as int)).fold<int>(0, (x, y) => x > y ? x : y);
           selectedByChapter[n] = {for (var v = from; v <= to; v++) v};
         }
       } else {
@@ -445,8 +504,20 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       final chapter = findChapter(entry.key);
       if (chapter == null) return 'No se encontró el capítulo ' + entry.key.toString() + ' en la RV1909.';
       final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
-      final selected = verses.where((v) => entry.value.contains(v['number'] as int)).toList();
-      if (selected.isEmpty || selected.length != entry.value.length) {
+      final selected = verses.where((v) {
+        final first = v['number'] as int;
+        final last = (v['endNumber'] as int?) ?? first;
+        return entry.value.any((number) => number >= first && number <= last);
+      }).toList();
+      final covered = <int>{};
+      for (final verse in selected) {
+        final first = verse['number'] as int;
+        final last = (verse['endNumber'] as int?) ?? first;
+        for (var number = first; number <= last; number++) {
+          if (entry.value.contains(number)) covered.add(number);
+        }
+      }
+      if (selected.isEmpty || covered.length != entry.value.length) {
         return 'La referencia contiene versículos inexistentes o incompletos en la RV1909.';
       }
       if (selectedByChapter.length > 1 || (location == null && chapters.length > 1)) {
@@ -464,7 +535,13 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final match = RegExp(r'^(.*?)\s+(\d{1,3}):(.+)$').firstMatch(reference.trim());
     if (match == null) throw FormatException('Referencia no válida: $reference');
     final rawBook = _normalizeBook(_canonicalBookAlias(match.group(1)!));
-    final chapterNo = int.parse(match.group(2)!);
+    final mappedLocation = normalizeRv1909Location(
+      _canonicalBookAlias(match.group(1)!),
+      '${match.group(2)}:${match.group(3)}',
+    );
+    final mappedMatch =
+        RegExp(r'^(\d{1,3}):(.+)$').firstMatch(mappedLocation)!;
+    final chapterNo = int.parse(mappedMatch.group(1)!);
     Map<String, dynamic>? selectedBook;
     for (final book in books) {
       final name = _normalizeBook(book['name'] as String);
@@ -483,7 +560,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     }
     if (chapter == null) throw FormatException('No se encontró el capítulo $chapterNo.');
     final wanted = <int>{};
-    for (final part in match.group(3)!.replaceAll('–', '-').split(',')) {
+    for (final part in mappedMatch.group(2)!.replaceAll('–', '-').split(',')) {
       final range = RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
       if (range == null) throw FormatException('Tramo de versículos no válido: $part');
       final first = int.parse(range.group(1)!);
@@ -492,8 +569,20 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       for (var n = first; n <= last; n++) { wanted.add(n); }
     }
     final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
-    final selected = verses.where((v) => wanted.contains(v['number'] as int)).toList();
-    if (selected.isEmpty || selected.length != wanted.length) {
+    final selected = verses.where((v) {
+      final first = v['number'] as int;
+      final last = (v['endNumber'] as int?) ?? first;
+      return wanted.any((number) => number >= first && number <= last);
+    }).toList();
+    final covered = <int>{};
+    for (final verse in selected) {
+      final first = verse['number'] as int;
+      final last = (verse['endNumber'] as int?) ?? first;
+      for (var number = first; number <= last; number++) {
+        if (wanted.contains(number)) covered.add(number);
+      }
+    }
+    if (selected.isEmpty || covered.length != wanted.length) {
       throw FormatException('La referencia contiene versículos inexistentes o incompletos en la RV1909.');
     }
     final normalizedReference = _normalizeBook(reference)
@@ -513,11 +602,21 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     } catch (error) {
       debugPrint('No se pudo cargar el corpus exegético: $error');
     }
-    final firstNo = selected.map((v) => v['number'] as int).reduce((a, b) => a < b ? a : b);
-    final lastNo = selected.map((v) => v['number'] as int).reduce((a, b) => a > b ? a : b);
-    final before = verses.where((v) => (v['number'] as int) < firstNo && (v['number'] as int) >= firstNo - 3).toList();
-    final after = verses.where((v) => (v['number'] as int) > lastNo && (v['number'] as int) <= lastNo + 3).toList();
-    String serialize(List<Map<String, dynamic>> items) => items.map((v) => '${v['number']}: ${v['text']}').join('\n');
+    final firstNo = wanted.reduce((a, b) => a < b ? a : b);
+    final lastNo = wanted.reduce((a, b) => a > b ? a : b);
+    final before = verses.where((v) {
+      final end = (v['endNumber'] as int?) ?? (v['number'] as int);
+      return end < firstNo && end >= firstNo - 3;
+    }).toList();
+    final after = verses.where((v) =>
+        (v['number'] as int) > lastNo &&
+        (v['number'] as int) <= lastNo + 3).toList();
+    String serialize(List<Map<String, dynamic>> items) => items.map((v) {
+      final first = v['number'] as int;
+      final end = (v['endNumber'] as int?) ?? first;
+      final label = end > first ? '$first-$end' : '$first';
+      return '$label: ${v['text']}';
+    }).join('\n');
     return jsonEncode({'book': selectedBook['name'], 'chapter': chapterNo,
       'before': serialize(before), 'selected': serialize(selected), 'after': serialize(after),
       'commentary': curatedCommentary});
