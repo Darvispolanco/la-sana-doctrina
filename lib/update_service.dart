@@ -615,10 +615,8 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
       setState(() {
         _verifiedApk = file;
         _downloadReady = true;
-        _message = 'Actualización descargada y verificada. Preparando la instalación…';
+        _message = 'Actualización descargada y verificada. Pulsa «Instalar actualización» para abrir el instalador seguro de Android.';
       });
-      // Abrir automáticamente el permiso especial y después el instalador.
-      await _installVerifiedUpdate();
     } catch (error) {
       if (!mounted) return;
       setState(() {
@@ -676,7 +674,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
             : _downloading
                 ? 'Descargando en segundo plano…'
                 : _downloadReady
-                    ? 'Aplicar actualización'
+                    ? 'Instalar actualización'
                     : hasUpdate
                         ? 'Descargar actualización'
                         : 'Comprobar actualizaciones';
