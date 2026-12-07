@@ -38,6 +38,10 @@ void main() {
       'efesios 2:18',
       'genesis 1:1',
       'hechos 17:24-25',
+      'hebreos 9:14',
+      'romanos 8:26-27',
+      'juan 5:19-23',
+      'romanos 5:1',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
