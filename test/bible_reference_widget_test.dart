@@ -72,6 +72,18 @@ void main() {
     }
   });
 
+  testWidgets('resuelve referencias encadenadas heredando el libro y capítulo cuando corresponde',
+      (tester) async {
+    const reference = '1 Corintios 2:10-11; 3:16-17; 12:11';
+    await openReference(tester, reference);
+    await tester.pumpAndSettle();
+
+    expect(find.text(reference), findsOneWidget);
+    expect(find.textContaining('──────────'), findsOneWidget);
+    expect(find.textContaining('No se encontró'), findsNothing);
+    expect(find.textContaining('La referencia'), findsNothing);
+  });
+
   testWidgets('Cantar de los Cantares abre el diálogo contextual',
       (tester) async {
     await openReference(tester, 'Cantar de los Cantares 2:1');
