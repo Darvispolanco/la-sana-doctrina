@@ -268,7 +268,46 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final bible = await _offlineBible;
     final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
     final firstReference =
-        RegExp(r'^(.*?)\s+(\d{1,3}(?::|$).*)
+        RegExp(r'^(.*?)\s+(\d{1,3}(?::|$).*)$').firstMatch(reference.trim());
+    int? bookChapterCount;
+    if (firstReference != null) {
+      final canonical = _normalizeBook(
+        _canonicalBookAlias(firstReference.group(1)!.trim()),
+      );
+      for (final book in books) {
+        if (_normalizeBook(book['name'] as String) == canonical) {
+          bookChapterCount =
+              (book['chapters'] as List<dynamic>).length;
+          break;
+        }
+      }
+    }
+    final List<String> expanded;
+    try {
+      expanded = expandChainedBibleReferences(
+        reference,
+        bookChapterCount: bookChapterCount,
+      );
+    } on FormatException catch (error) {
+      return error.message;
+    }
+    if (expanded.length > 1) {
+      final passages = <String>[];
+      for (final item in expanded) {
+        final passage = await _readOfflinePassage(item);
+        if (passage.startsWith('No se pudo ') ||
+            passage.startsWith('No se encontró ') ||
+            passage.startsWith('El rango ') ||
+            passage.startsWith('La referencia ') ||
+            passage.startsWith('La selección ')) {
+          return passage;
+        }
+        passages.add(passage);
+      }
+      return passages.join('\n\n──────────\n\n');
+    }
+
+    final normalized = _normalizeBook(reference);
     Map<String, dynamic>? selectedBook;
     String? passagePart;
     final aliases = <String, String>{
