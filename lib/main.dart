@@ -1400,15 +1400,9 @@ Card(
 clipBehavior: Clip.antiAlias,
 child: ListTile(
 contentPadding: const EdgeInsets.all(12),
-leading: CircleAvatar(
-backgroundColor: const Color(0xFFE9DFC8),
-child: Text(
-study.number,
-style: const TextStyle(
-color: Color(0xFF14243A),
-fontWeight: FontWeight.bold,
-),
-),
+leading: const CircleAvatar(
+backgroundColor: Color(0xFFE9DFC8),
+child: Icon(Icons.menu_book_outlined, color: Color(0xFF14243A)),
 ),
 title: Text(
 study.title,
@@ -1524,7 +1518,7 @@ child: Column(
 crossAxisAlignment: CrossAxisAlignment.start,
 children: [
 Text(
-'ESTUDIO ${study.number}',
+'ESTUDIO SÓLIDO',
 style: const TextStyle(
 color: gold,
 fontWeight: FontWeight.bold,
@@ -2356,7 +2350,7 @@ class GuardadosTab extends StatelessWidget {
                 const SizedBox(height: 8),
                 for (final study in mainItems)
                   Card(child: ListTile(
-                    leading: CircleAvatar(child: Text(study.number)),
+                    leading: const CircleAvatar(child: Icon(Icons.menu_book_outlined)),
                     title: Text(study.title, maxLines: 2, overflow: TextOverflow.ellipsis),
                     subtitle: Text(study.subtitle, maxLines: 2, overflow: TextOverflow.ellipsis),
                     onTap: () => Navigator.push(context, MaterialPageRoute(
