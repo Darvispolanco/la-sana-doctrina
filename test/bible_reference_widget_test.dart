@@ -86,6 +86,10 @@ void main() {
       '2:1',
     );
     expect(
+      normalizeRv1909Location('Jonás', '2:1-10'),
+      '2:2-10',
+    );
+    expect(
       normalizeRv1909Location('Juan', '3:16'),
       '3:16',
     );
