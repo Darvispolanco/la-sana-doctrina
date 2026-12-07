@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""Audita referencias bíblicas del contenido contra la Biblia RV1909 integrada."""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import unicodedata
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+BIBLE_PATH = ROOT / "assets/bible/rv1909.json"
+CONTENT_ROOT = ROOT / "docs/content"
+DEFENSE_ROOT = ROOT / "assets/defensa_doctrinal"
+ALIASES = {
+    "gn": "Génesis", "gen": "Génesis", "ex": "Éxodo", "lv": "Levítico",
+    "nm": "Números", "num": "Números", "dt": "Deuteronomio", "jos": "Josué",
+    "jue": "Jueces", "rt": "Rut", "1 s": "1 Samuel", "2 s": "2 Samuel",
+    "1 r": "1 Reyes", "2 r": "2 Reyes", "1 cr": "1 Crónicas", "2 cr": "2 Crónicas",
+    "neh": "Nehemías", "est": "Ester", "sal": "Salmos", "pr": "Proverbios",
+    "prov": "Proverbios", "ec": "Eclesiastés", "cnt": "Cantares", "is": "Isaías",
+    "jer": "Jeremías", "ez": "Ezequiel", "dn": "Daniel", "os": "Oseas", "jl": "Joel",
+    "am": "Amós", "abd": "Abdías", "jon": "Jonás", "mi": "Miqueas", "nah": "Nahúm",
+    "hab": "Habacuc", "sof": "Sofonías", "hag": "Hageo", "zac": "Zacarías",
+    "mal": "Malaquías", "mt": "Mateo", "mr": "Marcos", "lc": "Lucas", "jn": "Juan",
+    "hch": "Hechos", "ro": "Romanos", "1 co": "1 Corintios", "2 co": "2 Corintios",
+    "ga": "Gálatas", "gá": "Gálatas", "ef": "Efesios", "fil": "Filipenses",
+    "flp": "Filipenses", "col": "Colosenses", "1 ts": "1 Tesalonicenses",
+    "2 ts": "2 Tesalonicenses", "1 ti": "1 Timoteo", "2 ti": "2 Timoteo",
+    "tit": "Tito", "flm": "Filemón", "he": "Hebreos", "stg": "Santiago",
+    "1 p": "1 Pedro", "2 p": "2 Pedro", "1 jn": "1 Juan", "2 jn": "2 Juan",
+    "3 jn": "3 Juan", "jud": "Judas", "ap": "Apocalipsis",
+}
+
+def norm(value: str) -> str:
+    value = unicodedata.normalize("NFD", value.casefold())
+    value = "".join(ch for ch in value if unicodedata.category(ch) != "Mn")
+    return re.sub(r"\s+", " ", value).strip()
+
+def load_bible() -> tuple[dict[str, dict[int, set[int]]], dict[str, str]]:
+    payload = json.loads(BIBLE_PATH.read_text(encoding="utf-8"))
+    books: dict[str, dict[int, set[int]]] = {}
+    names: dict[str, str] = {}
+    for book in payload["books"]:
+        canonical = book["name"]
+        chapters = {
+            int(chapter["number"]): {
+                int(verse["number"]) for verse in chapter["verses"]
+            }
+            for chapter in book["chapters"]
+        }
+        books[canonical] = chapters
+        names[norm(canonical)] = canonical
+    for alias, canonical in ALIASES.items():
+        names[norm(alias)] = canonical
+    return books, names
+
+def parse_range(value: str) -> tuple[int, int]:
+    match = re.fullmatch(r"\s*(\d+)\s*(?:[-–]\s*(\d+))?\s*", value)
+    if not match:
+        raise ValueError(f"tramo no válido: {value}")
+    first = int(match.group(1))
+    last = int(match.group(2) or first)
+    if last < first or last - first > 150:
+        raise ValueError(f"rango invertido o excesivo: {value}")
+    return first, last
+
+def check_verses(chapters: dict[int, set[int]], chapter: int,
+                 first: int, last: int) -> None:
+    if chapter not in chapters:
+        raise ValueError(f"no existe el capítulo {chapter}")
+    missing = [number for number in range(first, last + 1)
+               if number not in chapters[chapter]]
+    if missing:
+        raise ValueError(f"no existen los versículos {chapter}:{','.join(map(str, missing[:8]))}")
+
+def validate_location(book_name: str, location: str,
+                      books: dict[str, dict[int, set[int]]]) -> None:
+    chapters = books[book_name]
+    location = location.strip().replace("–", "-")
+    if ":" not in location:
+        first, last = parse_range(location)
+        if len(chapters) == 1:
+            check_verses(chapters, 1, first, last)
+        else:
+            missing = [number for number in range(first, last + 1)
+                       if number not in chapters]
+            if missing:
+                raise ValueError(f"no existen los capítulos {','.join(map(str, missing[:8]))}")
+        return
+
+    chapter_text, detail = location.split(":", 1)
+    chapter = int(chapter_text)
+    cross = re.fullmatch(r"\s*(\d+)\s*-\s*(\d+)\s*:\s*(\d+)\s*", detail)
+    if cross:
+        first_verse, last_chapter, last_verse = map(int, cross.groups())
+        if last_chapter < chapter or last_chapter - chapter > 10:
+            raise ValueError("rango entre capítulos no válido")
+        if last_chapter == chapter:
+            check_verses(chapters, chapter, first_verse, last_verse)
+            return
+        check_verses(chapters, chapter, first_verse, max(chapters.get(chapter, {0})))
+        for current in range(chapter + 1, last_chapter):
+            if current not in chapters:
+                raise ValueError(f"no existe el capítulo {current}")
+            check_verses(chapters, current, min(chapters[current]), max(chapters[current]))
+        check_verses(chapters, last_chapter, min(chapters.get(last_chapter, {0})), last_verse)
+        return
+
+    for item in detail.split(","):
+        first, last = parse_range(item)
+        check_verses(chapters, chapter, first, last)
+
+def validate_reference(book_label: str, location: str, chain: str,
+                       books: dict[str, dict[int, set[int]]],
+                       names: dict[str, str]) -> None:
+    canonical = names.get(norm(book_label))
+    if canonical is None or canonical not in books:
+        raise ValueError(f"libro no reconocido: {book_label}")
+    validate_location(canonical, location, books)
+    initial_chapter = int(location.split(":", 1)[0]) if ":" in location else None
+    for segment in re.findall(r";\s*([^;]+)", chain or ""):
+        segment = segment.strip()
+        if not segment:
+            raise ValueError("tramo vacío después de punto y coma")
+        if re.match(r"^\d", segment):
+            if ":" not in segment and initial_chapter is not None:
+                segment = f"{initial_chapter}:{segment}"
+            validate_location(canonical, segment, books)
+
+def collect_strings(value: Any):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for child in value.values():
+            yield from collect_strings(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from collect_strings(child)
+
+def build_pattern(names: dict[str, str]) -> re.Pattern[str]:
+    labels = sorted(names.keys(), key=len, reverse=True)
+    book_expression = "|".join(re.escape(label).replace(r"\ ", r"\s+") for label in labels)
+    verse_item = r"\d{1,3}(?:\s*[-–]\s*\d{1,3})?"
+    location = (
+        rf"(?:\d{{1,3}}:\d{{1,3}}(?:\s*[-–]\s*(?:\d{{1,3}}:)?\d{{1,3}})?"
+        rf"(?:,\s*{verse_item})*|\d{{1,3}}(?:\s*[-–]\s*\d{{1,3}})?)"
+    )
+    chained = (
+        rf"(?:\s*;\s*(?:\d{{1,3}}:)?\d{{1,3}}"
+        rf"(?:\s*[-–]\s*(?:\d{{1,3}}:)?\d{{1,3}})?"
+        rf"(?:,\s*{verse_item})*)*"
+    )
+    return re.compile(
+        rf"(?<![A-Za-zÁÉÍÓÚÜÑ])(?P<book>{book_expression})\s+"
+        rf"(?P<location>{location})(?P<chain>{chained})(?![A-Za-z0-9])",
+        re.IGNORECASE,
+    )
+
+def source_texts() -> list[tuple[str, str]]:
+    items: list[tuple[str, str]] = []
+    for path in sorted(CONTENT_ROOT.rglob("*.json")):
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as error:
+            print(f"AVISO: no se pudo leer {path.relative_to(ROOT)}: {error}")
+            continue
+        items.extend((str(path.relative_to(ROOT)), text)
+                     for text in collect_strings(payload))
+    index_path = DEFENSE_ROOT / "indice.json"
+    if index_path.exists():
+        entries = json.loads(index_path.read_text(encoding="utf-8"))
+        for entry in entries:
+            path = DEFENSE_ROOT / entry["file"]
+            if path.exists():
+                items.append((str(path.relative_to(ROOT)),
+                              path.read_text(encoding="utf-8")))
+    return items
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--strict", action="store_true",
+                        help="termina con error si encuentra citas inválidas")
+    args = parser.parse_args()
+    books, names = load_bible()
+    pattern = build_pattern(names)
+    scanned = 0
+    invalid: list[str] = []
+    for source, text in source_texts():
+        for match in pattern.finditer(text):
+            scanned += 1
+            book = match.group("book")
+            location = match.group("location")
+            chain = match.group("chain")
+            try:
+                validate_reference(book, location, chain, books, names)
+            except (ValueError, KeyError) as error:
+                excerpt = match.group(0).strip()
+                invalid.append(f"{source}: «{excerpt}» → {error}")
+    print(f"Referencias bíblicas revisadas: {scanned}")
+    print(f"Referencias no resueltas: {len(invalid)}")
+    for item in invalid[:150]:
+        print(f"ERROR: {item}")
+    if len(invalid) > 150:
+        print(f"... y {len(invalid) - 150} errores adicionales.")
+    if args.strict and invalid:
+        return 1
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())
