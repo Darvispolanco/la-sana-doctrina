@@ -22,13 +22,6 @@ on:
   pull_request:
     branches:
       - main
-  workflow_run:
-    workflows:
-      - Initialize Shorebird
-    types:
-      - completed
-    branches:
-      - main
 
 permissions:
   contents: write
@@ -39,11 +32,12 @@ concurrency:
 
 jobs:
   build:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[shorebird-patch]')
     name: Compile Flutter APK
     runs-on: ubuntu-latest
     env:
       SHOREBIRD_TOKEN: ${{ secrets.SHOREBIRD_TOKEN }}
+      SHOREBIRD_PATCH_PUSH: ${{ github.event_name == 'push' && contains(github.event.head_commit.message, '[shorebird-patch]') }}
 
     steps:
       - name: Download repository
@@ -62,7 +56,7 @@ jobs:
           cache: true
 
       - name: Setup Shorebird when the app is initialized
-        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && (inputs.operation == 'build' || inputs.operation == 'patch')) || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != ''
+        if: (((github.event_name == 'workflow_dispatch' && (inputs.operation == 'build' || inputs.operation == 'patch')) || (github.event_name == 'push' && contains(github.event.head_commit.message, '[shorebird-patch]'))) && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '')
         uses: shorebirdtech/setup-shorebird@v1
         with:
           cache: true
@@ -194,6 +188,9 @@ jobs:
 
       - name: Export studies, evaluations and dictionary
         run: dart run scripts/export_content.dart
+
+      - name: Audit Bible references against the integrated RV1909
+        run: python3 scripts/validate_bible_references.py
 
       - name: Validate complete content update catalog
         run: python3 scripts/publish_content.py
@@ -348,7 +345,7 @@ jobs:
         run: flutter test
 
       - name: Publish Shorebird release APK (Uptodown and future Dart patches)
-        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '' && env.ANDROID_SIGNING_CONFIGURED == 'true'
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
@@ -373,10 +370,10 @@ jobs:
           "$BUILD_TOOLS/apksigner" verify --verbose "$APK"
 
       - name: Apply Shorebird patch to the installed base release
-        if: github.event_name == 'workflow_dispatch' && inputs.operation == 'patch'
+        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'patch') || (github.event_name == 'push' && contains(github.event.head_commit.message, '[shorebird-patch]'))
         env:
           SHOREBIRD_TOKEN: ${{ secrets.SHOREBIRD_TOKEN }}
-          RELEASE_VERSION: ${{ inputs.release_version }}
+          RELEASE_VERSION: ${{ inputs.release_version || '0.1.1+801' }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
@@ -388,7 +385,7 @@ jobs:
           shorebird patch android --release-version="$RELEASE_VERSION"
 
       - name: Verify signed Shorebird release APK
-        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') && env.ANDROID_SIGNING_CONFIGURED == 'true'
         run: |
           set -euo pipefail
           SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
@@ -398,7 +395,7 @@ jobs:
           "$BUILD_TOOLS/apksigner" verify --verbose --print-certs "$APK"
 
       - name: Verify APK package metadata
-        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') && env.ANDROID_SIGNING_CONFIGURED == 'true'
         run: |
           set -euo pipefail
           SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
@@ -422,7 +419,7 @@ jobs:
           fi
 
       - name: Prepare stable APK and checksum for in-app updates
-        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') && env.ANDROID_SIGNING_CONFIGURED == 'true'
         run: |
           set -euo pipefail
           OUT="build/app/outputs/flutter-apk"
@@ -435,7 +432,7 @@ jobs:
           )
 
       - name: Publish full APK for in-app updates
-        if: ((github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')) && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') && env.ANDROID_SIGNING_CONFIGURED == 'true'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v0.1.1-build${{ github.run_number }}-run${{ github.run_id }}-attempt${{ github.run_attempt }}
