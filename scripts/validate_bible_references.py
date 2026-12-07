@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Audita referencias bíblicas del contenido contra la Biblia RV1909 integrada."""
+"""Audita referencias bíblicas del contenido contra la Biblia RV1909 integrada.
+
+En CI se ejecuta con --strict antes de publicar una actualización Shorebird.
+"""
 from __future__ import annotations
 
 import argparse
