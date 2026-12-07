@@ -15,6 +15,22 @@ void main() {
 
     expect(commentaries, isNotEmpty);
     expect(commentaries, contains('2 timoteo 2:15'));
+    for (final requiredPassage in <String>[
+      'juan 1:1-18',
+      'juan 14:16-26',
+      'deuteronomio 6:4',
+      'mateo 3:16-17',
+      'hechos 5:3-4',
+      'colosenses 2:9',
+      'juan 15:26',
+      'juan 20:28',
+      'efesios 1:3-14',
+      'filipenses 2:5-11',
+      'colosenses 1:15-20',
+      'juan 16:13-15',
+    ]) {
+      expect(commentaries, contains(requiredPassage));
+    }
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
       final sections = commentary['sections'] as List<dynamic>;
