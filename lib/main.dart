@@ -636,9 +636,47 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final data = jsonDecode(contextualData) as Map<String, dynamic>;
     final curated = data['commentary'];
     if (curated is! Map<String, dynamic>) {
-      return SelectableText(
-        _appliedContext(contextualData),
-        style: const TextStyle(color: Color(0xFF263445), fontSize: 13, height: 1.6),
+      return Container(
+        width: double.infinity,
+        padding: const EdgeInsets.all(16),
+        decoration: BoxDecoration(
+          color: const Color(0xFFFFFEFB),
+          borderRadius: BorderRadius.circular(10),
+          border: Border.all(color: const Color(0xFFE3D9C5)),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text(
+              'COMENTARIO EXEGÉTICO EDITORIAL',
+              style: TextStyle(
+                color: Color(0xFF806126),
+                fontSize: 10,
+                fontWeight: FontWeight.w800,
+                letterSpacing: .55,
+              ),
+            ),
+            const SizedBox(height: 8),
+            const Text(
+              'Comentario especializado en preparación',
+              style: TextStyle(
+                color: Color(0xFF14243A),
+                fontSize: 16,
+                fontWeight: FontWeight.w800,
+                height: 1.3,
+              ),
+            ),
+            const SizedBox(height: 7),
+            SelectableText(
+              _appliedContext(contextualData),
+              style: const TextStyle(
+                color: Color(0xFF526174),
+                fontSize: 13,
+                height: 1.55,
+              ),
+            ),
+          ],
+        ),
       );
     }
 
@@ -822,56 +860,9 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     final previousText = plainText(before);
     final selectedText = plainText(selected);
     final followingText = plainText(after);
-    final output = StringBuffer()
-      ..writeln('ANÁLISIS EXEGÉTICO Y CONTEXTUAL')
-      ..writeln()
-      ..writeln('Referencia examinada: ${widget.reference}')
-      ..writeln('Ubicación: ${book}, capítulo ${chapter}')
-      ..writeln('Texto bíblico consultado: Reina-Valera 1909')
-      ..writeln()
-      ..writeln('1. DELIMITACIÓN DEL PASAJE')
-      ..writeln('La unidad examinada corresponde a la referencia seleccionada. La delimitación debe respetar sus conexiones sintácticas y argumentales; no se debe separar una frase de la oración, párrafo o discurso al que pertenece.')
-      ..writeln()
-      ..writeln('TEXTO DE LA UNIDAD')
-      ..writeln(selectedText);
-    if (previousText.isNotEmpty) {
-      output
-        ..writeln()
-        ..writeln('2. CONTEXTO LITERARIO ANTERIOR')
-        ..writeln('Los versículos precedentes aportan el punto de partida del argumento. Deben leerse como parte de la misma unidad cuando exista continuidad temática o gramatical.')
-        ..writeln(previousText);
-    }
-    if (followingText.isNotEmpty) {
-      output
-        ..writeln()
-        ..writeln('3. CONTEXTO LITERARIO POSTERIOR')
-        ..writeln('Los versículos siguientes permiten comprobar cómo continúa, se desarrolla o concluye la idea. Este contexto evita convertir una expresión aislada en una afirmación distinta de la intención del pasaje.')
-        ..writeln(followingText);
-    }
-    if (sourceContext.isNotEmpty) {
-      output
-        ..writeln()
-        ..writeln('4. RELACIÓN CON EL ARGUMENTO DEL ESTUDIO')
-        ..writeln('El párrafo desde el que se abrió la referencia muestra la afirmación doctrinal para la que se cita el texto. Esa afirmación debe comprobarse con el sentido propio del pasaje, sin hacer que la cita diga más de lo que su contexto permite.')
-        ..writeln(sourceContext);
-    }
-    output
-      ..writeln()
-      ..writeln('5. OBSERVACIÓN TEXTUAL')
-      ..writeln('La lectura debe identificar quién habla, a quién se dirige, qué afirma o pregunta, qué acción describe y qué conectores relacionan las ideas. Las palabras repetidas, contrastes, mandatos, razones y conclusiones deben observarse dentro de la unidad completa.')
-      ..writeln()
-      ..writeln('6. MARCO DEL CAPÍTULO Y DEL LIBRO')
-      ..writeln('El pasaje pertenece a un capítulo y a una obra con un desarrollo propio. Su interpretación requiere revisar el propósito de esa sección, el género literario y la situación comunicativa que el mismo libro permite establecer. Los datos históricos no documentados no se presentan como hechos.')
-      ..writeln()
-      ..writeln('7. SÍNTESIS EXEGÉTICA')
-      ..writeln('La conclusión debe surgir primero del texto y de su contexto inmediato. Después puede relacionarse con la enseñanza general de la Escritura. Una doctrina no debe establecerse a partir de una frase separada ni atribuir al autor una intención que el pasaje no demuestra.')
-      ..writeln()
-      ..writeln('8. ALCANCE DOCTRINAL Y APLICACIÓN')
-      ..writeln('La aplicación doctrinal debe distinguir entre lo que el pasaje afirma directamente, lo que se deduce necesariamente de su argumento y lo que requiere confirmación mediante otros textos. Las referencias paralelas deben estudiarse en su propio contexto antes de armonizarlas.')
-      ..writeln()
-      ..writeln('9. CONTROL DE INTERPRETACIÓN')
-      ..writeln('Esta guía se construye con el texto RV1909 y el contexto inmediato disponible. No inventa autoría, fecha, destinatarios, trasfondo histórico ni definiciones del hebreo o del griego. Cuando exista un comentario editorial documentado para esta referencia, se mostrará en lugar de esta guía general.');
-    return output.toString().trim();
+    // No se fabrica una exégesis automática a partir de unos pocos versículos.
+    // Si el corpus no contiene una entrada revisada, se informa brevemente al lector.
+    return 'El pasaje bíblico está disponible en la RV1909. El comentario exegético especializado de esta referencia aún no se ha incorporado al corpus editorial.';
   }
 
   @override
