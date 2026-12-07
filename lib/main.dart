@@ -255,7 +255,44 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     // y coma: «1 Corintios 2:10-11; 3:16-17; 12:11».
     final chainedParts = reference.split(';').map((part) => part.trim()).toList();
     if (chainedParts.length > 1) {
-      final first = RegExp(r'^(.*?)\\s+(\\d{1,3}(?::|$).*)
+      final first = RegExp(r'^(.*?)\s+(\d{1,3}(?::|$).*)$')
+          .firstMatch(chainedParts.first);
+      if (first == null) {
+        return 'La referencia encadenada no tiene un libro o capítulo inicial válido.';
+      }
+      final book = first.group(1)!.trim();
+      final initialLocation = first.group(2)!.trim();
+      final initialChapter =
+          RegExp(r'^(\d{1,3}):').firstMatch(initialLocation)?.group(1);
+      final expanded = <String>[chainedParts.first];
+      for (final part in chainedParts.skip(1)) {
+        if (part.isEmpty) {
+          return 'La referencia contiene un tramo vacío después del punto y coma.';
+        }
+        if (RegExp(r'^\d').hasMatch(part)) {
+          expanded.add(initialChapter != null && !part.contains(':')
+              ? '$book $initialChapter:$part'
+              : '$book $part');
+        } else {
+          expanded.add(part);
+        }
+      }
+      final passages = <String>[];
+      for (final item in expanded) {
+        final passage = await _readOfflinePassage(item);
+        if (passage.startsWith('No se pudo ') ||
+            passage.startsWith('No se encontró ') ||
+            passage.startsWith('El rango ') ||
+            passage.startsWith('La referencia ') ||
+            passage.startsWith('La selección ')) {
+          return passage;
+        }
+        passages.add(passage);
+      }
+      return passages.join('\n\n──────────\n\n');
+    }
+
+    final bible = await _offlineBible;
     final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
     final normalized = _normalizeBook(reference);
     Map<String, dynamic>? selectedBook;
