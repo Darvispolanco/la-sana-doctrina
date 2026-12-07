@@ -47,7 +47,16 @@ void main() {
 
   testWidgets('las abreviaturas bíblicas comunes abren el pasaje correcto',
       (tester) async {
-    for (final reference in ['Gn 1:1', 'Is 55:8-9', 'Hch 17:24-25', '1 Co 12:4-6']) {
+    for (final reference in [
+      'Gn 1:1',
+      'Is 55:8-9',
+      'Hch 17:24-25',
+      '1 Co 12:4-6',
+      '2 Tim 2:15',
+      '1 Cor 13:4-7',
+      'Sal 23:1',
+      'Fil 4:13',
+    ]) {
       await openReference(tester, reference);
       expect(find.text(reference), findsOneWidget, reason: reference);
       expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget, reason: reference);
