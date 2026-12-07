@@ -72,6 +72,33 @@ void main() {
     }
   });
 
+  test('normaliza diferencias conocidas entre RVR1960 y RV1909', () {
+    expect(
+      normalizeRv1909Location('2 Corintios', '13:14'),
+      '13:13',
+    );
+    expect(
+      normalizeRv1909Location('2 Corintios', '13:11-14'),
+      '13:11-13',
+    );
+    expect(
+      normalizeRv1909Location('Jonás', '1:17'),
+      '2:1',
+    );
+    expect(
+      normalizeRv1909Location('Juan', '3:16'),
+      '3:16',
+    );
+  });
+
+  testWidgets('reconoce primera de Juan sin perder el número del libro',
+      (tester) async {
+    await openReference(tester, '1 Juan 2:20,27');
+
+    expect(find.text('1 Juan 2:20,27'), findsOneWidget);
+    expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
+  });
+
   test('expande referencias encadenadas heredando el libro y el capítulo', () {
     expect(
       expandChainedBibleReferences(
