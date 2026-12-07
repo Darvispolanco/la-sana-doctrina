@@ -59,31 +59,51 @@ def split_reference(book: str, location: str, chain: str, names: dict[str, str])
     return found
 
 
-def verse_span(reference: str) -> tuple[str, int, int, int] | None:
-    match = re.fullmatch(r"(.+?) (\d+):(\d+)(?:-(\d+))?", reference)
+def parse_reference(
+    reference: str,
+    chapters_by_book: dict[str, dict[int, set[int]]],
+) -> tuple[str, tuple[int, int], tuple[int, int]] | None:
+    """Convierte una referencia en límites comparables, incluso entre capítulos."""
+    normalized = bible_refs.norm(reference).replace("–", "-")
+    match = re.fullmatch(
+        r"(.+?) (\\d+)(?::(\\d+)(?:-(?:(\\d+):)?(\\d+))?)?",
+        normalized,
+    )
     if not match:
         return None
-    return (match.group(1), int(match.group(2)), int(match.group(3)),
-            int(match.group(4) or match.group(3)))
+    book = match.group(1)
+    chapter = int(match.group(2))
+    if book not in chapters_by_book or chapter not in chapters_by_book[book]:
+        return None
+    if match.group(3) is None:
+        start = (chapter, 1)
+        end = (chapter, max(chapters_by_book[book][chapter]))
+    else:
+        first_verse = int(match.group(3))
+        end_chapter = int(match.group(4) or chapter)
+        last_verse = int(match.group(5) or first_verse)
+        if end_chapter not in chapters_by_book[book]:
+            return None
+        start = (chapter, first_verse)
+        end = (end_chapter, last_verse)
+    if start > end:
+        return None
+    return book, start, end
 
 
-def covered(reference: str, corpus_keys: set[str]) -> bool:
-    normalized = bible_refs.norm(reference)
-    if normalized in corpus_keys:
-        return True
-    requested = verse_span(normalized)
+def covered(
+    reference: str,
+    corpus_scopes: list[tuple[str, tuple[int, int], tuple[int, int]]],
+    chapters_by_book: dict[str, dict[int, set[int]]],
+) -> bool:
+    requested = parse_reference(reference, chapters_by_book)
     if requested is None:
         return False
-    book, chapter, first, last = requested
-    for key in corpus_keys:
-        scope = verse_span(key)
-        if scope is None:
-            continue
-        scope_book, scope_chapter, scope_first, scope_last = scope
-        if (book, chapter) == (scope_book, scope_chapter) and scope_first <= first and last <= scope_last:
-            return True
-    return False
-
+    book, start, end = requested
+    return any(
+        scope_book == book and scope_start <= start and scope_end >= end
+        for scope_book, scope_start, scope_end in corpus_scopes
+    )
 
 def main() -> int:
     parser = argparse.ArgumentParser()
@@ -93,10 +113,29 @@ def main() -> int:
                         help="imprime el inventario en JSON")
     args = parser.parse_args()
 
-    _, names = bible_refs.load_bible()
+    books, names = bible_refs.load_bible()
     pattern = bible_refs.build_pattern(names)
     corpus_data = json.loads(CORPUS.read_text(encoding="utf-8"))
-    corpus_keys = {bible_refs.norm(key) for key in corpus_data.get("commentaries", {})}
+    chapters_by_book = {
+        bible_refs.norm(book): chapters for book, chapters in books.items()
+    }
+    corpus_scopes: list[tuple[str, tuple[int, int], tuple[int, int]]] = []
+    for key, commentary in corpus_data.get("commentaries", {}).items():
+        references = [key]
+        scope_text = commentary.get("scope") if isinstance(commentary, dict) else None
+        if isinstance(scope_text, str):
+            scope_match = pattern.search(scope_text)
+            if scope_match:
+                references.extend(split_reference(
+                    scope_match.group("book"),
+                    scope_match.group("location"),
+                    scope_match.group("chain"),
+                    names,
+                ))
+        for reference in references:
+            parsed_scope = parse_reference(reference, chapters_by_book)
+            if parsed_scope is not None and parsed_scope not in corpus_scopes:
+                corpus_scopes.append(parsed_scope)
 
     sources: list[tuple[str, str]] = []
     if STUDIES.is_file():
@@ -124,13 +163,13 @@ def main() -> int:
     missing = {
         reference: sorted(paths)
         for reference, paths in locations.items()
-        if not covered(reference, corpus_keys)
+        if not covered(reference, corpus_scopes, chapters_by_book)
     }
     report = {
         "source_files": len(sources),
         "citation_occurrences": occurrences,
         "unique_passages": len(locations),
-        "curated_commentaries": len(corpus_keys),
+        "curated_commentaries": len(corpus_data.get("commentaries", {})),
         "covered_passages": len(locations) - len(missing),
         "missing_passages": len(missing),
         "missing": [
