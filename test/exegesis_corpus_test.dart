@@ -28,6 +28,11 @@ void main() {
       'filipenses 2:5-11',
       'colosenses 1:15-20',
       'juan 16:13-15',
+      'romanos 8:1',
+      'efesios 2:8-10',
+      'hebreos 2:14-18',
+      'hechos 17:11',
+      'juan 3:16-17',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
