@@ -190,7 +190,7 @@ jobs:
         run: dart run scripts/export_content.dart
 
       - name: Audit Bible references against the integrated RV1909
-        run: python3 scripts/validate_bible_references.py
+        run: python3 scripts/validate_bible_references.py --strict
 
       - name: Validate complete content update catalog
         run: python3 scripts/publish_content.py
