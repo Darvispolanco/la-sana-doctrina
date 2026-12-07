@@ -137,6 +137,11 @@ def map_rv1909_location(book_name: str, location: str) -> str:
                 return f"13:{first}-13"
     if book_name == "Jonás" and location == "1:17":
         return "2:1"
+    if book_name == "Jonás":
+        match = re.fullmatch(r"2:1(?:-(\d+))?", location)
+        if match:
+            last = int(match.group(1) or 1)
+            return "2:2" if last == 1 else f"2:2-{last}"
     return location
 
 def validate_reference(book_label: str, location: str, chain: str,
