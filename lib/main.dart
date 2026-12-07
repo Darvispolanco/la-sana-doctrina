@@ -205,6 +205,14 @@ String normalizeRv1909Location(String bookName, String location) {
     }
   }
   if (book == 'jonas' && normalized == '1:17') return '2:1';
+  if (book == 'jonas') {
+    final jonahChapterTwo =
+        RegExp(r'^2:1(?:-(\d+))?$').firstMatch(normalized);
+    if (jonahChapterTwo != null) {
+      final last = int.tryParse(jonahChapterTwo.group(1) ?? '') ?? 1;
+      return last == 1 ? '2:2' : '2:2-$last';
+    }
+  }
   return normalized;
 }
 
