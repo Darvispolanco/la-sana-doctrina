@@ -294,7 +294,7 @@ class AppUpdateService {
     }
     final running = _activeDownloadId == id && _activeDownload != null;
     return {
-      'status': running ? 'running' : (received > 0 ? 'paused' : 'missing'),
+      'status': running ? 'running' : ((received > 0 || rawMeta != null) ? 'paused' : 'missing'),
       'bytesDownloaded': received,
       'totalBytes': total,
       'path': part.path,
