@@ -160,7 +160,7 @@ class AppUpdateService {
     }));
   }
 
-  static Future<void> _runResumableDownload(AppUpdateInfo update) async {
+  static Future<void> _runResumableDownload(AppUpdateInfo update, {bool forceFresh = false}) async {
     final support = await getApplicationSupportDirectory();
     final directory = Directory('${support.path}/updates');
     await directory.create(recursive: true);
@@ -173,8 +173,18 @@ class AppUpdateService {
       try { meta = jsonDecode(rawMeta) as Map<String, dynamic>; } catch (_) {}
     }
 
+    if (forceFresh) {
+      if (await part.exists()) await part.delete();
+      await prefs.remove(metaKey);
+      await prefs.remove('${metaKey}_complete');
+      meta = {};
+    }
     var offset = await part.exists() ? await part.length() : 0;
     final previousTotal = (meta['totalBytes'] as num?)?.toInt() ?? 0;
+    if (offset > 0 && previousTotal > 0 && offset == previousTotal) {
+      await prefs.setBool('${metaKey}_complete', true);
+      return;
+    }
     if (offset > _maxApkBytes || (previousTotal > 0 && offset > previousTotal)) {
       if (await part.exists()) await part.delete();
       offset = 0;
@@ -195,6 +205,16 @@ class AppUpdateService {
         }
       }
       final response = await request.close().timeout(const Duration(seconds: 45));
+      if (response.statusCode == HttpStatus.requestedRangeNotSatisfiable) {
+        await response.drain();
+        if (!forceFresh) {
+          if (await part.exists()) await part.delete();
+          await prefs.remove(metaKey);
+          await prefs.remove('${metaKey}_complete');
+          return _runResumableDownload(update, forceFresh: true);
+        }
+        throw const HttpException('El servidor rechazó el rango incluso tras reiniciar la descarga.');
+      }
       if (response.statusCode != HttpStatus.ok &&
           response.statusCode != HttpStatus.partialContent) {
         throw HttpException('El servidor respondió ${response.statusCode} al descargar el APK.');
@@ -212,7 +232,14 @@ class AppUpdateService {
         final header = response.headers.value(HttpHeaders.contentRangeHeader);
         final match = header == null ? null : RegExp(r'^bytes\s+(\d+)-(\d+)/(\d+)$').firstMatch(header);
         if (match == null || int.parse(match.group(1)!) != offset) {
-          throw const HttpException('El servidor devolvió un rango de bytes incorrecto.');
+          await response.drain();
+          if (!forceFresh) {
+            if (await part.exists()) await part.delete();
+            await prefs.remove(metaKey);
+            await prefs.remove('${metaKey}_complete');
+            return _runResumableDownload(update, forceFresh: true);
+          }
+          throw const HttpException('El servidor devolvió un rango de bytes incorrecto incluso desde cero.');
         }
         total = int.parse(match.group(3)!);
       }
