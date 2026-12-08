@@ -1,0 +1,346 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_tts/flutter_tts.dart';
+
+/// Reproduce el contenido mediante el motor de síntesis de voz instalado
+/// en el dispositivo. No descarga ni almacena archivos de audio.
+class TtsReaderControls extends StatefulWidget {
+  const TtsReaderControls({
+    super.key,
+    required this.text,
+  });
+
+  final String text;
+
+  @override
+  State<TtsReaderControls> createState() => _TtsReaderControlsState();
+}
+
+enum _ReaderStatus { idle, speaking, paused, error }
+
+class _TtsReaderControlsState extends State<TtsReaderControls> {
+  static const _navy = Color(0xFF14243A);
+  static const _gold = Color(0xFFD5B46A);
+
+  final FlutterTts _tts = FlutterTts();
+  List<String> _chunks = [];
+  int _chunkIndex = 0;
+  int _maxInputLength = 3000;
+  bool _paused = false;
+  bool _stopped = false;
+  bool _initialized = false;
+  _ReaderStatus _status = _ReaderStatus.idle;
+  String? _errorMessage;
+
+  @override
+  void initState() {
+    super.initState();
+    _prepareReader();
+  }
+
+  Future<void> _prepareReader() async {
+    try {
+      var language = 'es-ES';
+      try {
+        final available = await _tts.isLanguageAvailable(language);
+        if (available != true) {
+          language = 'es-US';
+          final fallbackAvailable = await _tts.isLanguageAvailable(language);
+          if (fallbackAvailable != true) language = 'es';
+        }
+      } catch (_) {
+        // Algunos motores no implementan la consulta de disponibilidad.
+      }
+      await _tts.setLanguage(language);
+      await _tts.setSpeechRate(0.48);
+      await _tts.setPitch(1.0);
+      await _tts.setVolume(1.0);
+
+      final dynamic reportedLimit = await _tts.getMaxSpeechInputLength;
+      if (reportedLimit is int && reportedLimit > 500) {
+        _maxInputLength = reportedLimit - 100;
+      }
+
+      _tts.setStartHandler(() {
+        if (mounted && !_paused) {
+          setState(() => _status = _ReaderStatus.speaking);
+        }
+      });
+      _tts.setPauseHandler(() {
+        if (mounted) setState(() => _status = _ReaderStatus.paused);
+      });
+      _tts.setContinueHandler(() {
+        if (mounted) setState(() => _status = _ReaderStatus.speaking);
+      });
+      _tts.setErrorHandler((message) {
+        if (mounted) {
+          setState(() {
+            _status = _ReaderStatus.error;
+            _errorMessage = message.toString();
+          });
+        }
+      });
+      _tts.setCompletionHandler(() {
+        if (!mounted || _paused || _stopped) return;
+        _chunkIndex++;
+        if (_chunkIndex >= _chunks.length) {
+          setState(() => _status = _ReaderStatus.idle);
+          _chunkIndex = 0;
+          _chunks = [];
+        } else {
+          _speakCurrentChunk();
+        }
+      });
+      _tts.setCancelHandler(() {
+        if (mounted && !_stopped) {
+          setState(() => _status = _ReaderStatus.idle);
+        }
+      });
+
+      if (mounted) setState(() => _initialized = true);
+    } catch (error) {
+      if (mounted) {
+        setState(() {
+          _initialized = true;
+          _status = _ReaderStatus.error;
+          _errorMessage = 'No se pudo iniciar el motor de voz: $error';
+        });
+      }
+    }
+  }
+
+  String _plainText(String source) {
+    return source
+        .replaceAll(RegExp(r'!\[([^\]]*)\]\([^)]+\)'), r'$1')
+        .replaceAll(RegExp(r'\[([^\]]+)\]\([^)]+\)'), r'$1')
+        .replaceAll(RegExp(r'^\s{0,3}#{1,6}\s*', multiLine: true), '')
+        .replaceAll(RegExp(r'\*\*(.*?)\*\*'), r'$1')
+        .replaceAll(RegExp(r'(?<!\*)\*(?!\*)(.*?)\*(?!\*)'), r'$1')
+        .replaceAll(RegExp(r'__(.*?)__'), r'$1')
+        .replaceAll(RegExp(r'`{1,3}'), '')
+        .replaceAll(RegExp(r'^\s*[-*+]\s+', multiLine: true), '')
+        .replaceAll(RegExp(r'^\s*\d+[.)]\s+', multiLine: true), '')
+        .replaceAll(RegExp(r'^\s*>\s?', multiLine: true), '')
+        .replaceAll(RegExp(r'^\s*[-|: ]{3,}\s*$', multiLine: true), '')
+        .replaceAll(RegExp(r'\n{3,}'), '\n\n')
+        .trim();
+  }
+
+  List<String> _splitForSpeech(String source) {
+    final text = _plainText(source);
+    if (text.isEmpty) return const [];
+
+    final sentences = text.split(RegExp(r'(?<=[.!?;:])\s+'));
+    final result = <String>[];
+    var buffer = StringBuffer();
+
+    void flush() {
+      final value = buffer.toString().trim();
+      if (value.isNotEmpty) result.add(value);
+      buffer = StringBuffer();
+    }
+
+    for (final sentence in sentences) {
+      final part = sentence.trim();
+      if (part.isEmpty) continue;
+
+      if (part.length > _maxInputLength) {
+        flush();
+        var start = 0;
+        while (start < part.length) {
+          var end = (start + _maxInputLength).clamp(0, part.length).toInt();
+          if (end < part.length) {
+            final boundary = part.lastIndexOf(' ', end);
+            if (boundary > start) end = boundary;
+          }
+          result.add(part.substring(start, end).trim());
+          start = end;
+          while (start < part.length && part[start] == ' ') {
+            start++;
+          }
+        }
+        continue;
+      }
+
+      final current = buffer.toString();
+      if (current.isNotEmpty &&
+          current.length + part.length + 1 > _maxInputLength) {
+        flush();
+      }
+      if (buffer.isNotEmpty) buffer.write(' ');
+      buffer.write(part);
+    }
+
+    flush();
+    return result;
+  }
+
+  Future<void> _startOrResume() async {
+    if (!_initialized) return;
+
+    if (_chunks.isEmpty || _status == _ReaderStatus.idle ||
+        _status == _ReaderStatus.error) {
+      _chunks = _splitForSpeech(widget.text);
+      _chunkIndex = 0;
+    }
+    if (_chunks.isEmpty) {
+      setState(() {
+        _status = _ReaderStatus.error;
+        _errorMessage = 'Este contenido no tiene texto para leer.';
+      });
+      return;
+    }
+
+    _paused = false;
+    _stopped = false;
+    _errorMessage = null;
+    await _speakCurrentChunk();
+  }
+
+  Future<void> _speakCurrentChunk() async {
+    if (_stopped || _paused || !mounted ||
+        _chunkIndex >= _chunks.length) return;
+    try {
+      await _tts.speak(_chunks[_chunkIndex]);
+    } catch (error) {
+      if (mounted) {
+        setState(() {
+          _status = _ReaderStatus.error;
+          _errorMessage = 'No se pudo reproducir el contenido: $error';
+        });
+      }
+    }
+  }
+
+  Future<void> _pause() async {
+    _paused = true;
+    try {
+      await _tts.pause();
+      if (mounted) setState(() => _status = _ReaderStatus.paused);
+    } catch (error) {
+      if (mounted) {
+        setState(() {
+          _status = _ReaderStatus.error;
+          _errorMessage = 'No se pudo pausar la lectura: $error';
+        });
+      }
+    }
+  }
+
+  Future<void> _stop() async {
+    _stopped = true;
+    _paused = false;
+    _chunkIndex = 0;
+    _chunks = [];
+    await _tts.stop();
+    if (mounted) {
+      setState(() {
+        _status = _ReaderStatus.idle;
+        _errorMessage = null;
+      });
+    }
+  }
+
+  @override
+  void didUpdateWidget(covariant TtsReaderControls oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.text != widget.text) _stop();
+  }
+
+  @override
+  void dispose() {
+    _stopped = true;
+    _tts.stop();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final isSpeaking = _status == _ReaderStatus.speaking;
+    final isPaused = _status == _ReaderStatus.paused;
+
+    return Card(
+      margin: const EdgeInsets.only(bottom: 18),
+      color: const Color(0xFFF3F0E8),
+      child: Padding(
+        padding: const EdgeInsets.all(14),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Row(
+              children: [
+                Icon(Icons.volume_up_rounded, color: _navy),
+                SizedBox(width: 9),
+                Expanded(
+                  child: Text(
+                    'LECTOR DE AUDIO',
+                    style: TextStyle(
+                      color: _navy,
+                      fontWeight: FontWeight.bold,
+                      letterSpacing: .7,
+                    ),
+                  ),
+                ),
+                Text(
+                  'Voz del dispositivo',
+                  style: TextStyle(color: Colors.black54, fontSize: 11),
+                ),
+              ],
+            ),
+            const SizedBox(height: 10),
+            Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: [
+                FilledButton.icon(
+                  onPressed: !_initialized
+                      ? null
+                      : (isSpeaking ? null : _startOrResume),
+                  icon: Icon(isPaused ? Icons.play_arrow : Icons.play_arrow_rounded),
+                  label: Text(isPaused ? 'Reanudar' : 'Escuchar'),
+                  style: FilledButton.styleFrom(
+                    backgroundColor: _navy,
+                    foregroundColor: _gold,
+                  ),
+                ),
+                OutlinedButton.icon(
+                  onPressed: isSpeaking ? _pause : null,
+                  icon: const Icon(Icons.pause_rounded),
+                  label: const Text('Pausar'),
+                ),
+                IconButton(
+                  tooltip: 'Detener lectura',
+                  onPressed: (isSpeaking || isPaused) ? _stop : null,
+                  icon: const Icon(Icons.stop_circle_outlined),
+                  color: _navy,
+                ),
+              ],
+            ),
+            if (!_initialized)
+              const Padding(
+                padding: EdgeInsets.only(top: 6),
+                child: Text('Preparando el motor de voz…',
+                    style: TextStyle(color: Colors.black54, fontSize: 12)),
+              ),
+            if (_status == _ReaderStatus.error && _errorMessage != null)
+              Padding(
+                padding: const EdgeInsets.only(top: 6),
+                child: Text(
+                  _errorMessage!,
+                  style: const TextStyle(color: Colors.red, fontSize: 12),
+                ),
+              ),
+            if (isSpeaking || isPaused)
+              Padding(
+                padding: const EdgeInsets.only(top: 6),
+                child: Text(
+                  isPaused ? 'Lectura pausada' : 'Leyendo el contenido…',
+                  style: const TextStyle(color: Colors.black54, fontSize: 12),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}

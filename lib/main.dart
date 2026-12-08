@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/services.dart';
 import 'package:share_plus/share_plus.dart';
+import 'tts_reader.dart';
 import 'update_service.dart';
 import 'content_update_service.dart';
 import 'content_updates_tile.dart';
@@ -1578,7 +1579,15 @@ style: const TextStyle(color: Colors.white70),
 ],
 ),
 ),
-const SizedBox(height: 22),
+const SizedBox(height: 18),
+TtsReaderControls(text: [
+  study.title,
+  study.subtitle,
+  'Introducción. ${study.introduction}',
+  ...study.sections.expand((section) => [section.title, section.content, 'Referencias bíblicas: ${section.references}']),
+  'Conclusión. ${study.conclusion}',
+].join('\n\n')),
+const SizedBox(height: 4),
 const Text(
 'INTRODUCCIÓN',
 style: TextStyle(
@@ -2046,6 +2055,7 @@ class DefensaStudyDetailPage extends StatelessWidget {
           Text(doc.title, style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.bold)),
         ])),
       const SizedBox(height: 14),
+      TtsReaderControls(text: doc.content),
       ..._renderContent(),
     ]),
   );
