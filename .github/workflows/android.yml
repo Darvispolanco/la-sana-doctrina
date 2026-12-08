@@ -73,6 +73,27 @@ jobs:
             cp -R /tmp/la_sana_doctrina_android/android ./android
           fi
 
+      - name: Expose Android system Text-to-Speech service
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          manifest = Path('android/app/src/main/AndroidManifest.xml')
+          source = manifest.read_text()
+          query = '''    <queries>
+                  <intent>
+                      <action android:name="android.intent.action.TTS_SERVICE" />
+                  </intent>
+              </queries>
+          '''
+          if 'android.intent.action.TTS_SERVICE' not in source:
+              source = source.replace('</manifest>', query + '</manifest>', 1)
+          manifest.write_text(source)
+          if 'android.intent.action.TTS_SERVICE' not in source:
+              raise SystemExit('Android Text-to-Speech service query was not added')
+          print('Android system Text-to-Speech service visibility configured.')
+          PY
+
       - name: Disable incompatible Android Gradle Plugin 9 new DSL
         run: |
           set -euo pipefail
