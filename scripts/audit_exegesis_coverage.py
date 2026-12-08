@@ -25,12 +25,14 @@ Interval = tuple[str, tuple[int, int], tuple[int, int]]
 
 
 def split_reference(book: str, location: str, chain: str,
-                    names: dict[str, str]) -> list[str]:
+                    names: dict[str, str],
+                    chapters_by_book: dict[str, dict[int, set[int]]]) -> list[str]:
     """Expande la referencia detectada y sus tramos encadenados."""
     canonical = names.get(bible_refs.norm(book))
     if not canonical:
         return []
     book_key = bible_refs.norm(canonical)
+    book_chapters = chapters_by_book.get(book_key, {})
     found: list[str] = []
     current_chapter: int | None = None
 
@@ -51,8 +53,27 @@ def split_reference(book: str, location: str, chain: str,
                         found.append(f"{book_key} {current_chapter}:{compact(item)}")
                 return
         if inherited_chapter is not None and re.fullmatch(r"\d+(?:\s*-\s*\d+)?", part):
-            current_chapter = inherited_chapter
-            found.append(f"{book_key} {inherited_chapter}:{compact(part)}")
+            numbers = re.fullmatch(r"(\d+)(?:\s*-\s*(\d+))?", part)
+            first = int(numbers.group(1))
+            last = int(numbers.group(2) or first)
+            # En cadenas como Job 1:1-5; 2:1-13; 3-31; 32-37; 38-42,
+            # los tramos posteriores son rangos de capítulos, no versículos
+            # del capítulo heredado. Exigimos que el final exceda el máximo
+            # versicular del capítulo actual para evitar confundir Juan 14:18-20.
+            chapter_candidate = (
+                bool(book_chapters)
+                and first > inherited_chapter
+                and last > max(book_chapters.get(inherited_chapter, set()), default=0)
+                and last <= max(book_chapters)
+                and all(chapter in book_chapters
+                        for chapter in range(first, last + 1))
+            )
+            if chapter_candidate:
+                current_chapter = last
+                found.append(f"{book_key} {compact(part)}")
+            else:
+                current_chapter = inherited_chapter
+                found.append(f"{book_key} {inherited_chapter}:{compact(part)}")
         else:
             found.append(f"{book_key} {compact(part)}")
 
@@ -190,7 +211,7 @@ def main() -> int:
             if scope_match:
                 references.extend(split_reference(
                     scope_match.group("book"), scope_match.group("location"),
-                    scope_match.group("chain"), names))
+                    scope_match.group("chain"), names, chapters_by_book))
         for reference in references:
             parsed = parse_reference(reference, chapters_by_book)
             if parsed is not None and parsed not in corpus_scopes:
@@ -214,7 +235,7 @@ def main() -> int:
         for match in pattern.finditer(content):
             occurrences += 1
             extracted = split_reference(match.group("book"), match.group("location"),
-                                        match.group("chain"), names)
+                                        match.group("chain"), names, chapters_by_book)
             for reference in extracted:
                 if parse_reference(reference, chapters_by_book) is None:
                     invalid_extracted[reference].add(source)

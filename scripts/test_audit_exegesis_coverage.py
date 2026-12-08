@@ -16,7 +16,11 @@ CHAPTERS = {
     "filemon": {1: set(range(1, 26))},
     "2 corintios": {13: set(range(1, 14))},
     "jonas": {1: set(range(1, 18)), 2: set(range(1, 11))},
-    "job": {38: set(range(1, 42)), 39: set(range(1, 31))},
+    "job": {
+        **{chapter: set(range(1, 15)) for chapter in range(1, 43)},
+        38: set(range(1, 42)),
+        39: set(range(1, 31)),
+    },
     "numeros": {29: set(range(1, 41)), 30: set(range(1, 17))},
 }
 
@@ -65,8 +69,21 @@ class ReferenceParsingTests(unittest.TestCase):
 class ReferenceExpansionTests(unittest.TestCase):
     def test_comma_separated_verse_ranges_are_split_without_loss(self) -> None:
         self.assertEqual(
-            split_reference("Juan", "14:16-17,26,28-29", "", {"juan": "Juan"}),
+            split_reference("Juan", "14:16-17,26,28-29", "",
+                            {"juan": "Juan"}, CHAPTERS),
             ["juan 14:16-17", "juan 14:26", "juan 14:28-29"],
+        )
+
+    def test_chained_job_chapter_ranges_do_not_inherit_the_previous_chapter(self) -> None:
+        self.assertEqual(
+            split_reference(
+                "Job", "1:1-5", "2:1-13; 3-31; 32-37; 38-42",
+                {"job": "Job"}, CHAPTERS,
+            ),
+            [
+                "job 1:1-5", "job 2:1-13", "job 3-31",
+                "job 32-37", "job 38-42",
+            ],
         )
 
 
