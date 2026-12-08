@@ -1586,7 +1586,7 @@ TtsReaderControls(text: [
   'Introducción. ${study.introduction}',
   ...study.sections.expand((section) => [section.title, section.content, 'Referencias bíblicas: ${section.references}']),
   'Conclusión. ${study.conclusion}',
-].join('\\n\\n')),
+].join('\n\n')),
 const SizedBox(height: 4),
 const Text(
 'INTRODUCCIÓN',
