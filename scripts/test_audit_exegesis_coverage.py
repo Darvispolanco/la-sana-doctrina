@@ -74,6 +74,14 @@ class ReferenceExpansionTests(unittest.TestCase):
             ["juan 14:16-17", "juan 14:26", "juan 14:28-29"],
         )
 
+    def test_chained_verse_ranges_keep_the_inherited_chapter(self) -> None:
+        self.assertEqual(
+            split_reference(
+                "Juan", "14:16-17", "18-20", {"juan": "Juan"}, CHAPTERS,
+            ),
+            ["juan 14:16-17", "juan 14:18-20"],
+        )
+
     def test_chained_job_chapter_ranges_do_not_inherit_the_previous_chapter(self) -> None:
         self.assertEqual(
             split_reference(
