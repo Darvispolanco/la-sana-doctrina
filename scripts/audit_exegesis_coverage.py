@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Reporta la cobertura del corpus exegético frente a las citas de Estudios y Defensa.
+"""Audita cobertura exegética usando intervalos bíblicos validados.
 
-No genera comentarios automáticamente. Identifica pasajes que requieren revisión
-editorial y permite que el campo scope cubra referencias dentro del rango declarado,
-incluidos rangos que atraviesan más de un capítulo.
+No genera comentarios automáticamente. La cobertura solo se considera completa
+cuando un comentario curado cubre íntegramente la referencia citada.
 """
 from __future__ import annotations
 
@@ -22,14 +21,21 @@ STUDIES = ROOT / "lib" / "study_data.dart"
 DEFENSE = ROOT / "assets" / "defensa_doctrinal"
 CORPUS = ROOT / "assets" / "exegesis" / "passage_commentaries.json"
 
+Interval = tuple[str, tuple[int, int], tuple[int, int]]
 
-def split_reference(book: str, location: str, chain: str, names: dict[str, str]) -> list[str]:
+
+def split_reference(book: str, location: str, chain: str,
+                    names: dict[str, str]) -> list[str]:
+    """Expande la referencia detectada y sus tramos encadenados."""
     canonical = names.get(bible_refs.norm(book))
     if not canonical:
         return []
     book_key = bible_refs.norm(canonical)
     found: list[str] = []
     current_chapter: int | None = None
+
+    def compact(value: str) -> str:
+        return re.sub(r"\s+", "", value)
 
     def add(part: str, inherited_chapter: int | None = None) -> None:
         nonlocal current_chapter
@@ -40,70 +46,105 @@ def split_reference(book: str, location: str, chain: str, names: dict[str, str])
             chapter_text, detail = part.split(":", 1)
             if chapter_text.isdigit():
                 current_chapter = int(chapter_text)
-                for item in detail.split(","):
-                    item = item.strip()
-                    if item:
-                        found.append(f"{book_key} {current_chapter}:{re.sub(r'\s+', '', item)}")
+                found.append(f"{book_key} {current_chapter}:{compact(detail)}")
                 return
         if inherited_chapter is not None and re.fullmatch(r"\d+(?:\s*-\s*\d+)?", part):
             current_chapter = inherited_chapter
-            found.append(f"{book_key} {inherited_chapter}:{re.sub(r'\s+', '', part)}")
+            found.append(f"{book_key} {inherited_chapter}:{compact(part)}")
         else:
-            found.append(f"{book_key} {re.sub(r'\s+', '', part)}")
+            found.append(f"{book_key} {compact(part)}")
 
     add(location)
     for segment in (chain or "").split(";"):
-        segment = segment.strip()
-        if segment:
+        if segment.strip():
             add(segment, current_chapter)
     return found
 
 
-def parse_reference(
-    reference: str,
-    chapters_by_book: dict[str, dict[int, set[int]]],
-) -> tuple[str, tuple[int, int], tuple[int, int]] | None:
-    """Convierte una referencia en límites comparables, incluso entre capítulos."""
+def parse_reference(reference: str,
+                    chapters_by_book: dict[str, dict[int, set[int]]]
+                    ) -> Interval | None:
+    """Interpreta capítulos, versículos y rangos; rechaza límites inexistentes.
+
+    En libros de un capítulo, una referencia sin dos puntos (p. ej. Judas 3)
+    se interpreta como versículo. En los demás libros, Judas 3 sería capítulo
+    solo si el libro tuviera más de un capítulo.
+    """
     normalized = bible_refs.norm(reference).replace("–", "-")
     match = re.fullmatch(
-        r"(.+?) (\d+)(?::(\d+)(?:-(?:(\d+):)?(\d+))?)?",
+        r"(.+?)\s+(\d+)(?:\s*-\s*(\d+))?(?::\s*(\d+)"
+        r"(?:\s*-\s*(?:(\d+)\s*:\s*)?(\d+))?)?",
         normalized,
     )
     if not match:
         return None
+
     book = match.group(1)
-    chapter = int(match.group(2))
-    if book not in chapters_by_book or chapter not in chapters_by_book[book]:
+    if book not in chapters_by_book:
         return None
-    if match.group(3) is None:
-        start = (chapter, 1)
-        end = (chapter, max(chapters_by_book[book][chapter]))
-    else:
-        first_verse = int(match.group(3))
-        end_chapter = int(match.group(4) or chapter)
-        last_verse = int(match.group(5) or first_verse)
-        if end_chapter not in chapters_by_book[book]:
+    chapters = chapters_by_book[book]
+    first_number = int(match.group(2))
+    bare_range_end = int(match.group(3)) if match.group(3) else None
+    first_verse = int(match.group(4)) if match.group(4) else None
+    explicit_end_chapter = int(match.group(5)) if match.group(5) else None
+    explicit_end_verse = int(match.group(6)) if match.group(6) else None
+
+    if first_verse is None:
+        if len(chapters) == 1:
+            chapter = next(iter(chapters))
+            start_verse = first_number
+            end_verse = bare_range_end if bare_range_end is not None else first_number
+            if start_verse not in chapters[chapter] or end_verse not in chapters[chapter]:
+                return None
+            if end_verse < start_verse:
+                return None
+            if any(v not in chapters[chapter] for v in range(start_verse, end_verse + 1)):
+                return None
+            return book, (chapter, start_verse), (chapter, end_verse)
+
+        first_chapter = first_number
+        last_chapter = bare_range_end if bare_range_end is not None else first_chapter
+        if first_chapter not in chapters or last_chapter not in chapters:
             return None
-        start = (chapter, first_verse)
-        end = (end_chapter, last_verse)
-    if start > end:
+        if last_chapter < first_chapter:
+            return None
+        if any(chapter not in chapters for chapter in range(first_chapter, last_chapter + 1)):
+            return None
+        return (book, (first_chapter, min(chapters[first_chapter])),
+                (last_chapter, max(chapters[last_chapter])))
+
+    first_chapter = first_number
+    last_chapter = explicit_end_chapter if explicit_end_chapter is not None else first_chapter
+    last_verse = explicit_end_verse if explicit_end_verse is not None else first_verse
+    if first_chapter not in chapters or last_chapter not in chapters:
         return None
-    return book, start, end
+    if last_chapter < first_chapter:
+        return None
+    if any(chapter not in chapters for chapter in range(first_chapter, last_chapter + 1)):
+        return None
+    if first_verse not in chapters[first_chapter] or last_verse not in chapters[last_chapter]:
+        return None
+    if last_chapter == first_chapter:
+        if last_verse < first_verse:
+            return None
+        if any(v not in chapters[first_chapter] for v in range(first_verse, last_verse + 1)):
+            return None
+    else:
+        if first_verse > max(chapters[first_chapter]) or last_verse < min(chapters[last_chapter]):
+            return None
+    return book, (first_chapter, first_verse), (last_chapter, last_verse)
 
 
-def covered(
-    reference: str,
-    corpus_scopes: list[tuple[str, tuple[int, int], tuple[int, int]]],
-    chapters_by_book: dict[str, dict[int, set[int]]],
-) -> bool:
+def covered(reference: str, corpus_scopes: list[Interval],
+            chapters_by_book: dict[str, dict[int, set[int]]]) -> bool:
     requested = parse_reference(reference, chapters_by_book)
     if requested is None:
         return False
     book, start, end = requested
-    return any(
-        scope_book == book and scope_start <= start and scope_end >= end
-        for scope_book, scope_start, scope_end in corpus_scopes
-    )
+    # Criterio conservador: un único scope debe cubrir el intervalo completo.
+    return any(scope_book == book and scope_start <= start and scope_end >= end
+               for scope_book, scope_start, scope_end in corpus_scopes)
+
 
 def main() -> int:
     parser = argparse.ArgumentParser()
@@ -116,10 +157,9 @@ def main() -> int:
     books, names = bible_refs.load_bible()
     pattern = bible_refs.build_pattern(names)
     corpus_data = json.loads(CORPUS.read_text(encoding="utf-8"))
-    chapters_by_book = {
-        bible_refs.norm(book): chapters for book, chapters in books.items()
-    }
-    corpus_scopes: list[tuple[str, tuple[int, int], tuple[int, int]]] = []
+    chapters_by_book = {bible_refs.norm(book): chapters for book, chapters in books.items()}
+
+    corpus_scopes: list[Interval] = []
     for key, commentary in corpus_data.get("commentaries", {}).items():
         references = [key]
         scope_text = commentary.get("scope") if isinstance(commentary, dict) else None
@@ -127,15 +167,12 @@ def main() -> int:
             scope_match = pattern.search(scope_text)
             if scope_match:
                 references.extend(split_reference(
-                    scope_match.group("book"),
-                    scope_match.group("location"),
-                    scope_match.group("chain"),
-                    names,
-                ))
+                    scope_match.group("book"), scope_match.group("location"),
+                    scope_match.group("chain"), names))
         for reference in references:
-            parsed_scope = parse_reference(reference, chapters_by_book)
-            if parsed_scope is not None and parsed_scope not in corpus_scopes:
-                corpus_scopes.append(parsed_scope)
+            parsed = parse_reference(reference, chapters_by_book)
+            if parsed is not None and parsed not in corpus_scopes:
+                corpus_scopes.append(parsed)
 
     sources: list[tuple[str, str]] = []
     if STUDIES.is_file():
@@ -150,38 +187,55 @@ def main() -> int:
     occurrences = 0
     locations: dict[str, set[str]] = defaultdict(set)
     frequency: dict[str, int] = defaultdict(int)
+    invalid_extracted: dict[str, set[str]] = defaultdict(set)
     for source, content in sources:
         for match in pattern.finditer(content):
             occurrences += 1
-            for reference in split_reference(
-                match.group("book"), match.group("location"),
-                match.group("chain"), names
-            ):
+            extracted = split_reference(match.group("book"), match.group("location"),
+                                        match.group("chain"), names)
+            for reference in extracted:
+                if parse_reference(reference, chapters_by_book) is None:
+                    invalid_extracted[reference].add(source)
+                    continue
                 locations[reference].add(source)
                 frequency[reference] += 1
 
-    missing = {
-        reference: sorted(paths)
-        for reference, paths in locations.items()
-        if not covered(reference, corpus_scopes, chapters_by_book)
-    }
+    missing = {reference: sorted(paths) for reference, paths in locations.items()
+               if not covered(reference, corpus_scopes, chapters_by_book)}
+    unique_intervals = {parse_reference(reference, chapters_by_book)
+                        for reference in locations}
+    atomic_verses: set[tuple[str, int, int]] = set()
+    for interval in unique_intervals:
+        if interval is None:
+            continue
+        book, start, end = interval
+        chapters = chapters_by_book[book]
+        for chapter in range(start[0], end[0] + 1):
+            low = start[1] if chapter == start[0] else min(chapters[chapter])
+            high = end[1] if chapter == end[0] else max(chapters[chapter])
+            atomic_verses.update((book, chapter, verse)
+                                 for verse in chapters[chapter]
+                                 if low <= verse <= high)
+
     report = {
         "source_files": len(sources),
         "citation_occurrences": occurrences,
-        "unique_passages": len(locations),
+        "unique_reference_forms": len(locations),
+        "unique_verse_intervals": len(unique_intervals),
+        "unique_atomic_verses": len(atomic_verses),
         "curated_commentaries": len(corpus_data.get("commentaries", {})),
-        "covered_passages": len(locations) - len(missing),
-        "missing_passages": len(missing),
+        "covered_reference_forms": len(locations) - len(missing),
+        "missing_reference_forms": len(missing),
+        "invalid_extracted_reference_forms": len(invalid_extracted),
+        "invalid_extracted": [
+            {"reference": ref, "sources": sorted(paths)}
+            for ref, paths in sorted(invalid_extracted.items())
+        ],
         "missing": [
-            {
-                "reference": reference,
-                "occurrences": frequency[reference],
-                "source_count": len(paths),
-                "sources": paths[:8],
-            }
+            {"reference": reference, "occurrences": frequency[reference],
+             "source_count": len(paths), "sources": paths[:8]}
             for reference, paths in sorted(
-                missing.items(), key=lambda item: (-frequency[item[0]], item[0])
-            )
+                missing.items(), key=lambda item: (-frequency[item[0]], item[0]))
         ],
     }
     if args.json:
@@ -189,18 +243,21 @@ def main() -> int:
     else:
         print(f"Archivos examinados: {report['source_files']}")
         print(f"Coincidencias de citas: {occurrences}")
-        print(f"Referencias únicas (formas normalizadas): {report['unique_passages']}")
+        print(f"Formas de referencia únicas: {report['unique_reference_forms']}")
+        print(f"Intervalos bíblicos únicos: {report['unique_verse_intervals']}")
+        print(f"Versículos atómicos citados: {report['unique_atomic_verses']}")
         print(f"Comentarios curados: {report['curated_commentaries']}")
-        print(f"Pasajes cubiertos: {report['covered_passages']}")
-        print(f"Pasajes pendientes: {report['missing_passages']}")
+        print(f"Formas cubiertas: {report['covered_reference_forms']}")
+        print(f"Formas pendientes: {report['missing_reference_forms']}")
+        print(f"Formas extraídas inválidas: {report['invalid_extracted_reference_forms']}")
         for item in report["missing"][:100]:
-            print(
-                f"PENDIENTE: {item['reference']} "
-                f"({item['occurrences']} menciones; {item['source_count']} archivos)"
-            )
-        if report["missing_passages"] > 100:
-            print(f"... y {report['missing_passages'] - 100} pasajes pendientes adicionales.")
-    return 1 if args.fail_on_missing and missing else 0
+            print(f"PENDIENTE: {item['reference']} ({item['occurrences']} menciones; "
+                  f"{item['source_count']} archivos)")
+        if report["missing_reference_forms"] > 100:
+            print(f"... y {report['missing_reference_forms'] - 100} formas pendientes adicionales.")
+        for item in report["invalid_extracted"][:100]:
+            print(f"REFERENCIA INVÁLIDA: {item['reference']} ({len(item['sources'])} archivos)")
+    return 1 if args.fail_on_missing and (missing or invalid_extracted) else 0
 
 
 if __name__ == "__main__":
