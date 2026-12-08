@@ -1,0 +1,159 @@
+# Backlog editorial exegético — La Sana Doctrina
+
+> Plan de trabajo basado en el inventario #864. No contiene comentarios exegéticos nuevos y no modifica los estudios, los documentos de Defensa ni el corpus de comentarios.
+
+## 1. Base documental y vigencia
+
+- Repositorio: [Darvispolanco/la-sana-doctrina](https://github.com/Darvispolanco/la-sana-doctrina).
+- Rama: `fix/comentarios-exegesis-contextual`. PR: [#133](https://github.com/Darvispolanco/la-sana-doctrina/pull/133).
+- Inventario: artefacto `exegesis-coverage-864`, ejecución [#864](https://github.com/Darvispolanco/la-sana-doctrina/actions/runs/47982956621), generado desde `042c5e04b69ad4eede2f7897a561c9e2c37c78cf`.
+- Fuentes actuales revisadas en la rama: `lib/study_data.dart`, `assets/defensa_doctrinal/indice.json` y `assets/exegesis/passage_commentaries.json`, commit de revisión `7df2dc936c177e43b26c28a968b1c8efba8230ca`.
+- Recuento de fuente actual: 150 estudios numerados únicos (01–150), 100 documentos en el índice de Defensa y 96 claves en el corpus exegético.
+- **Desfase de cobertura:** entre el commit del artefacto #864 y el commit revisado hay cuatro commits. El diff muestra cambios en `passage_commentaries.json` (+24/-22 líneas), el auditor (+55/-16) y sus pruebas. Por ello, las cifras #864 son una fotografía verificable, no una medición recalculada sobre el corpus actual. Antes de redactar comentarios se debe regenerar el inventario sobre el commit vigente.
+
+## 2. Resumen cuantitativo verificado (#864)
+
+| Métrica | Valor |
+|---|---:|
+| Archivos fuente examinados | 101 |
+| Ocurrencias de citas | 17.607 |
+| Formas de referencia detectadas | 5.090 |
+| Intervalos bíblicos únicos normalizados | 5.014 |
+| Intervalos completamente cubiertos | 736 |
+| Intervalos sin cobertura íntegra | 4.278 |
+| De los pendientes: con cobertura parcial en algún versículo | 237 |
+| De los pendientes: sin ningún versículo cubierto | 4.041 |
+| Versículos atómicos únicos | 14.050 |
+| Versículos atómicos cubiertos | 628 |
+| Versículos atómicos pendientes | 13.422 |
+| Comentarios curados contabilizados | 96 |
+| Formas sin cobertura / formas cubiertas | 4.351 / 739 |
+| Formas extraídas inválidas | 0 |
+
+**Unidad de conteo:** intervalo normalizado, no forma textual. Las 5.090 formas se reducen a 5.014 intervalos; hay 76 intervalos que agrupan más de una forma. Las 4.351 formas sin cobertura no son 4.351 pasajes. Las referencias compuestas o equivalentes deben resolverse antes de crear una ficha editorial.
+
+## 3. Agrupación y estados editoriales
+
+El artefacto registra intervalos y versículos, pero no establece límites de perícopa literaria. Para no inventar límites, las prioridades se agrupan provisionalmente por libro/capítulo y se conserva el rango exacto. La segmentación final debe revisar género, estructura, conectores, cambio de escena o interlocutor, unidad argumental y contexto anterior/posterior.
+
+- **Pendiente íntegro:** ningún versículo del intervalo figura cubierto en el inventario atómico #864.
+- **Pendiente parcial:** uno o más versículos están cubiertos, pero no el intervalo completo. Revisar primero el alcance de la entrada existente y completar solo la porción ausente; no crear un comentario paralelo.
+- **Cubierto:** intervalo completo marcado como cubierto; no entra en la cola de redacción.
+
+Un intervalo que cruza capítulos se asigna editorialmente al capítulo inicial, conservando su extremo final. No se debe contar de nuevo al aparecer en el contexto del capítulo siguiente.
+
+## 4. Prioridad inmediata: intervalos parcialmente cubiertos
+
+Estos casos requieren auditoría del comentario ya existente antes de cualquier ampliación. La frecuencia y el número de archivos fuente indican recurrencia, no importancia doctrinal.
+
+| Referencia normalizada | Ocurrencias | Fuentes | Archivos de origen |
+|---|---:|---:|---|
+| Hebreos 1:1-14 | 28 | 13 | Defensa: 046_socinianismo; 054_testigos_de_jehova_origen; 055_identidad_de_jesus_segun_testigos_de_jehova; 058_cristadelfianos; 064_iglesia_ni_cristo; 083_deidad_eterna_del_hijo; estudios 012, 013, 014, 020, 024, 027; Estudios |
+| Romanos 8:1-39 | 24 | 6 | Defensa: 040_bogomilismo; 041_catarismo; 058_cristadelfianos; 071_neognosticismo_contemporaneo; estudio 007; Estudios |
+| Gálatas 5:16-25 | 22 | 4 | Defensa: 097_persona_y_obra_del_espiritu_santo; 098_salvacion_por_gracia_mediante_la_fe; estudio 016; Estudios |
+| Juan 1:1-51 | 21 | 13 | Defensa: 046_socinianismo; 048_unitarismo_historico; 055_identidad_de_jesus_segun_testigos_de_jehova; 058_cristadelfianos; 062_distincion_entre_trinidad_y_modalismo; 064_iglesia_ni_cristo; 091_trinidad_en_el_antiguo_testamento; 094_preexistencia_y_eternidad_de_cristo; estudios 010, 013, 017, 037; Estudios |
+| Gálatas 5:22-25 | 21 | 1 | Estudios |
+| Hechos 2:1-47 | 19 | 4 | Defensa: 061_pentecostalismo_del_nombre_de_jesus; 063_bautismo_en_el_nombre_de_jesus; estudio 038; Estudios |
+| Romanos 3:21-28 | 18 | 6 | Defensa: 050_reforma_protestante_y_controversias; 079_errores_en_la_ensenanza_de_la_gracia; estudios 005, 012, 020; Estudios |
+| Juan 5:18-23 | 17 | 6 | Estudios; Defensa/estudios: 010, 012, 024, 025, 027 |
+| Santiago 1:13-17 | 15 | 3 | Defensa: 040_bogomilismo; estudio 017; Estudios |
+| Colosenses 1:1-29 | 12 | 10 | Defensa: 040_bogomilismo; 049_universalismo_cristiano; 055_identidad_de_jesus_segun_testigos_de_jehova; 058_cristadelfianos; estudios 013, 017, 022, 024, 027; Estudios |
+| Juan 14:1–16:33 | 11 | 8 | Defensa: 056_espiritu_santo_segun_testigos_de_jehova; 058_cristadelfianos; 062_distincion_entre_trinidad_y_modalismo; estudios 023, 026, 028, 029; Estudios |
+| Juan 5:1-47 | 11 | 6 | Defensa: 048_unitarismo_historico; 055_identidad_de_jesus_segun_testigos_de_jehova; 062_distincion_entre_trinidad_y_modalismo; estudios 007, 025; Estudios |
+| Romanos 3:9-23 | 11 | 5 | Defensa: 057_ciencia_cristiana; 078_salvacion_por_merito_humano; 096_obra_redentora_de_cristo; 098_salvacion_por_gracia_mediante_la_fe; Estudios |
+| Romanos 6:1-23 | 11 | 3 | Defensa: 079_errores_en_la_ensenanza_de_la_gracia; estudio 005; Estudios |
+| Judas 1:3-4 | 10 | 4 | Defensa: 051_revelacion_adicional_y_autoridad_biblica; estudios 002, 020; Estudios |
+
+## 5. Prioridad inmediata: intervalos íntegramente pendientes
+
+Estos intervalos no muestran versículos cubiertos en el snapshot. Antes de redactar, contrastar si alguno está contenido en un comentario de alcance mayor o si sus menciones contextuales requieren realmente una ficha independiente.
+
+| Referencia normalizada | Ocurrencias | Fuentes | Archivos de origen |
+|---|---:|---:|---|
+| Levítico 16:1-34 | 22 | 1 | Estudios |
+| Marcos 1:14-15 | 21 | 2 | Defensa: 099_arrepentimiento_y_conversion; Estudios |
+| Mateo 25:31-46 | 20 | 4 | Defensa: 040_bogomilismo; 049_universalismo_cristiano; 074_universalismo_contemporaneo; Estudios |
+| Malaquías 3:6 | 20 | 1 | Estudios |
+| Romanos 14:1-23 | 19 | 8 | Defensa: 044_husitas; 076_legalismo_religioso; 079_errores_en_la_ensenanza_de_la_gracia; estudios 009, 012, 016, 020; Estudios |
+| Mateo 7:15-20 | 19 | 7 | Defensa: 067_movimientos_apostolicos_y_profeticos; estudios 002, 003, 005, 009, 010; Estudios |
+| Mateo 26:36-46 | 19 | 6 | Defensa: 066_movimiento_palabra_de_fe; 082_divinidad_del_padre; 089_distincion_entre_padre_e_hijo; estudios 031, 033; Estudios |
+| Hechos 2:38 | 19 | 4 | Defensa: 061_pentecostalismo_del_nombre_de_jesus; 063_bautismo_en_el_nombre_de_jesus; 087_mateo_28_19_nombre_del_padre_hijo_espiritu; Estudios |
+| Mateo 28:2 | 19 | 4 | Estudios; estudios 021, 027, 028 |
+| Hechos 3:19 | 19 | 3 | Defensa: 099_arrepentimiento_y_conversion; estudio 006; Estudios |
+| Gálatas 3:26-29 | 19 | 2 | Defensa: 063_bautismo_en_el_nombre_de_jesus; Estudios |
+| Romanos 2:4 | 19 | 2 | Defensa: 099_arrepentimiento_y_conversion; Estudios |
+| Santiago 2:14-26 | 18 | 6 | Defensa: 050_reforma_protestante_y_controversias; 078_salvacion_por_merito_humano; 098_salvacion_por_gracia_mediante_la_fe; 099_arrepentimiento_y_conversion; estudio 010; Estudios |
+| Hechos 8:1-40 | 18 | 4 | Defensa: 061_pentecostalismo_del_nombre_de_jesus; 063_bautismo_en_el_nombre_de_jesus; estudios 006, 013 |
+| Hebreos 10:10-14 | 18 | 3 | Defensa: 052_santos_de_los_ultimos_dias_historia; 096_obra_redentora_de_cristo; Estudios |
+| Éxodo 3:14 | 18 | 2 | Defensa: estudio 024; Estudios |
+| Gálatas 2:16 | 18 | 2 | Defensa: estudio 012; Estudios |
+| Juan 14:1 | 18 | 2 | Defensa: 087_mateo_28_19_nombre_del_padre_hijo_espiritu; Estudios |
+| Juan 14:6 | 18 | 2 | Defensa: 074_universalismo_contemporaneo; Estudios |
+| Romanos 8:31-39 | 18 | 2 | Defensa: 098_salvacion_por_gracia_mediante_la_fe; Estudios |
+
+## 6. Agrupaciones de contexto con mayor demanda
+
+El ranking combina ocurrencias de intervalos pendientes y amplitud de fuentes dentro del capítulo. Es una cola para revisión editorial, no una delimitación definitiva de perícopas.
+
+| Grupo provisional | Ocurrencias | Intervalos pendientes | Fuentes distintas | Motivo |
+|---|---:|---:|---:|---|
+| Hechos 2 | 162 | 40 | 13 | Mayor recurrencia y amplia dispersión; además contiene intervalos parciales y completos |
+| Juan 14 | 154 | 34 | 43 | Alta concentración de fuentes y múltiples rangos superpuestos |
+| Romanos 8 | 116 | 29 | 27 | Repetición en Estudios y Defensa; separar rangos parciales |
+| Santiago 1 | 115 | 27 | 8 | Muchas referencias relacionadas; delimitar unidades literarias |
+| Colosenses 3 | 98 | 30 | 2 | Revisar rangos y solapamientos dentro del capítulo |
+| Romanos 3 | 96 | 31 | 16 | Alta recurrencia y varios rangos con distinto alcance |
+| Hebreos 10 | 90 | 24 | 5 | Relevancia transversal y concentración de citas |
+| Romanos 14 | 87 | 19 | 11 | Diversidad de fuentes y contexto argumental continuo |
+| Hechos 8 | 82 | 29 | 12 | Múltiples fuentes; diferenciar narrativa completa de episodios |
+| Santiago 2 | 79 | 21 | 7 | Revisar la unidad argumental y los límites de cada rango |
+| Lucas 22 | 77 | 16 | 6 | Contexto narrativo de la pasión; evitar segmentación arbitraria |
+| Romanos 1 | 76 | 29 | 4 | Agrupar por desarrollo argumental, no por cita aislada |
+| Mateo 7 | 75 | 16 | 9 | Distinguir unidades del discurso sin duplicar versículos |
+| Apocalipsis 22 | 73 | 21 | 4 | Revisar el cierre literario del libro y el alcance de las citas |
+| Hechos 20 | 69 | 23 | 8 | Contexto del discurso de despedida; conservar la unidad discursiva |
+
+## 7. Equivalencias y revisión manual
+
+El snapshot detecta 76 intervalos que reúnen más de una forma de referencia. Deben considerarse una sola unidad de trabajo cuando la equivalencia se confirme. Ejemplos comprobados en el inventario:
+
+- `1 Corintios 5` y `1 Corintios 5:1-13`.
+- `1 Corintios 7` y `1 Corintios 7:1-40`.
+- `1 Corintios 8` y `1 Corintios 8:1-13`.
+- `1 Corintios 12` y `1 Corintios 12:1-31`.
+- `1 Corintios 13` y `1 Corintios 13:1-13`.
+- `1 Corintios 14` y `1 Corintios 14:1-40`.
+- `1 Corintios 15` y `1 Corintios 15:1-58`.
+- `2 Juan 7` y `2 Juan 1:7`.
+- `2 Pedro 2` y `2 Pedro 2:1-22`.
+- `Colosenses 2` y `Colosenses 2:1-23`.
+
+Revisión manual obligatoria:
+
+1. En libros de un solo capítulo, confirmar la equivalencia entre referencia abreviada y capítulo 1 (por ejemplo, 2 Juan 7 / 2 Juan 1:7).
+2. En referencias de capítulo completo frente a rangos explícitos, comprobar que el rango cubre exactamente el capítulo según la versificación utilizada.
+3. En rangos que cruzan capítulos o cadenas abreviadas, revisar los extremos en el texto bíblico; no dividir ni fusionar por heurística.
+4. Contrastar diferencias entre tradiciones de versificación y la edición citada en cada fuente. El corpus declara RV1909 para consulta sin conexión; no cambiar las citas originales.
+5. Una referencia detectada en muchos documentos no exige comentarios separados: registrar una ficha común y enlazar desde cada fuente.
+
+## 8. Secuencia de ejecución recomendada
+
+1. Ejecutar nuevamente `scripts/audit_exegesis_coverage.py` en el HEAD vigente de la rama y conservar el nuevo artefacto, SHA y número de ejecución.
+2. Reconciliar las 96 entradas actuales con el inventario nuevo, verificando cobertura por versículos, no por coincidencia de capítulo.
+3. Delimitar perícopas según el contexto literario; registrar libro, capítulo, versículos exactos, género, estructura y contexto anterior/posterior.
+4. Resolver primero equivalencias y rangos superpuestos. Una misma unidad normalizada debe tener una sola ficha exegética.
+5. Auditar los 237 casos parciales del snapshot antes de ampliar comentarios; después abordar los pendientes íntegros de mayor frecuencia y dispersión entre fuentes.
+6. Para cada futura ficha, exigir una pregunta exegética definida, análisis textual contextual y fuentes académicas verificables. La frecuencia no decide la interpretación.
+7. Mantener intactos los 150 estudios, los 100 documentos de Defensa, las citas bíblicas originales y el alcance doctrinal. Los comentarios son material complementario, no sustitución de las fuentes.
+8. Validar referencias, ausencia de claves duplicadas por equivalencia, cobertura íntegra del alcance declarado y conservación de todas las referencias de origen.
+
+## 9. Fuentes técnicas
+
+- Artefacto: `exegesis-coverage-report.json`, dentro de `exegesis-coverage-864`.
+- Auditor: `scripts/audit_exegesis_coverage.py`.
+- Pruebas: `scripts/test_audit_exegesis_coverage.py`.
+- Corpus: `assets/exegesis/passage_commentaries.json`.
+- Estudios: `lib/study_data.dart`.
+- Defensa: `assets/defensa_doctrinal/` e índice `assets/defensa_doctrinal/indice.json`.
+
+**Limitación:** este documento prioriza y documenta los casos de mayor recurrencia del artefacto #864, pero no declara una lista exhaustiva y vigente de los 4.278 intervalos pendientes, porque el corpus y el auditor cambiaron después de esa ejecución. La lista completa debe regenerarse desde el HEAD actual antes de comenzar la redacción. No se redactaron comentarios exegéticos ni se modificaron los archivos de contenido.
