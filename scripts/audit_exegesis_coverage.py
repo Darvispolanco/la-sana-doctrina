@@ -178,15 +178,42 @@ def parse_reference(reference: str,
     return book, (first_chapter, first_verse), (last_chapter, last_verse)
 
 
+def interval_scope_coverage(
+    interval: Interval,
+    corpus_scopes: list[Interval],
+    chapters_by_book: dict[str, dict[int, set[int]]],
+) -> tuple[int, int, bool]:
+    """Cuenta versículos cubiertos por la unión de scopes y detecta cobertura individual."""
+    book, start, end = interval
+    chapters = chapters_by_book[book]
+    total = 0
+    covered_count = 0
+    for chapter in range(start[0], end[0] + 1):
+        low = start[1] if chapter == start[0] else min(chapters[chapter])
+        high = end[1] if chapter == end[0] else max(chapters[chapter])
+        for verse in chapters[chapter]:
+            if low <= verse <= high:
+                total += 1
+                point = (chapter, verse)
+                if any(scope_book == book and scope_start <= point <= scope_end
+                       for scope_book, scope_start, scope_end in corpus_scopes):
+                    covered_count += 1
+    single_scope = any(
+        scope_book == book and scope_start <= start and scope_end >= end
+        for scope_book, scope_start, scope_end in corpus_scopes
+    )
+    return covered_count, total, single_scope
+
+
 def covered(reference: str, corpus_scopes: list[Interval],
             chapters_by_book: dict[str, dict[int, set[int]]]) -> bool:
     requested = parse_reference(reference, chapters_by_book)
     if requested is None:
         return False
-    book, start, end = requested
-    # Criterio conservador: un único scope debe cubrir el intervalo completo.
-    return any(scope_book == book and scope_start <= start and scope_end >= end
-               for scope_book, scope_start, scope_end in corpus_scopes)
+    covered_count, total, _ = interval_scope_coverage(
+        requested, corpus_scopes, chapters_by_book,
+    )
+    return total > 0 and covered_count == total
 
 
 
@@ -218,10 +245,8 @@ def build_coverage_inventory(
                 if low <= verse <= high:
                     verse_sources[(book, chapter, verse)].update(paths)
 
-    def interval_covered(interval: Interval) -> bool:
-        book, start, end = interval
-        return any(scope_book == book and scope_start <= start and scope_end >= end
-                   for scope_book, scope_start, scope_end in corpus_scopes)
+    def interval_coverage(interval: Interval) -> tuple[int, int, bool]:
+        return interval_scope_coverage(interval, corpus_scopes, chapters_by_book)
 
     def verse_covered(verse: tuple[str, int, int]) -> bool:
         book, chapter, number = verse
@@ -236,12 +261,17 @@ def build_coverage_inventory(
     interval_inventory = []
     for interval in sorted(interval_forms):
         book, start, end = interval
+        covered_count, total_count, single_scope = interval_coverage(interval)
         interval_inventory.append({
             "reference": f"{book} {start[0]}:{start[1]}-{end[0]}:{end[1]}",
             "book": book,
             "start": {"chapter": start[0], "verse": start[1]},
             "end": {"chapter": end[0], "verse": end[1]},
-            "covered": interval_covered(interval),
+            "covered": total_count > 0 and covered_count == total_count,
+            "covered_verses": covered_count,
+            "total_verses": total_count,
+            "single_scope_covered": single_scope,
+            "coverage_ratio": covered_count / total_count if total_count else 0.0,
             "occurrences": interval_occurrences[interval],
             "source_count": len(interval_sources[interval]),
             "sources": sorted(interval_sources[interval]),
@@ -317,14 +347,21 @@ def main() -> int:
                if not covered(reference, corpus_scopes, chapters_by_book)}
     unique_intervals = {parse_reference(reference, chapters_by_book)
                         for reference in locations}
+    interval_coverage = {
+        interval: interval_scope_coverage(interval, corpus_scopes, chapters_by_book)
+        for interval in unique_intervals if interval is not None
+    }
     covered_intervals = {
-        interval for interval in unique_intervals
-        if interval is not None and any(
-            scope_book == interval[0]
-            and scope_start <= interval[1]
-            and scope_end >= interval[2]
-            for scope_book, scope_start, scope_end in corpus_scopes
-        )
+        interval for interval, (covered_count, total_count, _) in interval_coverage.items()
+        if total_count > 0 and covered_count == total_count
+    }
+    partially_covered_intervals = {
+        interval for interval, (covered_count, total_count, _) in interval_coverage.items()
+        if 0 < covered_count < total_count
+    }
+    single_scope_covered_intervals = {
+        interval for interval, (_, _, single_scope) in interval_coverage.items()
+        if single_scope
     }
     missing_intervals = {interval for interval in unique_intervals
                          if interval is not None and interval not in covered_intervals}
@@ -352,6 +389,8 @@ def main() -> int:
         "unique_verse_intervals": len(unique_intervals),
         "covered_unique_intervals": len(covered_intervals),
         "missing_unique_intervals": len(missing_intervals),
+        "partially_covered_unique_intervals": len(partially_covered_intervals),
+        "single_scope_covered_unique_intervals": len(single_scope_covered_intervals),
         "unique_atomic_verses": len(atomic_verses),
         "covered_atomic_verses": covered_atomic_verses,
         "missing_atomic_verses": len(atomic_verse_inventory) - covered_atomic_verses,

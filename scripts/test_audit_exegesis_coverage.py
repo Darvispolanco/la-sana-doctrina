@@ -139,6 +139,20 @@ class CoverageScopeTests(unittest.TestCase):
         self.assertFalse(covered("genesis 1:1-20", partial, CHAPTERS))
 
 
+class ScopeUnionCoverageTests(unittest.TestCase):
+    def test_adjacent_comment_scopes_can_cover_one_full_reference(self) -> None:
+        scopes = [
+            parse_reference("genesis 1:1-10", CHAPTERS),
+            parse_reference("genesis 1:11-31", CHAPTERS),
+        ]
+        self.assertTrue(covered("genesis 1:1-31", scopes, CHAPTERS))
+        self.assertFalse(covered("genesis 1:1-2:3", scopes, CHAPTERS))
+
+    def test_partial_scope_union_does_not_count_as_full_coverage(self) -> None:
+        scopes = [parse_reference("genesis 1:1-20", CHAPTERS)]
+        self.assertFalse(covered("genesis 1:1-25", scopes, CHAPTERS))
+
+
 class DetailedInventoryTests(unittest.TestCase):
     def test_inventory_deduplicates_intervals_and_tracks_atomic_coverage(self) -> None:
         locations = {
