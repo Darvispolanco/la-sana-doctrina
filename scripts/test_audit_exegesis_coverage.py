@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from audit_exegesis_coverage import covered, parse_reference, split_reference
+from audit_exegesis_coverage import (build_coverage_inventory, covered,\n                                     parse_reference, split_reference)
 
 
 CHAPTERS = {
@@ -136,6 +136,37 @@ class CoverageScopeTests(unittest.TestCase):
             parse_reference("genesis 1:11-20", CHAPTERS),
         ]
         self.assertFalse(covered("genesis 1:1-20", partial, CHAPTERS))
+
+
+class DetailedInventoryTests(unittest.TestCase):
+    def test_inventory_deduplicates_intervals_and_tracks_atomic_coverage(self) -> None:
+        locations = {
+            "genesis 1:1-2": {"studies.dart"},
+            "genesis 1:1 - 2": {"defense.md"},
+            "genesis 1:3": {"studies.dart"},
+        }
+        frequency = {
+            "genesis 1:1-2": 2,
+            "genesis 1:1 - 2": 3,
+            "genesis 1:3": 1,
+        }
+        scopes = [parse_reference("genesis 1:1-2", CHAPTERS)]
+        intervals, verses = build_coverage_inventory(
+            locations, frequency, scopes, CHAPTERS,
+        )
+
+        self.assertEqual(len(intervals), 2)
+        first = next(item for item in intervals if item["start"]["verse"] == 1
+                     and item["end"]["verse"] == 2)
+        last = next(item for item in intervals if item["start"]["verse"] == 3)
+        self.assertEqual(first["occurrences"], 5)
+        self.assertEqual(first["source_count"], 2)
+        self.assertTrue(first["covered"])
+        self.assertFalse(last["covered"])
+        self.assertEqual(len(verses), 3)
+        self.assertEqual(sum(item["covered"] for item in verses), 2)
+        self.assertEqual(sum(not item["covered"] for item in verses), 1)
+        self.assertEqual(verses[-1]["reference"], "genesis 1:3")
 
 
 if __name__ == "__main__":

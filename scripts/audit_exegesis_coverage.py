@@ -189,6 +189,76 @@ def covered(reference: str, corpus_scopes: list[Interval],
                for scope_book, scope_start, scope_end in corpus_scopes)
 
 
+
+def build_coverage_inventory(
+    locations: dict[str, set[str]],
+    frequency: dict[str, int],
+    corpus_scopes: list[Interval],
+    chapters_by_book: dict[str, dict[int, set[int]]],
+) -> tuple[list[dict], list[dict]]:
+    """Construye inventarios deduplicados de intervalos y versículos atómicos."""
+    interval_forms: dict[Interval, list[str]] = defaultdict(list)
+    interval_sources: dict[Interval, set[str]] = defaultdict(set)
+    interval_occurrences: dict[Interval, int] = defaultdict(int)
+    verse_sources: dict[tuple[str, int, int], set[str]] = defaultdict(set)
+
+    for reference, paths in locations.items():
+        interval = parse_reference(reference, chapters_by_book)
+        if interval is None:
+            continue
+        interval_forms[interval].append(reference)
+        interval_sources[interval].update(paths)
+        interval_occurrences[interval] += frequency.get(reference, 0)
+        book, start, end = interval
+        chapters = chapters_by_book[book]
+        for chapter in range(start[0], end[0] + 1):
+            low = start[1] if chapter == start[0] else min(chapters[chapter])
+            high = end[1] if chapter == end[0] else max(chapters[chapter])
+            for verse in chapters[chapter]:
+                if low <= verse <= high:
+                    verse_sources[(book, chapter, verse)].update(paths)
+
+    def interval_covered(interval: Interval) -> bool:
+        book, start, end = interval
+        return any(scope_book == book and scope_start <= start and scope_end >= end
+                   for scope_book, scope_start, scope_end in corpus_scopes)
+
+    def verse_covered(verse: tuple[str, int, int]) -> bool:
+        book, chapter, number = verse
+        point = (chapter, number)
+        return any(scope_book == book and scope_start <= point <= scope_end
+                   for scope_book, scope_start, scope_end in corpus_scopes)
+
+    def verse_label(verse: tuple[str, int, int]) -> str:
+        book, chapter, number = verse
+        return f"{book} {chapter}:{number}"
+
+    interval_inventory = []
+    for interval in sorted(interval_forms):
+        book, start, end = interval
+        interval_inventory.append({
+            "reference": f"{book} {start[0]}:{start[1]}-{end[0]}:{end[1]}",
+            "book": book,
+            "start": {"chapter": start[0], "verse": start[1]},
+            "end": {"chapter": end[0], "verse": end[1]},
+            "covered": interval_covered(interval),
+            "occurrences": interval_occurrences[interval],
+            "source_count": len(interval_sources[interval]),
+            "sources": sorted(interval_sources[interval]),
+            "reference_forms": sorted(interval_forms[interval]),
+        })
+
+    atomic_verse_inventory = [
+        {
+            "reference": verse_label(verse),
+            "covered": verse_covered(verse),
+            "source_count": len(verse_sources[verse]),
+            "sources": sorted(verse_sources[verse]),
+        }
+        for verse in sorted(verse_sources)
+    ]
+    return interval_inventory, atomic_verse_inventory
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--fail-on-missing", action="store_true",
@@ -271,6 +341,10 @@ def main() -> int:
                                  for verse in chapters[chapter]
                                  if low <= verse <= high)
 
+    interval_inventory, atomic_verse_inventory = build_coverage_inventory(
+        locations, frequency, corpus_scopes, chapters_by_book,
+    )
+    covered_atomic_verses = sum(item["covered"] for item in atomic_verse_inventory)
     report = {
         "source_files": len(sources),
         "citation_occurrences": occurrences,
@@ -279,6 +353,8 @@ def main() -> int:
         "covered_unique_intervals": len(covered_intervals),
         "missing_unique_intervals": len(missing_intervals),
         "unique_atomic_verses": len(atomic_verses),
+        "covered_atomic_verses": covered_atomic_verses,
+        "missing_atomic_verses": len(atomic_verse_inventory) - covered_atomic_verses,
         "curated_commentaries": len(corpus_data.get("commentaries", {})),
         "covered_reference_forms": len(locations) - len(missing),
         "missing_reference_forms": len(missing),
@@ -289,10 +365,12 @@ def main() -> int:
         ],
         "missing": [
             {"reference": reference, "occurrences": frequency[reference],
-             "source_count": len(paths), "sources": paths[:8]}
+             "source_count": len(paths), "sources": paths}
             for reference, paths in sorted(
                 missing.items(), key=lambda item: (-frequency[item[0]], item[0]))
         ],
+        "interval_inventory": interval_inventory,
+        "atomic_verse_inventory": atomic_verse_inventory,
     }
     if args.json:
         print(json.dumps(report, ensure_ascii=False, indent=2))
