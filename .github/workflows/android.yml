@@ -200,6 +200,20 @@ jobs:
 
       - name: Audit exegesis corpus coverage across Studies and Defense
         run: python3 scripts/audit_exegesis_coverage.py
+      - name: Export complete exegesis coverage inventory
+        if: success()
+        run: |
+          mkdir -p build
+          python3 scripts/audit_exegesis_coverage.py --json > build/exegesis-coverage-report.json
+
+      - name: Upload complete exegesis coverage inventory
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: exegesis-coverage-${{ github.run_number }}
+          path: build/exegesis-coverage-report.json
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Validate complete content update catalog
         run: python3 scripts/publish_content.py
