@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from audit_exegesis_coverage import covered, parse_reference
+from audit_exegesis_coverage import covered, parse_reference, split_reference
 
 
 CHAPTERS = {
@@ -49,6 +49,8 @@ class ReferenceParsingTests(unittest.TestCase):
     def test_known_rvr1960_to_rv1909_numbering_differences(self) -> None:
         self.assertEqual(parse_reference("2 corintios 13:14", CHAPTERS),
                          ("2 corintios", (13, 13), (13, 13)))
+        self.assertEqual(parse_reference("2 corintios 13:13-14", CHAPTERS),
+                         ("2 corintios", (13, 12), (13, 13)))
         self.assertEqual(parse_reference("jonas 1:17", CHAPTERS),
                          ("jonas", (2, 1), (2, 1)))
         self.assertEqual(parse_reference("job 38:39-41", CHAPTERS),
@@ -58,6 +60,14 @@ class ReferenceParsingTests(unittest.TestCase):
 
     def test_missing_intermediate_chapter_is_rejected(self) -> None:
         self.assertIsNone(parse_reference("efesios 2-4", CHAPTERS))
+
+
+class ReferenceExpansionTests(unittest.TestCase):
+    def test_comma_separated_verse_ranges_are_split_without_loss(self) -> None:
+        self.assertEqual(
+            split_reference("Juan", "14:16-17,26,28-29", "", {"juan": "Juan"}),
+            ["juan 14:16-17", "juan 14:26", "juan 14:28-29"],
+        )
 
 
 class CoverageScopeTests(unittest.TestCase):
