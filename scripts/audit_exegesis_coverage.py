@@ -247,6 +247,17 @@ def main() -> int:
                if not covered(reference, corpus_scopes, chapters_by_book)}
     unique_intervals = {parse_reference(reference, chapters_by_book)
                         for reference in locations}
+    covered_intervals = {
+        interval for interval in unique_intervals
+        if interval is not None and any(
+            scope_book == interval[0]
+            and scope_start <= interval[1]
+            and scope_end >= interval[2]
+            for scope_book, scope_start, scope_end in corpus_scopes
+        )
+    }
+    missing_intervals = {interval for interval in unique_intervals
+                         if interval is not None and interval not in covered_intervals}
     atomic_verses: set[tuple[str, int, int]] = set()
     for interval in unique_intervals:
         if interval is None:
@@ -265,6 +276,8 @@ def main() -> int:
         "citation_occurrences": occurrences,
         "unique_reference_forms": len(locations),
         "unique_verse_intervals": len(unique_intervals),
+        "covered_unique_intervals": len(covered_intervals),
+        "missing_unique_intervals": len(missing_intervals),
         "unique_atomic_verses": len(atomic_verses),
         "curated_commentaries": len(corpus_data.get("commentaries", {})),
         "covered_reference_forms": len(locations) - len(missing),
@@ -298,8 +311,11 @@ def main() -> int:
                   f"{item['source_count']} archivos)")
         if report["missing_reference_forms"] > 100:
             print(f"... y {report['missing_reference_forms'] - 100} formas pendientes adicionales.")
+        print(f"Intervalos únicos cubiertos: {report['covered_unique_intervals']}")
+        print(f"Intervalos únicos pendientes: {report['missing_unique_intervals']}")
         for item in report["invalid_extracted"][:100]:
-            print(f"REFERENCIA INVÁLIDA: {item['reference']} ({len(item['sources'])} archivos)")
+            print(f"REFERENCIA INVÁLIDA: {item['reference']} "
+                  f"({'; '.join(item['sources'])})")
     return 1 if args.fail_on_missing and (missing or invalid_extracted) else 0
 
 
