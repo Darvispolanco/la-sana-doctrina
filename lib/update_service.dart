@@ -240,6 +240,25 @@ class AppUpdateService {
     }
   }
 
+  /// Sustituye una descarga pausada por una nueva tarea de DownloadManager.
+  /// Android no expone una API pública para reanudar manualmente una tarea pausada.
+  static Future<int> restartBackgroundDownload(
+    AppUpdateInfo update,
+    int previousDownloadId,
+  ) async {
+    if (Platform.isAndroid) {
+      try {
+        await _channel.invokeMethod<void>(
+          'removeDownload',
+          {'id': previousDownloadId},
+        );
+      } catch (_) {
+        // Aunque la tarea anterior ya no exista, se permite crear una nueva.
+      }
+    }
+    return enqueueBackgroundDownload(update);
+  }
+
   static Future<void> clearPendingDownload({int? downloadId}) async {
     if (Platform.isAndroid && downloadId != null) {
       try {
@@ -300,6 +319,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
   String _installedVersion = 'consultando…';
   bool _checking = false;
   bool _downloading = false;
+  bool _downloadPaused = false;
   bool _verifying = false;
   bool _downloadReady = false;
   bool _polling = false;
@@ -498,6 +518,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
 
     setState(() {
       _downloading = true;
+      _downloadPaused = false;
       _progress = 0;
       _message =
           'Preparando descarga en segundo plano. Puedes salir de esta pantalla; Android continuará descargando.';
@@ -549,10 +570,11 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
 
       if (state == 'running' || state == 'pending' || state == 'paused') {
         setState(() {
-          _downloading = true;
+          _downloadPaused = state == 'paused';
+          _downloading = state != 'paused';
           _progress = total > 0 ? (received / total).clamp(0.0, 1.0).toDouble() : null;
           _message = state == 'paused'
-              ? 'Descarga pausada por Android. Se reanudará cuando el sistema lo permita.'
+              ? 'Android pausó la descarga. Puedes esperar a que el sistema la reactive o pulsar «Reintentar descarga». El reintento puede comenzar desde cero.'
               : total > 0
                   ? 'Descargando en segundo plano: ${(received / total * 100).toStringAsFixed(0)}%. Puedes salir de aquí.'
                   : 'Descargando en segundo plano. Puedes salir de aquí.';
@@ -577,6 +599,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
         setState(() {
           _downloadId = null;
           _downloading = false;
+          _downloadPaused = false;
           _progress = null;
           _message =
               'La descarga no pudo completarse. Comprueba tu conexión y vuelve a intentarlo.';
@@ -653,9 +676,44 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
     }
   }
 
+  Future<void> _retryPausedDownload() async {
+    final update = _update;
+    final oldId = _downloadId;
+    if (update == null || oldId == null || _downloading || _verifying) return;
+    if (_polling) {
+      setState(() => _message = 'Espera un momento mientras se actualiza el estado de la descarga.');
+      return;
+    }
+
+    _pollTimer?.cancel();
+    setState(() {
+      _downloading = true;
+      _downloadPaused = false;
+      _progress = 0;
+      _message = 'Reiniciando la descarga. Android no permite reanudar manualmente la transferencia pausada; se iniciará una nueva descarga.';
+    });
+
+    try {
+      final newId = await AppUpdateService.restartBackgroundDownload(update, oldId);
+      if (!mounted) return;
+      setState(() => _downloadId = newId);
+      _startPolling();
+    } catch (error) {
+      if (!mounted) return;
+      setState(() {
+        _downloading = false;
+        _downloadPaused = true;
+        _message = 'No se pudo reiniciar la descarga. Comprueba tu conexión e inténtalo de nuevo.';
+      });
+      debugPrint('Error al reintentar descarga pausada: $error');
+    }
+  }
+
   Future<void> _downloadOrInstall() async {
     if (_downloadReady) {
       await _installVerifiedUpdate();
+    } else if (_downloadPaused && _downloadId != null) {
+      await _retryPausedDownload();
     } else if (_downloadId != null) {
       _startPolling();
     } else {
@@ -675,7 +733,9 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
                 ? 'Descargando en segundo plano…'
                 : _downloadReady
                     ? 'Instalar actualización'
-                    : hasUpdate
+                    : _downloadPaused
+                        ? 'Reintentar descarga'
+                        : hasUpdate
                         ? 'Descargar actualización'
                         : 'Comprobar actualizaciones';
 
@@ -743,7 +803,9 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
               icon: Icon(
                 _downloadReady
                     ? Icons.system_update_alt
-                    : hasUpdate
+                    : _downloadPaused
+                        ? Icons.refresh
+                        : hasUpdate
                         ? Icons.download
                         : Icons.refresh,
               ),
