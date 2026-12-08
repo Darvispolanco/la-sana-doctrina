@@ -630,7 +630,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
       _downloadPaused = false;
       _progress = 0;
       _message =
-          'Preparando descarga en segundo plano. Puedes salir de esta pantalla; Android continuará descargando.';
+          'Preparando descarga reanudable. El progreso se conserva aunque cierres la aplicación; podrás continuar al volver.';
     });
 
     try {
@@ -683,10 +683,10 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
           _downloading = state != 'paused';
           _progress = total > 0 ? (received / total).clamp(0.0, 1.0).toDouble() : null;
           _message = state == 'paused'
-              ? 'Android pausó la descarga. Puedes esperar a que el sistema la reactive o pulsar «Reintentar descarga». El reintento puede comenzar desde cero.'
+              ? 'La descarga está pausada. El archivo parcial permanece guardado; pulsa «Reanudar descarga» para continuar desde el último byte conservado.'
               : total > 0
-                  ? 'Descargando en segundo plano: ${(received / total * 100).toStringAsFixed(0)}%. Puedes salir de aquí.'
-                  : 'Descargando en segundo plano. Puedes salir de aquí.';
+                  ? 'Descargando: ${(received / total * 100).toStringAsFixed(0)}%. Si cierras la aplicación, el progreso quedará guardado para reanudarlo al volver.'
+                  : 'Descargando. Si cierras la aplicación, el progreso quedará guardado para reanudarlo al volver.';
         });
         return;
       }
@@ -799,7 +799,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
       _downloading = true;
       _downloadPaused = false;
       _progress = 0;
-      _message = 'Reiniciando la descarga. Android no permite reanudar manualmente la transferencia pausada; se iniciará una nueva descarga.';
+      _message = 'Reanudando la misma descarga desde el byte guardado. Solo se solicitarán los datos restantes.';
     });
 
     try {
@@ -843,7 +843,7 @@ class _AppUpdateTileState extends State<AppUpdateTile> with WidgetsBindingObserv
                 : _downloadReady
                     ? 'Instalar actualización'
                     : _downloadPaused
-                        ? 'Reintentar descarga'
+                        ? 'Reanudar descarga'
                         : hasUpdate
                         ? 'Descargar actualización'
                         : 'Comprobar actualizaciones';
