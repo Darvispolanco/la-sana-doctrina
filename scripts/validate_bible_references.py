@@ -152,10 +152,12 @@ def map_rv1909_location(book_name: str, location: str) -> str:
         if match:
             first = int(match.group(1))
             last = int(match.group(2) or first)
-            if first <= 14 <= last:
-                if first == 14 and last == 14:
-                    return "13:13"
-                return f"13:{first}-13"
+            # RVR1960 13:13-14 corresponde a RV1909 13:12-13.
+            if first <= 14 and last >= 13:
+                mapped_first = first - 1 if first >= 13 else first
+                mapped_last = last - 1 if last >= 13 else last
+                return (f"13:{mapped_first}" if mapped_first == mapped_last
+                        else f"13:{mapped_first}-{mapped_last}")
     if book_name == "Jonás" and location == "1:17":
         return "2:1"
     if book_name == "Jonás":

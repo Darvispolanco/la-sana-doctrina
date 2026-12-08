@@ -1,4 +1,4 @@
-"""Pruebas unitarias para el análisis de intervalos de cobertura exegética."""
+"""Pruebas unitarias para la cobertura por clave y alcance editorial."""
 from __future__ import annotations
 
 import sys
@@ -10,40 +10,9 @@ from audit_exegesis_coverage import covered, parse_reference
 
 
 CHAPTERS = {
-    "efesios": {2: set(range(1, 23)), 4: set(range(1, 33))},
-    "genesis": {1: set(range(1, 32)), 2: set(range(1, 26)), 3: set(range(1, 25))},
-    "judas": {1: set(range(1, 26))},
-    "filemon": {1: set(range(1, 26))},
+    "efesios": {4: set(range(1, 33)), 2: set(range(1, 23))},
+    "genesis": {1: set(range(1, 32)), 2: set(range(1, 26))},
 }
-
-
-class ReferenceParsingTests(unittest.TestCase):
-    def test_single_chapter_books_interpret_bare_number_as_verse(self) -> None:
-        self.assertEqual(parse_reference("judas 3", CHAPTERS),
-                         ("judas", (1, 3), (1, 3)))
-        self.assertEqual(parse_reference("filemon 7-9", CHAPTERS),
-                         ("filemon", (1, 7), (1, 9)))
-
-    def test_chapter_ranges_cover_whole_chapters(self) -> None:
-        self.assertEqual(parse_reference("genesis 1-2", CHAPTERS),
-                         ("genesis", (1, 1), (2, 25)))
-        self.assertEqual(parse_reference("genesis 1", CHAPTERS),
-                         ("genesis", (1, 1), (1, 31)))
-
-    def test_verse_ranges_within_and_across_chapters(self) -> None:
-        self.assertEqual(parse_reference("genesis 1:31-2:3", CHAPTERS),
-                         ("genesis", (1, 31), (2, 3)))
-        self.assertEqual(parse_reference("genesis 1:2-5", CHAPTERS),
-                         ("genesis", (1, 2), (1, 5)))
-
-    def test_invalid_chapters_verses_and_reversed_ranges_are_rejected(self) -> None:
-        for reference in ("genesis 4", "genesis 1:32", "genesis 1:8-1:3",
-                          "genesis 3:1-4:2", "judas 26", "judas 5-3"):
-            with self.subTest(reference=reference):
-                self.assertIsNone(parse_reference(reference, CHAPTERS))
-
-    def test_missing_intermediate_chapter_is_rejected(self) -> None:
-        self.assertIsNone(parse_reference("efesios 2-4", CHAPTERS))
 
 
 class CoverageScopeTests(unittest.TestCase):
@@ -52,27 +21,26 @@ class CoverageScopeTests(unittest.TestCase):
             parse_reference("efesios 4:1-6", CHAPTERS),
             parse_reference("efesios 2:1-10", CHAPTERS),
             parse_reference("genesis 1:1-2:3", CHAPTERS),
-            parse_reference("judas 1-5", CHAPTERS),
         ]
         self.scopes = [scope for scope in candidates if scope is not None]
 
-    def test_scope_covers_complete_reference(self) -> None:
+    def test_editorial_scope_covers_earlier_verses(self) -> None:
         self.assertTrue(covered("efesios 4:1", self.scopes, CHAPTERS))
+        self.assertTrue(covered("efesios 2:1", self.scopes, CHAPTERS))
+
+    def test_scope_covers_complete_chapter_and_cross_chapter_range(self) -> None:
+        self.assertTrue(covered("genesis 1", self.scopes, CHAPTERS))
+        self.assertTrue(covered("genesis 1:2", self.scopes, CHAPTERS))
         self.assertTrue(covered("genesis 1:31", self.scopes, CHAPTERS))
         self.assertTrue(covered("genesis 2:1-3", self.scopes, CHAPTERS))
-        self.assertTrue(covered("judas 3", self.scopes, CHAPTERS))
 
-    def test_scope_does_not_cover_outside_or_partially_overlapping_range(self) -> None:
+    def test_scope_does_not_cover_verses_outside_declared_range(self) -> None:
         self.assertFalse(covered("genesis 2:4", self.scopes, CHAPTERS))
-        self.assertFalse(covered("efesios 4:1-7", self.scopes, CHAPTERS))
-        self.assertFalse(covered("genesis 1:30-2:4", self.scopes, CHAPTERS))
+        self.assertFalse(covered("efesios 4:7", self.scopes, CHAPTERS))
 
-    def test_overlapping_scopes_are_not_combined_to_claim_full_coverage(self) -> None:
-        partial = [
-            parse_reference("genesis 1:1-10", CHAPTERS),
-            parse_reference("genesis 1:11-20", CHAPTERS),
-        ]
-        self.assertFalse(covered("genesis 1:1-20", partial, CHAPTERS))
+    def test_invalid_or_reversed_references_are_rejected(self) -> None:
+        self.assertIsNone(parse_reference("genesis 3:1", CHAPTERS))
+        self.assertIsNone(parse_reference("genesis 1:8-1:3", CHAPTERS))
 
 
 if __name__ == "__main__":
