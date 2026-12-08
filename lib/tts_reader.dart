@@ -25,7 +25,6 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
   List<String> _chunks = [];
   int _chunkIndex = 0;
   int _maxInputLength = 3000;
-  bool _busy = false;
   bool _paused = false;
   bool _stopped = false;
   bool _initialized = false;
@@ -40,11 +39,21 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
 
   Future<void> _prepareReader() async {
     try {
-      await _tts.setLanguage('es-ES');
+      var language = 'es-ES';
+      try {
+        final available = await _tts.isLanguageAvailable(language);
+        if (available != true) {
+          language = 'es-US';
+          final fallbackAvailable = await _tts.isLanguageAvailable(language);
+          if (fallbackAvailable != true) language = 'es';
+        }
+      } catch (_) {
+        // Algunos motores no implementan la consulta de disponibilidad.
+      }
+      await _tts.setLanguage(language);
       await _tts.setSpeechRate(0.48);
       await _tts.setPitch(1.0);
       await _tts.setVolume(1.0);
-      await _tts.awaitSpeakCompletion(true);
 
       final dynamic reportedLimit = await _tts.getMaxSpeechInputLength;
       if (reportedLimit is int && reportedLimit > 500) {
@@ -68,6 +77,17 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
             _status = _ReaderStatus.error;
             _errorMessage = message.toString();
           });
+        }
+      });
+      _tts.setCompletionHandler(() {
+        if (!mounted || _paused || _stopped) return;
+        _chunkIndex++;
+        if (_chunkIndex >= _chunks.length) {
+          setState(() => _status = _ReaderStatus.idle);
+          _chunkIndex = 0;
+          _chunks = [];
+        } else {
+          _speakCurrentChunk();
         }
       });
       _tts.setCancelHandler((_) {
@@ -155,7 +175,7 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
   }
 
   Future<void> _startOrResume() async {
-    if (!_initialized || _busy) return;
+    if (!_initialized) return;
 
     if (_chunks.isEmpty || _status == _ReaderStatus.idle ||
         _status == _ReaderStatus.error) {
@@ -173,24 +193,14 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
     _paused = false;
     _stopped = false;
     _errorMessage = null;
-    await _speakRemaining();
+    await _speakCurrentChunk();
   }
 
-  Future<void> _speakRemaining() async {
-    if (_busy || _stopped || _paused) return;
-    _busy = true;
+  Future<void> _speakCurrentChunk() async {
+    if (_stopped || _paused || !mounted ||
+        _chunkIndex >= _chunks.length) return;
     try {
-      while (_chunkIndex < _chunks.length && mounted && !_stopped && !_paused) {
-        await _tts.speak(_chunks[_chunkIndex]);
-        if (_stopped || _paused || !mounted) break;
-        _chunkIndex++;
-      }
-
-      if (mounted && !_stopped && !_paused && _chunkIndex >= _chunks.length) {
-        setState(() => _status = _ReaderStatus.idle);
-        _chunkIndex = 0;
-        _chunks = [];
-      }
+      await _tts.speak(_chunks[_chunkIndex]);
     } catch (error) {
       if (mounted) {
         setState(() {
@@ -198,8 +208,6 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
           _errorMessage = 'No se pudo reproducir el contenido: $error';
         });
       }
-    } finally {
-      _busy = false;
     }
   }
 
