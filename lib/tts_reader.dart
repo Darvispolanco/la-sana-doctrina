@@ -147,7 +147,7 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
         flush();
         var start = 0;
         while (start < part.length) {
-          var end = (start + _maxInputLength).clamp(0, part.length);
+          var end = (start + _maxInputLength).clamp(0, part.length).toInt();
           if (end < part.length) {
             final boundary = part.lastIndexOf(' ', end);
             if (boundary > start) end = boundary;
