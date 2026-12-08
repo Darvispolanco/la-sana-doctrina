@@ -6,7 +6,8 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from audit_exegesis_coverage import (build_coverage_inventory, covered,\n                                     parse_reference, split_reference)
+from audit_exegesis_coverage import (build_coverage_inventory, covered,
+                                     parse_reference, split_reference)
 
 
 CHAPTERS = {
