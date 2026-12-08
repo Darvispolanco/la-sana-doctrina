@@ -162,11 +162,11 @@ class AppUpdateService {
 
   static Future<void> _runResumableDownload(AppUpdateInfo update) async {
     final support = await getApplicationSupportDirectory();
-    final directory = Directory('\${support.path}/updates');
+    final directory = Directory('${support.path}/updates');
     await directory.create(recursive: true);
-    final part = File('\${directory.path}/LaSanaDoctrina-update-\${update.buildNumber}.apk.part');
+    final part = File('${directory.path}/LaSanaDoctrina-update-${update.buildNumber}.apk.part');
     final prefs = await SharedPreferences.getInstance();
-    final metaKey = '$_downloadMetaPrefix\${update.buildNumber}';
+    final metaKey = '$_downloadMetaPrefix${update.buildNumber}';
     Map<String, dynamic> meta = {};
     final rawMeta = prefs.getString(metaKey);
     if (rawMeta != null) {
@@ -197,7 +197,7 @@ class AppUpdateService {
       final response = await request.close().timeout(const Duration(seconds: 45));
       if (response.statusCode != HttpStatus.ok &&
           response.statusCode != HttpStatus.partialContent) {
-        throw HttpException('El servidor respondió \${response.statusCode} al descargar el APK.');
+        throw HttpException('El servidor respondió ${response.statusCode} al descargar el APK.');
       }
 
       // Un 200 tras solicitar Range significa que el servidor ignoró el rango
@@ -248,7 +248,7 @@ class AppUpdateService {
       if (downloaded != total) {
         throw HttpException('Descarga interrumpida: se conservaron $downloaded de $total bytes para reanudar.');
       }
-      await prefs.setBool('\${metaKey}_complete', true);
+      await prefs.setBool('${metaKey}_complete', true);
     } catch (error) {
       debugPrint('Descarga detenida; se conserva el fragmento para reanudar: $error');
     } finally {
@@ -279,8 +279,8 @@ class AppUpdateService {
     if (raw == null) return const {'status': 'missing'};
     final update = AppUpdateInfo.fromJson(jsonDecode(raw) as Map<String, dynamic>);
     final support = await getApplicationSupportDirectory();
-    final part = File('\${support.path}/updates/LaSanaDoctrina-update-\${update.buildNumber}.apk.part');
-    final metaKey = '$_downloadMetaPrefix\${update.buildNumber}';
+    final part = File('${support.path}/updates/LaSanaDoctrina-update-${update.buildNumber}.apk.part');
+    final metaKey = '$_downloadMetaPrefix${update.buildNumber}';
     Map<String, dynamic> meta = {};
     final rawMeta = prefs.getString(metaKey);
     if (rawMeta != null) {
@@ -288,7 +288,7 @@ class AppUpdateService {
     }
     final received = await part.exists() ? await part.length() : 0;
     final total = (meta['totalBytes'] as num?)?.toInt() ?? 0;
-    final complete = prefs.getBool('\${metaKey}_complete') == true;
+    final complete = prefs.getBool('${metaKey}_complete') == true;
     if (complete && received > 0 && received == total) {
       return {'status': 'complete', 'bytesDownloaded': received, 'totalBytes': total, 'path': part.path};
     }
@@ -375,11 +375,11 @@ class AppUpdateService {
       try {
         final update = AppUpdateInfo.fromJson(jsonDecode(raw) as Map<String, dynamic>);
         final support = await getApplicationSupportDirectory();
-        final part = File('\${support.path}/updates/LaSanaDoctrina-update-\${update.buildNumber}.apk.part');
+        final part = File('${support.path}/updates/LaSanaDoctrina-update-${update.buildNumber}.apk.part');
         if (await part.exists()) await part.delete();
-        final metaKey = '$_downloadMetaPrefix\${update.buildNumber}';
+        final metaKey = '$_downloadMetaPrefix${update.buildNumber}';
         await prefs.remove(metaKey);
-        await prefs.remove('\${metaKey}_complete');
+        await prefs.remove('${metaKey}_complete');
       } catch (_) {}
     }
     final savedPath = prefs.getString(_verifiedApkPathKey);
