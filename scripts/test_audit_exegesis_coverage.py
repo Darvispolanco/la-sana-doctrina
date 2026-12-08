@@ -82,6 +82,20 @@ class ReferenceExpansionTests(unittest.TestCase):
             ["juan 14:16-17", "juan 14:18-20"],
         )
 
+    def test_job_chapter_ranges_after_verse_references_are_not_false_verse_ranges(self) -> None:
+        self.assertEqual(
+            split_reference(
+                "Job", "13:1-23", "29-31", {"job": "Job"}, CHAPTERS,
+            ),
+            ["job 13:1-23", "job 29-31"],
+        )
+        self.assertEqual(
+            split_reference(
+                "Job", "1:1-3", "2:11; 29-31", {"job": "Job"}, CHAPTERS,
+            ),
+            ["job 1:1-3", "job 2:11", "job 29-31"],
+        )
+
     def test_chained_job_chapter_ranges_do_not_inherit_the_previous_chapter(self) -> None:
         self.assertEqual(
             split_reference(
