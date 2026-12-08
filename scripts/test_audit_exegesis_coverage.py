@@ -131,12 +131,13 @@ class CoverageScopeTests(unittest.TestCase):
         self.assertFalse(covered("efesios 4:1-7", self.scopes, CHAPTERS))
         self.assertFalse(covered("genesis 1:30-2:4", self.scopes, CHAPTERS))
 
-    def test_overlapping_scopes_are_not_combined_to_claim_full_coverage(self) -> None:
-        partial = [
+    def test_adjacent_scopes_combine_only_when_the_union_is_complete(self) -> None:
+        adjacent = [
             parse_reference("genesis 1:1-10", CHAPTERS),
             parse_reference("genesis 1:11-20", CHAPTERS),
         ]
-        self.assertFalse(covered("genesis 1:1-20", partial, CHAPTERS))
+        self.assertTrue(covered("genesis 1:1-20", adjacent, CHAPTERS))
+        self.assertFalse(covered("genesis 1:1-21", adjacent, CHAPTERS))
 
 
 class ScopeUnionCoverageTests(unittest.TestCase):
