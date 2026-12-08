@@ -32,7 +32,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[shorebird-patch]')
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[shorebird-patch]') || contains(github.event.head_commit.message, '[full-apk-release]')
     name: Compile Flutter APK
     runs-on: ubuntu-latest
     env:
@@ -56,7 +56,7 @@ jobs:
           cache: true
 
       - name: Setup Shorebird when the app is initialized
-        if: (((github.event_name == 'workflow_dispatch' && (inputs.operation == 'build' || inputs.operation == 'patch')) || (github.event_name == 'push' && contains(github.event.head_commit.message, '[shorebird-patch]'))) && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '')
+        if: (((github.event_name == 'workflow_dispatch' && (inputs.operation == 'build' || inputs.operation == 'patch')) || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[shorebird-patch]') || contains(github.event.head_commit.message, '[full-apk-release]')))) && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '')
         uses: shorebirdtech/setup-shorebird@v1
         with:
           cache: true
@@ -366,7 +366,7 @@ jobs:
         run: flutter test
 
       - name: Publish Shorebird release APK (Uptodown and future Dart patches)
-        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '' && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: ((github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'push' && contains(github.event.head_commit.message, '[full-apk-release]'))) && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '' && env.ANDROID_SIGNING_CONFIGURED == 'true'
         env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
@@ -381,7 +381,7 @@ jobs:
           echo "SHOREBIRD_RELEASE_BUILD=true" >> "$GITHUB_ENV"
 
       - name: Require Shorebird-built release APK for every distribution release
-        if: (github.event_name == 'push' && github.ref == 'refs/heads/main' && !contains(github.event.head_commit.message, '[shorebird-patch]')) || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build')
+        if: (github.event_name == 'push' && github.ref == 'refs/heads/main' && (contains(github.event.head_commit.message, '[full-apk-release]') || !contains(github.event.head_commit.message, '[shorebird-patch]'))) || (github.event_name == 'workflow_dispatch' && inputs.operation == 'build')
         run: |
           set -euo pipefail
           APK="build/app/outputs/flutter-apk/app-release.apk"
@@ -406,7 +406,7 @@ jobs:
           shorebird patch android --release-version="$RELEASE_VERSION" --allow-asset-diffs
 
       - name: Verify signed Shorebird release APK
-        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'build') && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: ((github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'push' && contains(github.event.head_commit.message, '[full-apk-release]'))) && env.ANDROID_SIGNING_CONFIGURED == 'true'
         run: |
           set -euo pipefail
           SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
@@ -440,7 +440,7 @@ jobs:
           fi
 
       - name: Prepare stable APK and checksum for in-app updates
-        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') && env.ANDROID_SIGNING_CONFIGURED == 'true'
+        if: ((github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') || (github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[full-apk-release]'))) && env.ANDROID_SIGNING_CONFIGURED == 'true'
         run: |
           set -euo pipefail
           OUT="build/app/outputs/flutter-apk"
