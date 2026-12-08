@@ -46,7 +46,9 @@ def split_reference(book: str, location: str, chain: str,
             chapter_text, detail = part.split(":", 1)
             if chapter_text.isdigit():
                 current_chapter = int(chapter_text)
-                found.append(f"{book_key} {current_chapter}:{compact(detail)}")
+                for item in detail.split(","):
+                    if item.strip():
+                        found.append(f"{book_key} {current_chapter}:{compact(item)}")
                 return
         if inherited_chapter is not None and re.fullmatch(r"\d+(?:\s*-\s*\d+)?", part):
             current_chapter = inherited_chapter
@@ -62,8 +64,8 @@ def split_reference(book: str, location: str, chain: str,
 
 
 def parse_reference(reference: str,
-                    chapters_by_book: dict[str, dict[int, set[int]]]
-                    ) -> Interval | None:
+                    chapters_by_book: dict[str, dict[int, set[int]]],
+                    apply_versification: bool = True) -> Interval | None:
     """Interpreta capítulos, versículos y rangos; rechaza límites inexistentes.
 
     En libros de un capítulo, una referencia sin dos puntos (p. ej. Judas 3)
@@ -84,6 +86,26 @@ def parse_reference(reference: str,
         return None
     chapters = chapters_by_book[book]
     first_number = int(match.group(2))
+    # El archivo bíblico integrado usa RV1909; el contenido de la app cita RVR1960.
+    # Aplicar las equivalencias conocidas antes de validar los límites.
+    if apply_versification and match.group(4) is not None:
+        canonical_names = {
+            "2 corintios": "2 Corintios",
+            "jonas": "Jonás",
+            "job": "Job",
+            "numeros": "Números",
+        }
+        canonical = canonical_names.get(book)
+        if canonical:
+            first_verse_text = match.group(4)
+            end_chapter_text = match.group(5)
+            end_verse_text = match.group(6)
+            location = f"{first_number}:{first_verse_text}"
+            if end_verse_text is not None:
+                location += f"-{end_chapter_text + ':' if end_chapter_text else ''}{end_verse_text}"
+            mapped = bible_refs.map_rv1909_location(canonical, location)
+            if mapped != location:
+                return parse_reference(f"{book} {mapped}", chapters_by_book, False)
     bare_range_end = int(match.group(3)) if match.group(3) else None
     first_verse = int(match.group(4)) if match.group(4) else None
     explicit_end_chapter = int(match.group(5)) if match.group(5) else None
