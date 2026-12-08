@@ -65,10 +65,10 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
           setState(() => _status = _ReaderStatus.speaking);
         }
       });
-      _tts.setPauseHandler((_) {
+      _tts.setPauseHandler(() {
         if (mounted) setState(() => _status = _ReaderStatus.paused);
       });
-      _tts.setContinueHandler((_) {
+      _tts.setContinueHandler(() {
         if (mounted) setState(() => _status = _ReaderStatus.speaking);
       });
       _tts.setErrorHandler((message) {
@@ -90,7 +90,7 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
           _speakCurrentChunk();
         }
       });
-      _tts.setCancelHandler((_) {
+      _tts.setCancelHandler(() {
         if (mounted && !_stopped) {
           setState(() => _status = _ReaderStatus.idle);
         }
