@@ -116,7 +116,7 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
     // Android interpretan esa secuencia como una hora; se verbaliza como
     // capítulo y versículo antes de enviarla al sintetizador.
     var normalized = source.replaceAllMapped(
-      RegExp(r'(?<!\\d)(\\d{1,3})\\s*:\\s*(\\d{1,3})(?:\\s*[-–]\\s*(\\d{1,3}))?(?!\\d)'),
+      RegExp(r'(?<!\d)(\d{1,3})\s*:\s*(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?(?!\d)'),
       (match) {
         final chapter = match.group(1)!;
         final firstVerse = match.group(2)!;
@@ -127,7 +127,6 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
         return 'capítulo $chapter, versículo $firstVerse';
       },
     );
-    normalized = normalized.replaceAll(RegExp(r'\\s+'), ' ');
     return normalized
         .replaceAll(RegExp(r'!\[([^\]]*)\]\([^)]+\)'), r'$1')
         .replaceAll(RegExp(r'\[([^\]]+)\]\([^)]+\)'), r'$1')
