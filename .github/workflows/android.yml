@@ -13,7 +13,7 @@ on:
           - patch
         default: build
       release_version:
-        description: Versión exacta de Shorebird que recibirá el parche (ej. 0.1.1+123)
+        description: Obligatoria al elegir patch. Versión exacta instalada que recibirá el parche (ej. 0.1.1+801)
         required: false
         type: string
   push:
@@ -391,10 +391,10 @@ jobs:
           "$BUILD_TOOLS/apksigner" verify --verbose "$APK"
 
       - name: Apply Shorebird patch to the installed base release
-        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'patch') || (github.event_name == 'push' && contains(github.event.head_commit.message, '[shorebird-patch]'))
+        if: github.event_name == 'workflow_dispatch' && inputs.operation == 'patch'
         env:
           SHOREBIRD_TOKEN: ${{ secrets.SHOREBIRD_TOKEN }}
-          RELEASE_VERSION: ${{ inputs.release_version || '0.1.1+801' }}
+          RELEASE_VERSION: ${{ inputs.release_version }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
