@@ -416,6 +416,7 @@ jobs:
           "$BUILD_TOOLS/apksigner" verify --verbose --print-certs "$APK"
 
       - name: Validate APK structure, package identity, version and device compatibility
+        # Full APK publication is blocked unless all structural and Android metadata checks pass.
         if: ((github.event_name == 'workflow_dispatch' && inputs.operation == 'build') || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[full-apk-release]') || contains(github.event.head_commit.message, 'Fix full APK release publication on main push')))) && env.ANDROID_SIGNING_CONFIGURED == 'true'
         run: |
           set -euo pipefail
@@ -434,10 +435,10 @@ jobs:
           echo "Reading Android package metadata..."
           BADGING="$("$AAPT" dump badging "$APK")"
           PACKAGE="$(printf '%s\n' "$BADGING" | awk -F"'" '/^package:/ {print $2; exit}')"
-          VERSION_NAME="$(printf '%s\n' "$BADGING" | grep -o "versionName='[^']*'" | head -n1 | cut -d"'" -f2)"
-          VERSION_CODE="$(printf '%s\n' "$BADGING" | grep -o "versionCode='[^']*'" | head -n1 | cut -d"'" -f2)"
-          MIN_SDK="$(printf '%s\n' "$BADGING" | grep -o "sdkVersion:'[^']*'" | head -n1 | cut -d"'" -f2)"
-          TARGET_SDK="$(printf '%s\n' "$BADGING" | grep -o "targetSdkVersion:'[^']*'" | head -n1 | cut -d"'" -f2)"
+          VERSION_CODE="$(printf '%s\n' "$BADGING" | awk -F"'" '/^package:/ {print $4; exit}')"
+          VERSION_NAME="$(printf '%s\n' "$BADGING" | awk -F"'" '/^package:/ {print $6; exit}')"
+          MIN_SDK="$(printf '%s\n' "$BADGING" | awk -F"'" '/^sdkVersion:/ {print $2; exit}')"
+          TARGET_SDK="$(printf '%s\n' "$BADGING" | awk -F"'" '/^targetSdkVersion:/ {print $2; exit}')"
 
           test "$PACKAGE" = "com.lasanadoctrina.la_sana_doctrina" || { echo "Unexpected Android package: $PACKAGE" >&2; exit 1; }
           test "$VERSION_NAME" = "0.1.3" || { echo "Unexpected version name: $VERSION_NAME" >&2; exit 1; }
@@ -445,7 +446,8 @@ jobs:
           test -n "$MIN_SDK" && test -n "$TARGET_SDK" || { echo "APK is missing Android SDK compatibility metadata." >&2; exit 1; }
 
           echo "Checking ARM64 native runtime..."
-          unzip -Z1 "$APK" | grep -qx 'lib/arm64-v8a/libflutter.so' || { echo "APK does not contain the ARM64 Flutter runtime." >&2; exit 1; }
+          unzip -Z1 "$APK" > "$RUNNER_TEMP/apk-files.txt"
+          grep -qx 'lib/arm64-v8a/libflutter.so' "$RUNNER_TEMP/apk-files.txt" || { echo "APK does not contain the ARM64 Flutter runtime." >&2; exit 1; }
 
           echo "APK validation passed: package=$PACKAGE version=$VERSION_NAME code=$VERSION_CODE minSdk=$MIN_SDK targetSdk=$TARGET_SDK"
           echo "APK_SHA256=$(sha256sum "$APK" | cut -d' ' -f1)" >> "$GITHUB_ENV"
