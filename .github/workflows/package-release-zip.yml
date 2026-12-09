@@ -1,0 +1,54 @@
+name: Package manual APK ZIP
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "GitHub Release tag containing the validated APK"
+        required: true
+        default: "v0.1.3-build908-run48204376540-attempt1"
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download published APK and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          mkdir -p package
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern 'LaSanaDoctrina-latest.apk' --dir package
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern 'LaSanaDoctrina-latest.apk.sha256' --dir package
+          test -s package/LaSanaDoctrina-latest.apk
+          test -s package/LaSanaDoctrina-latest.apk.sha256
+
+      - name: Verify APK checksum and create ZIP
+        run: |
+          set -euo pipefail
+          cd package
+          sha256sum -c LaSanaDoctrina-latest.apk.sha256
+          cat > LEEME.txt <<'EOF'
+          LA SANA DOCTRINA — APK ANDROID 0.1.3
+
+          1. Extrae este ZIP.
+          2. Abre LaSanaDoctrina-latest.apk para instalar la aplicación.
+          3. Si Android solicita autorización, permite instalar aplicaciones desde el navegador o gestor de archivos utilizado.
+
+          El archivo .sha256 permite comprobar la integridad de la APK.
+          EOF
+          zip -9 LaSanaDoctrina-v0.1.3.zip LaSanaDoctrina-latest.apk LaSanaDoctrina-latest.apk.sha256 LEEME.txt
+          unzip -t LaSanaDoctrina-v0.1.3.zip
+          sha256sum LaSanaDoctrina-v0.1.3.zip > LaSanaDoctrina-v0.1.3.zip.sha256
+
+      - name: Upload ZIP to the same GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          gh release upload "$TAG" package/LaSanaDoctrina-v0.1.3.zip package/LaSanaDoctrina-v0.1.3.zip.sha256 --repo "$GITHUB_REPOSITORY" --clobber
