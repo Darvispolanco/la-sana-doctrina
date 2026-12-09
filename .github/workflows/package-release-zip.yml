@@ -1,6 +1,9 @@
 name: Package manual APK ZIP
 
 on:
+  push:
+    paths:
+      - ".github/workflows/package-release-zip.yml"
   workflow_dispatch:
     inputs:
       tag:
@@ -18,7 +21,7 @@ jobs:
       - name: Download published APK and checksum
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ inputs.tag }}
+          TAG: ${{ inputs.tag || 'v0.1.3-build908-run48204376540-attempt1' }}
         run: |
           set -euo pipefail
           mkdir -p package
@@ -48,7 +51,7 @@ jobs:
       - name: Upload ZIP to the same GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ inputs.tag }}
+          TAG: ${{ inputs.tag || 'v0.1.3-build908-run48204376540-attempt1' }}
         run: |
           set -euo pipefail
           gh release upload "$TAG" package/LaSanaDoctrina-v0.1.3.zip package/LaSanaDoctrina-v0.1.3.zip.sha256 --repo "$GITHUB_REPOSITORY" --clobber
