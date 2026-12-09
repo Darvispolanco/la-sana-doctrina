@@ -17,7 +17,10 @@ class TtsReaderControls extends StatefulWidget {
 
 enum _ReaderStatus { idle, speaking, paused, error }
 
-class _TtsReaderControlsState extends State<TtsReaderControls> {
+class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKeepAliveClientMixin<TtsReaderControls> {
+  @override
+  bool get wantKeepAlive => true;
+
   static const _navy = Color(0xFF14243A);
   static const _gold = Color(0xFFD5B46A);
 
@@ -109,7 +112,23 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
   }
 
   String _plainText(String source) {
-    return source
+    // Las referencias bíblicas usan dos puntos (Juan 3:16). Algunos motores
+    // Android interpretan esa secuencia como una hora; se verbaliza como
+    // capítulo y versículo antes de enviarla al sintetizador.
+    var normalized = source.replaceAllMapped(
+      RegExp(r'(?<!\\d)(\\d{1,3})\\s*:\\s*(\\d{1,3})(?:\\s*[-–]\\s*(\\d{1,3}))?(?!\\d)'),
+      (match) {
+        final chapter = match.group(1)!;
+        final firstVerse = match.group(2)!;
+        final lastVerse = match.group(3);
+        if (lastVerse != null) {
+          return 'capítulo $chapter, versículos $firstVerse al $lastVerse';
+        }
+        return 'capítulo $chapter, versículo $firstVerse';
+      },
+    );
+    normalized = normalized.replaceAll(RegExp(r'\\s+'), ' ');
+    return normalized
         .replaceAll(RegExp(r'!\[([^\]]*)\]\([^)]+\)'), r'$1')
         .replaceAll(RegExp(r'\[([^\]]+)\]\([^)]+\)'), r'$1')
         .replaceAll(RegExp(r'^\s{0,3}#{1,6}\s*', multiLine: true), '')
@@ -255,6 +274,7 @@ class _TtsReaderControlsState extends State<TtsReaderControls> {
 
   @override
   Widget build(BuildContext context) {
+    super.build(context);
     final isSpeaking = _status == _ReaderStatus.speaking;
     final isPaused = _status == _ReaderStatus.paused;
 
