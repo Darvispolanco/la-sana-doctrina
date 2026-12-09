@@ -373,7 +373,7 @@ jobs:
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           set -euo pipefail
-          shorebird release android --artifact apk --build-name=0.1.1 --build-number="${GITHUB_RUN_NUMBER}"
+          shorebird release android --artifact apk --build-name=0.1.2 --build-number="${GITHUB_RUN_NUMBER}"
           test -s build/app/outputs/flutter-apk/app-release.apk || { echo 'Missing Shorebird-built release APK; refusing to distribute a non-patchable APK.' >&2; exit 1; }
           SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$HOME/Android/Sdk}}"
           BUILD_TOOLS="$(find "$SDK_ROOT/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n1)"
@@ -435,8 +435,8 @@ jobs:
           OUT="build/app/outputs/flutter-apk"
           APK="$OUT/app-release.apk"
           if [ -s "$APK" ]; then
-            mv "$APK" "$OUT/LaSanaDoctrina-v0.1.1-build${GITHUB_RUN_NUMBER}-shorebird.apk"
-            (cd "$OUT" && sha256sum "LaSanaDoctrina-v0.1.1-build${GITHUB_RUN_NUMBER}-shorebird.apk" > "LaSanaDoctrina-v0.1.1-build${GITHUB_RUN_NUMBER}-shorebird-SHA256SUM.txt")
+            mv "$APK" "$OUT/LaSanaDoctrina-v0.1.2-build${GITHUB_RUN_NUMBER}-shorebird.apk"
+            (cd "$OUT" && sha256sum "LaSanaDoctrina-v0.1.2-build${GITHUB_RUN_NUMBER}-shorebird.apk" > "LaSanaDoctrina-v0.1.2-build${GITHUB_RUN_NUMBER}-shorebird-SHA256SUM.txt")
           fi
 
       - name: Prepare stable APK and checksum for in-app updates
@@ -456,7 +456,7 @@ jobs:
         if: success() && env.ANDROID_SIGNING_CONFIGURED == 'true' && ((github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[full-apk-release]') || contains(github.event.head_commit.message, 'Fix full APK release publication on main push'))))
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.1-build${{ github.run_number }}-run${{ github.run_id }}-attempt${{ github.run_attempt }}
+          tag_name: v0.1.2-build${{ github.run_number }}-run${{ github.run_id }}-attempt${{ github.run_attempt }}
           name: La Sana Doctrina — APK build ${{ github.run_number }}
           body: |
             Actualización completa de La Sana Doctrina para Android.
