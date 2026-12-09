@@ -211,7 +211,8 @@ class AppUpdateService {
           if (await part.exists()) await part.delete();
           await prefs.remove(metaKey);
           await prefs.remove('${metaKey}_complete');
-          return _runResumableDownload(update, forceFresh: true);
+          await _runResumableDownload(update, forceFresh: true);
+          return;
         }
         throw const HttpException('El servidor rechazó el rango incluso tras reiniciar la descarga.');
       }
