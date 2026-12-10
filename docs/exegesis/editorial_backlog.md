@@ -1,24 +1,20 @@
 # Estado vigente de la tarea — 9 de diciembre de 2026
 
-> Esta actualización sustituye las cifras antiguas del inventario #864. El resto del documento conserva la cola histórica de prioridades y **no debe tratarse como un ranking vigente** hasta regenerar el inventario.
+> Auditoría reproducible del workflow #944, ejecutada sobre el commit `1d25842c03a1aead29d8bb6db6cfa3ccbb80c80f`, antes del lote editorial incorporado en `5deafcb508833e6c334fc41d5cf95bf2951a1bd2`. Las cifras de cobertura que siguen son la línea base auditada, no deben presentarse como métricas posteriores al nuevo comentario hasta regenerar el artefacto.
 
-- Rama: `fix/comentarios-exegesis-contextual`; PR [#133](https://github.com/Darvispolanco/la-sana-doctrina/pull/133).
-- HEAD verificado: `bca3bb03b5e3cf54851030f3811ef4c11ad02676`.
-- Última ejecución asociada al HEAD: workflow #885, resultado `success`; no hay una ejecución posterior registrada para ese mismo HEAD.
-- Corpus vigente inspeccionado: **124 comentarios** (el recuento de 96 que aparece en el inventario histórico #864 ya no es correcto).
-- Auditoría #885: 5.014 intervalos únicos; 1.078 cubiertos completamente; 215 parcialmente cubiertos; 3.936 sin cobertura íntegra; 14.050 versículos atómicos únicos, de los cuales 1.007 aparecen cubiertos; 0 referencias extraídas inválidas.
-- Cobertura completa de intervalos: **21,5 %** (1.078/5.014). Los 3.936 pendientes son intervalos sin cobertura completa, no una cantidad de comentarios que deba crearse automáticamente.
-- El PR está abierto, sin fusionar, con 75 commits propios y 25 commits de diferencia respecto de la rama base según la comparación consultada. Antes de cualquier integración se debe reconciliar esa divergencia.
-- Los 124 comentarios tienen nueve secciones estructuradas según la inspección del JSON; esto es una validación estructural, no una certificación académica individual de cada comentario.
-- Los 15 parciales y 20 pendientes íntegros listados más abajo pertenecen al snapshot #864. **No deben usarse para decidir el siguiente lote** sin recalcular la auditoría en el HEAD vigente.
-
-## Bloqueo operativo identificado
-
-El trabajo no avanzó después del HEAD indicado: la consulta de ejecuciones por SHA devolvió únicamente el Run #885. La aprobación de CI acredita que ese commit compila y pasa sus pruebas; no significa que la cobertura exegética esté completa ni que haya una tarea automática trabajando en segundo plano.
+- Rama: `fix/comentarios-exegesis-contextual`; PR [#133](https://github.com/Darvispolanco/la-sana-doctrina/pull/133), abierto y sin fusionar.
+- HEAD del inventario #944: `1d25842c03a1aead29d8bb6db6cfa3ccbb80c80f`.
+- Corpus en ese HEAD: **227 comentarios curados**.
+- Auditoría #944: **111 archivos fuente**, 19.960 ocurrencias de citas, 5.362 formas de referencia, 5.283 intervalos normalizados; 1.845 intervalos completamente cubiertos, 251 parcialmente cubiertos y 3.438 sin cobertura íntegra.
+- Versículos atómicos: 14.261 únicos; 2.104 cubiertos. Referencias extraídas inválidas: **0**.
+- La ejecución #944 terminó correctamente, pero su único job fue `Compile Flutter APK`; no equivale a una validación completa de pruebas ni certifica calidad exegética.
+- Lote incorporado después de esa auditoría: comentario nuevo **Lucas 24:1-12**, unidad literaria del sepulcro vacío y anuncio pascual, con nueve secciones editoriales y bibliografía de Fitzmyer, Bock y Green. Commit: `5deafcb508833e6c334fc41d5cf95bf2951a1bd2`. El corpus queda en **228 comentarios**; cobertura posterior aún no recalculada.
+- No se modificaron `lib/study_data.dart`, `assets/defensa_doctrinal/`, Evaluaciones ni Diccionario.
+- Artefacto de auditoría: [exegesis-coverage-944](https://github.com/Darvispolanco/la-sana-doctrina/actions/runs/48459484302).
 
 ## Próximo paso obligatorio
 
-Regenerar el informe de cobertura desde el HEAD vigente, publicar un artefacto nuevo y reconstruir la cola editorial a partir de ese informe. Luego revisar primero los intervalos parciales de mayor recurrencia, ampliando comentarios existentes cuando corresponda y creando fichas nuevas solo para unidades literarias realmente distintas. No modificar `lib/study_data.dart` ni los documentos de `assets/defensa_doctrinal/`.
+Regenerar la auditoría desde el nuevo HEAD para medir el efecto de Lucas 24:1-12 y reconstruir la cola editorial. Continuar priorizando intervalos parciales de alta recurrencia, ampliar comentarios existentes cuando sea editorialmente correcto y crear entradas nuevas solo para unidades literarias distintas. No usar cifras de inventarios anteriores como si fueran vigentes.
 
 ---
 
