@@ -327,6 +327,17 @@ def main() -> int:
             if path.is_file():
                 sources.append((str(path.relative_to(ROOT)), path.read_text(encoding="utf-8")))
 
+    # La cobertura debe incluir también las citas usadas en Evaluaciones y
+    # Diccionario; limitar el inventario a Estudios y Defensa dejaba fuera
+    # referencias que la interfaz permite abrir desde esos dos módulos.
+    quiz_data = ROOT / "lib" / "quiz_data.dart"
+    if quiz_data.is_file():
+        sources.append((str(quiz_data.relative_to(ROOT)),
+                        quiz_data.read_text(encoding="utf-8")))
+    for path in sorted((ROOT / "lib").glob("dictionary*.dart")):
+        sources.append((str(path.relative_to(ROOT)),
+                        path.read_text(encoding="utf-8")))
+
     occurrences = 0
     locations: dict[str, set[str]] = defaultdict(set)
     frequency: dict[str, int] = defaultdict(int)
