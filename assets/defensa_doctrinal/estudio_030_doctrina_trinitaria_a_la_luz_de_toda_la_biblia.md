@@ -55,5 +55,5 @@ Respuesta: Hechos 13:2 muestra al Espíritu hablando y llamando; 1 Corintios 12:
 ## 10. Conclusión
 La enseñanza trinitaria surge al mantener juntas todas las afirmaciones bíblicas: Dios es uno; el Padre es Dios; el Hijo es Dios y está con el Padre; el Espíritu es divino y actúa personalmente; y los tres son distinguidos en la historia de la salvación. Ningún texto debe anular a los demás. La regla de interpretación es leer cada pasaje en su contexto y permitir que la Escritura interprete la Escritura.
 
-## 11. Pasajes para repaso
+## 11. Pasajes bíblicos para repaso
 Deuteronomio 6:4; Isaías 45:5-6; Juan 1:1-18; Mateo 3:13-17; Juan 14:16-26; Juan 17:1-5; Mateo 28:18-20; Hechos 5:3-4; 1 Corintios 8:4-6; 2 Corintios 13:14; Hebreos 1:1-12.
