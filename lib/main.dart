@@ -1872,6 +1872,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
             Card(
               margin: const EdgeInsets.only(bottom: 8),
               child: ExpansionTile(
+                // Contraste explícito: los términos no dependen del color heredado del tema.
                 title: Text(
                   term.term,
                   style: const TextStyle(
