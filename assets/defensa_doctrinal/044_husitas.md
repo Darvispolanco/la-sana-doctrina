@@ -86,6 +86,6 @@ Las controversias sacramentales relacionadas con el movimiento husita requieren 
 
 La interpretación de los elementos y la práctica litúrgica deben estudiarse con las fuentes correspondientes, sin atribuir automáticamente a todos los husitas una sola posición. La Biblia ofrece los límites esenciales: la Cena fue instituida por el Señor, recuerda su muerte, proclama su regreso y exige discernimiento. Las comunidades cristianas pueden debatir aspectos de su administración, pero no deben perder de vista su centro. Una discusión sacramental que produzca desprecio, división y orgullo contradice el llamado apostólico a discernir el cuerpo. La defensa doctrinal debe conducir a una participación reverente, a la unidad y al servicio, no a una competencia por prestigio religioso.
 
-## 7. Referencias bíblicas
+## 14. Referencias bíblicas
 
 Mateo 23:1-28; Colosenses 1:15-20; 1 Corintios 10:16-17; 1 Corintios 11:23-29; Efesios 1:20-23; Santiago 1:22-27; 2 Timoteo 3:14-17.
