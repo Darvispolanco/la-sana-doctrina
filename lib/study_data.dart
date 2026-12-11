@@ -4269,7 +4269,7 @@ references: 'Hebreos 4:14-16; Hebreos 2:17-18.'
 StudySection(
 title: '28. La impecabilidad no convierte a Jesús en alguien incapaz de comprendernos',
 content:
-'La santidad de Jesús no lo aleja del sufrimiento humano. Los Evangelios lo presentan llorando, sintiendo compasión, enfrentando oposición y experimentando angustia. Su ausencia de pecado no significa indiferencia ante nuestras luchas. Por el contrario, su perfecta obediencia lo convierte en un mediador fiel y misericordioso.',
+'La santidad de Jesús no lo aleja del sufrimiento humano. Los Evangelios lo presentan llorando, sintiendo compasión, enfrentando oposición y experimentando angustia. Su ausencia de pecado no significa indiferencia ante nuestras luchas. Hebreos enseña que asumió nuestra condición humana para ser un sumo sacerdote misericordioso y fiel. También afirma que puede socorrer a quienes son probados, porque él mismo padeció bajo la tentación. Su perfecta obediencia no anuló su capacidad de compadecerse; fundamenta su mediación y nos permite acercarnos a Dios con confianza.',
 references: 'Juan 11:33-36; Mateo 9:36; Hebreos 2:17-18.'
 ),
 StudySection(
@@ -4293,7 +4293,7 @@ references: 'Mateo 3:13-17; Marcos 1:4-11; Juan 8:46.'
 StudySection(
 title: '32. La obediencia de Cristo frente a las tradiciones humanas',
 content:
-'Jesús confrontó las interpretaciones religiosas que anulaban la Palabra de Dios. Su obediencia no consistía en aceptar cualquier tradición, sino en cumplir perfectamente la voluntad divina. Sus confrontaciones con los líderes religiosos revelan su compromiso con la verdad, la justicia y la misericordia.',
+'Jesús confrontó las interpretaciones religiosas que anulaban la Palabra de Dios. En Mateo 15 y Marcos 7, cuestionó prácticas que permitían dejar de lado los mandamientos divinos en nombre de la tradición. Esto no significa que toda costumbre sea incorrecta; el problema aparece cuando una práctica humana adquiere autoridad contraria a la Escritura. En Mateo 23:23 también denunció el descuido de la justicia, la misericordia y la fidelidad. Su obediencia mostró que la voluntad de Dios debe gobernar la enseñanza y la conducta.',
 references: 'Mateo 15:1-9; Mateo 23:23; Marcos 7:6-13.'
 ),
 StudySection(
