@@ -1,3 +1,47 @@
+# Actualización de auditoría — 11 de diciembre de 2026 (HEAD 0074b354bb8cac609a297dad3ebf72df411b47e3)
+
+Esta sección reemplaza cualquier cifra anterior como fotografía vigente. La PR #133 sigue abierta y sin fusionar.
+
+- Workflow #1000: [ejecución 48716768494](https://github.com/Darvispolanco/la-sana-doctrina/actions/runs/48716768494), sobre el HEAD indicado.
+- Artefacto exegético: `exegesis-coverage-1000`, artifact_id `16488608169`, ligado al mismo SHA.
+- Auditoría bíblica estricta: **PASS**. Auditoría de cobertura exegética: **PASS**. Exportación y subida del inventario: **PASS**.
+- Gate editorial independiente `audit_content_quality.py --strict`: **FAIL**. No impidió que se ejecutaran las auditorías bíblica y exegética. No debe confundirse con un fallo del auditor de cobertura.
+- El job no publicó APK/AAB: todos los pasos de publicación aparecen como `skipped`.
+
+## Métricas vigentes del artefacto #1000
+
+| Métrica | Valor |
+|---|---:|
+| Archivos fuente | 111 |
+| Ocurrencias de citas | 19.960 |
+| Formas de referencia | 5.362 |
+| Intervalos únicos normalizados | 5.283 |
+| Intervalos cubiertos íntegramente | 4.033 |
+| Intervalos pendientes | 1.250 |
+| Intervalos parcialmente cubiertos (subconjunto de pendientes) | 113 |
+| Versículos atómicos únicos | 14.261 |
+| Versículos atómicos cubiertos | 6.754 |
+| Versículos atómicos pendientes | 7.507 |
+| Comentarios curados | 445 |
+| Formas cubiertas / pendientes | 4.090 / 1.272 |
+| Referencias extraídas inválidas | 0 |
+
+Cobertura por intervalos: **76,34 %** (4.033/5.283). Las 113 referencias parciales no se suman a las 1.250 pendientes: son un subconjunto de ellas.
+
+## Estructura del corpus en el HEAD vigente
+
+La lectura directa de `assets/exegesis/passage_commentaries.json` confirma **445 comentarios**, todos con bibliografía y exactamente nueve secciones. **434** usan los nueve encabezados canónicos en orden; **11** tienen nueve secciones pero títulos especializados/alternativos que requieren normalización editorial cuidadosa. No faltan bibliografías en las 445 entradas. La normalización de esos 11 casos no debe hacerse por sustitución ciega: primero se debe verificar que el contenido de cada sección corresponda al apartado canónico.
+
+Las 11 referencias con encabezados alternativos detectadas son: Juan 14:16-26; Deuteronomio 6:4; Mateo 3:16-17; Hechos 5:3-4; Colosenses 2:9; Juan 15:26; Juan 20:28; Efesios 1:3-14; Filipenses 2:5-11; Colosenses 1:15-20; Juan 16:13-15.
+
+## Estado de la selección literaria
+
+El artefacto #1000 conserva el inventario completo `missing[]` (1.272 entradas). La revisión reproducible de sus primeros 112 intervalos sigue siendo una **preselección**, no una certificación de 100 unidades literarias. Las fusiones por solapamiento directo y los desgloses de bloques amplios deben registrarse por separado. En particular, se deben dividir por escenas/discursos Génesis 12; Génesis 6–9; Números 22–24; Éxodo 19–24; Éxodo 28–29; Job 38–42; Hechos 19; Lucas 24; Tito 1; 2 Corintios 8–9; Eclesiastés 2 y 1 Reyes 22. Los versículos aislados deben ampliarse a su dicho, estrofa, oráculo, diálogo o escena, y no convertirse automáticamente en una unidad autónoma.
+
+**No se declara completada la selección de 100 unidades reales ni se autoriza todavía redactar un lote nuevo.** El siguiente paso es producir un registro candidato por candidato con clasificación (confirmar, ajustar límites, dividir, fusionar o excluir), rango final, género, justificación contextual, referencias `missing[]` cubiertas y número de fuentes. Si tras esa revisión hay menos de 100 unidades coherentes, se amplía la cola en el orden de prioridad del artefacto #1000. Solo después se inicia la redacción.
+
+---
+
 # Estado vigente de la tarea — 9 de diciembre de 2026
 
 > Auditoría reproducible del workflow #944, ejecutada sobre el commit `1d25842c03a1aead29d8bb6db6cfa3ccbb80c80f`, antes del lote editorial incorporado en `5deafcb508833e6c334fc41d5cf95bf2951a1bd2`. Las cifras de cobertura que siguen son la línea base auditada, no deben presentarse como métricas posteriores al nuevo comentario hasta regenerar el artefacto.
