@@ -67,17 +67,42 @@ class BibleReferenceText extends StatefulWidget {
   State<BibleReferenceText> createState() => _BibleReferenceTextState();
 }
 
+String normalizeBibleBookNumbering(String value) {
+  const numberedBooks =
+      r'(Samuel|Reyes|Crónicas|Corintios|Tesalonicenses|Timoteo|Pedro|Juan)';
+  final pattern = RegExp(
+    r'\b(primera|primero|segunda|segundo|tercera|tercero|1ª|1a|2ª|2a|3ª|3a)'
+    r'(?:\s+(?:carta|epístola|epistola))?'
+    r'\s+(?:(?:de|a)\s+(?:los?\s+)?)?' +
+        numberedBooks +
+        r'\b',
+    caseSensitive: false,
+  );
+  return value.replaceAllMapped(pattern, (match) {
+    final ordinal = match.group(1)!.toLowerCase();
+    final number = (ordinal.startsWith('1') || ordinal.startsWith('prim'))
+        ? '1'
+        : (ordinal.startsWith('2') || ordinal.startsWith('seg'))
+            ? '2'
+            : '3';
+    final book = match.group(2)!;
+    final canonicalBook =
+        '${book[0].toUpperCase()}${book.substring(1).toLowerCase()}';
+    return '$number $canonicalBook';
+  });
+}
+
 class _BibleReferenceTextState extends State<BibleReferenceText> {
   static final RegExp _referencePattern = RegExp(
     r'(^|[^A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
     r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
     r'Eclesiastés|Cantar de los Cantares|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|'
     r'Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|'
-    r'Gn|Gen|Ex|Lv|Nm|Num|Dt|Jos|Jue|Rt|1\s*S|2\s*S|1\s*R|2\s*R|1\s*Cr|2\s*Cr|Neh|Est|Sal|Pr|Prov|Ec|Cnt|Is|Jer|Ez|Dn|Os|Jl|Am|Abd|Jon|Mi|Nah|Hab|Sof|Hag|Zac|Mal|Mt|Mr|Lc|Jn|Hch|Ro|1\s*Co|2\s*Co|Ga|Gá|Ef|Fil|Flp|Col|1\s*Ts|2\s*Ts|1\s*Ti|2\s*Ti|Tit|Flm|He|Stg|1\s*P|2\s*P|1\s*Jn|2\s*Jn|3\s*Jn|Jud|Ap|'
+    r'Gn|Gen|Gé|Ex|Exo|Lv|Lev|Nm|Num|Dt|Deut|Jos|Jue|Juec|Rt|1\s*S(?:am)?|2\s*S(?:am)?|1\s*R(?:ey)?|2\s*R(?:ey)?|1\s*Cr(?:o)?|2\s*Cr(?:o)?|Esd|Neh|Ne|Est|Sal|Salmo|Pr|Prov|Ec|Ecl|Cnt|Can|Is|Isa|Jer|Lam|Ez|Eze|Dn|Dan|Os|Ose|Jl|Joel|Am|Amos|Abd|Jon|Mi|Mique|Nah|Hab|Sof|So|Hag|Zac|Mal|Mt|Mat|Mr|Mc|Mar|Lc|Luc|Jn|Jua|Hch|Hech|Ro|Rom|1\s*Co|2\s*Co|1\s*Cor|2\s*Cor|Ga|Gal|Gá|Ef|Efe|Fil|Flp|Fp|Col|1\s*Ts|2\s*Ts|1\s*Tes|2\s*Tes|1\s*Ti|2\s*Ti|1\s*Tim|2\s*Tim|Tit|Flm|File|He|Heb|Stg|Sant|1\s*P|2\s*P|1\s*Pe|2\s*Pe|1\s*Jn|2\s*Jn|3\s*Jn|1\s*Ju|2\s*Ju|3\s*Ju|Jud|Ap|Apoc|'
     r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
     r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
-    r'\s+(?:\d{1,3}:\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*|\d{1,3}(?:\s*[-–]\s*\d{1,3})?)'
-    r'(?:\s*;\s*(?:\d{1,3}:)?\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*)*)(?![A-Za-z0-9])',
+    r'(?:\.)?\s+(?:\d{1,3}:\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*\d{1,3})?)*|\d{1,3}(?:\s*[-–]\s*\d{1,3})?)'
+    r'(?:\s*;\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])(?:\d{1,3}:)?\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*\d{1,3})?)*)*)(?![A-Za-z0-9])',
     caseSensitive: false,
   );
 
@@ -90,13 +115,17 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     final source = widget.contextText.trim();
     if (source.isEmpty) return '';
 
-    final index = source.toLowerCase().indexOf(reference.toLowerCase());
+    final normalizedSource = normalizeBibleBookNumbering(source);
+    final normalizedReference = normalizeBibleBookNumbering(reference);
+    final index = normalizedSource.toLowerCase().indexOf(
+      normalizedReference.toLowerCase(),
+    );
     if (index < 0) return '';
 
     final paragraphBreak = RegExp(r'\n\s*\n');
     var start = 0;
-    var end = source.length;
-    for (final match in paragraphBreak.allMatches(source)) {
+    var end = normalizedSource.length;
+    for (final match in paragraphBreak.allMatches(normalizedSource)) {
       if (match.end <= index) {
         start = match.end;
       } else if (match.start > index) {
@@ -105,11 +134,11 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       }
     }
 
-    var context = source.substring(start, end).trim();
+    var context = normalizedSource.substring(start, end).trim();
     if (context.length < 180) {
       final boundaries = RegExp(r'[.!?](?=\s|$)');
       final sentenceStarts = <int>[0];
-      for (final match in boundaries.allMatches(source)) {
+      for (final match in boundaries.allMatches(normalizedSource)) {
         sentenceStarts.add(match.end);
       }
       var sentenceIndex = sentenceStarts.lastIndexWhere((value) => value <= index);
@@ -119,8 +148,8 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       final expandedStart = sentenceStarts[firstSentence];
       final expandedEnd = lastSentence + 1 < sentenceStarts.length
           ? sentenceStarts[lastSentence + 1]
-          : source.length;
-      context = source.substring(expandedStart, expandedEnd).trim();
+          : normalizedSource.length;
+      context = normalizedSource.substring(expandedStart, expandedEnd).trim();
     }
 
     if (context.length > 2200) {
@@ -150,11 +179,12 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 
     final spans = <TextSpan>[];
     var cursor = 0;
-    for (final match in _referencePattern.allMatches(widget.text)) {
+    final normalizedText = normalizeBibleBookNumbering(widget.text);
+    for (final match in _referencePattern.allMatches(normalizedText)) {
       final prefix = match.group(1)!;
       final referenceStart = match.start + prefix.length;
       if (referenceStart > cursor) {
-        spans.add(TextSpan(text: widget.text.substring(cursor, referenceStart)));
+        spans.add(TextSpan(text: normalizedText.substring(cursor, referenceStart)));
       }
       final reference = match.group(2)!;
       final recognizer = TapGestureRecognizer()
@@ -1844,24 +1874,33 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
               child: ExpansionTile(
                 title: Text(
                   term.term,
-                  style: const TextStyle(fontWeight: FontWeight.w700),
+                  style: const TextStyle(
+                    color: Color(0xFF14243A),
+                    fontWeight: FontWeight.w800,
+                  ),
                 ),
-                subtitle: Text(dictionaryCategoryFor(term.category)),
+                subtitle: Text(
+                  dictionaryCategoryFor(term.category),
+                  style: const TextStyle(
+                    color: Color(0xFF526174),
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
                 children: [
                   Padding(
                     padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        BibleReferenceText(text: term.definition, contextText: term.definition, style: const TextStyle(fontSize: 14, height: 1.55)), 
+                        BibleReferenceText(text: term.definition, contextText: term.definition, style: const TextStyle(color: Color(0xFF14243A), fontSize: 14, height: 1.55)), 
                         if (term.context.isNotEmpty || baseDictionaryContexts.containsKey(term.term)) ...[
                           const SizedBox(height: 10),
                           const Text(
                             'Contexto en los estudios',
-                            style: TextStyle(fontWeight: FontWeight.w700),
+                            style: TextStyle(color: Color(0xFF14243A), fontWeight: FontWeight.w800),
                           ),
                           const SizedBox(height: 4),
-                          BibleReferenceText(text: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!, contextText: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!),
+                          BibleReferenceText(text: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!, contextText: term.context.isNotEmpty ? term.context : baseDictionaryContexts[term.term]!, style: const TextStyle(color: Color(0xFF14243A), fontSize: 14, height: 1.55)),
                         ],
                         const SizedBox(height: 9),
                         BibleReferenceText(
@@ -1869,7 +1908,7 @@ class _DiccionarioTabState extends State<DiccionarioTab> {
                           contextText: '${term.definition}\n${term.context}\n${term.references}',
                           style: const TextStyle(
                             color: Color(0xFF14243A),
-                            fontWeight: FontWeight.w600,
+                            fontWeight: FontWeight.w700,
                           ),
                         ),
                       ],
