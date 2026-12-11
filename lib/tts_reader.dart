@@ -92,8 +92,8 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
       _tts.setProgressHandler((String spokenText, int start, int end, String word) {
         if (!mounted || _paused || _stopped || _chunkIndex >= _chunks.length) return;
         final length = _chunks[_chunkIndex].length;
-        final safeStart = (_resumeOffset + start).clamp(0, length);
-        final safeEnd = (_resumeOffset + end).clamp(safeStart, length);
+        final safeStart = (_resumeOffset + start).clamp(0, length).toInt();
+        final safeEnd = (_resumeOffset + end).clamp(safeStart, length).toInt();
         setState(() {
           _currentWordStart = safeStart;
           _currentWordEnd = safeEnd;
@@ -284,7 +284,7 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
         _chunkIndex >= _chunks.length) return;
     try {
       final chunk = _chunks[_chunkIndex];
-      final offset = _resumeOffset.clamp(0, chunk.length);
+      final offset = _resumeOffset.clamp(0, chunk.length).toInt();
       final tail = chunk.substring(offset);
       final remaining = tail.trimLeft();
       _resumeOffset = offset + tail.length - remaining.length;
@@ -324,7 +324,11 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
     _currentWordEnd = -1;
     _chunks = [];
     _chunkKeys.clear();
-    await _tts.stop();
+    try {
+      await _tts.stop();
+    } catch (_) {
+      // Se restablece el control aunque el motor ya haya detenido la voz.
+    }
     if (mounted) {
       setState(() {
         _status = _ReaderStatus.idle;
