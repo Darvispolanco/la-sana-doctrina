@@ -70,7 +70,7 @@ String normalizeBibleBookNumbering(String value) {
   const numberedBooks =
       r'(Samuel|Reyes|Crónicas|Corintios|Tesalonicenses|Timoteo|Pedro|Juan)';
   final pattern = RegExp(
-    r'\b(primera|segundo|segunda|tercero|tercera|primero|1ª|1a|2ª|2a|3ª|3a)\s+(?:de\s+|a\s+los\s+)?' +
+    r'\b(primera|segundo|segunda|tercero|tercera|primero|1ª|1a|2ª|2a|3ª|3a)\s+(?:de\s+(?:los?\s+)?|a\s+los\s+)?' +
         numberedBooks +
         r'\b',
     caseSensitive: false,
@@ -82,7 +82,7 @@ String normalizeBibleBookNumbering(String value) {
         : (ordinal.startsWith('2') || ordinal.startsWith('seg'))
             ? '2'
             : '3';
-    return '$number ${match.group(2)}';
+    final book = match.group(2)!;\n    final canonicalBook =\n        '${book[0].toUpperCase()}${book.substring(1).toLowerCase()}';\n    return '$number $canonicalBook';
   });
 }
 
