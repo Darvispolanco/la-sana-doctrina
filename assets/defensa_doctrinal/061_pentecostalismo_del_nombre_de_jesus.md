@@ -104,6 +104,6 @@ Al evaluar una práctica, se deben plantear preguntas verificables: ¿qué texto
 También conviene reconocer que las tradiciones cristianas pueden utilizar vocabularios distintos para describir la ceremonia. Una diferencia terminológica debe examinarse con cuidado antes de concluir que existe una diferencia sustancial. Si una comunidad afirma que bautiza bajo la autoridad de Jesús, esa afirmación debe entenderse en sus propios términos y compararse con Mateo 28:19 y los relatos de Hechos. La defensa bíblica no necesita exagerar el desacuerdo; necesita explicar por qué considera que la instrucción explícita de Jesús debe conservarse en la enseñanza y en la práctica de la iglesia.
 
 
-## 9. Referencias bíblicas
+## 17. Referencias bíblicas
 
 Deuteronomio 6:4-5; Isaías 45:5-6; Mateo 3:16-17; Mateo 28:18-20; Marcos 12:28-30; Juan 1:1-18; Juan 14:16-17; Juan 17:1-5; Juan 20:28; Hechos 2:38; Hechos 8:12-17; Hechos 10:44-48; Hechos 19:1-7; Colosenses 2:9; Hechos 17:11; 2 Timoteo 2:15.
