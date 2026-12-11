@@ -66,6 +66,26 @@ class BibleReferenceText extends StatefulWidget {
   State<BibleReferenceText> createState() => _BibleReferenceTextState();
 }
 
+String normalizeBibleBookNumbering(String value) {
+  const numberedBooks =
+      r'(Samuel|Reyes|Crónicas|Corintios|Tesalonicenses|Timoteo|Pedro|Juan)';
+  final pattern = RegExp(
+    r'\\b(primera|segundo|segunda|tercero|tercera|primero|primera|1ª|1a|2ª|2a|3ª|3a)\\s+(?:de\\s+|a\\s+los\\s+)?' +
+        numberedBooks +
+        r'\\b',
+    caseSensitive: false,
+  );
+  return value.replaceAllMapped(pattern, (match) {
+    final ordinal = match.group(1)!.toLowerCase();
+    final number = (ordinal.startsWith('1') || ordinal.startsWith('prim'))
+        ? '1'
+        : (ordinal.startsWith('2') || ordinal.startsWith('seg'))
+            ? '2'
+            : '3';
+    return '$number ${match.group(2)}';
+  });
+}
+
 class _BibleReferenceTextState extends State<BibleReferenceText> {
   static final RegExp _referencePattern = RegExp(
     r'(^|[^A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
@@ -89,13 +109,13 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     final source = widget.contextText.trim();
     if (source.isEmpty) return '';
 
-    final index = source.toLowerCase().indexOf(reference.toLowerCase());
+    final normalizedSource = normalizeBibleBookNumbering(source);\n    final index = normalizedSource.toLowerCase().indexOf(\n      normalizeBibleBookNumbering(reference).toLowerCase(),\n    );
     if (index < 0) return '';
 
     final paragraphBreak = RegExp(r'\n\s*\n');
     var start = 0;
     var end = source.length;
-    for (final match in paragraphBreak.allMatches(source)) {
+    for (final match in paragraphBreak.allMatches(normalizedSource)) {
       if (match.end <= index) {
         start = match.end;
       } else if (match.start > index) {
@@ -104,11 +124,11 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       }
     }
 
-    var context = source.substring(start, end).trim();
+    var context = normalizedSource.substring(start, end).trim();
     if (context.length < 180) {
       final boundaries = RegExp(r'[.!?](?=\s|$)');
       final sentenceStarts = <int>[0];
-      for (final match in boundaries.allMatches(source)) {
+      for (final match in boundaries.allMatches(normalizedSource)) {
         sentenceStarts.add(match.end);
       }
       var sentenceIndex = sentenceStarts.lastIndexWhere((value) => value <= index);
@@ -149,11 +169,11 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 
     final spans = <TextSpan>[];
     var cursor = 0;
-    for (final match in _referencePattern.allMatches(widget.text)) {
+    final normalizedText = normalizeBibleBookNumbering(widget.text);\n    for (final match in _referencePattern.allMatches(normalizedText)) {
       final prefix = match.group(1)!;
       final referenceStart = match.start + prefix.length;
       if (referenceStart > cursor) {
-        spans.add(TextSpan(text: widget.text.substring(cursor, referenceStart)));
+        spans.add(TextSpan(text: normalizedText.substring(cursor, referenceStart)));
       }
       final reference = match.group(2)!;
       final recognizer = TapGestureRecognizer()
@@ -178,7 +198,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       cursor = match.end;
     }
     if (cursor < widget.text.length) {
-      spans.add(TextSpan(text: widget.text.substring(cursor)));
+      spans.add(TextSpan(text: normalizedText.substring(cursor)));
     }
 
     return RichText(
