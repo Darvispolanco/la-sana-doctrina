@@ -25,6 +25,11 @@ void main() {
       for (final section in study.sections) {
         expect(section.title.trim(), isNotEmpty);
         expect(section.content.trim(), isNotEmpty);
+        expect(
+          section.content.trim().split(RegExp(r'\s+')).length,
+          greaterThanOrEqualTo(50),
+          reason: 'La sección "${section.title}" del estudio ${study.number} es demasiado breve para desarrollar su argumento.',
+        );
         expect(section.references.trim(), isNotEmpty,
             reason: 'La sección "${section.title}" del estudio ${study.number} no tiene referencias.');
       }
