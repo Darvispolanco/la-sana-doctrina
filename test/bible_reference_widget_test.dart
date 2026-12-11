@@ -229,4 +229,18 @@ void main() {
     expect(find.text('Cantar de los Cantares 2:1'), findsOneWidget);
     expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
   });
+  testWidgets('la normalización ordinal no duplica ni corta el texto visible', (tester) async {
+    const source = 'Segunda de Timoteo 3:5';
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: BibleReferenceText(text: source, contextText: source),
+        ),
+      ),
+    );
+
+    final richText = tester.widget<RichText>(find.byType(RichText));
+    expect((richText.text as TextSpan).toPlainText(), '2 Timoteo 3:5');
+  });
+
 }
