@@ -19,11 +19,11 @@ def norm(value: str) -> str:
 
 
 def word_count(value: str) -> int:
-    return len(re.findall(r"\\S+", value))
+    return len(re.findall(r"\S+", value))
 
 
 # Dart admite cadenas simples/dobles y formas triples de ambas.
-DART_STRING = r'''(?:\x27\x27\x27(.*?)\x27\x27\x27|\x22\x22\x22(.*?)\x22\x22\x22|\x27((?:\\\\.|[^\x27\\\\])*)\x27|\x22((?:\\\\.|[^\x22\\\\])*)\x22)'''
+DART_STRING = r"""(?:'''(.*?)'''|\"\"\"(.*?)\"\"\"|'((?:\\.|[^'\\])*)'|\"((?:\\.|[^\"\\])*)\")"""
 
 
 def dart_string_value(match: re.Match[str]) -> str:
@@ -41,22 +41,19 @@ def audit_studies() -> dict:
     for index, match in enumerate(starts):
         block = source[match.start():starts[index + 1].start() if index + 1 < len(starts) else len(source)]
         study_id = match.group(1)
-        title_match = re.search(r"title:\s*'([^']+)'", block)
-        study_title = title_match.group(1) if title_match else ""
+        title_match = re.search(r"title:\s*" + DART_STRING, block, re.S)
+        study_title = dart_string_value(title_match) if title_match else ""
         if not study_title:
             missing_fields.append(study_id)
         for section_match in re.finditer(r"StudySection\(", block):
             section_count += 1
             end = block.find("StudySection(", section_match.end())
             section = block[section_match.start():end if end >= 0 else len(block)]
-            title = re.search(r"title:\s*'([^']+)'", section)
-            dart_string = r"(?:'''(.*?)'''|'((?:\\.|[^'\\])*)')"
-            content = re.search(r"content:\s*" + dart_string, section, re.S)
-            references = re.search(r"references:\s*" + dart_string, section, re.S)
-            content_text = (content.group(1) if content and content.group(1) is not None
-                            else content.group(2) if content else "")
-            references_text = (references.group(1) if references and references.group(1) is not None
-                               else references.group(2) if references else "")
+            title = re.search(r"title:\s*" + DART_STRING, section, re.S)
+            content = re.search(r"content:\s*" + DART_STRING, section, re.S)
+            references = re.search(r"references:\s*" + DART_STRING, section, re.S)
+            content_text = dart_string_value(content) if content else ""
+            references_text = dart_string_value(references) if references else ""
             if not title or not content_text.strip() or not references_text.strip():
                 missing_fields.append(f"{study_id}: sección incompleta")
                 continue
