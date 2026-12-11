@@ -66,7 +66,7 @@ void main() {
     expect(first.recognizer, isNotNull);
     expect(second.recognizer, isNotNull);
 
-    second.recognizer!.invoke(const TapDownDetails());
+    (second.recognizer! as TapGestureRecognizer).onTap!();
     await tester.pump(const Duration(milliseconds: 500));
     expect(find.text('2 Timoteo 3:5'), findsOneWidget);
     expect(find.text('Hechos 2:2'), findsNothing);
