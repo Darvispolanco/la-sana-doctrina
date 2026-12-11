@@ -100,7 +100,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     r'Gn|Gen|Gé|Ex|Exo|Lv|Lev|Nm|Num|Dt|Deut|Jos|Jue|Juec|Rt|1\s*S(?:am)?|2\s*S(?:am)?|1\s*R(?:ey)?|2\s*R(?:ey)?|1\s*Cr(?:o)?|2\s*Cr(?:o)?|Esd|Neh|Ne|Est|Sal|Salmo|Pr|Prov|Ec|Ecl|Cnt|Can|Is|Isa|Jer|Lam|Ez|Eze|Dn|Dan|Os|Ose|Jl|Joel|Am|Amos|Abd|Jon|Mi|Mique|Nah|Hab|Sof|So|Hag|Zac|Mal|Mt|Mat|Mr|Mc|Mar|Lc|Luc|Jn|Jua|Hch|Hech|Ro|Rom|1\s*Co|2\s*Co|1\s*Cor|2\s*Cor|Ga|Gal|Gá|Ef|Efe|Fil|Flp|Fp|Col|1\s*Ts|2\s*Ts|1\s*Tes|2\s*Tes|1\s*Ti|2\s*Ti|1\s*Tim|2\s*Tim|Tit|Flm|File|He|Heb|Stg|Sant|1\s*P|2\s*P|1\s*Pe|2\s*Pe|1\s*Jn|2\s*Jn|3\s*Jn|1\s*Ju|2\s*Ju|3\s*Ju|Jud|Ap|Apoc|'
     r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
     r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
-    r'\s+(?:\d{1,3}:\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*\d{1,3})?)*|\d{1,3}(?:\s*[-–]\s*\d{1,3})?)'
+    r'(?:\\.)?\\s+(?:\\d{1,3}:\\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*\d{1,3})?)*|\d{1,3}(?:\s*[-–]\s*\d{1,3})?)'
     r'(?:\s*;\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])(?:\d{1,3}:)?\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*\d{1,3})?)*)*)(?![A-Za-z0-9])',
     caseSensitive: false,
   );
@@ -334,6 +334,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   String _normalizeBook(String value) => value.toLowerCase()
       .replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i')
       .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u')
+      .replaceAll('.', '')
       .replaceAll(RegExp(r'\s+'), ' ').trim();
 
   String _canonicalBookAlias(String value) {
