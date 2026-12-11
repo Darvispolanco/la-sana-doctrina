@@ -334,7 +334,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   String _normalizeBook(String value) => value.toLowerCase()
       .replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i')
       .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u')
-      .replaceAll('.', '')
+      .replaceAll(RegExp(r'\.(?=\s|$)'), '')
       .replaceAll(RegExp(r'\s+'), ' ').trim();
 
   String _canonicalBookAlias(String value) {
