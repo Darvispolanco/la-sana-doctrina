@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/gestures.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:la_sana_doctrina/main.dart';
 
@@ -37,6 +38,72 @@ void main() {
     expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
   });
 
+  test('normaliza nombres ordinales de libros a la numeracion biblica', () {
+    expect(normalizeBibleBookNumbering('Segunda de Timoteo 3:5'), '2 Timoteo 3:5');
+    expect(normalizeBibleBookNumbering('Primera de Corintios 13:4'), '1 Corintios 13:4');
+    expect(normalizeBibleBookNumbering('Tercera de Juan 1:4'), '3 Juan 1:4');
+    expect(normalizeBibleBookNumbering('Segunda carta a Timoteo 3:5'), '2 Timoteo 3:5');
+    expect(normalizeBibleBookNumbering('Primera epístola a los Corintios 13:4'), '1 Corintios 13:4');
+    expect(normalizeBibleBookNumbering('Tercera epistola de Juan 1:4'), '3 Juan 1:4');
+  });
+
+  testWidgets('separa dos libros distintos aunque el segundo comience con numero de capitulo',
+      (tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: Center(
+            child: BibleReferenceText(
+              text: 'Hechos 2:2, 2 Timoteo 3:5',
+              contextText: 'Hechos 2:2, 2 Timoteo 3:5',
+            ),
+          ),
+        ),
+      ),
+    );
+
+    final richText = tester.widget<RichText>(find.byType(RichText));
+    final root = richText.text as TextSpan;
+    final spans = root.children!.whereType<TextSpan>().toList();
+    final first = spans.firstWhere((span) => span.text == 'Hechos 2:2');
+    final second = spans.firstWhere((span) => span.text == '2 Timoteo 3:5');
+    expect(first.recognizer, isNotNull);
+    expect(second.recognizer, isNotNull);
+
+    (second.recognizer! as TapGestureRecognizer).onTap!();
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.text('2 Timoteo 3:5'), findsOneWidget);
+    expect(find.text('Hechos 2:2'), findsNothing);
+  });
+
+  testWidgets('separadores no mezclan libros numerados con la referencia anterior',
+      (tester) async {
+    const source = 'Hechos 2:2, 2 Timoteo 3:5; 1 Pedro 2:9';
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: Center(
+            child: BibleReferenceText(text: source, contextText: source),
+          ),
+        ),
+      ),
+    );
+
+    final richText = tester.widget<RichText>(find.byType(RichText));
+    final spans = (richText.text as TextSpan).children!.whereType<TextSpan>().toList();
+    for (final reference in ['Hechos 2:2', '2 Timoteo 3:5', '1 Pedro 2:9']) {
+      final span = spans.firstWhere((item) => item.text == reference);
+      expect(span.recognizer, isNotNull, reason: reference);
+    }
+
+    final lastReference = spans.firstWhere((item) => item.text == '1 Pedro 2:9');
+    (lastReference.recognizer! as TapGestureRecognizer).onTap!();
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.text('1 Pedro 2:9'), findsOneWidget);
+    expect(find.text('Hechos 2:2'), findsNothing);
+    expect(find.text('2 Timoteo 3:5'), findsNothing);
+  });
+
   testWidgets('una lista con varias comas se reconoce como una sola cita',
       (tester) async {
     await openReference(tester, 'Juan 14:16-17,26,28-29');
@@ -47,7 +114,20 @@ void main() {
 
   testWidgets('las abreviaturas bíblicas comunes abren el pasaje correcto',
       (tester) async {
-    for (final reference in ['Gn 1:1', 'Is 55:8-9', 'Hch 17:24-25', '1 Co 12:4-6']) {
+    for (final reference in [
+      'Gn 1:1',
+      'Is 55:8-9',
+      'Hch 17:24-25',
+      '1 Co 12:4-6',
+      '2 Tim 2:15',
+      '2 Tim. 2:15',
+      '1 Co. 12:4-6',
+      '1 P. 2:9',
+      '3 Jn. 1:4',
+      '1 Cor 13:4-7',
+      'Sal 23:1',
+      'Fil 4:13',
+    ]) {
       await openReference(tester, reference);
       expect(find.text(reference), findsOneWidget, reason: reference);
       expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget, reason: reference);
