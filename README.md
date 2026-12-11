@@ -77,7 +77,7 @@ Los recursos compatibles se distribuyen mediante un catálogo de actualizaciones
 - La comprobación y descarga de actualizaciones, así como la apertura de servicios externos, requiere Internet.
 - Las contribuciones se gestionan fuera de la aplicación mediante los proveedores o canales indicados en la sección correspondiente; la aplicación no procesa pagos bancarios.
 
-Consulta la [política de privacidad del proyecto](https://darvispolanco.github.io/la-sana-doctrina/).
+Consulta la [política de privacidad del proyecto](PRIVACY_POLICY.md).
 
 ## Desarrollo y compilación
 
