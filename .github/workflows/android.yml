@@ -13,7 +13,7 @@ on:
           - patch
         default: build
       release_version:
-        description: Obligatoria al elegir patch. Versión exacta instalada que recibirá el parche (ej. 0.1.1+801)
+        description: Versión exacta instalada que recibirá el parche (actualización completa 0.1.4+917)
         required: false
         type: string
   push:
@@ -28,7 +28,7 @@ permissions:
 
 concurrency:
   group: android-${{ github.workflow }}-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
