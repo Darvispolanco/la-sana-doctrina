@@ -81,6 +81,11 @@ void main() {
           hasLength(4),
           reason: 'Una pregunta de ' + pack.title + ' repite opciones.',
         );
+        expect(
+          question.options.map(normalizeQuizQuestionKey).toSet(),
+          hasLength(4),
+          reason: 'Una pregunta de ' + pack.title + ' repite opciones después de normalizar formato y tildes.',
+        );
         expect(question.correctIndex, inInclusiveRange(0, 3));
         expect(question.explanation.trim().isNotEmpty, isTrue);
         expect(question.references.trim().isNotEmpty, isTrue);
