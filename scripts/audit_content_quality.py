@@ -182,6 +182,10 @@ def main() -> int:
         print(f"  Numeración irregular: {len(defense['heading_numbering_warnings'])}")
         print(f"  Sin encabezado de referencias: {len(defense['missing_references_heading'])}")
         print(f"  Documentos históricos sin fuente externa identificable: {len(defense['historical_documents_without_identifiable_external_source'])}")
+        print(f"  Estudios con campos incompletos: {len(studies['incomplete_sections'])}")
+        print(f"  Archivos de Defensa ausentes: {len(defense['missing_files'])}")
+        print(f"  IDs duplicados: {defense['duplicate_ids']} | archivos duplicados: {defense['duplicate_files']}")
+        print(f"  Términos base sin contexto: {len(dictionary['base_terms_without_context'])} | términos duplicados: {dictionary['base_terms_duplicate_names']}")
         print(f"Diccionario: {dictionary['base_terms']} términos base / {dictionary['base_contexts']} contextos")
     hard_errors = (
         report["studies"]["study_count"] != 150
