@@ -100,6 +100,6 @@ El estudio de movimientos medievales exige separar tres niveles de afirmación. 
 
 La defensa doctrinal pierde credibilidad cuando exagera la evidencia o atribuye a un grupo todo error que aparece en una fuente polémica. Proverbios 18:13 advierte contra responder antes de escuchar, y el principio de dar testimonio verdadero atraviesa la enseñanza bíblica sobre la justicia. Aplicado al estudio histórico, exige describir con justicia incluso las posiciones que se consideran equivocadas. También conviene evitar genealogías simplistas: que dos movimientos compartan una idea no demuestra que uno descienda directamente del otro. Para establecer continuidad se necesitan pruebas de transmisión, contacto, documentos y desarrollo histórico, no solamente semejanzas generales. Una vez delimitada la afirmación, el análisis bíblico puede ser firme y claro. La verdad no necesita datos exagerados; se fortalece cuando el estudiante distingue evidencia, inferencia y juicio doctrinal. Esta metodología sirve tanto para estudiar el pasado como para evaluar movimientos contemporáneos, porque impide que la apologética se convierta en una colección de acusaciones y la mantiene como un ejercicio de examen responsable de las ideas.
 
-## 8. Referencias bíblicas
+## 16. Referencias bíblicas
 
 Génesis 1:1-31; Deuteronomio 6:4; Juan 1:1-18; Hechos 17:11; Colosenses 1:15-20; 2 Timoteo 3:14-17; Hebreos 2:14-18; Lucas 24:36-43; 1 Corintios 15:1-8.
