@@ -39,8 +39,18 @@ void main() {
 
   testWidgets('separa dos libros distintos aunque el segundo comience con numero de capitulo',
       (tester) async {
-    const reference = 'Hechos 2:2, 2 Timoteo 3:5';
-    await openReference(tester, reference);
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: Center(
+            child: BibleReferenceText(
+              text: 'Hechos 2:2, 2 Timoteo 3:5',
+              contextText: 'Hechos 2:2, 2 Timoteo 3:5',
+            ),
+          ),
+        ),
+      ),
+    );
 
     final richText = tester.widget<RichText>(find.byType(RichText));
     final root = richText.text as TextSpan;
@@ -51,7 +61,7 @@ void main() {
     expect(second.recognizer, isNotNull);
 
     second.recognizer!.invoke(const TapDownDetails());
-    await tester.pumpAndSettle();
+    await tester.pump(const Duration(milliseconds: 500));
     expect(find.text('2 Timoteo 3:5'), findsOneWidget);
     expect(find.text('Hechos 2:2'), findsNothing);
   });
