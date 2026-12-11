@@ -226,7 +226,7 @@ class AppUpdateService {
           );
         }
         final checksumText = await response.transform(utf8.decoder).join();
-        expectedHash = checksumText.trim().split(RegExp(r'\\s+')).first.toLowerCase();
+        expectedHash = checksumText.trim().split(RegExp(r'\s+')).first.toLowerCase();
       }
       if (!RegExp(r'^[a-f0-9]{64}$').hasMatch(expectedHash)) {
         throw const FormatException('La huella SHA-256 publicada no es válida.');
