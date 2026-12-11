@@ -126,6 +126,7 @@ class AppUpdateService {
         throw const FormatException('Los enlaces de actualización no son válidos.');
       }
 
+      // La huella del propio asset de GitHub es la fuente canónica de verificación.
       final assetDigest = (apkAsset['digest'] as String? ?? '').trim().toLowerCase();
       final digestMatch = RegExp(r'^sha256:([a-f0-9]{64})
     } finally {
