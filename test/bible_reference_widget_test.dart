@@ -37,6 +37,25 @@ void main() {
     expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
   });
 
+  testWidgets('separa dos libros distintos aunque el segundo comience con numero de capitulo',
+      (tester) async {
+    const reference = 'Hechos 2:2, 2 Timoteo 3:5';
+    await openReference(tester, reference);
+
+    final richText = tester.widget<RichText>(find.byType(RichText));
+    final root = richText.text as TextSpan;
+    final spans = root.children!.whereType<TextSpan>().toList();
+    final first = spans.firstWhere((span) => span.text == 'Hechos 2:2');
+    final second = spans.firstWhere((span) => span.text == '2 Timoteo 3:5');
+    expect(first.recognizer, isNotNull);
+    expect(second.recognizer, isNotNull);
+
+    second.recognizer!.invoke(const TapDownDetails());
+    await tester.pumpAndSettle();
+    expect(find.text('2 Timoteo 3:5'), findsOneWidget);
+    expect(find.text('Hechos 2:2'), findsNothing);
+  });
+
   testWidgets('una lista con varias comas se reconoce como una sola cita',
       (tester) async {
     await openReference(tester, 'Juan 14:16-17,26,28-29');
