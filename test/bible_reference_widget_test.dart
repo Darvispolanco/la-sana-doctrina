@@ -42,6 +42,9 @@ void main() {
     expect(normalizeBibleBookNumbering('Segunda de Timoteo 3:5'), '2 Timoteo 3:5');
     expect(normalizeBibleBookNumbering('Primera de Corintios 13:4'), '1 Corintios 13:4');
     expect(normalizeBibleBookNumbering('Tercera de Juan 1:4'), '3 Juan 1:4');
+    expect(normalizeBibleBookNumbering('Segunda carta a Timoteo 3:5'), '2 Timoteo 3:5');
+    expect(normalizeBibleBookNumbering('Primera epístola a los Corintios 13:4'), '1 Corintios 13:4');
+    expect(normalizeBibleBookNumbering('Tercera epistola de Juan 1:4'), '3 Juan 1:4');
   });
 
   testWidgets('separa dos libros distintos aunque el segundo comience con numero de capitulo',
@@ -71,6 +74,27 @@ void main() {
     await tester.pump(const Duration(milliseconds: 500));
     expect(find.text('2 Timoteo 3:5'), findsOneWidget);
     expect(find.text('Hechos 2:2'), findsNothing);
+  });
+
+  testWidgets('separadores no mezclan libros numerados con la referencia anterior',
+      (tester) async {
+    const source = 'Hechos 2:2, 2 Timoteo 3:5; 1 Pedro 2:9';
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: Scaffold(
+          body: Center(
+            child: BibleReferenceText(text: source, contextText: source),
+          ),
+        ),
+      ),
+    );
+
+    final richText = tester.widget<RichText>(find.byType(RichText));
+    final spans = (richText.text as TextSpan).children!.whereType<TextSpan>().toList();
+    for (final reference in ['Hechos 2:2', '2 Timoteo 3:5', '1 Pedro 2:9']) {
+      final span = spans.firstWhere((item) => item.text == reference);
+      expect(span.recognizer, isNotNull, reason: reference);
+    }
   });
 
   testWidgets('una lista con varias comas se reconoce como una sola cita',
