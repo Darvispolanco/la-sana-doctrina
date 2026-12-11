@@ -95,6 +95,13 @@ void main() {
       final span = spans.firstWhere((item) => item.text == reference);
       expect(span.recognizer, isNotNull, reason: reference);
     }
+
+    final lastReference = spans.firstWhere((item) => item.text == '1 Pedro 2:9');
+    (lastReference.recognizer! as TapGestureRecognizer).onTap!();
+    await tester.pump(const Duration(milliseconds: 500));
+    expect(find.text('1 Pedro 2:9'), findsOneWidget);
+    expect(find.text('Hechos 2:2'), findsNothing);
+    expect(find.text('2 Timoteo 3:5'), findsNothing);
   });
 
   testWidgets('una lista con varias comas se reconoce como una sola cita',
