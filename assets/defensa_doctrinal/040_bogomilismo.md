@@ -104,6 +104,6 @@ Colosenses 1:15-20 ofrece una síntesis especialmente importante: todas las cosa
 
 Cuando una fuente histórica atribuye a un movimiento una doctrina dualista, conviene formular la conclusión con precisión: «tal autor o documento atribuye esta creencia a determinado grupo en este período». Esa formulación es más rigurosa que afirmar que cada integrante del movimiento sostuvo exactamente la misma posición. Si existen documentos propios, deben compararse con los testimonios adversarios. Si no existen, la limitación debe quedar indicada. La evaluación bíblica puede entonces centrarse en la proposición concreta: si se afirma que el mundo material procede de un principio malo, se contrasta con Génesis 1, Isaías 45 y Colosenses 1; si se afirma que Cristo no asumió verdadera humanidad, se examinan Juan 1:14 y Hebreos 2; si se niega la resurrección corporal, se estudia 1 Corintios 15 y Lucas 24. Este procedimiento evita convertir una etiqueta histórica en argumento. El nombre de un movimiento no demuestra por sí mismo que una persona actual comparta todas las creencias atribuidas a sus antecesores. La conversación responsable identifica la idea, presenta la evidencia y permite que la conclusión se desprenda de los textos.
 
-## 9. Referencias bíblicas
+## 17. Referencias bíblicas
 
 Génesis 1:1-31; Génesis 3:1-24; Isaías 45:5-7; Juan 1:1-18; Lucas 24:36-43; Romanos 8:19-23; 1 Corintios 15:1-8; Hebreos 2:14-18; 1 Juan 4:1-3.
