@@ -37,6 +37,12 @@ void main() {
     expect(find.text('REINA-VALERA 1909 · BIBLIA SIN CONEXIÓN'), findsOneWidget);
   });
 
+  test('normaliza nombres ordinales de libros a la numeracion biblica', () {
+    expect(normalizeBibleBookNumbering('Segunda de Timoteo 3:5'), '2 Timoteo 3:5');
+    expect(normalizeBibleBookNumbering('Primera de Corintios 13:4'), '1 Corintios 13:4');
+    expect(normalizeBibleBookNumbering('Tercera de Juan 1:4'), '3 Juan 1:4');
+  });
+
   testWidgets('separa dos libros distintos aunque el segundo comience con numero de capitulo',
       (tester) async {
     await tester.pumpWidget(
