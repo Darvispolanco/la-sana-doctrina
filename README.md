@@ -10,6 +10,12 @@
 
 Aplicación Flutter para formación bíblica y defensa de la doctrina cristiana, con énfasis en la enseñanza trinitaria: un solo Dios, Padre, Hijo y Espíritu Santo.
 
+## Descargar la aplicación para Android
+
+**[Descargar La Sana Doctrina (APK)](https://github.com/Darvispolanco/la-sana-doctrina/releases/latest/download/LaSanaDoctrina-latest.apk)**
+
+También puedes consultar [todas las versiones publicadas](https://github.com/Darvispolanco/la-sana-doctrina/releases). Descarga el APK desde un dispositivo Android y ábrelo para instalar o actualizar la aplicación. Para recibir parches de código de Shorebird, conserva instalada una versión base compatible.
+
 ## Módulos disponibles en el código
 
 - **Estudios bíblicos:** catálogo de 150 estudios, con búsqueda y lectura detallada.
