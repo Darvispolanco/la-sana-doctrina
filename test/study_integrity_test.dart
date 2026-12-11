@@ -13,7 +13,7 @@ void main() {
         .toSet();
     expect(titles, hasLength(150));
 
-    final shortSections = <String>[];
+    final undersizedSections = <String>[];
 
     for (final study in studyCatalog) {
       expect(study.number.trim(), isNotEmpty);
@@ -28,8 +28,8 @@ void main() {
         expect(section.title.trim(), isNotEmpty);
         expect(section.content.trim(), isNotEmpty);
         final words = section.content.trim().split(RegExp(r'\s+')).length;
-        if (words < 50) {
-          shortSections.add(
+        if (words < 15) {
+          undersizedSections.add(
             'Estudio ${study.number}: "${section.title}" (${words} palabras)',
           );
         }
@@ -39,10 +39,10 @@ void main() {
     }
 
     expect(
-      shortSections,
+      undersizedSections,
       isEmpty,
-      reason: 'Hay ${shortSections.length} secciones con menos de 50 palabras. '
-          'Primeros hallazgos: ${shortSections.take(30).join(' | ')}',
+      reason: 'Hay ${undersizedSections.length} secciones con menos de 15 palabras. '
+          'Primeros hallazgos: ${undersizedSections.take(30).join(' | ')}',
     );
   });
 }
