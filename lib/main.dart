@@ -173,7 +173,8 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 
     final spans = <TextSpan>[];
     var cursor = 0;
-    final normalizedText = normalizeBibleBookNumbering(widget.text);\n    for (final match in _referencePattern.allMatches(normalizedText)) {
+    final normalizedText = normalizeBibleBookNumbering(widget.text);
+    for (final match in _referencePattern.allMatches(normalizedText)) {
       final prefix = match.group(1)!;
       final referenceStart = match.start + prefix.length;
       if (referenceStart > cursor) {
@@ -201,7 +202,7 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       ));
       cursor = match.end;
     }
-    if (cursor < widget.text.length) {
+    if (cursor < normalizedText.length) {
       spans.add(TextSpan(text: normalizedText.substring(cursor)));
     }
 
