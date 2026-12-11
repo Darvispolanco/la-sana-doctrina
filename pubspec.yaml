@@ -1,7 +1,7 @@
 name: la_sana_doctrina
 description: Aplicación educativa de estudios bíblicos y sana doctrina.
 publish_to: 'none'
-version: 0.1.1+1
+version: 0.1.4+1
 
 environment:
   sdk: '>=3.10.0 <4.0.0'
