@@ -25,9 +25,16 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
   static const _gold = Color(0xFFD5B46A);
 
   final FlutterTts _tts = FlutterTts();
+  final ScrollController _previewScrollController = ScrollController();
+  final GlobalKey _activeWordKey = GlobalKey();
+  final List<GlobalKey> _chunkKeys = [];
   List<String> _chunks = [];
   int _chunkIndex = 0;
   int _maxInputLength = 3000;
+  int _resumeOffset = 0;
+  int _currentWordStart = -1;
+  int _currentWordEnd = -1;
+  bool _starting = false;
   bool _paused = false;
   bool _stopped = false;
   bool _initialized = false;
@@ -82,13 +89,28 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
           });
         }
       });
+      _tts.setProgressHandler((String spokenText, int start, int end, String word) {
+        if (!mounted || _paused || _stopped || _chunkIndex >= _chunks.length) return;
+        final length = _chunks[_chunkIndex].length;
+        final safeStart = (_resumeOffset + start).clamp(0, length);
+        final safeEnd = (_resumeOffset + end).clamp(safeStart, length);
+        setState(() {
+          _currentWordStart = safeStart;
+          _currentWordEnd = safeEnd;
+        });
+        _scrollToActiveWord();
+      });
       _tts.setCompletionHandler(() {
         if (!mounted || _paused || _stopped) return;
         _chunkIndex++;
+        _resumeOffset = 0;
+        _currentWordStart = -1;
+        _currentWordEnd = -1;
         if (_chunkIndex >= _chunks.length) {
           setState(() => _status = _ReaderStatus.idle);
           _chunkIndex = 0;
           _chunks = [];
+          _chunkKeys.clear();
         } else {
           _speakCurrentChunk();
         }
@@ -138,11 +160,39 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
         .replaceAll(RegExp(r'\*\*(.*?)\*\*'), r'$1')
         .replaceAll(RegExp(r'(?<!\*)\*(?!\*)(.*?)\*(?!\*)'), r'$1')
         .replaceAll(RegExp(r'__(.*?)__'), r'$1')
-        .replaceAll(RegExp(r'`{1,3}'), '')
+        .replaceAll(RegExp(r'[\x60]{1,3}'), '')
         .replaceAll(RegExp(r'^\s*[-*+]\s+', multiLine: true), '')
         .replaceAll(RegExp(r'^\s*\d+[.)]\s+', multiLine: true), '')
         .replaceAll(RegExp(r'^\s*>\s?', multiLine: true), '')
         .replaceAll(RegExp(r'^\s*[-|: ]{3,}\s*$', multiLine: true), '')
+        .replaceAll(RegExp(r'\n{3,}'), '\n\n')
+        .replaceAll(r'\(', ' ')
+        .replaceAll(r'\)', ' ')
+        .replaceAll(r'\[', ' ')
+        .replaceAll(r'\]', ' ')
+        .replaceAll(r'\{', ' ')
+        .replaceAll(r'\}', ' ')
+        .replaceAll(r'\$', ' ')
+        .replaceAll(r'$', ' ')
+        .replaceAll(RegExp(r'\\[A-Za-z]+'), ' ')
+        .replaceAll(RegExp(r'[{}\[\]<>|^*_~]'), ' ')
+        .replaceAll('&', ' y ')
+        .replaceAll('α', ' alfa ')
+        .replaceAll('β', ' beta ')
+        .replaceAll('γ', ' gamma ')
+        .replaceAll('δ', ' delta ')
+        .replaceAll('π', ' pi ')
+        .replaceAll('σ', ' sigma ')
+        .replaceAll('ω', ' omega ')
+        .replaceAll('≈', ' aproximadamente ')
+        .replaceAll('≠', ' distinto de ')
+        .replaceAll('≤', ' menor o igual que ')
+        .replaceAll('≥', ' mayor o igual que ')
+        .replaceAll('→', ' lleva a ')
+        .replaceAll('×', ' por ')
+        .replaceAll('÷', ' dividido entre ')
+        .replaceAll(RegExp(r'[ \t]+'), ' ')
+        .replaceAll(RegExp(r' *\n *'), '\n')
         .replaceAll(RegExp(r'\n{3,}'), '\n\n')
         .trim();
   }
@@ -197,12 +247,20 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
   }
 
   Future<void> _startOrResume() async {
-    if (!_initialized) return;
+    if (!_initialized || _starting) return;
+    _starting = true;
+    try {
 
     if (_chunks.isEmpty || _status == _ReaderStatus.idle ||
         _status == _ReaderStatus.error) {
       _chunks = _splitForSpeech(widget.text);
       _chunkIndex = 0;
+      _resumeOffset = 0;
+      _currentWordStart = -1;
+      _currentWordEnd = -1;
+      _chunkKeys
+        ..clear()
+        ..addAll(List<GlobalKey>.generate(_chunks.length, (_) => GlobalKey()));
     }
     if (_chunks.isEmpty) {
       setState(() {
@@ -216,13 +274,21 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
     _stopped = false;
     _errorMessage = null;
     await _speakCurrentChunk();
+    } finally {
+      _starting = false;
+    }
   }
 
   Future<void> _speakCurrentChunk() async {
     if (_stopped || _paused || !mounted ||
         _chunkIndex >= _chunks.length) return;
     try {
-      await _tts.speak(_chunks[_chunkIndex]);
+      final chunk = _chunks[_chunkIndex];
+      final offset = _resumeOffset.clamp(0, chunk.length);
+      final tail = chunk.substring(offset);
+      final remaining = tail.trimLeft();
+      _resumeOffset = offset + tail.length - remaining.length;
+      await _tts.speak(remaining);
     } catch (error) {
       if (mounted) {
         setState(() {
@@ -235,6 +301,7 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
 
   Future<void> _pause() async {
     _paused = true;
+    if (_currentWordEnd >= 0) _resumeOffset = _currentWordEnd;
     try {
       await _tts.pause();
       if (mounted) setState(() => _status = _ReaderStatus.paused);
@@ -252,7 +319,11 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
     _stopped = true;
     _paused = false;
     _chunkIndex = 0;
+    _resumeOffset = 0;
+    _currentWordStart = -1;
+    _currentWordEnd = -1;
     _chunks = [];
+    _chunkKeys.clear();
     await _tts.stop();
     if (mounted) {
       setState(() {
@@ -271,8 +342,69 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
   @override
   void dispose() {
     _stopped = true;
+    _previewScrollController.dispose();
     _tts.stop();
     super.dispose();
+  }
+
+  void _scrollToActiveWord() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final target = _activeWordKey.currentContext ??
+          (_chunkIndex < _chunkKeys.length ? _chunkKeys[_chunkIndex].currentContext : null);
+      if (target == null) return;
+      Scrollable.ensureVisible(
+        target,
+        alignment: 0.38,
+        duration: const Duration(milliseconds: 220),
+        curve: Curves.easeOut,
+        alignmentPolicy: ScrollPositionAlignmentPolicy.explicit,
+      );
+    });
+  }
+
+  Widget _buildSpeechChunk(int index) {
+    final chunk = _chunks[index];
+    final active = index == _chunkIndex &&
+        (_status == _ReaderStatus.speaking || _status == _ReaderStatus.paused);
+    final spans = <InlineSpan>[];
+    if (active && _currentWordStart >= 0 &&
+        _currentWordEnd > _currentWordStart && _currentWordEnd <= chunk.length) {
+      spans.add(TextSpan(text: chunk.substring(0, _currentWordStart)));
+      spans.add(WidgetSpan(
+        alignment: PlaceholderAlignment.baseline,
+        baseline: TextBaseline.alphabetic,
+        child: Container(
+          key: _activeWordKey,
+          padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 1),
+          decoration: BoxDecoration(color: _gold, borderRadius: BorderRadius.circular(4)),
+          child: Text(
+            chunk.substring(_currentWordStart, _currentWordEnd),
+            style: const TextStyle(color: _navy, fontWeight: FontWeight.w800, fontSize: 14, height: 1.55),
+          ),
+        ),
+      ));
+      spans.add(TextSpan(text: chunk.substring(_currentWordEnd)));
+    } else {
+      spans.add(TextSpan(text: chunk));
+    }
+    return Container(
+      key: _chunkKeys[index],
+      width: double.infinity,
+      margin: const EdgeInsets.only(bottom: 8),
+      padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 7),
+      decoration: BoxDecoration(
+        color: active ? const Color(0xFFFFF3D2) : Colors.transparent,
+        borderRadius: BorderRadius.circular(8),
+        border: active ? Border.all(color: const Color(0xFFD5B46A)) : null,
+      ),
+      child: RichText(
+        text: TextSpan(
+          style: const TextStyle(color: Color(0xFF263445), fontSize: 14, height: 1.55),
+          children: spans,
+        ),
+      ),
+    );
   }
 
   @override
@@ -353,6 +485,32 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
                   style: const TextStyle(color: Colors.red, fontSize: 12),
                 ),
               ),
+            if (_chunks.isNotEmpty) ...[
+              const SizedBox(height: 8),
+              const Text(
+                'El texto avanza y resalta cada palabra mientras se reproduce',
+                style: TextStyle(color: Colors.black54, fontSize: 11),
+              ),
+              const SizedBox(height: 5),
+              Container(
+                height: 190,
+                width: double.infinity,
+                clipBehavior: Clip.antiAlias,
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  border: Border.all(color: const Color(0xFFE2D9C8)),
+                  borderRadius: BorderRadius.circular(9),
+                ),
+                child: SingleChildScrollView(
+                  controller: _previewScrollController,
+                  padding: const EdgeInsets.all(7),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: List<Widget>.generate(_chunks.length, _buildSpeechChunk),
+                  ),
+                ),
+              ),
+            ],
             if (isSpeaking || isPaused)
               Padding(
                 padding: const EdgeInsets.only(top: 6),
