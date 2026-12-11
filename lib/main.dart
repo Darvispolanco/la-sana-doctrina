@@ -70,7 +70,9 @@ String normalizeBibleBookNumbering(String value) {
   const numberedBooks =
       r'(Samuel|Reyes|Crónicas|Corintios|Tesalonicenses|Timoteo|Pedro|Juan)';
   final pattern = RegExp(
-    r'\b(primera|segundo|segunda|tercero|tercera|primero|1ª|1a|2ª|2a|3ª|3a)\s+(?:de\s+(?:los?\s+)?|a\s+los\s+)?' +
+    r'\b(primera|primero|segunda|segundo|tercera|tercero|1ª|1a|2ª|2a|3ª|3a)'
+    r'(?:\s+(?:carta|epístola|epistola))?'
+    r'\s+(?:(?:de|a)\s+(?:los?\s+)?)?' +
         numberedBooks +
         r'\b',
     caseSensitive: false,
