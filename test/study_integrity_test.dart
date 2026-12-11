@@ -13,6 +13,8 @@ void main() {
         .toSet();
     expect(titles, hasLength(150));
 
+    final shortSections = <String>[];
+
     for (final study in studyCatalog) {
       expect(study.number.trim(), isNotEmpty);
       expect(study.title.trim(), isNotEmpty);
@@ -25,14 +27,22 @@ void main() {
       for (final section in study.sections) {
         expect(section.title.trim(), isNotEmpty);
         expect(section.content.trim(), isNotEmpty);
-        expect(
-          section.content.trim().split(RegExp(r'\s+')).length,
-          greaterThanOrEqualTo(50),
-          reason: 'La sección "${section.title}" del estudio ${study.number} es demasiado breve para desarrollar su argumento.',
-        );
+        final words = section.content.trim().split(RegExp(r'\s+')).length;
+        if (words < 50) {
+          shortSections.add(
+            'Estudio ${study.number}: "${section.title}" (${words} palabras)',
+          );
+        }
         expect(section.references.trim(), isNotEmpty,
             reason: 'La sección "${section.title}" del estudio ${study.number} no tiene referencias.');
       }
     }
+
+    expect(
+      shortSections,
+      isEmpty,
+      reason: 'Hay ${shortSections.length} secciones con menos de 50 palabras. '
+          'Primeros hallazgos: ${shortSections.take(30).join(' | ')}',
+    );
   });
 }
