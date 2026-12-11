@@ -208,8 +208,8 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       ));
       cursor = match.end;
     }
-    if (cursor < widget.text.length) {
-      spans.add(TextSpan(text: widget.text.substring(cursor)));
+    if (cursor < normalizedText.length) {
+      spans.add(TextSpan(text: normalizedText.substring(cursor)));
     }
 
     return RichText(
