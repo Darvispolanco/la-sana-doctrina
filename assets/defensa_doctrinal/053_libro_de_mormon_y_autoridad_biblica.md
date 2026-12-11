@@ -45,7 +45,7 @@ El Libro de Mormón es una escritura oficial de los Santos de los Últimos Días
 - [The Book of Mormon and the Bible Are God’s Word](https://www.churchofjesuschrist.org/welcome/bible-book-of-mormon-word-of-god?lang=eng)
 - [Common Questions](https://www.churchofjesuschrist.org/welcome/common-questions?lang=eng)
 
-## 9. Contexto y evaluación de las afirmaciones oficiales
+## 8. Contexto y evaluación de las afirmaciones oficiales
 
 Para estudiar el Libro de Mormón es necesario distinguir su condición de texto religioso, su función dentro de la comunidad que lo recibe como escritura y las afirmaciones históricas sobre su origen. La Iglesia de Jesucristo de los Santos de los Últimos Días lo presenta como un testimonio adicional de Jesucristo y como parte de su canon. Esa descripción debe exponerse con exactitud antes de formular una crítica.
 
@@ -53,7 +53,7 @@ El examen puede organizarse en tres planos: **histórico**, que pregunta por el 
 
 No debe afirmarse que todos los miembros sostienen la misma opinión sobre cada cuestión histórica. Tampoco debe presentarse una objeción como demostrada sin explicar su evidencia. La honestidad intelectual fortalece la defensa doctrinal.
 
-## 10. Criterios bíblicos para evaluar una fuente religiosa
+## 9. Criterios bíblicos para evaluar una fuente religiosa
 
 **El evangelio apostólico (Gálatas 1:6-9).** Pablo advierte contra cualquier mensaje que altere el evangelio recibido. La autoridad que una comunidad atribuya a un documento no elimina la obligación de examinar su contenido.
 
@@ -63,13 +63,13 @@ No debe afirmarse que todos los miembros sostienen la misma opinión sobre cada 
 
 **La prueba de las enseñanzas (Hechos 17:10-12).** Los bereanos examinaron las Escrituras para comprobar lo que escuchaban. El ejemplo promueve una evaluación informada y constante.
 
-## 11. Diferenciar autoridad, utilidad y testimonio
+## 10. Diferenciar autoridad, utilidad y testimonio
 
 Un documento puede tener valor histórico sin ser inspirado; puede ayudar a comprender una comunidad sin tener autoridad doctrinal; y puede mencionar verdades bíblicas sin que todas sus afirmaciones sean correctas. Por eso, no basta con preguntar si un texto habla de Dios o de Jesucristo. Hay que examinar sus afirmaciones sobre la naturaleza divina, la persona de Cristo, la salvación y la autoridad final.
 
 La tradición trinitaria sostiene que la Biblia es la norma para evaluar toda enseñanza cristiana. La consulta de fuentes oficiales de otra comunidad es necesaria para representarla con justicia, pero esas fuentes no reemplazan el examen bíblico.
 
-## 12. Guía de diálogo y estudio
+## 11. Guía de diálogo y estudio
 
 1. Identificar la afirmación exacta que se está discutiendo.
 2. Consultar el texto oficial y leerlo en su contexto.
@@ -78,7 +78,7 @@ La tradición trinitaria sostiene que la Biblia es la norma para evaluar toda en
 5. Evitar burlas, generalizaciones y acusaciones que no puedan demostrarse.
 6. Explicar positivamente la fe trinitaria, no limitarse a enumerar desacuerdos.
 
-## 13. Preguntas de profundización
+## 12. Preguntas de profundización
 
 1. ¿Por qué se debe presentar con exactitud la posición oficial de una comunidad?
 2. ¿Qué diferencia existe entre valor histórico y autoridad inspirada?
@@ -87,31 +87,31 @@ La tradición trinitaria sostiene que la Biblia es la norma para evaluar toda en
 5. ¿Qué método permite comparar una fuente religiosa con la Biblia sin caricaturizarla?
 
 
-## 14. La autoridad de una revelación adicional
+## 13. La autoridad de una revelación adicional
 
 La afirmación de que un documento es una escritura adicional debe examinarse con criterios claros. La pregunta no es solamente si contiene referencias a Dios o a Jesucristo, sino qué autoridad reclama, cómo se relaciona con el evangelio apostólico y si introduce enseñanzas incompatibles con el testimonio bíblico. Gálatas 1:6-9 establece que el evangelio recibido por los apóstoles no puede ser reemplazado por un mensaje diferente, aunque quien lo anuncie invoque una autoridad extraordinaria. Judas 3 habla de la fe entregada una vez a los santos, y 2 Timoteo 3:14-17 destaca la inspiración y utilidad de las Escrituras para enseñar, corregir e instruir. Estos textos deben estudiarse en su contexto y no utilizarse como eslóganes desconectados de su argumento.
 
 La suficiencia de la Escritura no prohíbe investigar documentos históricos, leer comentarios o consultar fuentes de otras comunidades. Significa que ninguna autoridad humana puede corregir el evangelio ni colocarse por encima de la revelación que Dios ha dado. La investigación histórica puede ayudar a conocer el origen de una comunidad y el desarrollo de sus creencias, pero no convierte automáticamente sus documentos en norma para la iglesia. De igual manera, una fuente oficial es necesaria para representar con justicia lo que una comunidad enseña, aunque su carácter oficial no demuestre por sí mismo que sus afirmaciones sean bíblicamente correctas. Es indispensable distinguir entre autoridad institucional, valor histórico y autoridad inspirada.
 
-## 15. Cómo comparar el Libro de Mormón con el testimonio bíblico
+## 14. Cómo comparar el Libro de Mormón con el testimonio bíblico
 
 La comparación debe realizarse de manera temática y verificable. Primero se identifica qué afirma el texto sobre Dios, Jesucristo, el Espíritu Santo, el pecado, la salvación y la autoridad religiosa. Después se localizan los pasajes bíblicos que tratan esos mismos asuntos y se leen en su contexto. No es suficiente encontrar una frase semejante en ambos documentos; hay que observar si utilizan los términos de la misma manera y si sus afirmaciones conducen a conclusiones compatibles. Una obra puede mencionar a Jesucristo y, sin embargo, presentar una comprensión diferente de su naturaleza, de su relación con el Padre o de la obra salvadora.
 
 Juan 1:1-18, Colosenses 1:15-20 y Hebreos 1:1-12 son pasajes importantes para examinar la identidad del Hijo. Mateo 3:16-17, Mateo 28:19 y 2 Corintios 13:14 contribuyen al estudio de la relación entre el Padre, el Hijo y el Espíritu. Romanos 3:21-26 y Efesios 2:1-10 permiten considerar la gracia y la justificación. Estos pasajes no deben utilizarse para afirmar que toda diferencia entre dos tradiciones se resuelve con una cita aislada. El estudiante debe definir los términos, comparar el argumento completo y señalar con precisión dónde existe coincidencia y dónde aparece una divergencia doctrinal.
 
-## 16. La doctrina de Dios y la necesidad de definir los términos
+## 15. La doctrina de Dios y la necesidad de definir los términos
 
 Al comparar la enseñanza de los Santos de los Últimos Días con la doctrina trinitaria histórica, es importante reconocer que ambas tradiciones utilizan vocabulario relacionado con el Padre, Jesucristo y el Espíritu Santo, pero no necesariamente atribuyen el mismo significado a esos términos. La doctrina trinitaria confiesa un solo Dios en una esencia divina y tres personas distintas, coeternas y plenamente divinas. La enseñanza oficial de los Santos de los Últimos Días utiliza la categoría de la Deidad o Godhead y distingue al Padre, al Hijo y al Espíritu Santo de una manera diferente a la formulación nicena. Por eso, no basta con observar que ambas tradiciones mencionan a los tres; es necesario preguntar qué entiende cada una por unidad divina, persona, naturaleza y relación.
 
 La comparación debe evitar caricaturas. Se deben consultar las fuentes oficiales actuales de la comunidad, identificar las afirmaciones que realmente aparecen en ellas y luego contrastarlas con el testimonio bíblico. Cuando se formula una objeción, hay que explicar el texto y el razonamiento que la sustentan, sin atribuir a cada miembro un conocimiento idéntico de la teología institucional. La defensa trinitaria puede exponer la confesión de un solo Dios, la deidad eterna del Hijo y la divinidad personal del Espíritu sin ridiculizar a quienes sostienen otra comprensión. La precisión conceptual y el respeto personal son compatibles con una convicción doctrinal firme.
 
-## 17. Un método responsable para evaluar documentos religiosos
+## 16. Un método responsable para evaluar documentos religiosos
 
 Un método de estudio útil comienza por identificar el propósito, el origen y la autoridad que el propio documento reclama. Después se revisa su historia de transmisión, se distinguen las afirmaciones históricas de las doctrinales y se comparan sus enseñanzas con los pasajes bíblicos relevantes. Las afirmaciones sobre el origen de un texto deben tratarse como cuestiones históricas que requieren evidencia, no como hechos demostrados por repetición. Las afirmaciones teológicas deben evaluarse por su contenido y por su coherencia con el evangelio apostólico. Si la información disponible no permite llegar a una conclusión, es mejor reconocer el límite que exagerar la certeza.
 
 Hechos 17:11 presenta a los bereanos examinando las Escrituras para comprobar lo que escuchaban. Primera de Juan 4:1 exhorta a probar los espíritus, y 1 Tesalonicenses 5:21 llama a examinarlo todo y retener lo bueno. Estos textos promueven una actitud de discernimiento que incluye escuchar, investigar y contrastar. La iglesia no debe temer las preguntas honestas ni responder con ataques personales. La meta es que el creyente conozca mejor la Escritura, comprenda las diferencias doctrinales y pueda explicar su fe con claridad, mansedumbre y fundamento bíblico.
 
 
-## 8. Referencias bíblicas
+## 17. Referencias bíblicas
 
 Mateo 28:18-20; Juan 1:1-18; Hechos 17:11; 1 Corintios 8:4-6; Gálatas 1:6-9; Colosenses 2:8-10; 2 Timoteo 3:14-17; Judas 3; 1 Juan 4:1-6.
