@@ -53,6 +53,19 @@ void main() {
     }
   });
 
+  test('todas las entradas base visibles resuelven un contexto editorial', () {
+    final baseTerms = dictionaryTerms.where((entry) => entry.context.trim().isEmpty);
+    expect(baseTerms, isNotEmpty);
+    for (final entry in baseTerms) {
+      final context = baseDictionaryContexts[entry.term];
+      expect(
+        context?.trim().isNotEmpty,
+        isTrue,
+        reason: 'El término "${entry.term}" no tiene contexto editorial asociado.',
+      );
+    }
+  });
+
   test('el diccionario visible integra sus colecciones sin duplicados', () {
     final visibleTerms = dictionaryTerms.map((entry) => normalizeTerm(entry.term)).toList();
     expect(visibleTerms, isNotEmpty);
