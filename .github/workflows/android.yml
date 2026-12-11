@@ -214,18 +214,20 @@ jobs:
           retention-days: 14
 
       - name: Audit Bible references against the integrated RV1909
+        if: always()
         run: python3 scripts/validate_bible_references.py --strict
 
       - name: Audit exegesis corpus coverage across Studies and Defense
+        if: always()
         run: python3 scripts/audit_exegesis_coverage.py
       - name: Export complete exegesis coverage inventory
-        if: success()
+        if: always()
         run: |
           mkdir -p build
           python3 scripts/audit_exegesis_coverage.py --json > build/exegesis-coverage-report.json
 
       - name: Upload complete exegesis coverage inventory
-        if: success()
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: exegesis-coverage-${{ github.run_number }}
