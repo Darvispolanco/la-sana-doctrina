@@ -190,10 +190,13 @@ jobs:
         run: dart run scripts/export_content.dart
 
       - name: Validate Python content audit scripts
-        run: python3 -m py_compile scripts/validate_bible_references.py scripts/audit_exegesis_coverage.py
+        run: python3 -m py_compile scripts/validate_bible_references.py scripts/audit_exegesis_coverage.py scripts/audit_content_quality.py
 
       - name: Test exegesis coverage scope matching
         run: python3 -m unittest scripts/test_audit_exegesis_coverage.py
+
+      - name: Test Dart string parsing in content quality audit
+        run: python3 -m unittest scripts/test_audit_content_quality.py
 
       - name: Audit content quality structure and editorial warnings
         run: python3 scripts/audit_content_quality.py --strict
