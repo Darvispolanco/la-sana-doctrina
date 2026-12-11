@@ -86,7 +86,7 @@ Colosenses 1:21-23 une la reconciliación realizada por Cristo con el llamado a 
 
 La seguridad bíblica descansa en la fidelidad de Dios y en la suficiencia de Cristo. Por eso produce gratitud y obediencia, no orgullo ni indiferencia.
 
-## 10. Preguntas y respuestas
+## 12. Preguntas y respuestas
 
 **¿Las obras salvan?** No son el fundamento de la justificación. Efesios 2:8-10 enseña que somos salvos por gracia y creados para buenas obras.
 
@@ -100,10 +100,10 @@ La seguridad bíblica descansa en la fidelidad de Dios y en la suficiencia de Cr
 
 **¿La seguridad en Cristo elimina la perseverancia?** No. La confianza en la fidelidad de Dios sostiene una vida de fe y obediencia (Jn 10:27-30; Ro 8:31-39).
 
-## 11. Síntesis doctrinal
+## 13. Síntesis doctrinal
 
 La salvación tiene su origen en la gracia y misericordia de Dios, se recibe mediante la fe en Jesucristo y produce una vida de arrepentimiento y obediencia por la obra del Espíritu. Las buenas obras no compran la salvación; son su fruto visible. El Padre, el Hijo y el Espíritu actúan en una sola obra salvadora.
 
-## 12. Referencias bíblicas
+## 14. Referencias bíblicas
 
 Juan 3:16-18; Juan 10:27-30; Juan 15:1-10; Hechos 2:37-41; Romanos 3:9-26; Romanos 6:1-14; Romanos 8:31-39; Romanos 10:9-17; Gálatas 4:4-7; Gálatas 5:6, 16-25; Efesios 1:3-14; Efesios 2:1-10; Tito 3:4-7; Santiago 2:14-26.; Romanos 5:1-2; Romanos 6:11-14; Romanos 8:14-17; Hebreos 10:19-25; Colosenses 1:21-23
