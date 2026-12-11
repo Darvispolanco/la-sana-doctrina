@@ -42,16 +42,21 @@ def audit_studies() -> dict:
             end = block.find("StudySection(", section_match.end())
             section = block[section_match.start():end if end >= 0 else len(block)]
             title = re.search(r"title:\s*'([^']+)'", section)
-            content = re.search(r"content:\s*'''(.*?)'''", section, re.S)
-            references = re.search(r"references:\s*'([^']*)'", section)
-            if not title or not content or not content.group(1).strip() or not references or not references.group(1).strip():
+            dart_string = r"(?:'''(.*?)'''|'((?:\\.|[^'\\])*)')"
+            content = re.search(r"content:\s*" + dart_string, section, re.S)
+            references = re.search(r"references:\s*" + dart_string, section, re.S)
+            content_text = (content.group(1) if content and content.group(1) is not None
+                            else content.group(2) if content else "")
+            references_text = (references.group(1) if references and references.group(1) is not None
+                               else references.group(2) if references else "")
+            if not title or not content_text.strip() or not references_text.strip():
                 missing_fields.append(f"{study_id}: sección incompleta")
                 continue
             heading = title.group(1).strip()
             title_groups[norm(re.sub(r"^\d+\.\s*", "", heading))].append(
                 {"study": study_id, "study_title": study_title, "section": heading}
             )
-            words = word_count(content.group(1))
+            words = word_count(content_text)
             if words < 80:
                 short_sections.append({"study": study_id, "title": heading, "words": words})
     repeated = [
@@ -92,7 +97,10 @@ def audit_defense() -> dict:
                 "id": entry["id"], "file": entry["file"],
                 "numbers": numbers,
             })
-        if not re.search(r"^##\s+.*referencias", content, re.I | re.M):
+        if not re.search(
+            r"^#{1,6}\s+.*(?:referencias|pasajes bíblicos|textos bíblicos|bibliografía|fuentes históricas)",
+            content, re.I | re.M,
+        ):
             missing_bibliography.append(entry["id"])
         if word_count(content) < 450:
             short_docs.append({"id": entry["id"], "words": word_count(content)})
