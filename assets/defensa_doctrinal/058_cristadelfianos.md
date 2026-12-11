@@ -108,6 +108,6 @@ Al dialogar sobre la identidad de Cristo y el Espíritu, es útil comenzar por u
 La aplicación pastoral requiere respeto por las personas y firmeza respecto a las ideas. No se debe asumir que todos los miembros de una comunidad conocen o sostienen cada formulación de sus documentos oficiales. Tampoco se debe ocultar una diferencia doctrinal por temor al diálogo. Una conversación honesta define los términos, escucha la explicación del interlocutor, lee los textos completos y reconoce cuando una cuestión necesita más estudio. La meta no es ganar una disputa, sino comunicar fielmente quién es el Hijo, quién es el Espíritu y cómo la Escritura mantiene la confesión de un solo Dios.
 
 
-## 10. Referencias bíblicas
+## 19. Referencias bíblicas
 
 Deuteronomio 6:4; Juan 1:1-18; Juan 14:16-26; Juan 17:1-5; Juan 20:24-29; Hechos 13:1-4; Romanos 8:26-27; 1 Corintios 8:4-6; 1 Corintios 12:4-11; Colosenses 1:15-20; Hebreos 1:1-12; Hebreos 2:14-18.
