@@ -109,12 +109,16 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     final source = widget.contextText.trim();
     if (source.isEmpty) return '';
 
-    final normalizedSource = normalizeBibleBookNumbering(source);\n    final index = normalizedSource.toLowerCase().indexOf(\n      normalizeBibleBookNumbering(reference).toLowerCase(),\n    );
+    final normalizedSource = normalizeBibleBookNumbering(source);
+    final normalizedReference = normalizeBibleBookNumbering(reference);
+    final index = normalizedSource.toLowerCase().indexOf(
+      normalizedReference.toLowerCase(),
+    );
     if (index < 0) return '';
 
     final paragraphBreak = RegExp(r'\n\s*\n');
     var start = 0;
-    var end = source.length;
+    var end = normalizedSource.length;
     for (final match in paragraphBreak.allMatches(normalizedSource)) {
       if (match.end <= index) {
         start = match.end;
@@ -138,8 +142,8 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       final expandedStart = sentenceStarts[firstSentence];
       final expandedEnd = lastSentence + 1 < sentenceStarts.length
           ? sentenceStarts[lastSentence + 1]
-          : source.length;
-      context = source.substring(expandedStart, expandedEnd).trim();
+          : normalizedSource.length;
+      context = normalizedSource.substring(expandedStart, expandedEnd).trim();
     }
 
     if (context.length > 2200) {
