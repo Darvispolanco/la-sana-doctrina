@@ -145,155 +145,31 @@ class AppUpdateService {
     }
   }
 
-  static const _downloadMetaPrefix = 'resumable_apk_download_';
-  static Future<void>? _activeDownload;
-  static int? _activeDownloadId;
-
   static Future<int> enqueueBackgroundDownload(AppUpdateInfo update) async {
-    if (!Platform.isAndroid) throw UnsupportedError('La descarga está disponible en Android.');
+    if (!Platform.isAndroid) {
+      throw UnsupportedError('La descarga está disponible en Android.');
+    }
+
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString(_updateInfoKey, jsonEncode(update.toJson()));
-    await prefs.setInt(_downloadIdKey, update.buildNumber);
-    _startResumableDownload(update, update.buildNumber);
-    return update.buildNumber;
-  }
 
-  static void _startResumableDownload(AppUpdateInfo update, int id) {
-    if (_activeDownloadId == id && _activeDownload != null) return;
-    _activeDownloadId = id;
-    final task = _runResumableDownload(update);
-    _activeDownload = task;
-    unawaited(task.whenComplete(() {
-      if (_activeDownloadId == id) {
-        _activeDownloadId = null;
-        _activeDownload = null;
-      }
-    }));
-  }
-
-  static Future<void> _runResumableDownload(AppUpdateInfo update, {bool forceFresh = false}) async {
-    final support = await getApplicationSupportDirectory();
-    final directory = Directory('${support.path}/updates');
-    await directory.create(recursive: true);
-    final part = File('${directory.path}/LaSanaDoctrina-update-${update.buildNumber}.apk.part');
-    final prefs = await SharedPreferences.getInstance();
-    final metaKey = '$_downloadMetaPrefix${update.buildNumber}';
-    Map<String, dynamic> meta = {};
-    final rawMeta = prefs.getString(metaKey);
-    if (rawMeta != null) {
-      try { meta = jsonDecode(rawMeta) as Map<String, dynamic>; } catch (_) {}
+    // DownloadManager pertenece a Android: continúa aunque Flutter se cierre
+    // y gestiona reintentos/pausas de red sin depender del proceso de la app.
+    final downloadId = await _channel.invokeMethod<int>(
+      'enqueueDownload',
+      {
+        'url': update.apkUrl.toString(),
+        'filename': 'LaSanaDoctrina-update-${update.buildNumber}.apk',
+      },
+    );
+    if (downloadId == null || downloadId <= 0) {
+      throw const PlatformException(
+        code: 'DOWNLOAD_ID_MISSING',
+        message: 'Android no devolvió un identificador de descarga válido.',
+      );
     }
-
-    if (forceFresh) {
-      if (await part.exists()) await part.delete();
-      await prefs.remove(metaKey);
-      await prefs.remove('${metaKey}_complete');
-      meta = {};
-    }
-    var offset = await part.exists() ? await part.length() : 0;
-    final previousTotal = (meta['totalBytes'] as num?)?.toInt() ?? 0;
-    if (offset > 0 && previousTotal > 0 && offset == previousTotal) {
-      await prefs.setBool('${metaKey}_complete', true);
-      return;
-    }
-    if (offset > _maxApkBytes || (previousTotal > 0 && offset > previousTotal)) {
-      if (await part.exists()) await part.delete();
-      offset = 0;
-      meta = {};
-    }
-
-    final client = HttpClient()..connectionTimeout = const Duration(seconds: 20);
-    try {
-      final request = await client.getUrl(update.apkUrl);
-      request.headers
-        ..set(HttpHeaders.userAgentHeader, 'LaSanaDoctrina-App-Updater')
-        ..set(HttpHeaders.acceptEncodingHeader, 'identity');
-      if (offset > 0) {
-        request.headers.set(HttpHeaders.rangeHeader, 'bytes=$offset-');
-        final validator = (meta['etag'] as String?) ?? (meta['lastModified'] as String?);
-        if (validator != null && validator.isNotEmpty) {
-          request.headers.set(HttpHeaders.ifRangeHeader, validator);
-        }
-      }
-      final response = await request.close().timeout(const Duration(seconds: 45));
-      if (response.statusCode == HttpStatus.requestedRangeNotSatisfiable) {
-        await response.drain();
-        if (!forceFresh) {
-          if (await part.exists()) await part.delete();
-          await prefs.remove(metaKey);
-          await prefs.remove('${metaKey}_complete');
-          await _runResumableDownload(update, forceFresh: true);
-          return;
-        }
-        throw const HttpException('El servidor rechazó el rango incluso tras reiniciar la descarga.');
-      }
-      if (response.statusCode != HttpStatus.ok &&
-          response.statusCode != HttpStatus.partialContent) {
-        throw HttpException('El servidor respondió ${response.statusCode} al descargar el APK.');
-      }
-
-      // Un 200 tras solicitar Range significa que el servidor ignoró el rango
-      // o que If-Range detectó un recurso cambiado: se reinicia el archivo.
-      if (offset > 0 && response.statusCode == HttpStatus.ok) {
-        offset = 0;
-        meta = {};
-      }
-
-      var total = response.contentLength;
-      if (response.statusCode == HttpStatus.partialContent) {
-        final header = response.headers.value(HttpHeaders.contentRangeHeader);
-        final match = header == null ? null : RegExp(r'^bytes\s+(\d+)-(\d+)/(\d+)$').firstMatch(header);
-        if (match == null || int.parse(match.group(1)!) != offset) {
-          await response.drain();
-          if (!forceFresh) {
-            if (await part.exists()) await part.delete();
-            await prefs.remove(metaKey);
-            await prefs.remove('${metaKey}_complete');
-            await _runResumableDownload(update, forceFresh: true);
-            return;
-          }
-          throw const HttpException('El servidor devolvió un rango de bytes incorrecto incluso desde cero.');
-        }
-        total = int.parse(match.group(3)!);
-      }
-      if (total <= 0 || total > _maxApkBytes) {
-        throw const HttpException('El servidor no informó un tamaño válido para el APK.');
-      }
-
-      final etag = response.headers.value(HttpHeaders.etagHeader);
-      final modified = response.headers.value(HttpHeaders.lastModifiedHeader);
-      meta = {
-        'totalBytes': total,
-        if (etag != null) 'etag': etag,
-        if (modified != null) 'lastModified': modified,
-        'buildNumber': update.buildNumber,
-      };
-      await prefs.setString(metaKey, jsonEncode(meta));
-
-      final sink = part.openWrite(mode: offset > 0 ? FileMode.writeOnlyAppend : FileMode.write);
-      try {
-        await for (final chunk in response) {
-          sink.add(chunk);
-          await sink.flush();
-          final currentLength = await part.length();
-          if (currentLength > total || currentLength > _maxApkBytes) {
-            throw const HttpException('La descarga superó el tamaño anunciado por el servidor.');
-          }
-        }
-      } finally {
-        await sink.close();
-      }
-
-      final downloaded = await part.length();
-      if (downloaded != total) {
-        throw HttpException('Descarga interrumpida: se conservaron $downloaded de $total bytes para reanudar.');
-      }
-      await prefs.setBool('${metaKey}_complete', true);
-    } catch (error) {
-      debugPrint('Descarga detenida; se conserva el fragmento para reanudar: $error');
-    } finally {
-      client.close(force: true);
-    }
+    await prefs.setInt(_downloadIdKey, downloadId);
+    return downloadId;
   }
 
   static Future<PendingAppDownload?> readPendingDownload() async {
@@ -314,31 +190,12 @@ class AppUpdateService {
   }
 
   static Future<Map<String, dynamic>> queryBackgroundDownload(int id) async {
-    final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString(_updateInfoKey);
-    if (raw == null) return const {'status': 'missing'};
-    final update = AppUpdateInfo.fromJson(jsonDecode(raw) as Map<String, dynamic>);
-    final support = await getApplicationSupportDirectory();
-    final part = File('${support.path}/updates/LaSanaDoctrina-update-${update.buildNumber}.apk.part');
-    final metaKey = '$_downloadMetaPrefix${update.buildNumber}';
-    Map<String, dynamic> meta = {};
-    final rawMeta = prefs.getString(metaKey);
-    if (rawMeta != null) {
-      try { meta = jsonDecode(rawMeta) as Map<String, dynamic>; } catch (_) {}
-    }
-    final received = await part.exists() ? await part.length() : 0;
-    final total = (meta['totalBytes'] as num?)?.toInt() ?? 0;
-    final complete = prefs.getBool('${metaKey}_complete') == true;
-    if (complete && received > 0 && received == total) {
-      return {'status': 'complete', 'bytesDownloaded': received, 'totalBytes': total, 'path': part.path};
-    }
-    final running = _activeDownloadId == id && _activeDownload != null;
-    return {
-      'status': running ? 'running' : ((received > 0 || rawMeta != null) ? 'paused' : 'missing'),
-      'bytesDownloaded': received,
-      'totalBytes': total,
-      'path': part.path,
-    };
+    if (!Platform.isAndroid) return const {'status': 'missing'};
+    final status = await _channel.invokeMapMethod<String, dynamic>(
+      'queryDownload',
+      {'id': id},
+    );
+    return status ?? const {'status': 'missing'};
   }
 
   static Future<File> verifyDownloadedApk(
@@ -403,36 +260,69 @@ class AppUpdateService {
     }
   }
 
-  /// Continúa el mismo archivo parcial desde el byte ya guardado.
-  static Future<int> restartBackgroundDownload(AppUpdateInfo update, int previousDownloadId) async {
+  /// DownloadManager conserva la tarea nativa y reanuda automáticamente
+  /// cuando vuelve la conectividad. No se crea una segunda descarga duplicada.
+  static Future<int> restartBackgroundDownload(
+    AppUpdateInfo update,
+    int previousDownloadId,
+  ) async {
     final prefs = await SharedPreferences.getInstance();
-    await prefs.setString(_updateInfoKey, jsonEncode(update.toJson()));
-    await prefs.setInt(_downloadIdKey, update.buildNumber);
-    _startResumableDownload(update, update.buildNumber);
-    return update.buildNumber;
+    final current = await queryBackgroundDownload(previousDownloadId);
+    final state = current['status'] as String? ?? 'missing';
+
+    if (state == 'running' ||
+        state == 'pending' ||
+        state == 'paused' ||
+        state == 'complete') {
+      await prefs.setString(_updateInfoKey, jsonEncode(update.toJson()));
+      await prefs.setInt(_downloadIdKey, previousDownloadId);
+      return previousDownloadId;
+    }
+
+    await _channel.invokeMethod<void>(
+      'removeDownload',
+      {'id': previousDownloadId},
+    );
+    return enqueueBackgroundDownload(update);
   }
 
   static Future<void> clearPendingDownload({int? downloadId}) async {
     final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString(_updateInfoKey);
-    if (raw != null) {
+    final nativeId = downloadId ?? prefs.getInt(_downloadIdKey);
+    if (nativeId != null && Platform.isAndroid) {
       try {
-        final update = AppUpdateInfo.fromJson(jsonDecode(raw) as Map<String, dynamic>);
-        final support = await getApplicationSupportDirectory();
-        final part = File('${support.path}/updates/LaSanaDoctrina-update-${update.buildNumber}.apk.part');
-        if (await part.exists()) await part.delete();
-        final metaKey = '$_downloadMetaPrefix${update.buildNumber}';
-        await prefs.remove(metaKey);
-        await prefs.remove('${metaKey}_complete');
-      } catch (_) {}
+        await _channel.invokeMethod<void>(
+          'removeDownload',
+          {'id': nativeId},
+        );
+      } catch (error) {
+        debugPrint('No se pudo limpiar la tarea de DownloadManager: $error');
+      }
     }
+
     final savedPath = prefs.getString(_verifiedApkPathKey);
-    if (savedPath != null) {
+    if (savedPath != null && savedPath.isNotEmpty) {
       try {
         final savedApk = File(savedPath);
         if (await savedApk.exists()) await savedApk.delete();
       } catch (_) {}
     }
+
+    // Limpia también fragmentos creados por versiones anteriores del actualizador.
+    final raw = prefs.getString(_updateInfoKey);
+    if (raw != null) {
+      try {
+        final update = AppUpdateInfo.fromJson(
+          jsonDecode(raw) as Map<String, dynamic>,
+        );
+        final support = await getApplicationSupportDirectory();
+        final legacyPart = File(
+          '${support.path}/updates/LaSanaDoctrina-update-${update.buildNumber}.apk.part',
+        );
+        if (await legacyPart.exists()) await legacyPart.delete();
+      } catch (_) {}
+    }
+
     await prefs.remove(_updateInfoKey);
     await prefs.remove(_downloadIdKey);
     await prefs.remove(_verifiedApkPathKey);
