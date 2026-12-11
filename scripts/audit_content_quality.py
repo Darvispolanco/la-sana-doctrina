@@ -19,7 +19,15 @@ def norm(value: str) -> str:
 
 
 def word_count(value: str) -> int:
-    return len(re.findall(r"\S+", value))
+    return len(re.findall(r"\\S+", value))
+
+
+# Dart admite cadenas simples/dobles y formas triples de ambas.
+DART_STRING = r'''(?:\x27\x27\x27(.*?)\x27\x27\x27|\x22\x22\x22(.*?)\x22\x22\x22|\x27((?:\\\\.|[^\x27\\\\])*)\x27|\x22((?:\\\\.|[^\x22\\\\])*)\x22)'''
+
+
+def dart_string_value(match: re.Match[str]) -> str:
+    return next((group for group in match.groups() if group is not None), "")
 
 
 def audit_studies() -> dict:
@@ -52,7 +60,7 @@ def audit_studies() -> dict:
             if not title or not content_text.strip() or not references_text.strip():
                 missing_fields.append(f"{study_id}: sección incompleta")
                 continue
-            heading = title.group(1).strip()
+            heading = dart_string_value(title).strip()
             title_groups[norm(re.sub(r"^\d+\.\s*", "", heading))].append(
                 {"study": study_id, "study_title": study_title, "section": heading}
             )
