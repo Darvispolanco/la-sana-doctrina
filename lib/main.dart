@@ -82,7 +82,10 @@ String normalizeBibleBookNumbering(String value) {
         : (ordinal.startsWith('2') || ordinal.startsWith('seg'))
             ? '2'
             : '3';
-    final book = match.group(2)!;\n    final canonicalBook =\n        '${book[0].toUpperCase()}${book.substring(1).toLowerCase()}';\n    return '$number $canonicalBook';
+    final book = match.group(2)!;
+    final canonicalBook =
+        '${book[0].toUpperCase()}${book.substring(1).toLowerCase()}';
+    return '$number $canonicalBook';
   });
 }
 
