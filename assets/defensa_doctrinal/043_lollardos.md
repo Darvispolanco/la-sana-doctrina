@@ -88,6 +88,6 @@ El examen de la Cena no debe reducirse a una disputa terminológica que ignore s
 
 La predicación pública tiene como finalidad anunciar la Palabra y formar discípulos, no convertir al predicador en centro de la comunidad. Mateo 28:18-20 vincula la autoridad de Jesús con la misión de hacer discípulos, bautizarlos y enseñarles a guardar todo lo que Él mandó. La enseñanza no termina cuando una persona repite una fórmula; debe conducir a obediencia y madurez. Efesios 4:11-16 presenta los ministerios como dones para capacitar a los santos y edificar el cuerpo, hasta alcanzar unidad y estabilidad doctrinal. Por tanto, el ministerio de enseñanza debe fortalecer a la congregación, no crear dependencia absoluta de un dirigente. La iglesia necesita predicadores fieles, pero también debe cultivar la lectura bíblica, el discernimiento y la responsabilidad mutua. Una comunidad madura no desprecia a sus maestros ni los considera infalibles: recibe la enseñanza, la examina y procura vivirla.
 
-## 7. Referencias bíblicas
+## 14. Referencias bíblicas
 
 Mateo 28:18-20; Lucas 22:14-20; Hechos 17:11; 1 Corintios 10:16-17; 1 Corintios 11:23-29; Efesios 4:11-16; 2 Timoteo 3:14-17; 2 Timoteo 4:1-5; 1 Pedro 5:1-4.
