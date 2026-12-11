@@ -110,6 +110,6 @@ También es importante reconocer las coincidencias reales. Cuando una persona ad
 La finalidad de estas preguntas es delimitar el tema antes de formular una conclusión. Una evaluación responsable evita etiquetas generales, reconoce la evidencia histórica y bíblica y permite que cada afirmación sea examinada en su contexto.
 
 
-## 8. Referencias bíblicas
+## 17. Referencias bíblicas
 
 Deuteronomio 6:4; Mateo 3:16-17; Mateo 28:18-20; Juan 1:1-18; Hechos 5:3-4; 1 Corintios 8:4-6; 2 Corintios 13:14; Efesios 4:4-6; 1 Pedro 1:1-2.
