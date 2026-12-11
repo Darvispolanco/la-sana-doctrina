@@ -32,4 +32,18 @@ void main() {
     expect(find.textContaining('resultados de'), findsOneWidget);
     expect(find.textContaining('0 resultados de'), findsNothing);
   });
+  testWidgets('los términos del diccionario se muestran en negrita y con contraste legible',
+      (tester) async {
+    await tester.pumpWidget(const MaterialApp(home: Scaffold(body: DiccionarioTab())));
+    await tester.pumpAndSettle();
+
+    final tile = find.byType(ExpansionTile).first;
+    final title = tester.widget<Text>(
+      find.descendant(of: tile, matching: find.byType(Text)).first,
+    );
+
+    expect(title.style?.fontWeight, FontWeight.w800);
+    expect(title.style?.color, const Color(0xFF14243A));
+  });
+
 }
