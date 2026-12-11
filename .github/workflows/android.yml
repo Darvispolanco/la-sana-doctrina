@@ -195,6 +195,24 @@ jobs:
       - name: Test exegesis coverage scope matching
         run: python3 -m unittest scripts/test_audit_exegesis_coverage.py
 
+      - name: Audit content quality structure and editorial warnings
+        run: python3 scripts/audit_content_quality.py --strict
+
+      - name: Export content quality report
+        if: success()
+        run: |
+          mkdir -p build
+          python3 scripts/audit_content_quality.py --json > build/content-quality-report.json
+
+      - name: Upload content quality report
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-quality-${{ github.run_number }}
+          path: build/content-quality-report.json
+          if-no-files-found: error
+          retention-days: 14
+
       - name: Audit Bible references against the integrated RV1909
         run: python3 scripts/validate_bible_references.py --strict
 
