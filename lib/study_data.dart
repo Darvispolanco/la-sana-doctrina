@@ -15115,7 +15115,7 @@ Study(
       title: '1. La trascendencia distingue al Creador de la creación',
       content:
           'La trascendencia significa que Dios existe por encima de todo lo creado y no depende del universo para ser. Génesis presenta a Dios como Creador, mientras que Hechos enseña que no habita en templos hechos por manos humanas ni necesita servicio como si le faltara algo. Isaías recuerda que sus pensamientos superan los nuestros; esa diferencia no vuelve irracional su revelación, sino que muestra la grandeza de su sabiduría. Dios no es una criatura superior ni una parte del cosmos: es el Señor eterno de todo cuanto existe.',
-      references: 'Génesis 1:1; Isaías 55:8-9; Salmos 113:4-6; Hechos 17:24-25; Romanos 11:33-36',
+      references: 'Génesis 1:1; Isaías 55:8-9; Salmos 19:1; Salmos 113:4-6; Hechos 17:24-25; Romanos 11:33-36',
     ),
     StudySection(
       title: '2. La inmanencia y la omnipresencia de Dios',
@@ -15127,13 +15127,13 @@ Study(
       title: '3. La providencia y el gobierno de Dios',
       content:
           'La providencia comprende el cuidado y el gobierno de Dios sobre sus criaturas y sobre la historia. La Escritura afirma que el Altísimo gobierna sobre los reinos humanos, pero esto no significa que apruebe moralmente cada decisión de quienes ejercen autoridad. El relato de José muestra que Dios puede encaminar hacia un propósito bueno acontecimientos que otras personas realizaron con mala intención. Por tanto, la soberanía divina no elimina la responsabilidad humana ni autoriza a llamar bueno al pecado. Nos llama a confiar sin pretender conocer todas las decisiones de Dios.',
-      references: 'Salmos 103:19; Salmos 22:28; Mateo 6:25-30; Daniel 4:17,34-35; Génesis 50:20; Efesios 1:11',
+      references: 'Salmos 103:19; Salmos 22:28; Mateo 6:25-32; Daniel 4:17,34-35; Génesis 50:20; Efesios 1:11; Hechos 17:24-28; Job 12:10',
     ),
     StudySection(
       title: '4. El conocimiento perfecto de Dios y los límites humanos',
       content:
           'Nada queda fuera del conocimiento de Dios: la Escritura afirma que sus ojos consideran los caminos humanos y que todas las cosas están descubiertas delante de él. Esta verdad no describe una vigilancia impersonal, sino el conocimiento perfecto del Señor. Al mismo tiempo, Job muestra que la criatura no puede exigir una explicación exhaustiva de cada obra divina. Reconocer esos límites no significa abandonar el estudio bíblico; significa investigar con humildad, distinguir lo revelado de lo secreto y evitar presentar nuestras deducciones como si fueran declaraciones explícitas de Dios.',
-      references: 'Proverbios 15:3; Hebreos 4:13; Job 38:1-18; Deuteronomio 29:29; Juan 1:18; Romanos 11:33',
+      references: 'Proverbios 15:3; Hebreos 4:13; Job 38:1-18; Job 40:1-5; Deuteronomio 29:29; Juan 1:18; Romanos 11:33',
     ),
     StudySection(
       title: '5. La presencia de Dios en la historia de Israel',
@@ -15163,7 +15163,7 @@ Study(
       title: '9. La presencia del Espíritu en la Iglesia y en los creyentes',
       content:
           'Jesús prometió el envío del Consolador, y el libro de Hechos presenta al Espíritu Santo viniendo sobre los discípulos para capacitarlos como testigos. Las cartas apostólicas enseñan que el Espíritu habita en quienes pertenecen a Cristo y que la comunidad es templo de Dios. Esta presencia no convierte al creyente en parte de la esencia divina ni hace del Espíritu una fuerza impersonal. Es la presencia activa de una persona divina que santifica, capacita y une a la Iglesia para servir conforme a la voluntad de Dios.',
-      references: 'Juan 14:16-17; Hechos 1:8; Hechos 2:1-4; Romanos 8:9-11; 1 Corintios 3:16; 1 Corintios 6:18-20',
+      references: 'Juan 14:16-26; Hechos 1:8; Hechos 2:1-4; Romanos 8:9-11; 1 Corintios 3:16; 1 Corintios 6:18-20',
     ),
     StudySection(
       title: '10. Cristo acompaña a su Iglesia en la misión',
@@ -15175,7 +15175,7 @@ Study(
       title: '11. La presencia de Dios en el sufrimiento',
       content:
           'La cercanía divina no significa que los creyentes nunca atravesarán aflicciones. Los salmos reconocen el valle de sombra y la necesidad de refugio; Isaías presenta a Dios sosteniendo a su pueblo en medio de las aguas y del fuego. La fe no debe medir la presencia de Dios únicamente por las emociones o por la ausencia de problemas. Las sensaciones cambian, pero el carácter y las promesas del Señor permanecen. Esta esperanza permite lamentar con honestidad, pedir ayuda y seguir confiando sin negar la realidad del sufrimiento.',
-      references: 'Salmos 23:4; Salmos 46:1; Isaías 43:2; Deuteronomio 31:6; Hebreos 13:5-6',
+      references: 'Salmos 23:4; Salmos 34:18; Salmos 46:1; Isaías 43:2; Isaías 57:15; Deuteronomio 31:6; Hebreos 13:5-6',
     ),
     StudySection(
       title: '12. La presencia divina no significa aprobación del pecado',
