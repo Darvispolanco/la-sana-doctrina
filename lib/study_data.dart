@@ -4197,7 +4197,7 @@ references: 'Mateo 26:36-46; Lucas 22:41-42; Juan 6:38.'
 StudySection(
 title: '16. La obediencia de Cristo fue voluntaria',
 content:
-'La obediencia de Jesús no fue una actuación forzada. El Hijo vino voluntariamente para cumplir la misión recibida del Padre. Juan presenta a Jesús afirmando que pone su vida y que tiene autoridad para volverla a tomar. Su entrega expresa amor, obediencia y unidad de propósito con el Padre.',
+'La obediencia de Jesús no fue una actuación forzada ni una misión ajena a su voluntad. El Hijo vino voluntariamente para cumplir la obra que recibió del Padre. En Juan 10:17-18, Jesús declara que entrega su vida y que posee autoridad para volverla a tomar; también aclara que recibió ese mandamiento del Padre. Estas palabras mantienen juntas dos verdades: su entrega fue libre y estuvo en armonía con la misión encomendada. En Juan 12:27-28, acepta avanzar hacia la hora para la que vino. Filipenses 2:8 presenta esa obediencia como fidelidad hasta la muerte de cruz.',
 references: 'Juan 10:17-18; Juan 12:27-28; Filipenses 2:8.'
 ),
 StudySection(
