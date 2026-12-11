@@ -114,6 +114,6 @@ Antes de responder, es necesario preguntar qué entiende la persona por «Dios»
 Una conversación fructífera puede seguir un orden sencillo: comenzar por la confesión de un solo Dios; estudiar la relación entre el Padre y el Hijo en Juan; examinar la creación y preexistencia de Cristo; considerar la encarnación y la confesión de Tomás; y finalmente revisar las acciones y la divinidad del Espíritu. En cada paso se debe permitir que el interlocutor explique su lectura y se deben comparar las conclusiones con el contexto. La meta de la defensa doctrinal es dar razón de la fe con claridad, mansedumbre y respeto, sin ocultar las diferencias ni convertirlas en ataques contra las personas.
 
 
-## 8. Referencias bíblicas
+## 18. Referencias bíblicas
 
 Deuteronomio 6:4; Isaías 45:5-6; Mateo 3:16-17; Mateo 28:18-20; Juan 1:1-18; Juan 14:16-26; Juan 17:1-5; Juan 20:28; Hechos 5:3-4; Hechos 13:1-4; Romanos 8:26-27; 1 Corintios 8:4-6; 1 Corintios 12:4-11; 2 Corintios 13:14.

@@ -120,6 +120,6 @@ La doctrina debe enseñarse con claridad y sin convertirla en un motivo de burla
 La aplicación pastoral incluye la adoración, la oración y la vida comunitaria. El Padre envía al Hijo para nuestra salvación; el Hijo se encarna, muere y resucita; el Espíritu aplica la obra de Cristo y forma a la iglesia. Esta exposición no divide la obra de Dios en actividades independientes, sino que reconoce la acción del único Dios en la historia de la redención. La doctrina trinitaria debe producir gratitud, reverencia y una vida centrada en Cristo, no orgullo intelectual ni hostilidad hacia otras personas.
 
 
-## 10. Referencias bíblicas
+## 19. Referencias bíblicas
 
 Deuteronomio 6:4; Mateo 3:13-17; Juan 10:27-38; Juan 14:16-26; Juan 15:26-27; Juan 17:1-5; Hechos 13:1-4; 1 Corintios 8:4-6; 1 Corintios 12:4-11; Efesios 4:30.

@@ -100,6 +100,6 @@ La doctrina unitaria suele interpretar los pasajes sobre el Espíritu de una man
 
 Hechos 5:3-4 relaciona mentir al Espíritu Santo con mentir a Dios. El relato ocurre cuando Pedro confronta a Ananías por haber mentido a la comunidad y al Espíritu. El texto no presenta al Espíritu como un simple objeto o una fuerza que el ser humano manipula. Al mismo tiempo, Mateo 3:16-17 y Juan 14:16-17 muestran distinción entre el Padre, el Hijo y el Espíritu. La doctrina trinitaria integra estos datos con el monoteísmo bíblico: el Espíritu es plenamente divino y personalmente distinto, sin constituir un dios separado. La defensa debe evitar tanto la impersonalidad que ignora los verbos del texto como la división que convertiría al Espíritu en una deidad independiente.
 
-## 8. Referencias bíblicas
+## 16. Referencias bíblicas
 
 Deuteronomio 6:4; Mateo 3:16-17; Marcos 12:28-30; Juan 1:1-18; Juan 14:16-26; Juan 17:1-5; Juan 20:28; Hechos 5:3-4; Hechos 13:1-4; 1 Corintios 12:4-11; 2 Corintios 13:14; 1 Pedro 1:1-2.

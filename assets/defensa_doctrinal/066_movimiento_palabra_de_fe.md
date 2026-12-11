@@ -84,6 +84,6 @@ Los líderes deben evitar culpar a quienes no reciben la respuesta que esperaban
 4. ¿Cómo se relacionan confesión y salvación en Romanos 10:9-10?
 5. ¿Qué enseñanza pastoral se desprende de 2 Corintios 12:7-10?
 
-## 10. Referencias bíblicas
+## 15. Referencias bíblicas
 
 Génesis 1:1-31; Salmo 33:6-9; Marcos 11:12-25; Mateo 26:36-46; Romanos 10:9-10; Efesios 4:25; Filipenses 4:10-13; 2 Corintios 12:7-10; Hebreos 11:1-16; Santiago 3:1-12; 1 Juan 5:14-15.

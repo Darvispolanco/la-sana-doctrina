@@ -19,6 +19,7 @@ on:
   push:
     branches:
       - main
+      - fix/comentarios-exegesis-contextual
   pull_request:
     branches:
       - main
@@ -210,8 +211,54 @@ jobs:
       - name: Export studies, evaluations and dictionary
         run: dart run scripts/export_content.dart
 
+      - name: Validate Python content audit scripts
+        run: python3 -m py_compile scripts/validate_bible_references.py scripts/audit_exegesis_coverage.py scripts/audit_content_quality.py
+
+      - name: Test exegesis coverage scope matching
+        run: python3 -m unittest scripts/test_audit_exegesis_coverage.py
+
+      - name: Test Dart string parsing in content quality audit
+        run: python3 -m unittest scripts/test_audit_content_quality.py
+
+      - name: Audit content quality structure and editorial warnings
+        run: python3 scripts/audit_content_quality.py --strict
+
+      - name: Export content quality report
+        if: always()
+        run: |
+          mkdir -p build
+          python3 scripts/audit_content_quality.py --json > build/content-quality-report.json
+
+      - name: Upload content quality report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-quality-${{ github.run_number }}
+          path: build/content-quality-report.json
+          if-no-files-found: error
+          retention-days: 14
+
       - name: Audit Bible references against the integrated RV1909
+        if: always()
         run: python3 scripts/validate_bible_references.py --strict
+
+      - name: Audit exegesis corpus coverage across Studies and Defense
+        if: always()
+        run: python3 scripts/audit_exegesis_coverage.py
+      - name: Export complete exegesis coverage inventory
+        if: always()
+        run: |
+          mkdir -p build
+          python3 scripts/audit_exegesis_coverage.py --json > build/exegesis-coverage-report.json
+
+      - name: Upload complete exegesis coverage inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: exegesis-coverage-${{ github.run_number }}
+          path: build/exegesis-coverage-report.json
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Validate complete content update catalog
         run: python3 scripts/publish_content.py

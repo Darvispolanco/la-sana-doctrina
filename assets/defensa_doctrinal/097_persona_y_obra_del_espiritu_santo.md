@@ -72,7 +72,7 @@ Hechos 1:8 vincula el poder del Espíritu con el testimonio de Cristo. Por tanto
 
 Las experiencias deben examinarse a la luz de la Escritura y de sus frutos. Ninguna manifestación concede permiso para manipular, humillar o dominar a otras personas. El Espíritu glorifica a Cristo y edifica a la Iglesia.
 
-## 9. Preguntas y respuestas
+## 11. Preguntas y respuestas
 
 **¿El Espíritu Santo es una energía?** No. Enseña, habla, guía y distribuye dones según su voluntad (Jn 14:26; Hch 13:2; 1 Co 12:11).
 
@@ -86,10 +86,10 @@ Las experiencias deben examinarse a la luz de la Escritura y de sus frutos. Ning
 
 **¿El Espíritu es el Padre o el Hijo?** Juan 14:16-17 y 15:26 presentan relaciones diferenciadas entre el Padre, el Hijo y el Espíritu.
 
-## 10. Síntesis doctrinal
+## 12. Síntesis doctrinal
 
 El Espíritu Santo es una persona divina que aplica la obra de Cristo, produce el nuevo nacimiento, da testimonio de la adopción, santifica, distribuye dones y capacita a la Iglesia para su misión. Es distinto del Padre y del Hijo y actúa en unidad con ellos. Su obra conduce a la verdad, glorifica a Cristo y edifica al pueblo de Dios.
 
-## 11. Referencias bíblicas
+## 13. Referencias bíblicas
 
 Juan 3:1-8; Juan 14:16-26; Juan 15:26-27; Juan 16:7-15; Hechos 1:8; Hechos 5:3-4; Hechos 13:1-4; Hechos 16:6-10; Romanos 8:1-17, 26-27; 1 Corintios 2:10-11; 1 Corintios 12:4-11; 1 Corintios 13:1-13; 1 Corintios 14:1-40; Gálatas 4:4-7; Gálatas 5:16-25; Tito 3:4-7; 1 Pedro 1:1-2; 1 Juan 4:1.; Hechos 2:1-4; Hechos 4:29-31; Romanos 8:26-27; Efesios 5:18-21; Efesios 6:18; Judas 20

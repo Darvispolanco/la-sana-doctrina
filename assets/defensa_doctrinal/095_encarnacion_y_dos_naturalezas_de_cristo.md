@@ -78,7 +78,7 @@ Al mismo tiempo, los textos mantienen su relación con el Padre: el Hijo ora, ob
 
 Esta unidad tiene consecuencias para la fe: el creyente confía en el Jesús histórico, crucificado y resucitado, y reconoce en Él al Hijo eterno. No se puede conservar el evangelio si se sustituye al Cristo bíblico por una figura que solo parece humana o por un ser que no comparte la naturaleza divina.
 
-## 9. Preguntas y respuestas
+## 11. Preguntas y respuestas
 
 **¿Jesús dejó de ser Dios al encarnarse?** No. Juan 1:14 afirma que el Verbo se hizo carne, mientras Juan 1:1 y Colosenses 2:9 afirman su deidad.
 
@@ -90,10 +90,10 @@ Esta unidad tiene consecuencias para la fe: el creyente confía en el Jesús his
 
 **¿La humanidad de Jesús limita su deidad?** Los textos deben leerse respetando tanto sus experiencias humanas como las afirmaciones sobre su naturaleza divina. No se debe negar una verdad para proteger la otra.
 
-## 10. Síntesis doctrinal
+## 12. Síntesis doctrinal
 
 Jesucristo es el Hijo eterno que asumió verdadera humanidad. Es plenamente divino y plenamente humano, sin confusión ni separación de su identidad personal. Su encarnación hace posible su obediencia, sufrimiento, muerte y obra sacerdotal a favor de los creyentes. La Iglesia debe confesar al único Hijo encarnado sin dividirlo en dos personas ni reducirlo a una apariencia.
 
-## 11. Referencias bíblicas
+## 13. Referencias bíblicas
 
 Mateo 1:18-25; Mateo 4:1-11; Lucas 2:40-52; Juan 1:1-18; Juan 4:1-7; Juan 19:28; Romanos 5:18-19; Colosenses 2:9; Filipenses 2:5-11; Hebreos 1:1-3; Hebreos 2:14-18; Hebreos 4:14-16; Gálatas 4:4-5; 1 Corintios 15:3-8.; Mateo 14:33; Juan 20:28; Filipenses 2:9-11; 1 Timoteo 2:5-6; Hebreos 7:24-27

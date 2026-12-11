@@ -80,7 +80,7 @@ Gálatas 6:14 presenta la cruz como motivo de gloria que desplaza la jactancia h
 
 La predicación de la cruz debe evitar dos reducciones: tratarla como un símbolo vacío de sacrificio o usarla para justificar abusos y sufrimientos impuestos por otras personas. La entrega de Cristo revela el amor santo de Dios y llama a la Iglesia a servir, no a dominar.
 
-## 10. Preguntas y respuestas
+## 12. Preguntas y respuestas
 
 **¿La salvación se compra mediante obras humanas?** No. Romanos 3:24-28 y Efesios 2:8-10 enseñan que la salvación es por gracia mediante la fe; las buenas obras son fruto de la nueva vida.
 
@@ -92,10 +92,10 @@ La predicación de la cruz debe evitar dos reducciones: tratarla como un símbol
 
 **¿Qué hace el Espíritu en la salvación?** Renueva, sella y aplica a los creyentes la obra de Cristo (Tit 3:4-7; Ef 1:13-14).
 
-## 11. Síntesis doctrinal
+## 13. Síntesis doctrinal
 
 El Padre envió al Hijo; el Hijo se encarnó, obedeció y entregó su vida por los pecadores; Dios lo resucitó y la salvación se anuncia y aplica por la obra del Espíritu. La redención es la obra del único Dios trino y no un proyecto de tres dioses. La cruz y la resurrección son suficientes para reconciliar al pecador con Dios y fundamentar la esperanza de vida eterna.
 
-## 12. Referencias bíblicas
+## 14. Referencias bíblicas
 
 Isaías 52:13–53:12; Marcos 10:45; Juan 3:16-17; Romanos 3:9-26; Romanos 4:25; Romanos 5:18-19; 2 Corintios 5:18-21; Gálatas 4:4-7; Efesios 1:3-14; Filipenses 2:5-11; Colosenses 1:19-22; Colosenses 2:13-15; Hebreos 2:14-18; Hebreos 5:7-9; Hebreos 9:11-14; Hebreos 10:10-14; 1 Pedro 2:21-25; Tito 3:4-7; 1 Corintios 15:3-8.; Isaías 53:4-6; Juan 10:17-18; 1 Corintios 11:23-26; Gálatas 6:14; 1 Pedro 3:18

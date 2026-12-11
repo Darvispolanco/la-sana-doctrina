@@ -37,6 +37,23 @@ ALIASES = {
     "3 juan": "3 Juan", "jud": "Judas", "ap": "Apocalipsis",
     "salmo": "Salmos", "salmos": "Salmos",
     "cantar de los cantares": "Cantares",
+    "gé": "Génesis", "exo": "Éxodo", "lev": "Levítico",
+    "deut": "Deuteronomio", "juec": "Jueces",
+    "1 sam": "1 Samuel", "2 sam": "2 Samuel",
+    "1 rey": "1 Reyes", "2 rey": "2 Reyes",
+    "1 cro": "1 Crónicas", "2 cro": "2 Crónicas", "esd": "Esdras",
+    "ne": "Nehemías", "ecl": "Eclesiastés", "can": "Cantares",
+    "isa": "Isaías", "lam": "Lamentaciones", "eze": "Ezequiel",
+    "dan": "Daniel", "ose": "Oseas", "amos": "Amós",
+    "mique": "Miqueas", "so": "Sofonías",
+    "mat": "Mateo", "mc": "Marcos", "mar": "Marcos", "luc": "Lucas",
+    "jua": "Juan", "hech": "Hechos", "rom": "Romanos",
+    "1 cor": "1 Corintios", "2 cor": "2 Corintios", "gal": "Gálatas",
+    "efe": "Efesios", "fp": "Filipenses",
+    "1 tes": "1 Tesalonicenses", "2 tes": "2 Tesalonicenses",
+    "1 tim": "1 Timoteo", "2 tim": "2 Timoteo", "file": "Filemón",
+    "heb": "Hebreos", "sant": "Santiago", "1 pe": "1 Pedro", "2 pe": "2 Pedro",
+    "1 ju": "1 Juan", "2 ju": "2 Juan", "3 ju": "3 Juan", "apoc": "Apocalipsis",
 }
 
 def norm(value: str) -> str:
@@ -135,10 +152,12 @@ def map_rv1909_location(book_name: str, location: str) -> str:
         if match:
             first = int(match.group(1))
             last = int(match.group(2) or first)
-            if first <= 14 <= last:
-                if first == 14 and last == 14:
-                    return "13:13"
-                return f"13:{first}-13"
+            # RVR1960 13:13-14 corresponde a RV1909 13:12-13.
+            if first <= 14 and last >= 13:
+                mapped_first = first - 1 if first >= 13 else first
+                mapped_last = last - 1 if last >= 13 else last
+                return (f"13:{mapped_first}" if mapped_first == mapped_last
+                        else f"13:{mapped_first}-{mapped_last}")
     if book_name == "Jonás" and location == "1:17":
         return "2:1"
     if book_name == "Jonás":
@@ -252,6 +271,10 @@ def build_pattern(names: dict[str, str]) -> re.Pattern[str]:
 
 def source_texts() -> list[tuple[str, str]]:
     items: list[tuple[str, str]] = []
+    study_data_path = ROOT / "lib" / "study_data.dart"
+    if study_data_path.is_file():
+        items.append((str(study_data_path.relative_to(ROOT)),
+                      study_data_path.read_text(encoding="utf-8")))
     for path in sorted(CONTENT_ROOT.rglob("*.json")):
         try:
             payload = json.loads(path.read_text(encoding="utf-8"))

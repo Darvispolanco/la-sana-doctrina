@@ -67,17 +67,42 @@ class BibleReferenceText extends StatefulWidget {
   State<BibleReferenceText> createState() => _BibleReferenceTextState();
 }
 
+String normalizeBibleBookNumbering(String value) {
+  const numberedBooks =
+      r'(Samuel|Reyes|Crónicas|Corintios|Tesalonicenses|Timoteo|Pedro|Juan)';
+  final pattern = RegExp(
+    r'\b(primera|primero|segunda|segundo|tercera|tercero|1ª|1a|2ª|2a|3ª|3a)'
+    r'(?:\s+(?:carta|epístola|epistola))?'
+    r'\s+(?:(?:de|a)\s+(?:los?\s+)?)?' +
+        numberedBooks +
+        r'\b',
+    caseSensitive: false,
+  );
+  return value.replaceAllMapped(pattern, (match) {
+    final ordinal = match.group(1)!.toLowerCase();
+    final number = (ordinal.startsWith('1') || ordinal.startsWith('prim'))
+        ? '1'
+        : (ordinal.startsWith('2') || ordinal.startsWith('seg'))
+            ? '2'
+            : '3';
+    final book = match.group(2)!;
+    final canonicalBook =
+        '${book[0].toUpperCase()}${book.substring(1).toLowerCase()}';
+    return '$number $canonicalBook';
+  });
+}
+
 class _BibleReferenceTextState extends State<BibleReferenceText> {
   static final RegExp _referencePattern = RegExp(
     r'(^|[^A-Za-zÁÉÍÓÚÜÑ])((?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
     r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|'
     r'Eclesiastés|Cantar de los Cantares|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|'
     r'Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|'
-    r'Gn|Gen|Ex|Lv|Nm|Num|Dt|Jos|Jue|Rt|1\s*S|2\s*S|1\s*R|2\s*R|1\s*Cr|2\s*Cr|Neh|Est|Sal|Pr|Prov|Ec|Cnt|Is|Jer|Ez|Dn|Os|Jl|Am|Abd|Jon|Mi|Nah|Hab|Sof|Hag|Zac|Mal|Mt|Mr|Lc|Jn|Hch|Ro|1\s*Co|2\s*Co|Ga|Gá|Ef|Fil|Flp|Col|1\s*Ts|2\s*Ts|1\s*Ti|2\s*Ti|Tit|Flm|He|Stg|1\s*P|2\s*P|1\s*Jn|2\s*Jn|3\s*Jn|Jud|Ap|'
+    r'Gn|Gen|Gé|Ex|Exo|Lv|Lev|Nm|Num|Dt|Deut|Jos|Jue|Juec|Rt|1\s*S(?:am)?|2\s*S(?:am)?|1\s*R(?:ey)?|2\s*R(?:ey)?|1\s*Cr(?:o)?|2\s*Cr(?:o)?|Esd|Neh|Ne|Est|Sal|Salmo|Pr|Prov|Ec|Ecl|Cnt|Can|Is|Isa|Jer|Lam|Ez|Eze|Dn|Dan|Os|Ose|Jl|Joel|Am|Amos|Abd|Jon|Mi|Mique|Nah|Hab|Sof|So|Hag|Zac|Mal|Mt|Mat|Mr|Mc|Mar|Lc|Luc|Jn|Jua|Hch|Hech|Ro|Rom|1\s*Co|2\s*Co|1\s*Cor|2\s*Cor|Ga|Gal|Gá|Ef|Efe|Fil|Flp|Fp|Col|1\s*Ts|2\s*Ts|1\s*Tes|2\s*Tes|1\s*Ti|2\s*Ti|1\s*Tim|2\s*Tim|Tit|Flm|File|He|Heb|Stg|Sant|1\s*P|2\s*P|1\s*Pe|2\s*Pe|1\s*Jn|2\s*Jn|3\s*Jn|1\s*Ju|2\s*Ju|3\s*Ju|Jud|Ap|Apoc|'
     r'1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|1\s*Tesalonicenses|2\s*Tesalonicenses|'
     r'1\s*Timoteo|2\s*Timoteo|Tito|Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|3\s*Juan|Judas|Apocalipsis)'
-    r'\s+(?:\d{1,3}:\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*|\d{1,3}(?:\s*[-–]\s*\d{1,3})?)'
-    r'(?:\s*;\s*(?:\d{1,3}:)?\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*)*)(?![A-Za-z0-9])',
+    r'(?:\.)?\s+(?:\d{1,3}:\d{1,3}(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*\d{1,3})?)*|\d{1,3}(?:\s*[-–]\s*\d{1,3})?)'
+    r'(?:\s*;\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])(?:\d{1,3}:)?\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*(?:\d{1,3}:)?\d{1,3})?(?:,\s*(?![1-3]\s+[A-Za-zÁÉÍÓÚÜÑ])\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*\d{1,3})?)*)*)(?![A-Za-z0-9])',
     caseSensitive: false,
   );
 
@@ -90,13 +115,17 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
     final source = widget.contextText.trim();
     if (source.isEmpty) return '';
 
-    final index = source.toLowerCase().indexOf(reference.toLowerCase());
+    final normalizedSource = normalizeBibleBookNumbering(source);
+    final normalizedReference = normalizeBibleBookNumbering(reference);
+    final index = normalizedSource.toLowerCase().indexOf(
+      normalizedReference.toLowerCase(),
+    );
     if (index < 0) return '';
 
     final paragraphBreak = RegExp(r'\n\s*\n');
     var start = 0;
-    var end = source.length;
-    for (final match in paragraphBreak.allMatches(source)) {
+    var end = normalizedSource.length;
+    for (final match in paragraphBreak.allMatches(normalizedSource)) {
       if (match.end <= index) {
         start = match.end;
       } else if (match.start > index) {
@@ -105,11 +134,11 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       }
     }
 
-    var context = source.substring(start, end).trim();
+    var context = normalizedSource.substring(start, end).trim();
     if (context.length < 180) {
       final boundaries = RegExp(r'[.!?](?=\s|$)');
       final sentenceStarts = <int>[0];
-      for (final match in boundaries.allMatches(source)) {
+      for (final match in boundaries.allMatches(normalizedSource)) {
         sentenceStarts.add(match.end);
       }
       var sentenceIndex = sentenceStarts.lastIndexWhere((value) => value <= index);
@@ -119,8 +148,8 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       final expandedStart = sentenceStarts[firstSentence];
       final expandedEnd = lastSentence + 1 < sentenceStarts.length
           ? sentenceStarts[lastSentence + 1]
-          : source.length;
-      context = source.substring(expandedStart, expandedEnd).trim();
+          : normalizedSource.length;
+      context = normalizedSource.substring(expandedStart, expandedEnd).trim();
     }
 
     if (context.length > 2200) {
@@ -150,11 +179,12 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 
     final spans = <TextSpan>[];
     var cursor = 0;
-    for (final match in _referencePattern.allMatches(widget.text)) {
+    final normalizedText = normalizeBibleBookNumbering(widget.text);
+    for (final match in _referencePattern.allMatches(normalizedText)) {
       final prefix = match.group(1)!;
       final referenceStart = match.start + prefix.length;
       if (referenceStart > cursor) {
-        spans.add(TextSpan(text: widget.text.substring(cursor, referenceStart)));
+        spans.add(TextSpan(text: normalizedText.substring(cursor, referenceStart)));
       }
       final reference = match.group(2)!;
       final recognizer = TapGestureRecognizer()
@@ -178,8 +208,8 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
       ));
       cursor = match.end;
     }
-    if (cursor < widget.text.length) {
-      spans.add(TextSpan(text: widget.text.substring(cursor)));
+    if (cursor < normalizedText.length) {
+      spans.add(TextSpan(text: normalizedText.substring(cursor)));
     }
 
     return RichText(
@@ -305,28 +335,44 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   String _normalizeBook(String value) => value.toLowerCase()
       .replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i')
       .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u')
+      .replaceAll(RegExp(r'\.(?=\s|$)'), '')
       .replaceAll(RegExp(r'\s+'), ' ').trim();
 
   String _canonicalBookAlias(String value) {
     final key = _normalizeBook(value);
     const aliases = <String, String>{
-      'gn': 'Génesis', 'gen': 'Génesis', 'ex': 'Éxodo', 'lv': 'Levítico',
-      'nm': 'Números', 'num': 'Números', 'dt': 'Deuteronomio', 'jos': 'Josué',
-      'jue': 'Jueces', 'rt': 'Rut', '1 s': '1 Samuel', '2 s': '2 Samuel',
-      '1 r': '1 Reyes', '2 r': '2 Reyes', '1 cr': '1 Crónicas', '2 cr': '2 Crónicas',
-      'neh': 'Nehemías', 'est': 'Ester', 'sal': 'Salmos', 'pr': 'Proverbios',
-      'prov': 'Proverbios', 'ec': 'Eclesiastés', 'cnt': 'Cantares', 'is': 'Isaías',
-      'jer': 'Jeremías', 'ez': 'Ezequiel', 'dn': 'Daniel', 'os': 'Oseas', 'jl': 'Joel',
-      'am': 'Amós', 'abd': 'Abdías', 'jon': 'Jonás', 'mi': 'Miqueas', 'nah': 'Nahúm',
-      'hab': 'Habacuc', 'sof': 'Sofonías', 'hag': 'Hageo', 'zac': 'Zacarías',
-      'mal': 'Malaquías', 'mt': 'Mateo', 'mr': 'Marcos', 'lc': 'Lucas', 'jn': 'Juan',
-      'hch': 'Hechos', 'ro': 'Romanos', '1 co': '1 Corintios', '2 co': '2 Corintios',
-      'ga': 'Gálatas', 'gá': 'Gálatas', 'ef': 'Efesios', 'fil': 'Filipenses',
-      'flp': 'Filipenses', 'col': 'Colosenses', '1 ts': '1 Tesalonicenses',
-      '2 ts': '2 Tesalonicenses', '1 ti': '1 Timoteo', '2 ti': '2 Timoteo',
-      'tit': 'Tito', 'flm': 'Filemón', 'he': 'Hebreos', 'stg': 'Santiago',
-      '1 p': '1 Pedro', '2 p': '2 Pedro', '1 jn': '1 Juan', '2 jn': '2 Juan',
-      '3 jn': '3 Juan', 'jud': 'Judas', 'ap': 'Apocalipsis',
+      'gn': 'Génesis', 'gen': 'Génesis', 'gé': 'Génesis',
+      'ex': 'Éxodo', 'exo': 'Éxodo', 'lv': 'Levítico', 'lev': 'Levítico',
+      'nm': 'Números', 'num': 'Números', 'dt': 'Deuteronomio', 'deut': 'Deuteronomio',
+      'jos': 'Josué', 'jue': 'Jueces', 'juec': 'Jueces', 'rt': 'Rut',
+      '1 s': '1 Samuel', '1 sam': '1 Samuel', '2 s': '2 Samuel', '2 sam': '2 Samuel',
+      '1 r': '1 Reyes', '1 rey': '1 Reyes', '2 r': '2 Reyes', '2 rey': '2 Reyes',
+      '1 cr': '1 Crónicas', '1 cro': '1 Crónicas', '2 cr': '2 Crónicas', '2 cro': '2 Crónicas',
+      'esd': 'Esdras', 'neh': 'Nehemías', 'ne': 'Nehemías', 'est': 'Ester',
+      'sal': 'Salmos', 'salmo': 'Salmos', 'pr': 'Proverbios', 'prov': 'Proverbios',
+      'ec': 'Eclesiastés', 'ecl': 'Eclesiastés', 'cnt': 'Cantares', 'can': 'Cantares',
+      'is': 'Isaías', 'isa': 'Isaías', 'jer': 'Jeremías', 'lam': 'Lamentaciones',
+      'ez': 'Ezequiel', 'eze': 'Ezequiel', 'dn': 'Daniel', 'dan': 'Daniel',
+      'os': 'Oseas', 'ose': 'Oseas', 'jl': 'Joel', 'joel': 'Joel',
+      'am': 'Amós', 'amos': 'Amós', 'abd': 'Abdías', 'jon': 'Jonás',
+      'mi': 'Miqueas', 'mique': 'Miqueas', 'nah': 'Nahúm', 'hab': 'Habacuc',
+      'sof': 'Sofonías', 'so': 'Sofonías', 'hag': 'Hageo', 'zac': 'Zacarías',
+      'mal': 'Malaquías', 'mt': 'Mateo', 'mat': 'Mateo', 'mr': 'Marcos',
+      'mc': 'Marcos', 'mar': 'Marcos', 'lc': 'Lucas', 'luc': 'Lucas',
+      'jn': 'Juan', 'jua': 'Juan', 'hch': 'Hechos', 'hech': 'Hechos',
+      'ro': 'Romanos', 'rom': 'Romanos', '1 co': '1 Corintios', '1 cor': '1 Corintios',
+      '2 co': '2 Corintios', '2 cor': '2 Corintios', 'ga': 'Gálatas', 'gal': 'Gálatas',
+      'gá': 'Gálatas', 'ef': 'Efesios', 'efe': 'Efesios', 'fil': 'Filipenses',
+      'flp': 'Filipenses', 'fp': 'Filipenses', 'col': 'Colosenses',
+      '1 ts': '1 Tesalonicenses', '1 tes': '1 Tesalonicenses',
+      '2 ts': '2 Tesalonicenses', '2 tes': '2 Tesalonicenses',
+      '1 ti': '1 Timoteo', '1 tim': '1 Timoteo', '2 ti': '2 Timoteo', '2 tim': '2 Timoteo',
+      'tit': 'Tito', 'flm': 'Filemón', 'file': 'Filemón',
+      'he': 'Hebreos', 'heb': 'Hebreos', 'stg': 'Santiago', 'sant': 'Santiago',
+      '1 p': '1 Pedro', '1 pe': '1 Pedro', '2 p': '2 Pedro', '2 pe': '2 Pedro',
+      '1 jn': '1 Juan', '1 ju': '1 Juan', '2 jn': '2 Juan', '2 ju': '2 Juan',
+      '3 jn': '3 Juan', '3 ju': '3 Juan', 'jud': 'Judas', 'ap': 'Apocalipsis',
+      'apoc': 'Apocalipsis',
     };
     return aliases[key] ?? value;
   }
@@ -595,10 +641,12 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     if (selected.isEmpty || covered.length != wanted.length) {
       throw FormatException('La referencia contiene versículos inexistentes o incompletos en la RV1909.');
     }
-    final normalizedReference = _normalizeBook(reference)
-        .replaceAll(RegExp(r'\s+'), ' ')
-        .replaceAll('–', '-')
-        .trim();
+    final referenceParts =
+        RegExp(r'^(.*?)\s+(\d{1,3}:.+)$').firstMatch(reference.trim());
+    final normalizedReference = referenceParts == null
+        ? _normalizeBook(reference).replaceAll('–', '-').trim()
+        : _normalizeBook(_canonicalBookAlias(referenceParts.group(1)!)) + ' ' +
+            referenceParts.group(2)!.replaceAll('–', '-').replaceAll(RegExp(r'\s+'), '');
     Map<String, dynamic>? curatedCommentary;
     try {
       final commentarySource = await ContentUpdateService.loadText(
@@ -774,105 +822,9 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   }
 
   String _appliedContext(String contextualData) {
-    final data = jsonDecode(contextualData) as Map<String, dynamic>;
-    final book = data['book'] as String;
-    final chapter = data['chapter'];
-    final before = (data['before'] as String).trim();
-    final selected = (data['selected'] as String).trim();
-    final after = (data['after'] as String).trim();
-    final curated = data['commentary'];
-    if (curated is Map<String, dynamic>) {
-      final sections = curated['sections'] as List<dynamic>;
-      final output = StringBuffer()
-        ..writeln('EXÉGESIS ESPECIALIZADA · COMENTARIO DOCUMENTADO')
-        ..writeln(curated['title'] ?? widget.reference)
-        ..writeln('Pasaje: ${curated['scope'] ?? widget.reference}')
-        ..writeln('Género: ${curated['genre'] ?? 'No especificado'}')
-        ..writeln();
-      for (var index = 0; index < sections.length; index++) {
-        final section = sections[index] as List<dynamic>;
-        if (section.length < 2) continue;
-        output
-          ..writeln('${index + 1}. ${section[0]}')
-          ..writeln()
-          ..writeln(section[1])
-          ..writeln();
-      }
-      final biblicalReferences = curated['biblicalReferences'] as List<dynamic>? ?? [];
-      final bibliography = curated['bibliography'] as List<dynamic>? ?? [];
-      if (biblicalReferences.isNotEmpty) {
-        output
-          ..writeln('PASAJES RELACIONADOS')
-          ..writeln(biblicalReferences.join(' · '))
-          ..writeln();
-      }
-      if (bibliography.isNotEmpty) {
-        output
-          ..writeln('BIBLIOGRAFÍA DE CONSULTA')
-          ..writeln(bibliography.map((item) => '• $item').join('\n'));
-      }
-      return output.toString().trim();
-    }
-
-    final sourceContext = widget.contextText.trim();
-    String plainText(String value) => value
-        .split('\n')
-        .map((line) => line.replaceFirst(RegExp(r'^\d+:\s*'), '').trim())
-        .where((line) => line.isNotEmpty)
-        .join(' ');
-    final previousText = plainText(before);
-    final selectedText = plainText(selected);
-    final followingText = plainText(after);
-    final output = StringBuffer()
-      ..writeln('ANÁLISIS EXEGÉTICO Y CONTEXTUAL')
-      ..writeln()
-      ..writeln('Referencia examinada: ${widget.reference}')
-      ..writeln('Ubicación: ${book}, capítulo ${chapter}')
-      ..writeln('Texto bíblico consultado: Reina-Valera 1909')
-      ..writeln()
-      ..writeln('1. DELIMITACIÓN DEL PASAJE')
-      ..writeln('La unidad examinada corresponde a la referencia seleccionada. La delimitación debe respetar sus conexiones sintácticas y argumentales; no se debe separar una frase de la oración, párrafo o discurso al que pertenece.')
-      ..writeln()
-      ..writeln('TEXTO DE LA UNIDAD')
-      ..writeln(selectedText);
-    if (previousText.isNotEmpty) {
-      output
-        ..writeln()
-        ..writeln('2. CONTEXTO LITERARIO ANTERIOR')
-        ..writeln('Los versículos precedentes aportan el punto de partida del argumento. Deben leerse como parte de la misma unidad cuando exista continuidad temática o gramatical.')
-        ..writeln(previousText);
-    }
-    if (followingText.isNotEmpty) {
-      output
-        ..writeln()
-        ..writeln('3. CONTEXTO LITERARIO POSTERIOR')
-        ..writeln('Los versículos siguientes permiten comprobar cómo continúa, se desarrolla o concluye la idea. Este contexto evita convertir una expresión aislada en una afirmación distinta de la intención del pasaje.')
-        ..writeln(followingText);
-    }
-    if (sourceContext.isNotEmpty) {
-      output
-        ..writeln()
-        ..writeln('4. RELACIÓN CON EL ARGUMENTO DEL ESTUDIO')
-        ..writeln('El párrafo desde el que se abrió la referencia muestra la afirmación doctrinal para la que se cita el texto. Esa afirmación debe comprobarse con el sentido propio del pasaje, sin hacer que la cita diga más de lo que su contexto permite.')
-        ..writeln(sourceContext);
-    }
-    output
-      ..writeln()
-      ..writeln('5. OBSERVACIÓN TEXTUAL')
-      ..writeln('La lectura debe identificar quién habla, a quién se dirige, qué afirma o pregunta, qué acción describe y qué conectores relacionan las ideas. Las palabras repetidas, contrastes, mandatos, razones y conclusiones deben observarse dentro de la unidad completa.')
-      ..writeln()
-      ..writeln('6. MARCO DEL CAPÍTULO Y DEL LIBRO')
-      ..writeln('El pasaje pertenece a un capítulo y a una obra con un desarrollo propio. Su interpretación requiere revisar el propósito de esa sección, el género literario y la situación comunicativa que el mismo libro permite establecer. Los datos históricos no documentados no se presentan como hechos.')
-      ..writeln()
-      ..writeln('7. SÍNTESIS EXEGÉTICA')
-      ..writeln('La conclusión debe surgir primero del texto y de su contexto inmediato. Después puede relacionarse con la enseñanza general de la Escritura. Una doctrina no debe establecerse a partir de una frase separada ni atribuir al autor una intención que el pasaje no demuestra.')
-      ..writeln()
-      ..writeln('8. ALCANCE DOCTRINAL Y APLICACIÓN')
-      ..writeln('La aplicación doctrinal debe distinguir entre lo que el pasaje afirma directamente, lo que se deduce necesariamente de su argumento y lo que requiere confirmación mediante otros textos. Las referencias paralelas deben estudiarse en su propio contexto antes de armonizarlas.')
-      ..writeln()
-      ..writeln('9. CONTROL DE INTERPRETACIÓN')
-      ..writeln('Esta guía se construye con el texto RV1909 y el contexto inmediato disponible. No inventa autoría, fecha, destinatarios, trasfondo histórico ni definiciones del hebreo o del griego. Cuando exista un comentario editorial documentado para esta referencia, se mostrará en lugar de esta guía general.');
-    return output.toString().trim();
+    // No se fabrica una exégesis automática a partir de unos pocos versículos.
+    // Si el corpus no contiene una entrada revisada, se informa brevemente al lector.
+    return 'El pasaje bíblico está disponible en la RV1909. El comentario exegético especializado de esta referencia aún no se ha incorporado al corpus editorial.';
   }
 
   @override
@@ -999,7 +951,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
                       const SizedBox(height: 12),
                       if (widget.contextText.trim().isNotEmpty &&
                           !widget.reference.contains(';') &&
-                          RegExp(r'^.+\s+\d{1,3}:\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:,\s*\d{1,3}(?:\s*[-–]\s*\d{1,3})?)*$')
+                          RegExp(r'^.+\s+\d{1,3}:\d{1,3}(?:\s*[-–]\s*\d{1,3})?(?:,\s*\d{1,3}(?!\s+[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ]+\s+\d)(?:\s*[-–]\s*\d{1,3})?)*$')
                               .hasMatch(widget.reference.trim())) ...[
                         FutureBuilder<String>(
                           future: _readContextualPassage(widget.reference),

@@ -4197,7 +4197,7 @@ references: 'Mateo 26:36-46; Lucas 22:41-42; Juan 6:38.'
 StudySection(
 title: '16. La obediencia de Cristo fue voluntaria',
 content:
-'La obediencia de Jesús no fue una actuación forzada. El Hijo vino voluntariamente para cumplir la misión recibida del Padre. Juan presenta a Jesús afirmando que pone su vida y que tiene autoridad para volverla a tomar. Su entrega expresa amor, obediencia y unidad de propósito con el Padre.',
+'La obediencia de Jesús no fue una actuación forzada ni una misión ajena a su voluntad. El Hijo vino voluntariamente para cumplir la obra que recibió del Padre. En Juan 10:17-18, Jesús declara que entrega su vida y que posee autoridad para volverla a tomar; también aclara que recibió ese mandamiento del Padre. Estas palabras mantienen juntas dos verdades: su entrega fue libre y estuvo en armonía con la misión encomendada. En Juan 12:27-28, acepta avanzar hacia la hora para la que vino. Filipenses 2:8 presenta esa obediencia como fidelidad hasta la muerte de cruz.',
 references: 'Juan 10:17-18; Juan 12:27-28; Filipenses 2:8.'
 ),
 StudySection(
@@ -4269,7 +4269,7 @@ references: 'Hebreos 4:14-16; Hebreos 2:17-18.'
 StudySection(
 title: '28. La impecabilidad no convierte a Jesús en alguien incapaz de comprendernos',
 content:
-'La santidad de Jesús no lo aleja del sufrimiento humano. Los Evangelios lo presentan llorando, sintiendo compasión, enfrentando oposición y experimentando angustia. Su ausencia de pecado no significa indiferencia ante nuestras luchas. Por el contrario, su perfecta obediencia lo convierte en un mediador fiel y misericordioso.',
+'La santidad de Jesús no lo aleja del sufrimiento humano. Los Evangelios lo presentan llorando, sintiendo compasión, enfrentando oposición y experimentando angustia. Su ausencia de pecado no significa indiferencia ante nuestras luchas. Hebreos enseña que asumió nuestra condición humana para ser un sumo sacerdote misericordioso y fiel. También afirma que puede socorrer a quienes son probados, porque él mismo padeció bajo la tentación. Su perfecta obediencia no anuló su capacidad de compadecerse; fundamenta su mediación y nos permite acercarnos a Dios con confianza.',
 references: 'Juan 11:33-36; Mateo 9:36; Hebreos 2:17-18.'
 ),
 StudySection(
@@ -4293,7 +4293,7 @@ references: 'Mateo 3:13-17; Marcos 1:4-11; Juan 8:46.'
 StudySection(
 title: '32. La obediencia de Cristo frente a las tradiciones humanas',
 content:
-'Jesús confrontó las interpretaciones religiosas que anulaban la Palabra de Dios. Su obediencia no consistía en aceptar cualquier tradición, sino en cumplir perfectamente la voluntad divina. Sus confrontaciones con los líderes religiosos revelan su compromiso con la verdad, la justicia y la misericordia.',
+'Jesús confrontó las interpretaciones religiosas que anulaban la Palabra de Dios. En Mateo 15 y Marcos 7, cuestionó prácticas que permitían dejar de lado los mandamientos divinos en nombre de la tradición. Esto no significa que toda costumbre sea incorrecta; el problema aparece cuando una práctica humana adquiere autoridad contraria a la Escritura. En Mateo 23:23 también denunció el descuido de la justicia, la misericordia y la fidelidad. Su obediencia mostró que la voluntad de Dios debe gobernar la enseñanza y la conducta.',
 references: 'Mateo 15:1-9; Mateo 23:23; Marcos 7:6-13.'
 ),
 StudySection(
@@ -15112,255 +15112,95 @@ Study(
   introduction: 'La trascendencia enseña que Dios no está limitado por el espacio, la materia ni las condiciones de la creación. Él es el Creador y no forma parte de aquello que creó. La inmanencia enseña que Dios no está ausente de su obra: la sostiene, la gobierna y se relaciona con ella. Ambas verdades deben mantenerse juntas para evitar imaginar a un Dios encerrado en el universo o a un Dios distante e indiferente. La revelación bíblica muestra al Padre, al Hijo y al Espíritu Santo actuando en perfecta unidad divina.',
   sections: [
     StudySection(
-      title: "1. La trascendencia como grandeza incomparable",
-      content: "Dios excede infinitamente todo lo creado. Isaías enseña que sus caminos y pensamientos superan los nuestros; no porque sean irracionales, sino porque su sabiduría no tiene límite. La trascendencia afirma que Dios no es una criatura más elevada, sino el Creador soberano.",
-      references: "Is 55:8-9; Sal 113:4-6",
+      title: '1. La trascendencia distingue al Creador de la creación',
+      content:
+          'La trascendencia significa que Dios existe por encima de todo lo creado y no depende del universo para ser. Génesis presenta a Dios como Creador, mientras que Hechos enseña que no habita en templos hechos por manos humanas ni necesita servicio como si le faltara algo. Isaías recuerda que sus pensamientos superan los nuestros; esa diferencia no vuelve irracional su revelación, sino que muestra la grandeza de su sabiduría. Dios no es una criatura superior ni una parte del cosmos: es el Señor eterno de todo cuanto existe.',
+      references: 'Génesis 1:1; Isaías 55:8-9; Salmos 19:1; Salmos 113:4-6; Hechos 17:24-25; Romanos 11:33-36',
     ),
     StudySection(
-      title: "2. El Creador no forma parte de la creación",
-      content: "Génesis distingue al que crea de aquello que recibe existencia. El universo no es una extensión de la esencia divina ni Dios depende de él para existir. Esta distinción fundamenta la adoración exclusiva al Creador.",
-      references: "Gn 1:1; Hch 17:24-25",
+      title: '2. La inmanencia y la omnipresencia de Dios',
+      content:
+          'La inmanencia enseña que Dios no está ausente de su creación. Él la conoce, la sostiene y obra en ella, pero su presencia no significa que el universo sea parte de su esencia. Salmos describe que no existe lugar al que una persona pueda huir de su presencia, y la oración de Salomón reconoce que ni los cielos pueden contenerlo. Tampoco debemos imaginar que Dios se divide en fragmentos para estar en muchos lugares. Está plenamente presente y actúa sin quedar limitado por el espacio.',
+      references: 'Jeremías 23:23-24; Salmos 139:7-12; 1 Reyes 8:27-30; Isaías 66:1-2',
     ),
     StudySection(
-      title: "3. La inmanencia como presencia activa",
-      content: "Dios está presente y obra en su creación: la conoce, la sostiene y gobierna. Jeremías declara que nadie puede esconderse de Él. Su presencia no significa que esté contenido en el mundo.",
-      references: "Jer 23:23-24; Sal 139:7-10",
+      title: '3. La providencia y el gobierno de Dios',
+      content:
+          'La providencia comprende el cuidado y el gobierno de Dios sobre sus criaturas y sobre la historia. La Escritura afirma que el Altísimo gobierna sobre los reinos humanos, pero esto no significa que apruebe moralmente cada decisión de quienes ejercen autoridad. El relato de José muestra que Dios puede encaminar hacia un propósito bueno acontecimientos que otras personas realizaron con mala intención. Por tanto, la soberanía divina no elimina la responsabilidad humana ni autoriza a llamar bueno al pecado. Nos llama a confiar sin pretender conocer todas las decisiones de Dios.',
+      references: 'Salmos 103:19; Salmos 22:28; Mateo 6:25-32; Daniel 4:17,34-35; Génesis 50:20; Efesios 1:11; Hechos 17:24-28; Job 12:10',
     ),
     StudySection(
-      title: "4. La omnipresencia sin división",
-      content: "Dios no se reparte en fragmentos entre lugares distintos. Está plenamente presente sin quedar limitado por las dimensiones espaciales. No debemos imaginar que una parte de Dios está aquí y otra en otro sitio.",
-      references: "Sal 139:7-12; 1 R 8:27",
+      title: '4. El conocimiento perfecto de Dios y los límites humanos',
+      content:
+          'Nada queda fuera del conocimiento de Dios: la Escritura afirma que sus ojos consideran los caminos humanos y que todas las cosas están descubiertas delante de él. Esta verdad no describe una vigilancia impersonal, sino el conocimiento perfecto del Señor. Al mismo tiempo, Job muestra que la criatura no puede exigir una explicación exhaustiva de cada obra divina. Reconocer esos límites no significa abandonar el estudio bíblico; significa investigar con humildad, distinguir lo revelado de lo secreto y evitar presentar nuestras deducciones como si fueran declaraciones explícitas de Dios.',
+      references: 'Proverbios 15:3; Hebreos 4:13; Job 38:1-18; Job 40:1-5; Deuteronomio 29:29; Juan 1:18; Romanos 11:33',
     ),
     StudySection(
-      title: "5. Ningún edificio puede contener a Dios",
-      content: "Salomón reconoció que ni los cielos pueden contener al Señor. El templo fue un lugar dedicado al culto y al encuentro, pero nunca una estructura capaz de encerrar la plenitud divina.",
-      references: "1 R 8:27-30; Is 66:1-2",
+      title: '5. La presencia de Dios en la historia de Israel',
+      content:
+          'Los relatos del Antiguo Testamento muestran distintas formas en que Dios manifestó su presencia y guio a su pueblo. En el Edén, la humanidad disfrutó de comunión con su Creador; durante el éxodo, la nube y el fuego señalaron su dirección y cuidado. El tabernáculo y el templo fueron lugares apartados para el culto y para la manifestación de su gloria, pero nunca encerraron la esencia divina. Estos episodios deben leerse dentro de la historia del pacto: Dios se acerca a su pueblo y permanece soberano sobre toda la creación.',
+      references: 'Génesis 2:7-17; Génesis 3:8-15; Éxodo 13:21-22; Éxodo 14:19-20; Éxodo 25:8; Éxodo 40:34-38; 1 Reyes 8:10-30',
     ),
     StudySection(
-      title: "6. Dios está cerca sin dejar de ser santo",
-      content: "La cercanía divina no elimina su majestad ni su santidad. Isaías presenta al Alto y Sublime habitando con el quebrantado y humilde. Su grandeza no impide su compasión.",
-      references: "Is 57:15; Sal 34:18",
+      title: '6. La cercanía de Dios y la oración',
+      content:
+          'La cercanía de Dios se expresa en su disposición a escuchar a quienes lo buscan conforme a su voluntad. La oración no informa a un Dios ignorante ni funciona como una técnica para obligarlo a actuar. Jesús enseñó a sus discípulos a pedir que el nombre del Padre sea santificado, que venga su reino y que se haga su voluntad. La confianza en la presencia divina debe producir dependencia, gratitud y obediencia. La promesa de que Dios está cerca no elimina la reverencia ni convierte nuestros deseos personales en mandatos para él.',
+      references: 'Deuteronomio 4:7; Salmos 145:18; Mateo 6:5-13; Filipenses 4:6-7',
     ),
     StudySection(
-      title: "7. La naturaleza revela, pero no es Dios",
-      content: "Los cielos anuncian la gloria de su Autor. La creación permite reconocer aspectos del poder y sabiduría divinos, pero no debe recibir la adoración que corresponde al Creador.",
-      references: "Sal 19:1; Ro 1:19-25",
+      title: '7. La encarnación como cercanía del Hijo',
+      content:
+          'El Evangelio de Juan afirma que el Verbo eterno se hizo carne y habitó entre nosotros. El Hijo asumió una naturaleza humana verdadera para revelar al Padre y realizar la redención, sin dejar de ser quien eternamente es. La encarnación no significa que la esencia divina se transformara en materia ni que el Hijo dejara de ser Dios. Colosenses afirma la plenitud de la Deidad en Cristo, mientras Filipenses describe su humillación y obediencia. Así, la cercanía de Dios en Jesús es una obra real de la persona del Hijo encarnado.',
+      references: 'Juan 1:1-3,14; Filipenses 2:5-8; Colosenses 2:9',
     ),
     StudySection(
-      title: "8. Dios sostiene lo que creó",
-      content: "El universo no es autosuficiente. Colosenses afirma que todas las cosas subsisten en Cristo. La creación depende continuamente del poder sustentador de Dios.",
-      references: "Col 1:16-17; Heb 1:3",
+      title: '8. El Padre, el Hijo y el Espíritu en la creación',
+      content:
+          'La Biblia atribuye la creación al único Dios y presenta la obra del Padre, del Hijo y del Espíritu sin dividir la esencia divina ni enseñar tres creadores independientes. El Padre es reconocido como Señor de todo; el Verbo participa en la creación de todas las cosas y en su sostenimiento; el Espíritu aparece actuando desde el relato inicial y dando vida. Estas afirmaciones deben leerse en conjunto: la distinción de las personas no destruye el monoteísmo, y la unidad divina no borra las relaciones que las Escrituras muestran.',
+      references: 'Génesis 1:1-2; Salmos 104:30; Juan 1:1-3; Colosenses 1:16-17; Hebreos 1:3; Mateo 28:19; 2 Corintios 13:14; Efesios 4:6',
     ),
     StudySection(
-      title: "9. La vida procede de Dios",
-      content: "Dios da vida, aliento y todas las cosas. La existencia humana no es independiente de Él; esta dependencia debe producir gratitud, humildad y responsabilidad.",
-      references: "Hch 17:24-28; Job 12:10",
+      title: '9. La presencia del Espíritu en la Iglesia y en los creyentes',
+      content:
+          'Jesús prometió el envío del Consolador, y el libro de Hechos presenta al Espíritu Santo viniendo sobre los discípulos para capacitarlos como testigos. Las cartas apostólicas enseñan que el Espíritu habita en quienes pertenecen a Cristo y que la comunidad es templo de Dios. Esta presencia no convierte al creyente en parte de la esencia divina ni hace del Espíritu una fuerza impersonal. Es la presencia activa de una persona divina que santifica, capacita y une a la Iglesia para servir conforme a la voluntad de Dios.',
+      references: 'Juan 14:16-26; Hechos 1:8; Hechos 2:1-4; Romanos 8:9-11; 1 Corintios 3:16; 1 Corintios 6:18-20',
     ),
     StudySection(
-      title: "10. La providencia divina",
-      content: "La providencia comprende el cuidado y gobierno de Dios sobre sus criaturas y acontecimientos. No conocemos todas sus decisiones, pero la Escritura afirma que el mundo no está fuera de su autoridad.",
-      references: "Sal 103:19; Mt 6:25-30",
+      title: '10. Cristo acompaña a su Iglesia en la misión',
+      content:
+          'El Cristo resucitado prometió estar con sus discípulos todos los días y los envió a hacer discípulos de todas las naciones. La misión de la Iglesia no descansa en su capacidad autónoma, sino en la autoridad de Jesús y en la ayuda de Dios. Esta promesa no elimina la oposición ni garantiza que toda tarea resulte fácil; sostiene a la comunidad para anunciar el evangelio, enseñar lo que Cristo mandó y perseverar con fidelidad. La presencia de Cristo debe expresarse en obediencia, servicio y testimonio público.',
+      references: 'Mateo 28:18-20; Juan 14:18-23; Hechos 4:29-31',
     ),
     StudySection(
-      title: "11. Dios gobierna sobre las naciones",
-      content: "Los poderes humanos son temporales y limitados. Daniel enseña que el Altísimo gobierna sobre los reinos humanos; esto no convierte cada decisión política en moralmente aprobada por Dios.",
-      references: "Dn 4:17, 34-35; Sal 22:28",
+      title: '11. La presencia de Dios en el sufrimiento',
+      content:
+          'La cercanía divina no significa que los creyentes nunca atravesarán aflicciones. Los salmos reconocen el valle de sombra y la necesidad de refugio; Isaías presenta a Dios sosteniendo a su pueblo en medio de las aguas y del fuego. La fe no debe medir la presencia de Dios únicamente por las emociones o por la ausencia de problemas. Las sensaciones cambian, pero el carácter y las promesas del Señor permanecen. Esta esperanza permite lamentar con honestidad, pedir ayuda y seguir confiando sin negar la realidad del sufrimiento.',
+      references: 'Salmos 23:4; Salmos 34:18; Salmos 46:1; Isaías 43:2; Isaías 57:15; Deuteronomio 31:6; Hebreos 13:5-6',
     ),
     StudySection(
-      title: "12. La historia bajo la soberanía de Dios",
-      content: "La historia bíblica muestra a Dios obrando para cumplir sus propósitos sin borrar la responsabilidad humana. José reconoció que Dios pudo encaminar para bien lo que otros hicieron con mala intención.",
-      references: "Gn 50:20; Ef 1:11",
+      title: '12. La presencia divina no significa aprobación del pecado',
+      content:
+          'Dios conoce y sostiene su creación, pero su presencia no significa que apruebe todas las acciones humanas. La Escritura afirma que Dios es santo y que no tienta a nadie al mal. Por eso debemos distinguir entre su gobierno soberano y la responsabilidad moral de las criaturas. Tampoco debemos identificar el universo con Dios: la creación revela aspectos de su poder, pero no es divina ni merece adoración. Mantener estas distinciones evita tanto el panteísmo como la idea de un Dios distante e indiferente.',
+      references: 'Romanos 1:19-25; Génesis 1:1; Colosenses 1:17; Habacuc 1:13; Santiago 1:13-17; 1 Juan 1:5',
     ),
     StudySection(
-      title: "13. Dios conoce cada rincón de la creación",
-      content: "Nada queda fuera de su conocimiento. Su presencia no es una vigilancia impersonal, sino el conocimiento perfecto del Señor que conoce las obras y los corazones.",
-      references: "Pr 15:3; Heb 4:13",
+      title: '13. La presencia de Dios transforma la adoración y la conducta',
+      content:
+          'La adoración bíblica reconoce tanto la majestad como la cercanía de Dios. La confianza filial no elimina la reverencia, y la reverencia no impide acercarse al Padre por medio de Cristo. Jesús enseña que el Padre busca adoradores en espíritu y en verdad; Hebreos llama a servir a Dios con temor reverente. La presencia del Espíritu también impulsa la santificación: la vida cotidiana, las palabras, el trabajo y las relaciones deben reflejar obediencia. La adoración no se reduce a una emoción o a una reunión, sino que orienta toda la existencia.',
+      references: 'Salmos 96:4-9; Juan 4:23-24; Hebreos 4:14-16; Hebreos 12:28-29; Romanos 8:12-14; Gálatas 5:16-25; Colosenses 3:17,23-24',
     ),
     StudySection(
-      title: "14. La trascendencia y los límites humanos",
-      content: "Job 38–41 confronta la pretensión humana de comprenderlo todo. La respuesta adecuada no es abandonar el estudio, sino reconocer los límites de nuestra razón ante la sabiduría divina.",
-      references: "Job 38:1-18; Ro 11:33",
+      title: '14. Dios actúa en la historia de la redención',
+      content:
+          'Desde el llamado de Abraham hasta la venida de Cristo y la misión de la Iglesia, la Biblia presenta una historia en la que Dios cumple sus promesas. Los profetas anuncian su propósito, el Hijo viene en el tiempo señalado y el Espíritu obra en la comunidad que proclama el evangelio. La esperanza cristiana no termina en la historia presente: Apocalipsis describe la nueva creación y la comunión definitiva de Dios con su pueblo. La presencia divina alcanza así una dimensión futura: Dios llevará a plenitud su propósito redentor.',
+      references: 'Génesis 12:1-3; Hebreos 1:1-2; Gálatas 4:4-6; Apocalipsis 21:1-4; Apocalipsis 22:1-5',
     ),
     StudySection(
-      title: "15. Dios se revela sin agotarse en la revelación",
-      content: "Dios puede ser conocido verdaderamente porque se revela, pero ninguna manifestación creada agota la plenitud de su ser. Nuestro conocimiento es real, aunque no exhaustivo.",
-      references: "Dt 29:29; Jn 1:18",
+      title: '15. Síntesis: reverencia, confianza y comunión trinitaria',
+      content:
+          'La trascendencia nos llama a reconocer que Dios es infinitamente mayor que la creación; su inmanencia nos recuerda que no abandona la obra de sus manos. La Escritura presenta al Padre, al Hijo y al Espíritu Santo actuando en perfecta unidad, y enseña que tenemos acceso al Padre por medio de Cristo en un mismo Espíritu. Esta verdad debe producir humildad, confianza, adoración y servicio. No debemos confundir a las personas ni dividir la esencia divina, sino vivir delante del único Dios que se ha revelado y nos llama a la comunión.',
+      references: 'Mateo 28:19; 2 Corintios 13:14; Efesios 2:18; Romanos 5:1-2; Romanos 11:33-36',
     ),
-    StudySection(
-      title: "16. La presencia de Dios en el Edén",
-      content: "El relato del Edén presenta comunión entre Dios y la humanidad. El pecado rompe esa armonía, pero Dios continúa llamando al ser humano y desarrollando su propósito redentor.",
-      references: "Gn 2:7-17; 3:8-15",
-    ),
-    StudySection(
-      title: "17. La presencia durante el éxodo",
-      content: "La nube y el fuego manifestaron la dirección y el cuidado de Dios sobre Israel. No eran dioses ni fuerzas autónomas, sino señales de su acompañamiento soberano.",
-      references: "Ex 13:21-22; 14:19-20",
-    ),
-    StudySection(
-      title: "18. El tabernáculo en medio del pueblo",
-      content: "Dios mandó construir el tabernáculo para habitar en medio de Israel. La gloria que lo llenó manifestó su presencia pactal, sin limitar su esencia a una tienda.",
-      references: "Ex 25:8; 40:34-38",
-    ),
-    StudySection(
-      title: "19. El templo y la gloria divina",
-      content: "El templo fue apartado para la adoración, pero Salomón sabía que Dios no quedaba encerrado allí. La presencia divina nunca dependió de las paredes del santuario.",
-      references: "1 R 8:10-30",
-    ),
-    StudySection(
-      title: "20. Dios escucha a quienes le buscan",
-      content: "La cercanía de Dios se expresa en su disposición a escuchar a quienes le invocan conforme a su voluntad. La oración no manipula a Dios; expresa dependencia, fe y obediencia.",
-      references: "Dt 4:7; Sal 145:18",
-    ),
-    StudySection(
-      title: "21. La encarnación como cercanía del Hijo",
-      content: "El Verbo se hizo carne y habitó entre nosotros. El Hijo eterno asumió una naturaleza humana verdadera para revelar al Padre y realizar la redención, sin dejar de ser divino.",
-      references: "Jn 1:1-3,14; Fil 2:5-8",
-    ),
-    StudySection(
-      title: "22. La encarnación no limita la esencia divina",
-      content: "Al hacerse hombre, el Hijo no dejó de ser Dios ni la esencia divina se transformó en materia. La encarnación es la unión de la naturaleza divina y humana en la persona del Hijo.",
-      references: "Col 2:9; Fil 2:6-8",
-    ),
-    StudySection(
-      title: "23. El Padre como Creador y sustentador",
-      content: "El Padre es presentado como origen y Señor de todas las cosas. Su trascendencia no significa indiferencia: conoce las necesidades de sus criaturas y cuida de ellas.",
-      references: "Mt 6:25-32; Ef 4:6",
-    ),
-    StudySection(
-      title: "24. El Hijo participa en la obra creadora",
-      content: "Todas las cosas fueron hechas por medio del Verbo y para Él. Cristo no pertenece al conjunto de las criaturas; la Escritura le atribuye la obra creadora y el sostenimiento del universo.",
-      references: "Jn 1:1-3; Col 1:16-17",
-    ),
-    StudySection(
-      title: "25. El Espíritu Santo y la creación",
-      content: "El Espíritu aparece actuando en el relato de la creación y en la renovación de la vida. No es una fuerza impersonal, sino una persona divina que obra en unidad con el Padre y el Hijo.",
-      references: "Gn 1:2; Sal 104:30",
-    ),
-    StudySection(
-      title: "26. La Trinidad y la presencia divina",
-      content: "Hay un solo Dios en tres personas distintas: Padre, Hijo y Espíritu Santo. La trascendencia y la inmanencia pertenecen al único Dios trino; no son atributos de tres dioses separados.",
-      references: "Mt 28:19; 2 Co 13:14",
-    ),
-    StudySection(
-      title: "27. La obra creadora del único Dios",
-      content: "La Escritura atribuye la creación al único Dios y presenta la participación del Padre, del Hijo y del Espíritu. No son tres creadores independientes, sino la obra del único Dios.",
-      references: "Gn 1:1-2; Jn 1:3; Col 1:16",
-    ),
-    StudySection(
-      title: "28. Pentecostés y la presencia del Espíritu",
-      content: "En Pentecostés, el Espíritu Santo vino sobre los discípulos conforme a la promesa de Jesús. Su presencia capacitó a la Iglesia para dar testimonio de Cristo.",
-      references: "Jn 14:16-17; Hch 1:8; 2:1-4",
-    ),
-    StudySection(
-      title: "29. El Espíritu habita en los creyentes",
-      content: "El Espíritu Santo habita en quienes pertenecen a Cristo. Esto expresa comunión y pertenencia a Dios, no que el creyente se convierta en parte de la esencia divina.",
-      references: "Ro 8:9-11; 1 Co 3:16",
-    ),
-    StudySection(
-      title: "30. El cuerpo como templo del Espíritu",
-      content: "La imagen del templo enseña que el cuerpo pertenece a Dios y debe ser tratado con santidad y responsabilidad. La presencia del Espíritu impulsa a glorificar a Dios con la vida.",
-      references: "1 Co 6:18-20",
-    ),
-    StudySection(
-      title: "31. Cristo acompaña a su Iglesia",
-      content: "Jesús prometió estar con sus discípulos todos los días. La Iglesia cumple su misión bajo su autoridad y con la seguridad de su presencia fiel.",
-      references: "Mt 28:18-20; Jn 14:18-23",
-    ),
-    StudySection(
-      title: "32. Dios no es autor del pecado",
-      content: "La soberanía divina no significa que Dios sea autor moral del mal. Santiago afirma que Dios no tienta a nadie; la responsabilidad moral de las criaturas permanece.",
-      references: "Stg 1:13-17; 1 Jn 1:5",
-    ),
-    StudySection(
-      title: "33. La presencia de Dios en el sufrimiento",
-      content: "La cercanía divina no promete ausencia de dificultades. La Escritura enseña que Dios sostiene a su pueblo en medio de pruebas, aflicciones y circunstancias difíciles de comprender.",
-      references: "Sal 23:4; 46:1; Is 43:2",
-    ),
-    StudySection(
-      title: "34. La humildad ante el Dios infinito",
-      content: "La grandeza de Dios corrige el orgullo intelectual y espiritual. Podemos estudiar su revelación, pero no dominar su ser ni comprender exhaustivamente todos sus caminos.",
-      references: "Job 40:1-5; Ro 11:33-36",
-    ),
-    StudySection(
-      title: "35. Vivir delante de Dios",
-      content: "La omnipresencia debe influir en nuestras decisiones cotidianas. No existe una vida separada de su conocimiento; palabras, relaciones, trabajo y conducta deben honrarlo.",
-      references: "Col 3:17,23-24; Pr 15:3",
-    ),
-    StudySection(
-      title: "36. La oración responde a su cercanía",
-      content: "Jesús enseñó a orar al Padre buscando su nombre, reino y voluntad. La oración no informa a Dios ni lo obliga; expresa confianza y dependencia.",
-      references: "Mt 6:5-13; Fil 4:6-7",
-    ),
-    StudySection(
-      title: "37. Adorar al Dios trascendente",
-      content: "La adoración reconoce la majestad y santidad de Dios. La confianza filial no elimina la reverencia; nos acercamos al Padre por medio de Cristo con respeto y gratitud.",
-      references: "Sal 96:4-9; Heb 12:28-29",
-    ),
-    StudySection(
-      title: "38. Adorar al Dios cercano",
-      content: "La cercanía divina hace posible una comunión real. La adoración no depende solamente de emociones, sino de la verdad revelada y de una vida de obediencia.",
-      references: "Jn 4:23-24; Heb 4:14-16",
-    ),
-    StudySection(
-      title: "39. La presencia no depende de sensaciones",
-      content: "Las emociones cambian, pero la fidelidad de Dios permanece. La fe descansa en sus promesas y carácter, no exclusivamente en experiencias sensibles.",
-      references: "Dt 31:6; Heb 13:5-6",
-    ),
-    StudySection(
-      title: "40. La misión bajo la presencia de Cristo",
-      content: "Los discípulos fueron enviados a hacer discípulos de todas las naciones. La misión requiere fidelidad al evangelio, dependencia de Dios y obediencia concreta.",
-      references: "Mt 28:18-20; Hch 4:29-31",
-    ),
-    StudySection(
-      title: "41. La presencia divina y la santificación",
-      content: "El Espíritu obra en los creyentes para conformarlos a la voluntad de Dios. La santificación es una transformación progresiva que se expresa en una vida apartada para Él.",
-      references: "Ro 8:12-14; Gá 5:16-25",
-    ),
-    StudySection(
-      title: "42. Dios actúa en la historia de la redención",
-      content: "Desde el llamado de Abraham hasta la venida de Cristo y la misión de la Iglesia, la Escritura muestra a Dios actuando para cumplir su propósito salvador.",
-      references: "Gn 12:1-3; Heb 1:1-2; Gá 4:4-6",
-    ),
-    StudySection(
-      title: "43. La nueva creación y la comunión eterna",
-      content: "La esperanza bíblica culmina en la nueva creación, donde Dios habitará con su pueblo. La comunión restaurada será el destino de quienes pertenecen al Señor.",
-      references: "Ap 21:1-4; 22:1-5",
-    ),
-    StudySection(
-      title: "44. Evitar confundir a Dios con el universo",
-      content: "Es incorrecto identificar la creación con Dios o afirmar que cada objeto constituye una parte de su esencia. La Biblia distingue al Creador de sus obras.",
-      references: "Ro 1:20-25; Gn 1:1",
-    ),
-    StudySection(
-      title: "45. Evitar imaginar un Dios distante",
-      content: "También es incorrecto pensar que Dios creó el mundo y después dejó de relacionarse con él. La Escritura afirma que sostiene, conoce y gobierna su creación.",
-      references: "Col 1:17; Sal 139:7-10",
-    ),
-    StudySection(
-      title: "46. La trascendencia no es indiferencia",
-      content: "Dios supera infinitamente el universo, pero se acerca a los humildes, escucha la oración y actúa en la historia. Su grandeza y compasión no se contradicen.",
-      references: "Is 57:15; Sal 145:18",
-    ),
-    StudySection(
-      title: "47. La inmanencia no es aprobación moral",
-      content: "Que Dios esté presente y conozca todas las cosas no significa que apruebe todas las acciones. Su santidad establece la diferencia entre su voluntad y el pecado humano.",
-      references: "Hab 1:13; Stg 1:13",
-    ),
-    StudySection(
-      title: "48. Las misiones personales en la Trinidad",
-      content: "El Padre envía al Hijo; el Hijo realiza la redención; el Espíritu Santo consuela, guía y aplica la obra de Cristo. Estas misiones distinguen a las personas sin dividir la esencia divina.",
-      references: "Jn 3:16-17; 14:16-26; Ef 2:18",
-    ),
-    StudySection(
-      title: "49. La comunión con Dios por medio de Cristo",
-      content: "Por medio del Hijo, los creyentes tienen acceso al Padre en un mismo Espíritu. La cercanía cristiana es trinitaria y descansa en la obra de gracia de Dios.",
-      references: "Ef 2:18; Ro 5:1-2",
-    ),
-    StudySection(
-      title: "50. Aplicación: reverencia y confianza",
-      content: "La trascendencia nos llama a reverencia y humildad; la inmanencia nos invita a confiar en el cuidado de Dios. Ambas verdades deben moldear la adoración, la conducta y la esperanza cristiana.",
-      references: "Ro 11:33-36; Col 3:17",
-    )
   ],
   conclusion: 'La trascendencia y la inmanencia de Dios son verdades complementarias. Dios es infinitamente superior a su creación: no depende de ella, no está limitado por el espacio y no puede ser encerrado en ninguna estructura. Sin embargo, está presente y activo en todo cuanto existe: sostiene la vida, gobierna la historia y se relaciona con su pueblo. La doctrina de la Trinidad muestra la obra del único Dios en las personas del Padre, del Hijo y del Espíritu Santo. El creyente debe vivir con reverencia ante la grandeza de Dios y con confianza en su cercanía.'
 ),
