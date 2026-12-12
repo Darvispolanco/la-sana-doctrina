@@ -33,7 +33,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[shorebird-patch]')
+    if: github.event_name != 'push' || contains(github.event.head_commit.message, '[shorebird-patch]') || contains(github.event.head_commit.message, '[exegesis-batch]')
     name: Compile Flutter APK
     runs-on: ubuntu-latest
     env:
