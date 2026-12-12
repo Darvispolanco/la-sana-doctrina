@@ -163,7 +163,7 @@ class AppUpdateService {
       },
     );
     if (downloadId == null || downloadId <= 0) {
-      throw const PlatformException(
+      throw PlatformException(
         code: 'DOWNLOAD_ID_MISSING',
         message: 'Android no devolvió un identificador de descarga válido.',
       );
