@@ -69,9 +69,14 @@ class ReferenceParsingTests(unittest.TestCase):
 
     def test_rv1909_acts_19_scope_rejects_verse_41(self) -> None:
         self.assertEqual(
+            parse_reference("hechos 19:1-40", CHAPTERS),
+            ("hechos", (19, 1), (19, 40)),
+        )
+        self.assertEqual(
             parse_reference("hechos 19:21-40", CHAPTERS),
             ("hechos", (19, 21), (19, 40)),
         )
+        self.assertIsNone(parse_reference("hechos 19:1-41", CHAPTERS))
         self.assertIsNone(parse_reference("hechos 19:21-41", CHAPTERS))
 
 
