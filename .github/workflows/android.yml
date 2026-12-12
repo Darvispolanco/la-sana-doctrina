@@ -476,6 +476,27 @@ jobs:
             sha256sum LaSanaDoctrina-latest.apk > LaSanaDoctrina-latest.apk.sha256
           )
 
+      - name: Package APK and SHA-256 into ZIP for manual download
+        if: success() && env.ANDROID_SIGNING_CONFIGURED == 'true' && ((github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[full-apk-release]') || contains(github.event.head_commit.message, 'Fix full APK release publication on main push'))))
+        run: |
+          set -euo pipefail
+          OUT="build/app/outputs/flutter-apk"
+          test -s "$OUT/LaSanaDoctrina-latest.apk"
+          test -s "$OUT/LaSanaDoctrina-latest.apk.sha256"
+          cat > "$OUT/LEEME.txt" <<'TXT'
+          LA SANA DOCTRINA — ACTUALIZACIÓN ANDROID
+          
+          1. Extrae este ZIP en el teléfono.
+          2. Comprueba que el APK y el archivo SHA-256 estén juntos.
+          3. Abre LaSanaDoctrina-latest.apk para instalar/actualizar.
+          4. No desinstales la aplicación anterior: la APK está firmada para actualizarla conservando los datos.
+          
+          El ZIP contiene el APK completo y su checksum SHA-256.
+          TXT
+          (cd "$OUT" && zip -9 -j LaSanaDoctrina-latest.zip LaSanaDoctrina-latest.apk LaSanaDoctrina-latest.apk.sha256 LEEME.txt)
+          unzip -tq "$OUT/LaSanaDoctrina-latest.zip"
+          sha256sum "$OUT/LaSanaDoctrina-latest.zip" > "$OUT/LaSanaDoctrina-latest.zip.sha256"
+
       - name: Publish full APK for in-app updates
         if: success() && env.ANDROID_SIGNING_CONFIGURED == 'true' && ((github.event_name == 'workflow_dispatch' && inputs.operation == 'build' && github.ref == 'refs/heads/main') || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[full-apk-release]') || contains(github.event.head_commit.message, 'Fix full APK release publication on main push'))))
         uses: softprops/action-gh-release@v2
@@ -490,6 +511,8 @@ jobs:
           files: |
             build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk
             build/app/outputs/flutter-apk/LaSanaDoctrina-latest.apk.sha256
+            build/app/outputs/flutter-apk/LaSanaDoctrina-latest.zip
+            build/app/outputs/flutter-apk/LaSanaDoctrina-latest.zip.sha256
           make_latest: true
           fail_on_unmatched_files: true
 
