@@ -303,19 +303,35 @@ def main() -> int:
     chapters_by_book = {bible_refs.norm(book): chapters for book, chapters in books.items()}
 
     corpus_scopes: list[Interval] = []
+    invalid_corpus_scopes: list[dict[str, str]] = []
     for key, commentary in corpus_data.get("commentaries", {}).items():
         references = [key]
+        if parse_reference(key, chapters_by_book) is None:
+            invalid_corpus_scopes.append({
+                "key": key, "field": "key", "reference": key,
+            })
         scope_text = commentary.get("scope") if isinstance(commentary, dict) else None
         if isinstance(scope_text, str):
             scope_match = pattern.search(scope_text)
             if scope_match:
-                references.extend(split_reference(
+                scope_references = split_reference(
                     scope_match.group("book"), scope_match.group("location"),
-                    scope_match.group("chain"), names, chapters_by_book))
+                    scope_match.group("chain"), names, chapters_by_book)
+                references.extend(scope_references)
+                for scope_reference in scope_references:
+                    if parse_reference(scope_reference, chapters_by_book) is None:
+                        invalid_corpus_scopes.append({
+                            "key": key, "field": "scope",
+                            "reference": scope_reference,
+                        })
         for reference in references:
             parsed = parse_reference(reference, chapters_by_book)
             if parsed is not None and parsed not in corpus_scopes:
                 corpus_scopes.append(parsed)
+    invalid_corpus_scopes = list({
+        (item["key"], item["field"], item["reference"]): item
+        for item in invalid_corpus_scopes
+    }.values())
 
     sources: list[tuple[str, str]] = []
     if STUDIES.is_file():
@@ -409,6 +425,8 @@ def main() -> int:
         "covered_reference_forms": len(locations) - len(missing),
         "missing_reference_forms": len(missing),
         "invalid_extracted_reference_forms": len(invalid_extracted),
+        "invalid_corpus_scope_count": len(invalid_corpus_scopes),
+        "invalid_corpus_scopes": invalid_corpus_scopes,
         "invalid_extracted": [
             {"reference": ref, "sources": sorted(paths)}
             for ref, paths in sorted(invalid_extracted.items())
@@ -434,6 +452,9 @@ def main() -> int:
         print(f"Formas cubiertas: {report['covered_reference_forms']}")
         print(f"Formas pendientes: {report['missing_reference_forms']}")
         print(f"Formas extraídas inválidas: {report['invalid_extracted_reference_forms']}")
+        print(f"Scopes del corpus inválidos: {report['invalid_corpus_scope_count']}")
+        for item in report["invalid_corpus_scopes"][:100]:
+            print(f"SCOPE INVÁLIDO: {item['key']} [{item['field']}] -> {item['reference']}")
         for item in report["missing"][:100]:
             print(f"PENDIENTE: {item['reference']} ({item['occurrences']} menciones; "
                   f"{item['source_count']} archivos)")
