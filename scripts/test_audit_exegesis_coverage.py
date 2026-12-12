@@ -16,6 +16,7 @@ CHAPTERS = {
     "judas": {1: set(range(1, 26))},
     "filemon": {1: set(range(1, 26))},
     "2 corintios": {13: set(range(1, 14))},
+    "hechos": {19: set(range(1, 41))},
     "jonas": {1: set(range(1, 18)), 2: set(range(1, 11))},
     "job": {
         **{chapter: set(range(1, 15)) for chapter in range(1, 43)},
@@ -65,6 +66,13 @@ class ReferenceParsingTests(unittest.TestCase):
 
     def test_missing_intermediate_chapter_is_rejected(self) -> None:
         self.assertIsNone(parse_reference("efesios 2-4", CHAPTERS))
+
+    def test_rv1909_acts_19_scope_rejects_verse_41(self) -> None:
+        self.assertEqual(
+            parse_reference("hechos 19:21-40", CHAPTERS),
+            ("hechos", (19, 21), (19, 40)),
+        )
+        self.assertIsNone(parse_reference("hechos 19:21-41", CHAPTERS))
 
 
 class ReferenceExpansionTests(unittest.TestCase):
