@@ -186,3 +186,159 @@ La columna «fuentes» es el `source_count` exacto del artefacto. Los rangos de 
 Esta revisión contextual identifica separaciones y ampliaciones que la agrupación geométrica no detecta. Sin embargo, antes de declarar el umbral de 100 unidades reales cumplido, debe ejecutarse una segunda pasada con el texto RV1909 completo, verificando cada límite propuesto, especialmente las divisiones narrativas, los oráculos y los proverbios. Los candidatos posteriores a #112 deben recorrerse en orden de prioridad si esa comprobación reduce el número de unidades confirmadas por debajo de 100.
 
 **No redactar comentarios nuevos todavía.** No se modificaron Estudios, Defensa, Evaluaciones ni Diccionario. No se publicó APK/AAB ni se fusionó el PR.
+
+
+---
+
+## 7. Rebase obligatorio del inventario — artefacto #1086
+
+**Fuente vigente:** PR #133, HEAD `6c077c804d038fb609b31954e2da7c8764120a95`; workflow #1086, run `48921081444`; artefacto `exegesis-coverage-1086`, ID `16592314846`, asociado exactamente a ese SHA. El artefacto anterior #1004 queda obsoleto para selección y métricas.
+
+### Métricas reproducibles de #1086
+
+- `source_files`: 111
+- `citation_occurrences`: 19.953
+- `unique_reference_forms`: 5.362
+- `unique_verse_intervals`: 5.283
+- `covered_unique_intervals`: 4.330
+- `missing_unique_intervals`: 953
+- `partially_covered_unique_intervals`: 113 (subconjunto de los 953 pendientes)
+- `unique_atomic_verses`: 14.288
+- `covered_atomic_verses`: 8.011
+- `missing_atomic_verses`: 6.277
+- `curated_commentaries`: 586
+- `covered_reference_forms`: 4.395
+- `missing_reference_forms`: 967
+- `invalid_extracted_reference_forms`: 0
+- `invalid_corpus_scope_count`: 0
+- Cobertura de intervalos: 4.330 / 5.283 = **81,96 %**.
+
+El gate editorial `audit_content_quality.py --strict`, la validación bíblica, la auditoría exegética, las pruebas, el análisis y el job completo del workflow #1086 terminaron en éxito. La publicación Shorebird/APK se omitió; no forma parte de esta tarea.
+
+### Los primeros 112 intervalos de missing[] de #1086
+
+Esta tabla reemplaza la preselección de #1004. Los valores están en el orden real de prioridad del artefacto y las formas están normalizadas en minúsculas por el auditor. No se presentan como 112 unidades literarias: las filas son intervalos de missing[] y deben pasar clasificación contextual individual.
+
+| # | Intervalo normalizado | Ocurrencias | Fuentes |
+|---:|---|---:|---:|
+| 1 | tito 1 | 4 | 3 |
+| 2 | exodo 34 | 3 | 1 |
+| 3 | exodo 7:1-2 | 3 | 1 |
+| 4 | genesis 14:18-22 | 3 | 2 |
+| 5 | hechos 9:31 | 3 | 2 |
+| 6 | job 1-2 | 3 | 2 |
+| 7 | job 12:13 | 3 | 1 |
+| 8 | job 29-31 | 3 | 1 |
+| 9 | job 4-27 | 3 | 1 |
+| 10 | josue 13:22 | 3 | 1 |
+| 11 | josue 21:45 | 3 | 1 |
+| 12 | juan 3:13 | 3 | 1 |
+| 13 | juan 7:16-18 | 3 | 1 |
+| 14 | juan 9 | 3 | 1 |
+| 15 | jueces 6:34 | 3 | 1 |
+| 16 | lamentaciones 3:1 | 3 | 1 |
+| 17 | levitico 10:1-3 | 3 | 1 |
+| 18 | levitico 18:21 | 3 | 1 |
+| 19 | levitico 19:35-36 | 3 | 1 |
+| 20 | lucas 14:12-14 | 3 | 1 |
+| 21 | lucas 17:20-21 | 3 | 2 |
+| 22 | marcos 10:18 | 3 | 2 |
+| 23 | marcos 10:35-45 | 3 | 2 |
+| 24 | marcos 12:1 | 3 | 1 |
+| 25 | marcos 14:61-62 | 3 | 2 |
+| 26 | marcos 15:33-34 | 3 | 1 |
+| 27 | marcos 2:1-12 | 3 | 2 |
+| 28 | mateo 15:18-19 | 3 | 2 |
+| 29 | mateo 25 | 3 | 2 |
+| 30 | mateo 25:14-30 | 3 | 1 |
+| 31 | mateo 27:45-46 | 3 | 1 |
+| 32 | mateo 27:45-50 | 3 | 2 |
+| 33 | mateo 2:1-6 | 3 | 3 |
+| 34 | mateo 8:23-27 | 3 | 2 |
+| 35 | miqueas 3:1-12 | 3 | 1 |
+| 36 | numeros 31:8 | 3 | 1 |
+| 37 | numeros 3:5-10 | 3 | 1 |
+| 38 | oseas 6:6 | 3 | 1 |
+| 39 | proverbios 10:1 | 3 | 3 |
+| 40 | proverbios 21:1 | 3 | 1 |
+| 41 | proverbios 21:5 | 3 | 1 |
+| 42 | proverbios 27:1 | 3 | 1 |
+| 43 | proverbios 3:5-7 | 3 | 1 |
+| 44 | proverbios 4:23 | 3 | 2 |
+| 45 | proverbios 6:6-11 | 3 | 1 |
+| 46 | salmos 11:7 | 3 | 1 |
+| 47 | salmos 136:1 | 3 | 2 |
+| 48 | salmos 150:1-6 | 3 | 2 |
+| 49 | salmos 19 | 3 | 2 |
+| 50 | salmos 27:13-14 | 3 | 1 |
+| 51 | salmos 27:4 | 3 | 1 |
+| 52 | salmos 36:5 | 3 | 1 |
+| 53 | salmos 40:6-8 | 3 | 1 |
+| 54 | salmos 42 | 3 | 2 |
+| 55 | salmos 42-43 | 3 | 1 |
+| 56 | salmos 42:5 | 3 | 2 |
+| 57 | salmos 45 | 3 | 2 |
+| 58 | salmos 45:6-7 | 3 | 2 |
+| 59 | salmos 82:3-4 | 3 | 1 |
+| 60 | salmos 89 | 3 | 1 |
+| 61 | salmos 90 | 3 | 2 |
+| 62 | salmos 90:12 | 3 | 1 |
+| 63 | salmos 95:1-7 | 3 | 1 |
+| 64 | salmos 9:7-8 | 3 | 1 |
+| 65 | tito 3:9-11 | 3 | 1 |
+| 66 | 1 corintios 4:7 | 2 | 1 |
+| 67 | 1 cronicas 17 | 2 | 1 |
+| 68 | 1 reyes 16-21 | 2 | 1 |
+| 69 | 1 reyes 16:29-34 | 2 | 1 |
+| 70 | 1 reyes 18:1-46 | 2 | 1 |
+| 71 | 1 reyes 19:1-18 | 2 | 1 |
+| 72 | 1 reyes 21:1-29 | 2 | 1 |
+| 73 | 1 timoteo 4 | 2 | 2 |
+| 74 | 1 timoteo 4:13-16 | 2 | 2 |
+| 75 | 2 corintios 2 | 2 | 2 |
+| 76 | 2 corintios 3 | 2 | 1 |
+| 77 | 2 corintios 3:4-18 | 2 | 1 |
+| 78 | 2 corintios 6:14-18 | 2 | 1 |
+| 79 | 2 corintios 6:16 | 2 | 2 |
+| 80 | 2 corintios 7:9-11 | 2 | 1 |
+| 81 | 2 reyes 17:7-18 | 2 | 1 |
+| 82 | 2 reyes 17:7-23 | 2 | 2 |
+| 83 | 2 reyes 25:1-12 | 2 | 1 |
+| 84 | 2 reyes 25:1-21 | 2 | 2 |
+| 85 | 2 reyes 5:15-27 | 2 | 1 |
+| 86 | 2 reyes 9 | 2 | 1 |
+| 87 | 2 reyes 9:1-37 | 2 | 1 |
+| 88 | 2 samuel 23:1-2 | 2 | 1 |
+| 89 | 2 tesalonicenses 1:5-10 | 2 | 2 |
+| 90 | amos 2:6-8 | 2 | 1 |
+| 91 | amos 3:1-2 | 2 | 1 |
+| 92 | amos 5:18-20 | 2 | 1 |
+| 93 | amos 5:18-24 | 2 | 2 |
+| 94 | apocalipsis 15:3-4 | 2 | 1 |
+| 95 | daniel 12 | 2 | 1 |
+| 96 | daniel 3:16-18 | 2 | 1 |
+| 97 | daniel 6:10 | 2 | 1 |
+| 98 | deuteronomio 15:7-11 | 2 | 1 |
+| 99 | deuteronomio 23:3-6 | 2 | 1 |
+| 100 | deuteronomio 28:1-68 | 2 | 1 |
+| 101 | deuteronomio 31:24-26 | 2 | 1 |
+| 102 | deuteronomio 32:6 | 2 | 1 |
+| 103 | deuteronomio 5 | 2 | 2 |
+| 104 | deuteronomio 5:1-22 | 2 | 1 |
+| 105 | deuteronomio 5:12-15 | 2 | 1 |
+| 106 | eclesiastes 8:14 | 2 | 1 |
+| 107 | esdras 1:1-4 | 2 | 1 |
+| 108 | esdras 6:13-18 | 2 | 1 |
+| 109 | esdras 7:10 | 2 | 1 |
+| 110 | exodo 12-14 | 2 | 1 |
+| 111 | exodo 15:22-26 | 2 | 1 |
+| 112 | exodo 16:1-18 | 2 | 1 |
+
+### Reglas de revalidación
+
+1. No trasladar automáticamente las decisiones del inventario #1004: varios pasajes ya están cubiertos en #1086 y desaparecieron de missing[]; otros intervalos prioritarios cambiaron.
+2. Los intervalos amplios de esta selección requieren división cuando atraviesan escenas, discursos, oráculos o poemas distintos. En particular: Tito 1; Job 1–2, 4–27 y 29–31; Salmos 42–43; Salmos 19, 42, 45, 89 y 90; 1 Reyes 16–21; 1 Timoteo 4; 2 Corintios 2–3; 2 Reyes 17, 25 y 9; Daniel 12; Deuteronomio 5 y 28; Éxodo 12–14.
+3. Los solapamientos se fusionan solo cuando pertenecen al mismo párrafo, estrofa, escena o discurso. La coincidencia de capítulo o proximidad de versículos no basta.
+4. Para cada unidad final deben registrarse rango ajustado, género, razón contextual, intervalos #1086 cubiertos y fuentes. Los versículos aislados se amplían a la unidad que les da sentido.
+5. La cifra de 100 unidades literarias confirmadas permanece **sin certificar**. No iniciar redacción hasta completar esta revisión y alcanzar al menos 100 unidades distintas, coherentes y documentadas. Si las divisiones/fusiones reducen el total, continuar en el orden de missing[] del mismo artefacto hasta superar el umbral.
+6. No modificar Estudios, Defensa, Evaluaciones ni Diccionario. Este documento es únicamente un registro de auditoría y selección.
