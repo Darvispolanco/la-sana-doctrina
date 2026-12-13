@@ -192,6 +192,8 @@ Esta revisión contextual identifica separaciones y ampliaciones que la agrupaci
 
 ## 7. Rebase obligatorio del inventario — artefacto #1086
 
+**Registro de reanudación:** la selección quedó rebasada en el commit `54e6729448eb5cfa7460bafe3110e9ffdbcc6990`. Se solicita la ejecución de las validaciones de rama para esta actualización documental.
+
 **Fuente vigente:** PR #133, HEAD `6c077c804d038fb609b31954e2da7c8764120a95`; workflow #1086, run `48921081444`; artefacto `exegesis-coverage-1086`, ID `16592314846`, asociado exactamente a ese SHA. El artefacto anterior #1004 queda obsoleto para selección y métricas.
 
 ### Métricas reproducibles de #1086
