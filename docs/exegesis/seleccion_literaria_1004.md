@@ -344,3 +344,31 @@ Esta tabla reemplaza la preselección de #1004. Los valores están en el orden r
 4. Para cada unidad final deben registrarse rango ajustado, género, razón contextual, intervalos #1086 cubiertos y fuentes. Los versículos aislados se amplían a la unidad que les da sentido.
 5. La cifra de 100 unidades literarias confirmadas permanece **sin certificar**. No iniciar redacción hasta completar esta revisión y alcanzar al menos 100 unidades distintas, coherentes y documentadas. Si las divisiones/fusiones reducen el total, continuar en el orden de missing[] del mismo artefacto hasta superar el umbral.
 6. No modificar Estudios, Defensa, Evaluaciones ni Diccionario. Este documento es únicamente un registro de auditoría y selección.
+
+
+## 6. Fotografía vigente — artefacto #1089 (13-12-2026)
+
+**HEAD auditado:** `1478a77c6f70ac76197bf1d379a301a893c23fe9`.
+**Workflow:** #1089, run `49113574833`, evento push.
+**Artefacto:** `exegesis-coverage-1089`, artifact_id `16675324225`, ligado exactamente al HEAD anterior.
+
+Métricas reproducidas desde `exegesis-coverage-report.json`:
+- 111 archivos fuente; 19.953 ocurrencias.
+- 5.362 formas de referencia únicas; 5.283 intervalos únicos.
+- 4.348 intervalos cubiertos; 935 pendientes; cobertura 82,29 %.
+- 108 intervalos parciales, incluidos dentro de los 935 pendientes.
+- 14.288 versículos atómicos; 8.070 cubiertos y 6.218 pendientes.
+- 591 comentarios curados; 4.414 formas cubiertas y 948 pendientes.
+- 0 referencias extraídas inválidas y 0 ámbitos curatoriales inválidos.
+
+El job de compilación terminó correctamente. Pasaron las pruebas de los auditores, el gate editorial, la validación RV1909, la auditoría exegética, la validación del catálogo, el análisis y las pruebas del proyecto. La publicación de APK/AAB y las operaciones Shorebird quedaron omitidas.
+
+### Revisión literaria de los primeros 112 intervalos actuales
+
+Se efectuó una primera clasificación estructural de los 112 primeros elementos del `missing[]` de este artefacto. Se identificaron duplicados por inclusión/solapamiento y bloques que requieren división (Job 4–27; Job 29–31; Juan 9; Mateo 25; Miqueas 3; 1 Reyes 16–21; 1 Timoteo 4; 2 Corintios 2; 2 Reyes 25 y 9; Daniel 12; Deuteronomio 28; Éxodo 12–14 y 25–31). También se ampliaron referencias aisladas a su contexto literario y se separaron proverbios individuales de los poemas completos.
+
+La expansión y normalización preliminar produce **142 rangos de trabajo distintos**, después de deduplicar rangos finales idénticos. Esta cifra es un inventario candidato, **no una certificación de 142 unidades literarias**: aún falta cotejar todos los límites con el texto RV1909 integrado, revisar las divisiones de discursos poéticos y verificar que cada rango no incluya dos escenas ni corte una unidad mayor. En particular, Job 4–27, Éxodo 25–31 y los capítulos narrativos amplios requieren comprobación de cada límite.
+
+Por la condición editorial establecida, no se autoriza todavía la redacción del lote. El siguiente paso es completar el registro candidato por candidato con las categorías (a)–(e), los rangos finales comprobados, el tipo literario, la razón contextual, los intervalos `missing[]` cubiertos y el número de fuentes. Si el recuento validado queda por debajo de 100, se continúa recorriendo `missing[]` en orden de prioridad.
+
+No se modificaron `assets/exegesis/passage_commentaries.json` ni los módulos fuente Estudios/Defensa/Evaluaciones/Diccionario en esta actualización.
