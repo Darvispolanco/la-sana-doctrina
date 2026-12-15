@@ -1,3 +1,16 @@
+# Registro de ejecución — 15 de diciembre de 2026 (workflow #1099)
+
+- HEAD revisado: `46b2d9de4cd6bc04dbdd7ec5bd02547fe5af9614`.
+- CI: [workflow #1099](https://github.com/Darvispolanco/la-sana-doctrina/actions/runs/49613363447), job `Compile Flutter APK`: **success**. Pasaron análisis Flutter, pruebas, auditoría estricta de calidad, auditoría bíblica RV1909, auditoría de cobertura exegética y validación del catálogo.
+- Inventario exegético #1099: 111 archivos fuente; 19.953 ocurrencias; 5.283 intervalos únicos; 4.349 cubiertos; 934 pendientes; 108 parciales (incluidos en los pendientes); 14.288 versículos atómicos, 8.071 cubiertos y 6.217 pendientes; 592 comentarios curados; 0 referencias extraídas inválidas y 0 alcances inválidos en el corpus.
+- Artefacto: `exegesis-coverage-1099`, artifact_id `16914789133`.
+- Shorebird: el log confirma **`Published patch 2 (Android)!`**, release base `0.1.4+1078`, publicado en el canal estable. La publicación corresponde al HEAD indicado; no se publicó APK/AAB ni se fusionó el PR.
+- Continuidad: el Estudio 02, **«La naturaleza de Dios»**, fue inspeccionado íntegramente como siguiente unidad de la colección de Estudios. No se ha añadido comentario nuevo ni se declara terminado: el inventario de cobertura es por intervalos/fuentes, no asigna cada intervalo pendiente a un número de estudio; la cola literaria anterior también advierte que sus candidatos requieren clasificación contextual. El primer pendiente del artefacto #1099 es Job 1–2 (3 ocurrencias, 2 archivos fuente: diccionario y catálogo de estudios), pero no debe adjudicarse al Estudio 02 sin resolver su unidad literaria y correspondencia exacta.
+- Siguiente paso obligatorio: auditar individualmente las referencias del Estudio 02 contra `missing[]` del artefacto #1099, resolver límites literarios y priorizar solo la primera referencia realmente no cubierta; ampliar una entrada existente si corresponde, sin duplicar.
+- Estado del Estudio 02: **PENDIENTE**. No se modificaron `lib/study_data.dart` ni archivos de Defensa.
+
+---
+
 # Actualización de auditoría — 11 de diciembre de 2026 (HEAD 0074b354bb8cac609a297dad3ebf72df411b47e3)
 
 Esta sección reemplaza cualquier cifra anterior como fotografía vigente. La PR #133 sigue abierta y sin fusionar.
