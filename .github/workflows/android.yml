@@ -57,7 +57,7 @@ jobs:
           cache: true
 
       - name: Setup Shorebird when the app is initialized
-        if: (((github.event_name == 'workflow_dispatch' && (inputs.operation == 'build' || inputs.operation == 'patch')) || (github.event_name == 'push' && contains(github.event.head_commit.message, '[shorebird-patch]'))) && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '')
+        if: (((github.event_name == 'workflow_dispatch' && (inputs.operation == 'build' || inputs.operation == 'patch')) || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[shorebird-patch]') || contains(github.event.head_commit.message, '[exegesis-batch]')))) && hashFiles('shorebird.yaml') != '' && env.SHOREBIRD_TOKEN != '')
         uses: shorebirdtech/setup-shorebird@v1
         with:
           cache: true
@@ -417,7 +417,7 @@ jobs:
           "$BUILD_TOOLS/apksigner" verify --verbose "$APK"
 
       - name: Apply Shorebird patch to the installed base release
-        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'patch') || (github.event_name == 'push' && contains(github.event.head_commit.message, '[shorebird-patch]'))
+        if: (github.event_name == 'workflow_dispatch' && inputs.operation == 'patch') || (github.event_name == 'push' && (contains(github.event.head_commit.message, '[shorebird-patch]') || contains(github.event.head_commit.message, '[exegesis-batch]')))
         env:
           SHOREBIRD_TOKEN: ${{ secrets.SHOREBIRD_TOKEN }}
           RELEASE_VERSION: ${{ inputs.release_version || '0.1.4+917' }}
