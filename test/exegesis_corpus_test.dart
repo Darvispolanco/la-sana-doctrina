@@ -263,6 +263,12 @@ void main() {
       'salmos 148:2-5',
       'proverbios 25:2',
       'proverbios 12:10',
+      'salmos 42:1-2',
+      'zacarias 12:1',
+      'proverbios 4:23',
+      'mateo 15:18-19',
+      'salmos 6:2-3',
+      '3 juan 1:2',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -433,6 +439,12 @@ void main() {
         'salmos 148:2-5',
         'proverbios 25:2',
         'proverbios 12:10',
+        'salmos 42:1-2',
+        'zacarias 12:1',
+        'proverbios 4:23',
+        'mateo 15:18-19',
+        'salmos 6:2-3',
+        '3 juan 1:2',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
