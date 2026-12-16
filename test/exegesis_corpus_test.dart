@@ -165,6 +165,7 @@ void main() {
       'levitico 20:7-8',
       '2 corintios 7:1',
       'salmos 19:14',
+      '1 samuel 2:3',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -237,6 +238,7 @@ void main() {
         'exodo 15:22-26',
         'exodo 17:8-16',
         'jueces 6:11-24',
+        '1 samuel 2:3',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
