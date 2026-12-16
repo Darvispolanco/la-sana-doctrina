@@ -260,6 +260,9 @@ void main() {
       'salmos 107:1',
       'proverbios 27:1',
       '1 pedro 5:6',
+      'salmos 148:2-5',
+      'proverbios 25:2',
+      'proverbios 12:10',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -427,6 +430,9 @@ void main() {
         'salmos 107:1',
         'proverbios 27:1',
         '1 pedro 5:6',
+        'salmos 148:2-5',
+        'proverbios 25:2',
+        'proverbios 12:10',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
