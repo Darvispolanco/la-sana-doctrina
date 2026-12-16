@@ -183,6 +183,10 @@ void main() {
       'isaias 48:17',
       'mateo 2:1-6',
       'marcos 14:61-62',
+      'marcos 2:1-12',
+      'lucas 5:17-26',
+      'mateo 27:45-46',
+      'marcos 15:33-34',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -273,6 +277,10 @@ void main() {
         'isaias 48:17',
         'mateo 2:1-6',
         'marcos 14:61-62',
+        'marcos 2:1-12',
+        'lucas 5:17-26',
+        'mateo 27:45-46',
+        'marcos 15:33-34',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
