@@ -244,6 +244,8 @@ void main() {
       'juan 9:35-37',
       'isaias 44:9-20',
       '1 tesalonicenses 1:9-10',
+      'salmos 37:5',
+      'salmos 42:5-11',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -395,6 +397,8 @@ void main() {
         'juan 9:35-37',
         'isaias 44:9-20',
         '1 tesalonicenses 1:9-10',
+        'salmos 37:5',
+        'salmos 42:5-11',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
