@@ -226,6 +226,8 @@ void main() {
       'salmos 40:8',
       'romanos 7:22',
       '2 corintios 3:7-11',
+      '2 timoteo 1:7',
+      '2 timoteo 1:9',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -359,6 +361,8 @@ void main() {
         'salmos 40:8',
         'romanos 7:22',
         '2 corintios 3:7-11',
+        '2 timoteo 1:7',
+        '2 timoteo 1:9',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
