@@ -187,6 +187,8 @@ void main() {
       'lucas 5:17-26',
       'mateo 27:45-46',
       'marcos 15:33-34',
+      'juan 9:38',
+      'salmos 82:6',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -281,6 +283,8 @@ void main() {
         'lucas 5:17-26',
         'mateo 27:45-46',
         'marcos 15:33-34',
+        'juan 9:38',
+        'salmos 82:6',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
