@@ -1,5 +1,7 @@
 import 'dart:convert';
 
+import '../lib/main.dart';
+
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -12,17 +14,23 @@ void main() {
     );
     final corpus = jsonDecode(source) as Map<String, dynamic>;
     final commentaries = corpus['commentaries'] as Map<String, dynamic>;
-
-    expect(
-      findCuratedCommentaryForReference(commentaries, 'juan 17:3'),
-      isNotNull,
-      reason: 'Juan 17:3 debe reutilizar el comentario contextual Juan 17:1-5.',
-    );
-    expect(
-      findCuratedCommentaryForReference(commentaries, 'jeremias 9:23-24'),
-      isNotNull,
-      reason: 'La búsqueda exacta debe seguir funcionando.',
-    );
+    for (final reference in <String>[
+      'juan 17:3',
+      'salmos 19:1-4',
+      'juan 14:21',
+      'santiago 1:22-25',
+      'juan 1:18',
+      'salmos 145:3',
+      'juan 14:26',
+      'juan 15:26',
+      'efesios 2:8-10',
+    ]) {
+      expect(
+        findCuratedCommentaryForReference(commentaries, reference),
+        isNotNull,
+        reason: '$reference debe encontrar un comentario cuyo alcance lo incluya.',
+      );
+    }
   });
 
   test('el corpus exegético contiene comentarios completos y documentados', () async {
