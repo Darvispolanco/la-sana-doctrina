@@ -269,6 +269,9 @@ void main() {
       'mateo 15:18-19',
       'salmos 6:2-3',
       '3 juan 1:2',
+      'marcos 7:14-23',
+      'santiago 1:26-27',
+      'santiago 1:13-15',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -445,6 +448,9 @@ void main() {
         'mateo 15:18-19',
         'salmos 6:2-3',
         '3 juan 1:2',
+        'marcos 7:14-23',
+        'santiago 1:26-27',
+        'santiago 1:13-15',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
