@@ -205,6 +205,11 @@ void main() {
       'levitico 22:19-21',
       'mateo 15:1-9',
       'juan 7:16-18',
+      'zacarias 12:10',
+      'mateo 27:47-51',
+      'marcos 15:35-39',
+      'juan 18:4-8',
+      '1 corintios 2:1-5',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -317,6 +322,11 @@ void main() {
         'levitico 22:19-21',
         'mateo 15:1-9',
         'juan 7:16-18',
+        'zacarias 12:10',
+        'mateo 27:47-51',
+        'marcos 15:35-39',
+        'juan 18:4-8',
+        '1 corintios 2:1-5',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
