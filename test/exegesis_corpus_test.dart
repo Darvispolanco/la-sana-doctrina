@@ -171,6 +171,9 @@ void main() {
       'salmos 36:5',
       'job 12:13',
       'salmos 94:12',
+      'exodo 31:1-5',
+      '2 samuel 23:2',
+      'marcos 3:22-30',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -249,6 +252,9 @@ void main() {
         'salmos 36:5',
         'job 12:13',
         'salmos 94:12',
+        'exodo 31:1-5',
+        '2 samuel 23:2',
+        'marcos 3:22-30',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
