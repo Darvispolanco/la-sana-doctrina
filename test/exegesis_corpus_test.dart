@@ -210,6 +210,11 @@ void main() {
       'marcos 15:35-39',
       'juan 18:4-8',
       '1 corintios 2:1-5',
+      'mateo 17:22-23',
+      'mateo 20:17-19',
+      'hechos 13:34-37',
+      '1 reyes 17:17-24',
+      'juan 7:37-39',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -327,6 +332,11 @@ void main() {
         'marcos 15:35-39',
         'juan 18:4-8',
         '1 corintios 2:1-5',
+        'mateo 17:22-23',
+        'mateo 20:17-19',
+        'hechos 13:34-37',
+        '1 reyes 17:17-24',
+        'juan 7:37-39',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
