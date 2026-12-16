@@ -215,6 +215,10 @@ void main() {
       'hechos 13:34-37',
       '1 reyes 17:17-24',
       'juan 7:37-39',
+      'levitico 8:1-13',
+      'numeros 3:5-10',
+      'malaquias 2:7',
+      'exodo 26:31-33',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -337,6 +341,10 @@ void main() {
         'hechos 13:34-37',
         '1 reyes 17:17-24',
         'juan 7:37-39',
+        'levitico 8:1-13',
+        'numeros 3:5-10',
+        'malaquias 2:7',
+        'exodo 26:31-33',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
