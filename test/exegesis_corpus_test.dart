@@ -130,6 +130,11 @@ void main() {
       'isaias 45:1-7',
       'jeremias 31:31-34',
       'tito 2:11-14',
+      'romanos 9:5',
+      'juan 4:6',
+      'romanos 5:8',
+      'lucas 22:39-46',
+      '1 juan 2:1-2',
       'romanos 8:18-25',
     ]) {
       expect(commentaries, contains(requiredPassage));
