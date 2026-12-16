@@ -154,6 +154,11 @@ void main() {
       ];
       // Incluye el grupo legado normalizado en el lote de mantenimiento actual.
       const strictlyStructuredPassages = <String>{
+        '1 reyes 18:17-40',
+        '2 crónicas 18:1-34',
+        '2 reyes 17:7-18',
+        'jeremias 6:13-14',
+        'miqueas 3:1-12',
         'filipenses 3:20-21',
         'juan 14:28',
         '1 samuel 15:10-21',
