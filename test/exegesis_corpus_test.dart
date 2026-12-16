@@ -126,6 +126,7 @@ void main() {
       '1 corintios 12:4-11',
       'romanos 8:1-11',
       'salmos 90:1-4',
+      '1 samuel 15:10-21',
       'isaias 45:1-7',
       'jeremias 31:31-34',
       'tito 2:11-14',
@@ -155,6 +156,7 @@ void main() {
       const strictlyStructuredPassages = <String>{
         'filipenses 3:20-21',
         'juan 14:28',
+        '1 samuel 15:10-21',
         'hechos 2:1-4',
         '2 timoteo 3:14-17',
         'marcos 10:42-45',
