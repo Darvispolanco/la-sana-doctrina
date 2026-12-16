@@ -199,6 +199,8 @@ void main() {
       'ezequiel 34:11-16',
       'isaias 10:20-21',
       'numeros 24:17',
+      'juan 3:10-12',
+      'jueces 13:17-22',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -305,6 +307,8 @@ void main() {
         'ezequiel 34:11-16',
         'isaias 10:20-21',
         'numeros 24:17',
+        'juan 3:10-12',
+        'jueces 13:17-22',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
