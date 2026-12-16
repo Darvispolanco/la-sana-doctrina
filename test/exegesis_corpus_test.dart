@@ -238,6 +238,12 @@ void main() {
       'eclesiastes 5:1-2',
       '2 tesalonicenses 3:1-2',
       'daniel 6:10',
+      'salmos 150:1-6',
+      '1 timoteo 4:13-16',
+      'salmos 97:7',
+      'juan 9:35-37',
+      'isaias 44:9-20',
+      '1 tesalonicenses 1:9-10',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -383,6 +389,12 @@ void main() {
         'eclesiastes 5:1-2',
         '2 tesalonicenses 3:1-2',
         'daniel 6:10',
+        'salmos 150:1-6',
+        '1 timoteo 4:13-16',
+        'salmos 97:7',
+        'juan 9:35-37',
+        'isaias 44:9-20',
+        '1 tesalonicenses 1:9-10',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
