@@ -189,6 +189,10 @@ void main() {
       'marcos 15:33-34',
       'juan 9:38',
       'salmos 82:6',
+      'exodo 17:1-7',
+      'numeros 20:1-13',
+      'salmos 45:6-7',
+      'deuteronomio 32:43',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -285,6 +289,10 @@ void main() {
         'marcos 15:33-34',
         'juan 9:38',
         'salmos 82:6',
+        'exodo 17:1-7',
+        'numeros 20:1-13',
+        'salmos 45:6-7',
+        'deuteronomio 32:43',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
