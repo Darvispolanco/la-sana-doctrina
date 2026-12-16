@@ -144,6 +144,10 @@ void main() {
       'galatas 5:16-25',
       'romanos 3:27-28',
       'tito 3:4-8',
+      'genesis 1:2',
+      'numeros 11:25-29',
+      'jueces 6:34',
+      'salmos 51:11',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
