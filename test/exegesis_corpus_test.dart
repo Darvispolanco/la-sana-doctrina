@@ -202,6 +202,9 @@ void main() {
       'juan 3:10-12',
       'jueces 13:17-22',
       'marcos 3:5',
+      'levitico 22:19-21',
+      'mateo 15:1-9',
+      'juan 7:16-18',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -311,6 +314,9 @@ void main() {
         'juan 3:10-12',
         'jueces 13:17-22',
         'marcos 3:5',
+        'levitico 22:19-21',
+        'mateo 15:1-9',
+        'juan 7:16-18',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
