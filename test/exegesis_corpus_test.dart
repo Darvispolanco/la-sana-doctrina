@@ -136,6 +136,14 @@ void main() {
       'lucas 22:39-46',
       '1 juan 2:1-2',
       'romanos 8:18-25',
+      'efesios 2:1-7',
+      'juan 16:7-12',
+      'romanos 8:12-13',
+      'romanos 5:1-11',
+      'romanos 6:1-23',
+      'galatas 5:16-25',
+      'romanos 3:27-28',
+      'tito 3:4-8',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
