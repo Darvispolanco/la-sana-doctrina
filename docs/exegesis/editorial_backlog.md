@@ -234,3 +234,47 @@ Revisión manual obligatoria:
 - Defensa: `assets/defensa_doctrinal/` e índice `assets/defensa_doctrinal/indice.json`.
 
 **Limitación:** este documento prioriza y documenta los casos de mayor recurrencia del artefacto #864, pero no declara una lista exhaustiva y vigente de los 4.278 intervalos pendientes, porque el corpus y el auditor cambiaron después de esa ejecución. La lista completa debe regenerarse desde el HEAD actual antes de comenzar la redacción. No se redactaron comentarios exegéticos ni se modificaron los archivos de contenido.
+
+
+---
+
+# Auditoría vigente — workflow #1100 (15 de diciembre de 2026)
+
+**HEAD auditado:** `eb73c69c1ec9b384c40d6ccc391e0e99a3e3d334` (rama `fix/comentarios-exegesis-contextual`, PR #133).  
+**Ejecución:** [workflow #1100](https://github.com/Darvispolanco/la-sana-doctrina/actions/runs/49650312257), run ID `49650312257`.  
+**Artefacto:** `exegesis-coverage-1100`, artifact ID `16931536683`, asociado exactamente al HEAD auditado.
+
+## Resultado de CI
+
+El job `Compile Flutter APK` terminó en **success**. En este run pasaron la validación de scripts Python, pruebas del parser de referencias y de cadenas Dart, auditoría editorial estricta, validación bíblica RV1909, auditoría de cobertura exegética, exportación/subida del inventario, validación del catálogo, análisis Flutter y pruebas. Los pasos de publicación APK/AAB y de release completo quedaron **skipped**; el parche Shorebird se ejecutó según el flujo configurado. Este registro no afirma que se haya publicado APK/AAB.
+
+## Métricas exactas de #1100
+
+| Métrica | Valor |
+|---|---:|
+| Archivos fuente | 111 |
+| Ocurrencias de citas | 19.953 |
+| Formas de referencia únicas | 5.362 |
+| Intervalos únicos normalizados | 5.283 |
+| Intervalos cubiertos íntegramente | 4.349 |
+| Intervalos pendientes | 934 |
+| Parciales (subconjunto de pendientes) | 108 |
+| Versículos atómicos únicos | 14.288 |
+| Versículos atómicos cubiertos | 8.071 |
+| Versículos atómicos pendientes | 6.217 |
+| Comentarios curados | 592 |
+| Formas cubiertas / pendientes | 4.415 / 947 |
+| Referencias extraídas inválidas | 0 |
+| Scopes del corpus inválidos | 0 |
+
+Cobertura por intervalos: **82,32 %** (4.349/5.283). Las 108 referencias parcialmente cubiertas ya están incluidas en los 934 intervalos pendientes; no deben sumarse otra vez.
+
+## Reinicio obligatorio de la selección literaria
+
+El artefacto #1100 reemplaza #1099 como fuente para el trabajo siguiente. La selección anterior no se puede reutilizar sin recalcular: cambió el conjunto de `missing[]` y su orden. Los primeros elementos de la nueva cola incluyen, entre otros, Job 1–2; Job 12:13; Job 29–31; Job 4–27; Josué 13:22; Josué 21:45; Juan 3:13; Juan 7:16–18; Juan 9; Jueces 6:34; Lamentaciones 3:1; Levítico 10:1–3; Lucas 14:12–14; Lucas 17:20–21; Marcos 10:18; Marcos 10:35–45; Marcos 12:1; Marcos 14:61–62; Marcos 15:33–34; Marcos 2:1–12; Mateo 15:18–19; Mateo 25; Mateo 25:14–30; Mateo 27:45–46; Mateo 27:45–50; Mateo 2:1–6; Mateo 8:23–27; Miqueas 3:1–12; Números 31:8; Números 3:5–10; y Proverbios 10:1.
+
+**No se certifican 100 unidades literarias con el mero recuento de 112 intervalos.** Hay candidatos amplios que exigen segmentación por escenas, discursos, poemas u oráculos (por ejemplo, Job 1–2, Job 4–27, Job 29–31, Juan 9, 1 Reyes 16–21, 2 Reyes 9, Salmos 42–43, Deuteronomio 28 y Éxodo 12–14); también hay solapamientos que deben fusionarse solo cuando coinciden en una misma unidad literaria. Los versículos aislados se deben ampliar al párrafo o unidad que les da sentido. Para cada unidad final se registrarán rango, género, justificación contextual, referencias de `missing[]` cubiertas y número de fuentes.
+
+La siguiente tarea es reconstruir y clasificar candidato por candidato desde el JSON completo del artefacto #1100, y ampliar la cola en su orden de prioridad hasta superar 100 unidades literarias reales. Hasta entonces **no se redactará un nuevo lote de comentarios**. Los 592 comentarios existentes no equivalen a 592 unidades faltantes ni a cobertura total.
+
+No se modificaron Estudios, Defensa, Evaluaciones ni Diccionario. No se fusionó PR #133.
