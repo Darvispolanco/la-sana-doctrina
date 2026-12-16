@@ -6,6 +6,25 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  test('resuelve referencias contenidas dentro del alcance de un comentario', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/passage_commentaries.json',
+    );
+    final corpus = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = corpus['commentaries'] as Map<String, dynamic>;
+
+    expect(
+      findCuratedCommentaryForReference(commentaries, 'juan 17:3'),
+      isNotNull,
+      reason: 'Juan 17:3 debe reutilizar el comentario contextual Juan 17:1-5.',
+    );
+    expect(
+      findCuratedCommentaryForReference(commentaries, 'jeremias 9:23-24'),
+      isNotNull,
+      reason: 'La búsqueda exacta debe seguir funcionando.',
+    );
+  });
+
   test('el corpus exegético contiene comentarios completos y documentados', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/passage_commentaries.json',
