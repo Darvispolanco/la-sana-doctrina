@@ -148,6 +148,10 @@ void main() {
       'numeros 11:25-29',
       'jueces 6:34',
       'salmos 51:11',
+      'levitico 11:44-45',
+      'levitico 20:7-8',
+      '2 corintios 7:1',
+      'salmos 19:14',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -203,6 +207,10 @@ void main() {
         'mateo 28:16-20',
         'hebreos 1:1-4',
         '2 corintios 13:14',
+        'levitico 11:44-45',
+        'levitico 20:7-8',
+        '2 corintios 7:1',
+        'salmos 19:14',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
