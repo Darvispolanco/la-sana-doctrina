@@ -170,6 +170,7 @@ void main() {
       'marcos 10:18',
       'salmos 36:5',
       'job 12:13',
+      'salmos 94:12',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -247,6 +248,7 @@ void main() {
         'marcos 10:18',
         'salmos 36:5',
         'job 12:13',
+        'salmos 94:12',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
