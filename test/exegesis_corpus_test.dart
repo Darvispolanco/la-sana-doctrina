@@ -219,6 +219,13 @@ void main() {
       'numeros 3:5-10',
       'malaquias 2:7',
       'exodo 26:31-33',
+      'deuteronomio 5:1-22',
+      'ezequiel 11:19-20',
+      'jeremias 24:7',
+      'marcos 14:22-25',
+      'salmos 40:8',
+      'romanos 7:22',
+      '2 corintios 3:7-11',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -345,6 +352,13 @@ void main() {
         'numeros 3:5-10',
         'malaquias 2:7',
         'exodo 26:31-33',
+        'deuteronomio 5:1-22',
+        'ezequiel 11:19-20',
+        'jeremias 24:7',
+        'marcos 14:22-25',
+        'salmos 40:8',
+        'romanos 7:22',
+        '2 corintios 3:7-11',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
