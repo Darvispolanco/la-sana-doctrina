@@ -174,6 +174,15 @@ void main() {
       'exodo 31:1-5',
       '2 samuel 23:2',
       'marcos 3:22-30',
+      'genesis 5:1-2',
+      'proverbios 30:1-4',
+      'juan 3:13',
+      '2 samuel 23:1',
+      'ezequiel 2:1-2',
+      'hechos 28:25-27',
+      'isaias 48:17',
+      'mateo 2:1-6',
+      'marcos 14:61-62',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -255,6 +264,15 @@ void main() {
         'exodo 31:1-5',
         '2 samuel 23:2',
         'marcos 3:22-30',
+        'genesis 5:1-2',
+        'proverbios 30:1-4',
+        'juan 3:13',
+        '2 samuel 23:1',
+        'ezequiel 2:1-2',
+        'hechos 28:25-27',
+        'isaias 48:17',
+        'mateo 2:1-6',
+        'marcos 14:61-62',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
