@@ -228,6 +228,16 @@ void main() {
       '2 corintios 3:7-11',
       '2 timoteo 1:7',
       '2 timoteo 1:9',
+      'salmos 5:1-3',
+      'lucas 5:16',
+      'salmos 95:1-7',
+      'lucas 18:1-8',
+      'hechos 1:14',
+      'salmos 62:8',
+      '1 pedro 5:7',
+      'eclesiastes 5:1-2',
+      '2 tesalonicenses 3:1-2',
+      'daniel 6:10',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -363,6 +373,16 @@ void main() {
         '2 corintios 3:7-11',
         '2 timoteo 1:7',
         '2 timoteo 1:9',
+        'salmos 5:1-3',
+        'lucas 5:16',
+        'salmos 95:1-7',
+        'lucas 18:1-8',
+        'hechos 1:14',
+        'salmos 62:8',
+        '1 pedro 5:7',
+        'eclesiastes 5:1-2',
+        '2 tesalonicenses 3:1-2',
+        'daniel 6:10',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
