@@ -166,6 +166,10 @@ void main() {
       '2 corintios 7:1',
       'salmos 19:14',
       '1 samuel 2:3',
+      'salmos 25:8',
+      'marcos 10:18',
+      'salmos 36:5',
+      'job 12:13',
     ]) {
       expect(commentaries, contains(requiredPassage));
     }
@@ -239,6 +243,10 @@ void main() {
         'exodo 17:8-16',
         'jueces 6:11-24',
         '1 samuel 2:3',
+        'salmos 25:8',
+        'marcos 10:18',
+        'salmos 36:5',
+        'job 12:13',
       };
       if (strictlyStructuredPassages.contains(entry.key)) {
         expect(sections.map((section) => section[0]), requiredHeadings,
