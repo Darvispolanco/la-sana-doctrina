@@ -278,3 +278,19 @@ El artefacto #1100 reemplaza #1099 como fuente para el trabajo siguiente. La sel
 La siguiente tarea es reconstruir y clasificar candidato por candidato desde el JSON completo del artefacto #1100, y ampliar la cola en su orden de prioridad hasta superar 100 unidades literarias reales. Hasta entonces **no se redactará un nuevo lote de comentarios**. Los 592 comentarios existentes no equivalen a 592 unidades faltantes ni a cobertura total.
 
 No se modificaron Estudios, Defensa, Evaluaciones ni Diccionario. No se fusionó PR #133.
+
+
+---
+
+# Continuidad por estudio — 17 de diciembre de 2026
+
+- Rama: `fix/comentarios-exegesis-contextual`; PR #133 abierta y sin fusionar.
+- HEAD de partida: `b6a20efd3c9c8f922ab8cb3aea8552ab06979a1e`.
+- Se inspeccionaron los estudios 60–68 de `lib/study_data.dart` sin modificar el archivo fuente.
+- El corpus en el HEAD de partida contiene 1.077 comentarios.
+- El cotejo preliminar por rangos explícitos no encontró referencias descubiertas en los estudios 60–67; algunas referencias con cadenas abreviadas o citas múltiples quedaron sin parseo concluyente. Por tanto, no se declaran esos estudios terminados hasta ejecutar la auditoría estricta completa.
+- En el Estudio 68 («La paz de Dios») se detectaron seis referencias no cubiertas por las fichas existentes en el cotejo preliminar: Isaías 32:17; Zacarías 8:16-19; Ezequiel 37:26; Isaías 26:3-4; Salmos 4:8 y Salmos 37:37. Se delimitaron unidades literarias para evitar fichas de versículos aislados: Isaías 32:15-20; Zacarías 8:14-19; Ezequiel 37:24-28; Isaías 26:1-6; Salmos 4:1-8; Salmos 37:34-40.
+- Se preparó un lote de seis comentarios con los nueve encabezados canónicos y bibliografía identificable (Blenkinsopp, Oswalt, Meyers, Boda, Block, Greenberg, Craigie y Goldingay). La escritura de `passage_commentaries.json` no se confirmó: la operación de actualización terminó con error de conexión y una lectura posterior verificó que el archivo seguía sin cambios (1.077 entradas). No se debe considerar incorporado el lote.
+- Estado editorial del Estudio 68: **PENDIENTE / BLOQUEADO POR ESCRITURA NO CONFIRMADA**.
+- CI y publicación: no se ejecutaron para este intento; no existe commit de comentarios ni evidencia de publicación Shorebird.
+- Siguiente paso: reintentar la escritura del corpus mediante una operación Git de tamaño compatible; después validar JSON, nueve secciones, claves únicas, alcances, citas RV1909 y pruebas. Continuar el orden de estudios hasta el 150; no marcar ningún estudio como terminado sin auditoría completa y publicación confirmada.
