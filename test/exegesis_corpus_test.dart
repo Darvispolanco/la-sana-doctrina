@@ -33,6 +33,27 @@ void main() {
     }
   });
 
+  test('Oseas 6:6 tiene nueve apartados y se resuelve desde el corpus', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/passage_commentaries.json',
+    );
+    final corpus = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = corpus['commentaries'] as Map<String, dynamic>;
+    final direct = commentaries['oseas 6:6'];
+    expect(direct, isA<Map<String, dynamic>>());
+    expect(
+      findCuratedCommentaryForReference(commentaries, 'oseas 6:6'),
+      same(direct),
+    );
+    final commentary = direct as Map<String, dynamic>;
+    expect(commentary['sections'], hasLength(9));
+    expect(commentary['biblicalReferences'], isNotEmpty);
+    expect(commentary['bibliography'], isNotEmpty);
+    for (final section in commentary['sections'] as List<dynamic>) {
+      expect(section[1].toString().trim().length, greaterThan(120));
+    }
+  });
+
   test('el corpus exegético contiene comentarios completos y documentados', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/passage_commentaries.json',
