@@ -714,7 +714,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
             referenceParts.group(2)!.replaceAll('–', '-').replaceAll(RegExp(r'\s+'), '');
     Map<String, dynamic>? curatedCommentary;
     try {
-      final commentarySource = await ContentUpdateService.loadText(
+      final commentarySource = await ContentUpdateService.loadTextLatest(
         'exegesis/passage_commentaries.json',
         fallbackAssetPath: 'assets/exegesis/passage_commentaries.json',
       );
