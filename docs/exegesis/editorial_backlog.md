@@ -308,3 +308,12 @@ No se modificaron Estudios, Defensa, Evaluaciones ni Diccionario. No se fusionó
 - Estado del Estudio 68: **PENDIENTE / BLOQUEADO POR FALLO DE TRANSPORTE AL ESCRIBIR EL CORPUS**.
 - Siguiente paso: usar un mecanismo de actualización Git que soporte el tamaño completo del JSON (aprox. 4 MB) o realizar una modificación segmentada que preserve el archivo íntegro; después volver a leerlo y verificar las seis claves, nueve apartados, unicidad, referencias RV1909 y pruebas del proyecto. Solo después ejecutar CI y verificar si el flujo publica un parche.
 - No se modificaron archivos fuente de Estudios ni Defensa. No se fusionó la PR ni se publicó APK/AAB.
+
+
+## Continuidad — segundo intento de incorporación del Estudio 68 (17 de diciembre de 2026)
+
+- Se releyó el estudio 68 en `lib/study_data.dart`: título «La paz de Dios: su perfecta armonía, plenitud y obra reconciliadora en Jesucristo».
+- Se reconstruyeron seis comentarios de contexto completo, cada uno con los nueve apartados del esquema editorial: Isaías 32:15-20; Zacarías 8:14-19; Ezequiel 37:24-28; Isaías 26:1-6; Salmos 4:1-8; Salmos 37:34-40. La comprobación local confirmó que las seis claves faltaban y que cada propuesta contenía nueve apartados.
+- El corpus se serializó íntegramente con 1.083 entradas y 4.608.309 caracteres. La escritura mediante la API de contenidos (`update_file`) volvió a fallar antes de devolver SHA o commit: `h2 protocol error: error reading a body from connection`. No se incorporó ninguna de las seis fichas; no se debe confundir la preparación local con una modificación del repositorio.
+- El workflow asociado al commit de seguimiento anterior terminó con conclusión `skipped`; no constituye aprobación de pruebas. No se ejecutó Shorebird ni se publicó APK/AAB.
+- Estado del Estudio 68: **PENDIENTE / BLOQUEADO POR LÍMITE DE TRANSPORTE DEL CONECTOR PARA EL JSON COMPLETO**. La próxima operación debe usar un canal de escritura que admita el tamaño del archivo o una operación Git de actualización por fragmentos/patch; no repetir el mismo envío de 4,6 MB. Mantener el orden y no avanzar al Estudio 69 hasta que las seis fichas estén guardadas y validadas.
