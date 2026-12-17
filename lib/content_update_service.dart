@@ -134,9 +134,7 @@ class ContentUpdateService {
 
           if (cachedHash != hash) {
             try {
-              await _downloadAndVerify(cachedFile.path
-                  .substring(directory.path.length + 1)
-                  .replaceAll('_', '/'), cachedFile, hash, size);
+              await _downloadAndVerify(path, cachedFile, hash, size);
             } catch (_) {
               // Si falla la red, se conserva el último archivo verificado.
             }
@@ -145,7 +143,7 @@ class ContentUpdateService {
           if (await cachedFile.exists()) {
             final actualHash =
                 (await sha256.bind(cachedFile.openRead()).first).toString();
-            if (actualHash == hash || cachedHash.isNotEmpty) {
+            if (actualHash == hash) {
               return await cachedFile.readAsString();
             }
           }
