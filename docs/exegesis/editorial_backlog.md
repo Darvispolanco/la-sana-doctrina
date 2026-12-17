@@ -294,3 +294,17 @@ No se modificaron Estudios, Defensa, Evaluaciones ni Diccionario. No se fusionó
 - Estado editorial del Estudio 68: **PENDIENTE / BLOQUEADO POR ESCRITURA NO CONFIRMADA**.
 - CI y publicación: no se ejecutaron para este intento; no existe commit de comentarios ni evidencia de publicación Shorebird.
 - Siguiente paso: reintentar la escritura del corpus mediante una operación Git de tamaño compatible; después validar JSON, nueve secciones, claves únicas, alcances, citas RV1909 y pruebas. Continuar el orden de estudios hasta el 150; no marcar ningún estudio como terminado sin auditoría completa y publicación confirmada.
+
+
+---
+
+# Continuidad — intento de escritura del Estudio 68 (17 de diciembre de 2026)
+
+- Rama: `fix/comentarios-exegesis-contextual`; PR #133 abierta y sin fusionar.
+- HEAD confirmado antes del intento: `9999f5f15e90d3a51a0739715043a6e272807906`.
+- Se volvió a leer `assets/exegesis/passage_commentaries.json`: 1.077 comentarios. Se comprobó que no existen claves para las seis unidades propuestas del Estudio 68: Isaías 32:15-20; Zacarías 8:14-19; Ezequiel 37:24-28; Isaías 26:1-6; Salmos 4:1-8; Salmos 37:34-40.
+- Se preparó una propuesta de seis fichas con los nueve apartados canónicos y bibliografía identificable. La operación de creación del blob del corpus completo falló con el error de transporte `h2 protocol error: error reading a body from connection`; no se recibió SHA de blob, no se creó árbol ni commit, y no se movió la referencia de la rama. Por tanto, las fichas no están incorporadas.
+- No se ejecutó CI ni Shorebird para este intento. No existe evidencia de publicación nueva.
+- Estado del Estudio 68: **PENDIENTE / BLOQUEADO POR FALLO DE TRANSPORTE AL ESCRIBIR EL CORPUS**.
+- Siguiente paso: usar un mecanismo de actualización Git que soporte el tamaño completo del JSON (aprox. 4 MB) o realizar una modificación segmentada que preserve el archivo íntegro; después volver a leerlo y verificar las seis claves, nueve apartados, unicidad, referencias RV1909 y pruebas del proyecto. Solo después ejecutar CI y verificar si el flujo publica un parche.
+- No se modificaron archivos fuente de Estudios ni Defensa. No se fusionó la PR ni se publicó APK/AAB.
