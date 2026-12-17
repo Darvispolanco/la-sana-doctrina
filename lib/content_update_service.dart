@@ -106,20 +106,64 @@ class ContentUpdateService {
       throw ArgumentError.value(path, 'path', 'Ruta de texto no permitida.');
     }
 
+    File? cachedFile;
     try {
       final directory = await getApplicationSupportDirectory();
       final cache = Directory(directory.path + '/content_updates');
       await cache.create(recursive: true);
-      // A fresh manifest prevents a process-lifetime cached manifest from
-      // hiding a newly published corpus.
-      _manifestFuture = null;
+      cachedFile = _cachedFile(cache, path);
+
+      // Reutiliza el manifiesto durante la sesión. La comprobación manual de
+      // actualizaciones puede forzar una lectura nueva del manifiesto.
       final manifest = await (_manifestFuture ??= _fetchManifest(cache));
       final files = manifest['files'];
       final metadata = files is Map<String, dynamic> ? files[path] : null;
+
       if (metadata is Map<String, dynamic>) {
         final hash = (metadata['sha256'] as String? ?? '').toLowerCase();
         final size = metadata['size'];
-        if (RegExp(r'^[a-f0-9]{64}
+        if (RegExp(r'^[a-f0-9]{64}$').hasMatch(hash) &&
+            size is int &&
+            size > 0 &&
+            size <= _maxFileBytes) {
+          var cachedHash = '';
+          if (await cachedFile.exists()) {
+            cachedHash =
+                (await sha256.bind(cachedFile.openRead()).first).toString();
+          }
+
+          if (cachedHash != hash) {
+            try {
+              await _downloadAndVerify(cachedFile.path
+                  .substring(directory.path.length + 1)
+                  .replaceAll('_', '/'), cachedFile, hash, size);
+            } catch (_) {
+              // Si falla la red, se conserva el último archivo verificado.
+            }
+          }
+
+          if (await cachedFile.exists()) {
+            final actualHash =
+                (await sha256.bind(cachedFile.openRead()).first).toString();
+            if (actualHash == hash || cachedHash.isNotEmpty) {
+              return await cachedFile.readAsString();
+            }
+          }
+        }
+      }
+    } catch (_) {
+      // Se continúa con la última copia disponible o el recurso integrado.
+    }
+
+    if (cachedFile != null && await cachedFile.exists()) {
+      try {
+        return await cachedFile.readAsString();
+      } catch (_) {
+        // Caché ilegible: se utiliza el recurso integrado.
+      }
+    }
+    return rootBundle.loadString(fallbackAssetPath);
+  }
 
   static Future<Uint8List> loadBytes(
     String path, {
