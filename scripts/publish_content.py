@@ -326,6 +326,29 @@ if EXEGESIS_STUDY_073_SOURCE.is_file():
              "Comentarios complementarios del Estudio 73",
              f"{len(study_073)} comentarios exegéticos adicionales")
 
+EXEGESIS_STUDY_074_SOURCE = ROOT / "assets" / "exegesis" / "study_074_addendum.json"
+if EXEGESIS_STUDY_074_SOURCE.is_file():
+    study_074_raw = EXEGESIS_STUDY_074_SOURCE.read_bytes()
+    try:
+        study_074_payload = json.loads(study_074_raw)
+    except (UnicodeDecodeError, json.JSONDecodeError) as error:
+        raise SystemExit(f"El addendum del Estudio 74 no contiene JSON válido: {error}") from error
+    study_074 = study_074_payload.get("commentaries") if isinstance(study_074_payload, dict) else None
+    if not isinstance(study_074, dict) or not study_074:
+        raise SystemExit("El addendum del Estudio 74 debe contener comentarios")
+    for reference, commentary in study_074.items():
+        if not isinstance(commentary, dict) or len(commentary.get("sections", [])) < 9:
+            raise SystemExit(f"Addendum del Estudio 74 incompleto: {reference!r}")
+        if not commentary.get("bibliography"):
+            raise SystemExit(f"Addendum del Estudio 74 sin bibliografía: {reference!r}")
+    study_074_target = OUTPUT / "exegesis" / "study_074_addendum.json"
+    study_074_target.parent.mkdir(parents=True, exist_ok=True)
+    study_074_target.write_bytes(study_074_raw)
+    add_file("exegesis/study_074_addendum.json", study_074_raw,
+             "exegesis_study_074_addendum", "exegesis",
+             "Comentarios complementarios del Estudio 74",
+             f"{len(study_074)} comentarios exegéticos adicionales")
+
 bible_target = OUTPUT / "biblia" / "rv1909.json"
 bible_target.parent.mkdir(parents=True, exist_ok=True)
 bible_target.write_bytes(bible_raw)
