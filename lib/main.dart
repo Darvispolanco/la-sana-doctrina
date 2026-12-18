@@ -882,6 +882,15 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       final study85Commentaries =
           study85Addendum['commentaries'] as Map<String, dynamic>? ?? {};
       commentaries.addAll(study85Commentaries);
+      final study86Source = await ContentUpdateService.loadTextLatest(
+        'exegesis/study_086_addendum.json',
+        fallbackAssetPath: 'assets/exegesis/study_086_addendum.json',
+      );
+      final study86Addendum =
+          jsonDecode(study86Source) as Map<String, dynamic>;
+      final study86Commentaries =
+          study86Addendum['commentaries'] as Map<String, dynamic>? ?? {};
+      commentaries.addAll(study86Commentaries);
       curatedCommentary = findCuratedCommentaryForReference(
         commentaries,
         normalizedReference,
