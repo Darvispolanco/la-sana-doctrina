@@ -16588,67 +16588,108 @@ Study(
 ),
 
 Study(
-    number: '75',
-    title: "El estado intermedio: la condición del ser humano entre la muerte y la resurrección final",
-    subtitle: "Un estudio bíblico y trinitario sobre la condición humana entre la muerte física y la resurrección final, con atención a los textos, sus contextos y los límites de la revelación.",
-    introduction: "La muerte es una realidad que atraviesa la experiencia humana, pero la fe cristiana no la considera el destino definitivo de quienes pertenecen a Jesucristo. La Escritura enseña que habrá resurrección, juicio y consumación del propósito de Dios. Entre la muerte física y la resurrección final existe un período que la teología denomina estado intermedio. Para estudiarlo es necesario examinar pasajes como Lucas 23:43, Filipenses 1:21-23, 2 Corintios 5:1-8, Juan 5:28-29 y 1 Tesalonicenses 4:13-18, sin aislarlos de la enseñanza bíblica completa. Los cristianos han sostenido distintas interpretaciones acerca de la conciencia después de la muerte; por ello, este estudio distinguirá las afirmaciones explícitas de la Escritura de las conclusiones debatidas, evitando especulaciones. La esperanza central no está en dominar los detalles del mundo invisible, sino en Jesucristo, quien murió, resucitó y levantará a los suyos. El Padre sostiene su propósito, el Hijo tiene autoridad sobre la vida y la muerte, y el Espíritu Santo es garantía de la redención futura.",
-    sections: [
-      StudySection(title: "1. La muerte y la esperanza bíblica", content: "La muerte es real, pero no es el destino definitivo de quienes pertenecen a Cristo. La esperanza cristiana mira hacia la resurrección y la consumación de la obra redentora.", references: "Hebreos 9:27; 1 Corintios 15:20-23"),
-      StudySection(title: "2. Definición del estado intermedio", content: "Se denomina estado intermedio al período entre la muerte física y la resurrección final. Es una categoría teológica que organiza diversos textos, no una expresión técnica bíblica.", references: "Lucas 23:43; Filipenses 1:21-23; 1 Corintios 15:51-54"),
-      StudySection(title: "3. Muerte y resurrección son distintas", content: "La muerte física y la resurrección son acontecimientos diferentes. La enseñanza apostólica anuncia que los muertos serán levantados y los creyentes transformados cuando Cristo venga.", references: "Juan 5:28-29; 1 Tesalonicenses 4:13-17"),
-      StudySection(title: "4. La naturaleza corporal del ser humano", content: "La creación humana incluye el cuerpo. La esperanza bíblica no consiste en despreciarlo, sino en esperar la redención completa de la persona.", references: "Génesis 2:7; Romanos 8:23; 1 Corintios 15:42-44"),
-      StudySection(title: "5. La muerte como consecuencia del pecado", content: "La muerte entró en la experiencia humana por el pecado. Cristo es presentado como aquel que venció la muerte y ofrece vida a quienes están unidos a él.", references: "Génesis 3:19; Romanos 5:12; 1 Corintios 15:21-22"),
-      StudySection(title: "6. La victoria de Jesucristo", content: "La resurrección de Jesús fundamenta la esperanza futura. El Hijo venció la muerte y garantiza la resurrección de los suyos.", references: "Juan 11:25-26; 1 Corintios 15:20-22"),
-      StudySection(title: "7. La promesa al malhechor arrepentido", content: "En la cruz, Jesús prometió al malhechor arrepentido estar con él en el paraíso. El texto es relevante y debe leerse considerando su contexto y las cuestiones de puntuación textual.", references: "Lucas 23:39-43"),
-      StudySection(title: "8. Pablo desea estar con Cristo", content: "Pablo expresa su deseo de partir y estar con Cristo, lo cual considera muchísimo mejor. El pasaje es central en el debate sobre la comunión con Cristo después de morir.", references: "Filipenses 1:21-23"),
-      StudySection(title: "9. Ausentes del cuerpo y presentes al Señor", content: "Pablo contrasta la vida presente en el cuerpo con estar presentes al Señor. Este pasaje ofrece consuelo y debe leerse junto con la enseñanza sobre la resurrección futura.", references: "2 Corintios 5:1-8"),
-      StudySection(title: "10. La comunión con Cristo como esperanza", content: "La esperanza no descansa en conocer cada detalle del más allá, sino en pertenecer a Cristo. La muerte no puede separar al creyente del amor de Dios.", references: "Romanos 8:35-39"),
-      StudySection(title: "11. El lenguaje bíblico del sueño", content: "Diversos pasajes describen la muerte mediante la figura del sueño. Esta imagen destaca la temporalidad de la muerte frente al despertar que Dios realizará.", references: "Daniel 12:2; Juan 11:11-14; 1 Tesalonicenses 4:13-15"),
-      StudySection(title: "12. El sueño y la esperanza de resurrección", content: "La figura del sueño no debe aislarse para negar otros textos. Jesús habló de la resurrección y Pablo anunció que los muertos en Cristo resucitarán.", references: "Juan 5:28-29; 1 Corintios 15:51-54"),
-      StudySection(title: "13. Dormir en Cristo", content: "Pablo llama a los creyentes fallecidos los que durmieron en Cristo. La expresión une la realidad de la muerte con la esperanza de que Dios los levantará.", references: "1 Corintios 15:18; 1 Tesalonicenses 4:14"),
-      StudySection(title: "14. Dios sostiene frente a la muerte", content: "Los salmos presentan a Dios como refugio y pastor incluso ante la muerte. La confianza no depende de conocer todos los detalles del estado intermedio.", references: "Salmos 23:4-6; 139:7-12"),
-      StudySection(title: "15. La promesa de vida eterna", content: "Jesús promete vida eterna a quienes creen en él. Esta vida comienza en la relación con el Hijo y alcanza su consumación en la resurrección final.", references: "Juan 5:24-29; 6:39-40"),
-      StudySection(title: "16. La resurrección en el día final", content: "Jesús enseña que levantará a los suyos en el día final. La esperanza no se reduce a una existencia desencarnada e indefinida.", references: "Juan 6:39-40,44,54"),
-      StudySection(title: "17. La resurrección corporal", content: "Pablo explica que el cuerpo resucitado será transformado: lo corruptible será revestido de incorrupción. La transformación corporal es parte de la esperanza bíblica.", references: "1 Corintios 15:35-54"),
-      StudySection(title: "18. La transformación de los creyentes vivos", content: "La venida de Cristo transformará también a quienes estén vivos. La esperanza comprende a los muertos en Cristo y a quienes permanezcan hasta su manifestación.", references: "1 Corintios 15:51-53; 1 Tesalonicenses 4:15-17"),
-      StudySection(title: "19. La reunión con el Señor", content: "Pablo consuela a la Iglesia con la promesa de que los creyentes estarán para siempre con el Señor. El centro de la esperanza es la comunión definitiva con Jesús.", references: "1 Tesalonicenses 4:16-18"),
-      StudySection(title: "20. La esperanza expresada por Job", content: "Job expresa confianza en que verá a su Redentor. Aunque el pasaje tiene dificultades interpretativas, comunica esperanza en la vindicación final de Dios.", references: "Job 19:25-27"),
-      StudySection(title: "21. El despertar anunciado por Daniel", content: "Daniel anuncia que muchos de los que duermen en el polvo despertarán. El texto vincula la muerte con una resurrección futura y con destinos distintos.", references: "Daniel 12:1-3"),
-      StudySection(title: "22. Los mártires y la justicia divina", content: "Apocalipsis presenta a los mártires clamando por justicia. La visión comunica que Dios conoce el sufrimiento de sus siervos y no olvida su fidelidad.", references: "Apocalipsis 6:9-11"),
-      StudySection(title: "23. La multitud ante el trono", content: "Apocalipsis describe una multitud ante el trono de Dios y del Cordero. La visión proclama la salvación divina, sin ofrecer un esquema exhaustivo de cada condición temporal después de morir.", references: "Apocalipsis 7:9-17"),
-      StudySection(title: "24. El paraíso en el lenguaje apostólico", content: "Pablo menciona haber sido arrebatado al paraíso en una experiencia extraordinaria. El término aparece en la Escritura, pero no autoriza especulaciones fuera de lo revelado.", references: "2 Corintios 12:2-4"),
-      StudySection(title: "25. El altar y los mártires", content: "La visión de las almas de los mártires bajo el altar emplea lenguaje apocalíptico. Debe interpretarse atendiendo al género literario y al mensaje de justicia y vindicación.", references: "Apocalipsis 6:9-11"),
-      StudySection(title: "26. El rico y Lázaro", content: "Jesús presenta destinos posteriores a la muerte en una parábola que subraya la urgencia de escuchar la Palabra. Su propósito principal no es responder cada pregunta sobre el más allá.", references: "Lucas 16:19-31"),
-      StudySection(title: "27. Los límites de la revelación", content: "La enseñanza sobre los muertos debe permanecer dentro de lo que Dios ha revelado. No corresponde convertir visiones y símbolos en mapas completos del mundo invisible.", references: "Deuteronomio 29:29; 2 Timoteo 3:16-17"),
-      StudySection(title: "28. Diferencias interpretativas cristianas", content: "Existen distintas explicaciones cristianas sobre la conciencia después de la muerte. El estudio responsable presenta los textos, reconoce las diferencias y no afirma como explícito lo que el pasaje no define.", references: "Filipenses 1:21-23; 2 Corintios 5:1-8; 1 Tesalonicenses 4:13-17"),
-      StudySection(title: "29. Evitar especulaciones", content: "La curiosidad no debe desplazar las verdades centrales: Cristo murió, resucitó, volverá y levantará a los muertos. La doctrina debe producir esperanza y fidelidad.", references: "1 Corintios 15:1-4,12-20; Colosenses 2:18-19"),
-      StudySection(title: "30. La muerte no separa de Cristo", content: "Pablo afirma que ni la muerte ni la vida pueden separar al creyente del amor de Dios en Cristo. La seguridad descansa en la fidelidad del Señor.", references: "Romanos 8:38-39"),
-      StudySection(title: "31. El consuelo en el duelo", content: "La Iglesia no debe negar el dolor. Jesús lloró ante la tumba de Lázaro y acompañó a quienes sufrían, mostrando que la esperanza es compatible con el duelo sincero.", references: "Juan 11:32-36; 1 Tesalonicenses 4:13-18"),
-      StudySection(title: "32. La muerte de los santos ante Dios", content: "El salmista declara que la muerte de los santos es estimada delante del Señor. La vida de quienes pertenecen a Dios no cae en el olvido.", references: "Salmos 116:15"),
-      StudySection(title: "33. No consultar a los muertos", content: "La Escritura prohíbe buscar dirección espiritual mediante prácticas de consulta a los muertos. La confianza del creyente debe dirigirse a Dios y a su Palabra.", references: "Deuteronomio 18:10-12; Isaías 8:19-20"),
-      StudySection(title: "34. Cristo, único mediador", content: "La esperanza no depende de intermediarios humanos ni de rituales para controlar el destino de los difuntos. Jesucristo es el único mediador entre Dios y los seres humanos.", references: "1 Timoteo 2:5; Hebreos 7:24-25"),
-      StudySection(title: "35. El Espíritu como garantía", content: "El Espíritu Santo es sello y garantía de la herencia prometida. Su presencia confirma que la obra de Dios llegará a su cumplimiento en la redención final.", references: "Efesios 1:13-14; Romanos 8:11,23"),
-      StudySection(title: "36. El Padre, fuente de esperanza", content: "El Padre es presentado como Dios que resucita a los muertos y sostiene la esperanza de su pueblo. La vida futura descansa en su propósito fiel.", references: "2 Corintios 1:9; Romanos 6:4"),
-      StudySection(title: "37. El Hijo tiene autoridad sobre la muerte", content: "Jesús declara tener autoridad para dar vida y llama a los muertos a salir de sus sepulcros. La esperanza cristiana está centrada en la persona y autoridad del Hijo.", references: "Juan 5:21-29; Apocalipsis 1:17-18"),
-      StudySection(title: "38. La obra del Dios trino en la resurrección", content: "El Nuevo Testamento relaciona la resurrección con la acción de Dios, la autoridad del Hijo y la vivificación por el Espíritu. La esperanza revela la obra unida del Dios trino.", references: "Romanos 8:11; Juan 5:21; 1 Pedro 1:3-5"),
-      StudySection(title: "39. Resurrección y juicio", content: "La Escritura relaciona la resurrección con el juicio de Dios. La humanidad comparecerá ante el Señor y su justicia será manifestada plenamente.", references: "Juan 5:28-29; Hechos 24:15; Apocalipsis 20:11-13"),
-      StudySection(title: "40. La nueva creación", content: "La meta final no es una existencia incompleta, sino la renovación de todas las cosas. Dios promete cielos nuevos y tierra nueva donde habitará la justicia.", references: "Isaías 65:17; 2 Pedro 3:13; Apocalipsis 21:1-5"),
-      StudySection(title: "41. La muerte será destruida", content: "La promesa final anuncia que la muerte será destruida y que Dios enjugará toda lágrima. La muerte no tendrá la última palabra sobre la creación redimida.", references: "1 Corintios 15:25-26; Apocalipsis 21:4"),
-      StudySection(title: "42. La esperanza transforma la vida", content: "Esperar la resurrección no conduce a la pasividad. Pablo llama a permanecer firmes y abundar en la obra del Señor.", references: "1 Corintios 15:58; Tito 2:11-13"),
-      StudySection(title: "43. Santidad ante la eternidad", content: "La esperanza futura impulsa pureza y obediencia. Quien espera al Señor procura vivir de manera coherente con la promesa recibida.", references: "1 Juan 3:2-3; 2 Pedro 3:11-14"),
-      StudySection(title: "44. La misión de la Iglesia", content: "La realidad de la muerte recuerda a la Iglesia la urgencia de anunciar el evangelio y acompañar a quienes sufren. La proclamación ofrece esperanza en la resurrección de Jesús.", references: "Mateo 28:19-20; 2 Corintios 5:18-20"),
-      StudySection(title: "45. Consuelo mutuo", content: "Pablo manda que los creyentes se consuelen con la promesa de la venida del Señor y la reunión de su pueblo. La doctrina tiene una función pastoral concreta.", references: "1 Tesalonicenses 4:18; 5:11"),
-      StudySection(title: "46. La fidelidad de Dios sostiene la esperanza", content: "La confianza no depende de resolver cada detalle del estado intermedio. Se apoya en el carácter fiel de Dios y en las promesas confirmadas por la resurrección de Jesús.", references: "Hebreos 10:23; 1 Pedro 1:3-5"),
-      StudySection(title: "47. Estado intermedio y estado eterno", content: "El estado intermedio es temporal y debe distinguirse de la consumación final. La Biblia sitúa resurrección, juicio y nueva creación en el horizonte definitivo.", references: "1 Corintios 15:20-26; Apocalipsis 20:11-15; 21:1-4"),
-      StudySection(title: "48. La esperanza centrada en Cristo", content: "La pregunta decisiva no es satisfacer toda curiosidad sobre el mundo invisible, sino pertenecer a Jesucristo. Él es la resurrección y la vida.", references: "Juan 11:25-26; Filipenses 3:20-21"),
-      StudySection(title: "49. Vivir y morir para el Señor", content: "Pablo enseña que tanto la vida como la muerte del creyente pertenecen al Señor. Esta convicción da sentido a la existencia presente y esperanza ante la muerte.", references: "Romanos 14:7-9"),
-      StudySection(title: "50. La consumación de la esperanza trinitaria", content: "El Padre cumplirá su propósito, el Hijo levantará a los suyos y el Espíritu vivificará sus cuerpos. La esperanza descansa en el Dios trino y culmina en comunión eterna con él.", references: "Romanos 8:11,23; Juan 6:40; 1 Corintios 15:24-28"),
-    ],
-    conclusion: "El estado intermedio debe estudiarse a la luz de toda la enseñanza bíblica y con humildad ante aquello que Dios no ha revelado por completo. Los textos ofrecen consuelo y esperanza, pero no autorizan a construir descripciones detalladas más allá de su propósito. La verdad fundamental es que la muerte no separa al creyente del amor de Dios en Cristo, y que la esperanza cristiana no termina en una existencia incompleta: espera la resurrección corporal, el juicio justo y la nueva creación. Jesucristo es la resurrección y la vida; el Padre cumplirá su propósito y el Espíritu vivificará a los que pertenecen al Señor. Por eso, esta doctrina debe producir consuelo en el duelo, santidad, perseverancia, servicio y confianza en las promesas divinas. La Iglesia anuncia con seguridad lo que Dios ha dicho y mantiene reverencia donde la Escritura guarda silencio, esperando la consumación de la salvación para gloria del Padre, del Hijo y del Espíritu Santo."
-  ),
+  number: '75',
+  title: 'El estado intermedio: la condición del ser humano entre la muerte y la resurrección final',
+  subtitle: 'La esperanza cristiana descansa en estar con Cristo y aguardar la resurrección corporal y la consumación del reino.',
+  introduction:
+      'El estado intermedio se refiere a la condición de la persona entre la muerte física y la resurrección final. La Escritura enseña que la muerte es un enemigo vencido por Cristo, pero que la esperanza cristiana no termina en una existencia desencarnada: espera la resurrección del cuerpo y la renovación de todas las cosas. Los textos bíblicos utilizan distintas expresiones, como estar con Cristo, descansar y dormir, y deben interpretarse según su contexto y género. Este estudio distingue la condición intermedia de la consumación final, examina los pasajes principales y evita afirmar detalles que la revelación no explica plenamente. La doctrina tiene un propósito pastoral: consolar, fortalecer la esperanza y orientar a los creyentes a vivir fielmente mientras esperan el regreso de Jesucristo.',
+  sections: [
+    StudySection(
+      title: '1. La muerte y la esperanza cristiana',
+      content:
+          'La Biblia presenta la muerte como una realidad dolorosa que entró en la experiencia humana a causa del pecado. Sin embargo, el evangelio anuncia que Jesucristo venció la muerte mediante su resurrección y garantiza la esperanza de vida eterna. El estado intermedio no debe convertirse en el centro de la escatología, porque la esperanza culminante del creyente es la resurrección y la comunión plena con Dios. La doctrina permite hablar con sobriedad sobre la condición presente de quienes han muerto, manteniendo la mirada en la victoria final de Cristo.',
+      references: 'Romanos 5:12; 1 Corintios 15:20-26; Apocalipsis 21:1-4',
+    ),
+    StudySection(
+      title: '2. La persona humana y la muerte física',
+      content:
+          'La Escritura presenta al ser humano como una unidad creada por Dios, con dimensión corporal y vida personal. La muerte implica la separación de la vida corporal y no debe describirse como si el cuerpo careciera de valor. El cristianismo no enseña que la salvación consista en escapar para siempre de la creación material, sino que espera la redención completa de la persona. Por eso, el estado intermedio debe distinguirse de la condición resucitada, cuando Dios restaurará la vida humana conforme a su propósito.',
+      references: 'Génesis 2:7; Eclesiastés 12:7; 1 Corintios 15:42-49',
+    ),
+    StudySection(
+      title: '3. Estar con Cristo después de la muerte',
+      content:
+          'Pablo expresa su deseo de partir y estar con Cristo, lo cual considera mucho mejor que permanecer en la situación presente. En otro pasaje habla de ausentarse del cuerpo y estar presente con el Señor. Estas declaraciones han sido entendidas por la tradición cristiana como enseñanza de comunión consciente con Cristo después de la muerte. Deben leerse con cuidado, sin pretender resolver todos los detalles de la condición intermedia. Su énfasis principal es la seguridad de que la muerte no separa al creyente del Salvador.',
+      references: 'Filipenses 1:21-23; 2 Corintios 5:6-8',
+    ),
+    StudySection(
+      title: '4. La promesa de Jesús al malhechor arrepentido',
+      content:
+          'En la crucifixión, Jesús promete al malhechor arrepentido que estará con Él en el paraíso. El pasaje destaca la autoridad y misericordia de Cristo incluso en el momento de su pasión. La promesa ha sido considerada un testimonio importante acerca de la comunión con el Señor después de la muerte. No obstante, el texto no desarrolla por sí solo todos los aspectos de la escatología intermedia. Su centro es la seguridad de estar con Jesús, y debe interpretarse junto con las enseñanzas bíblicas sobre la resurrección final.',
+      references: 'Lucas 23:39-43; Juan 14:1-3; 2 Corintios 12:2-4',
+    ),
+    StudySection(
+      title: '5. El lenguaje bíblico del descanso y del sueño',
+      content:
+          'La Biblia utiliza la imagen del sueño para hablar de la muerte, especialmente al describir la condición corporal de quienes han fallecido y la expectativa de ser despertados en la resurrección. Jesús habla de Lázaro como alguien que duerme y luego explica que ha muerto. Pablo también utiliza el lenguaje del sueño para enseñar sobre la venida de Cristo. La metáfora no debe interpretarse automáticamente como inexistencia de la persona ni separarse de los pasajes que hablan de estar con el Señor. El contexto determina el énfasis de cada expresión.',
+      references: 'Juan 11:11-14; 1 Tesalonicenses 4:13-18; 1 Corintios 15:18-20',
+    ),
+    StudySection(
+      title: '6. El estado intermedio no es la resurrección final',
+      content:
+          'La condición entre la muerte y la resurrección no debe confundirse con el estado eterno. El Nuevo Testamento enseña que los muertos serán levantados y que la vida futura incluirá una existencia corporal transformada. La esperanza cristiana no se limita a que el alma continúe existiendo; espera que Dios venza plenamente la muerte y restaure su creación. Esta distinción evita presentar el estado intermedio como el destino definitivo o reducir la resurrección a una metáfora de continuidad espiritual.',
+      references: 'Juan 5:28-29; 1 Corintios 15:35-54; Filipenses 3:20-21',
+    ),
+    StudySection(
+      title: '7. La parábola del rico y Lázaro',
+      content:
+          'Lucas 16 presenta una parábola en la que Jesús contrasta la condición de un hombre rico y la de Lázaro después de la muerte. El relato enseña la seriedad de la responsabilidad moral, la inversión de las expectativas y la suficiencia del testimonio de las Escrituras. Debido a su género parabólico, no debe utilizarse como una descripción técnica de cada detalle del estado intermedio. Su propósito principal es llamar al arrepentimiento y advertir contra la indiferencia hacia el necesitado. La interpretación debe respetar el argumento de Jesús y evitar construir una geografía detallada del más allá a partir de imágenes narrativas.',
+      references: 'Lucas 16:19-31; Lucas 12:13-21; Santiago 2:14-17',
+    ),
+    StudySection(
+      title: '8. Las imágenes apocalípticas de los mártires',
+      content:
+          'Apocalipsis muestra bajo el altar las almas de quienes fueron muertos por causa de la Palabra y que claman por justicia. El pasaje utiliza lenguaje visionario y simbólico para comunicar que Dios conoce el sufrimiento de sus testigos y no ha olvidado su fidelidad. La imagen afirma la realidad de la justicia divina y la espera de su vindicación. No debe tratarse como una fotografía literal de la condición intermedia, porque el género apocalíptico comunica verdades mediante símbolos. Su mensaje pastoral es que la fidelidad no es olvidada por Dios.',
+      references: 'Apocalipsis 6:9-11; Apocalipsis 7:9-17; Apocalipsis 20:4',
+    ),
+    StudySection(
+      title: '9. La muerte no concede una nueva oportunidad de salvación',
+      content:
+          'La Escritura llama a responder a Dios durante la vida y presenta la muerte como el límite de la existencia terrenal, seguido por el juicio. Por eso, no debe enseñarse que la persona puede posponer deliberadamente el arrepentimiento esperando una oportunidad posterior. La salvación se anuncia ahora mediante el evangelio y debe recibirse por fe en Jesucristo. Esta enseñanza no autoriza a especular sobre cada caso individual ni a emitir juicios humanos sobre quienes han muerto; llama a proclamar el evangelio con seriedad y compasión.',
+      references: 'Hebreos 9:27-28; Lucas 16:26; 2 Corintios 6:1-2',
+    ),
+    StudySection(
+      title: '10. La seguridad del creyente descansa en Cristo',
+      content:
+          'La esperanza del estado intermedio no depende de la fortaleza emocional del creyente ni de su capacidad para comprender todos los detalles de la muerte. Descansa en la fidelidad de Jesucristo, quien prometió no abandonar a los suyos. Pablo afirma que ni la muerte ni la vida pueden separar a los creyentes del amor de Dios en Cristo. Esta seguridad no elimina el duelo, pero permite atravesarlo con esperanza. La Iglesia debe consolar desde las promesas bíblicas y evitar explicaciones especulativas que añadan cargas a quienes sufren.',
+      references: 'Romanos 8:31-39; Juan 10:27-30; Juan 14:1-3',
+    ),
+    StudySection(
+      title: '11. La comunión con Cristo y la ausencia de condenación',
+      content:
+          'Para quienes están unidos a Cristo, la muerte no significa quedar bajo condenación. Pablo afirma que ninguna condenación hay para los que están en Cristo Jesús y que la justificación procede de la gracia. La esperanza de estar con el Señor se fundamenta en la obra redentora del Hijo, no en méritos acumulados después de la muerte. Esto no elimina la enseñanza bíblica sobre el juicio, sino que distingue la seguridad de quienes pertenecen a Cristo de la responsabilidad universal ante Dios.',
+      references: 'Romanos 8:1; Romanos 5:1-2; 2 Corintios 5:8-10',
+    ),
+    StudySection(
+      title: '12. La resurrección corporal es la esperanza definitiva',
+      content:
+          'Pablo dedica 1 Corintios 15 a defender la resurrección de los muertos y enseña que el cuerpo resucitado será transformado. La esperanza cristiana no consiste en una existencia eterna como alma separada del cuerpo, sino en la redención completa que Dios realizará. Cristo es las primicias de quienes han muerto, y su resurrección garantiza la de los que le pertenecen. Esta doctrina honra la creación corporal y afirma que la salvación alcanza a la persona entera.',
+      references: '1 Corintios 15:20-28, 35-54; Romanos 8:22-23',
+    ),
+    StudySection(
+      title: '13. El juicio final y la consumación',
+      content:
+          'La Biblia enseña que Dios juzgará a la humanidad con justicia y que la historia llegará a su consumación bajo el señorío de Cristo. El estado intermedio no sustituye ese juicio final ni anticipa todos los aspectos del destino eterno. La resurrección y el juicio muestran que Dios toma en serio las acciones humanas y que su justicia prevalecerá. Para los creyentes, la esperanza incluye la vindicación y la vida eterna; para todos, el juicio confirma que el mal no tendrá la última palabra.',
+      references: 'Juan 5:28-29; Hechos 17:30-31; Apocalipsis 20:11-15',
+    ),
+    StudySection(
+      title: '14. El consuelo cristiano ante el duelo',
+      content:
+          'La doctrina bíblica no exige negar el dolor por la muerte de un ser querido. Jesús lloró ante la tumba de Lázaro, y Pablo enseña que los creyentes no se entristecen como quienes carecen de esperanza. La esperanza cristiana permite lamentar la separación y, al mismo tiempo, confiar en la resurrección. La Iglesia debe acompañar con presencia, escucha y cuidado, sin imponer explicaciones rápidas ni convertir el duelo en una prueba de poca fe. El consuelo verdadero se apoya en Cristo y en sus promesas.',
+      references: 'Juan 11:32-36; 1 Tesalonicenses 4:13-18; Romanos 12:15',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación',
+      content:
+          'El estado intermedio se refiere a la condición entre la muerte y la resurrección final. La Escritura ofrece razones para afirmar que quienes pertenecen a Cristo están con Él, aunque no revela todos los detalles de esa condición. La esperanza definitiva es la resurrección corporal, el juicio justo y la nueva creación. Esta doctrina llama a vivir preparados, anunciar el evangelio y consolar a quienes sufren pérdidas. La confianza cristiana no descansa en especulaciones sobre el más allá, sino en Jesucristo, que murió, resucitó y volverá.',
+      references: 'Filipenses 1:21-23; 1 Corintios 15:20-28; Apocalipsis 21:1-5',
+    ),
+  ],
+  conclusion:
+      'El estado intermedio describe la condición entre la muerte y la resurrección final. Los textos bíblicos señalan que el creyente está con Cristo, aunque no explican exhaustivamente todos los detalles de esa condición. El lenguaje del sueño, las imágenes parabólicas y las visiones apocalípticas deben interpretarse según su género y contexto. La esperanza definitiva no es una existencia desencarnada, sino la resurrección corporal, el juicio justo y la nueva creación. Esta doctrina consuela en el duelo, llama a responder hoy al evangelio y dirige la confianza hacia Jesucristo, vencedor de la muerte.',
+),
 
-
-  Study(
+Study(
     number: '76',
     title: "La Cena del Señor: institución, significado del nuevo pacto, comunión y esperanza del regreso de Cristo",
     subtitle: "Un estudio bíblico sobre la institución de la Cena del Señor, su significado en el nuevo pacto, la comunión de la Iglesia y la esperanza del regreso de Jesucristo.",
