@@ -301,11 +301,19 @@ def main() -> int:
     pattern = bible_refs.build_pattern(names)
     corpus_data = json.loads(CORPUS.read_text(encoding="utf-8"))
     addendum_path = ROOT / "assets" / "exegesis" / "study_068_addendum.json"
-    if addendum_path.is_file():
+    for addendum_name in (
+        "study_068_addendum.json",
+        "study_069_addendum.json",
+    ):
+        addendum_path = ROOT / "assets" / "exegesis" / addendum_name
+        if not addendum_path.is_file():
+            continue
         addendum_data = json.loads(addendum_path.read_text(encoding="utf-8"))
         addendum_commentaries = addendum_data.get("commentaries", {})
         if not isinstance(addendum_commentaries, dict):
-            raise SystemExit("El addendum exegético debe contener un objeto commentaries")
+            raise SystemExit(
+                f"El addendum {addendum_name} debe contener un objeto commentaries"
+            )
         corpus_data.setdefault("commentaries", {}).update(addendum_commentaries)
     chapters_by_book = {bible_refs.norm(book): chapters for book, chapters in books.items()}
 
