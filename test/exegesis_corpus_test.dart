@@ -54,6 +54,30 @@ void main() {
     }
   });
 
+  test('las seis unidades pendientes del Estudio 68 tienen exégesis completa', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_068_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    expect(commentaries.keys, containsAll(<String>[
+      'isaias 32:15-20',
+      'zacarias 8:14-19',
+      'ezequiel 37:24-28',
+      'isaias 26:1-6',
+      'salmos 4:1-8',
+      'salmos 37:34-40',
+    ]));
+    for (final entry in commentaries.entries) {
+      final commentary = entry.value as Map<String, dynamic>;
+      expect(commentary['sections'], hasLength(9));
+      expect(commentary['bibliography'], isNotEmpty);
+      for (final section in commentary['sections'] as List<dynamic>) {
+        expect(section[1].toString().trim().length, greaterThan(120));
+      }
+    }
+  });
+
   test('el corpus exegético contiene comentarios completos y documentados', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/passage_commentaries.json',
