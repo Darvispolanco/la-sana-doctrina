@@ -16078,66 +16078,108 @@ Study(
 ),
 
 Study(
-    number: '70',
-    title: "Los ángeles en la enseñanza bíblica: creación, naturaleza, servicio y límites",
-    subtitle: 'Un estudio bíblico sobre los seres espirituales creados por Dios, su función en el cumplimiento de sus propósitos y la adoración que pertenece únicamente al Señor.',
-    introduction: "La Biblia enseña que Dios creó seres espirituales llamados ángeles. Estos aparecen en distintos momentos de la historia de la redención como mensajeros, servidores y ejecutores de encargos divinos. Sin embargo, no son dioses, no son eternos, no poseen conocimiento ilimitado y no deben recibir la adoración que corresponde exclusivamente al Creador. Este estudio examina lo que las Escrituras afirman acerca de su origen, naturaleza, servicio y límites. También distingue la enseñanza bíblica de las especulaciones populares, manteniendo el centro de la doctrina en el Dios trino: el Padre gobierna todas las cosas, el Hijo es Señor sobre toda autoridad y el Espíritu Santo obra conforme al propósito divino.",
-    sections: [
-      StudySection(title: "1. Dios es el Creador de todos los seres espirituales", content: "Los ángeles no existen por sí mismos ni son eternos. Forman parte de la creación de Dios y dependen completamente de Él para su existencia.", references: "Nehemías 9:6; Colosenses 1:16"),
-      StudySection(title: "2. Los ángeles son criaturas, no dioses", content: "Aunque poseen capacidades superiores a las humanas en ciertos aspectos, siguen siendo criaturas. La diferencia entre el Creador y todo lo creado nunca debe borrarse.", references: "Salmos 148:2-5; Apocalipsis 19:10"),
-      StudySection(title: "3. La existencia de los ángeles en el testimonio bíblico", content: "La Escritura menciona a los ángeles desde los relatos antiguos hasta la consumación. Su presencia forma parte del mundo creado que sirve al gobierno de Dios.", references: "Génesis 19:1; Lucas 1:26; Apocalipsis 22:8-9"),
-      StudySection(title: "4. La naturaleza espiritual de los ángeles", content: "Los ángeles son descritos como espíritus al servicio de Dios. No deben confundirse con seres humanos glorificados ni con manifestaciones independientes de la divinidad.", references: "Hebreos 1:14; Salmos 104:4"),
-      StudySection(title: "5. Los ángeles poseen identidad personal", content: "En los relatos bíblicos los ángeles hablan, obedecen, reciben encargos y actúan de manera consciente. No son fuerzas impersonales ni simples símbolos en todos los pasajes.", references: "Lucas 1:19; Hechos 10:3-7"),
-      StudySection(title: "6. Los ángeles son numerosos, pero su número es limitado", content: "La Biblia utiliza expresiones de multitud para describir los ejércitos celestiales. Su cantidad puede ser inmensa, pero no es infinita como Dios.", references: "Daniel 7:10; Hebreos 12:22; Apocalipsis 5:11"),
-      StudySection(title: "7. Los ángeles no son omnipresentes", content: "Los ángeles aparecen en lugares y misiones concretas. La omnipresencia pertenece únicamente a Dios; ninguna criatura puede estar en todos los lugares por su propia naturaleza.", references: "Daniel 9:20-23; Lucas 1:26"),
-      StudySection(title: "8. Los ángeles no son omniscientes", content: "La Escritura indica que los ángeles no conocen por sí mismos todos los aspectos de los planes divinos. Su conocimiento es el de criaturas y no debe equipararse al conocimiento perfecto de Dios.", references: "Mateo 24:36; 1 Pedro 1:12"),
-      StudySection(title: "9. Los ángeles actúan bajo la autoridad de Dios", content: "Su actividad no es autónoma ni rivaliza con el gobierno divino. Son enviados para cumplir órdenes y propósitos que proceden del Señor.", references: "Salmos 103:20-21; Hebreos 1:14"),
-      StudySection(title: "10. El Padre gobierna también el mundo angelical", content: "Toda autoridad creada está bajo el dominio del Padre. Los seres celestiales no constituyen un poder independiente ni una esfera fuera de su soberanía.", references: "Mateo 26:53; Efesios 3:14-15"),
-      StudySection(title: "11. El Hijo es superior a los ángeles", content: "Hebreos presenta al Hijo como superior a los ángeles. Él no pertenece a su orden de criaturas: es el Hijo, digno de una honra que ningún ángel recibe.", references: "Hebreos 1:4-8"),
-      StudySection(title: "12. Los ángeles deben adorar al Hijo", content: "La Escritura ordena que los ángeles de Dios adoren al Hijo. Este testimonio confirma la dignidad incomparable de Jesucristo frente a todos los seres creados.", references: "Hebreos 1:6; Filipenses 2:9-11"),
-      StudySection(title: "13. El Espíritu Santo y la obra divina", content: "La Biblia no presenta al Espíritu Santo como un ángel ni como parte del orden angelical. Él es la persona divina que obra conforme a la voluntad del Dios trino.", references: "Hechos 5:3-4; 1 Corintios 2:10-12"),
-      StudySection(title: "14. Los ángeles como mensajeros", content: "La palabra ángel se relaciona con la función de mensajero. En diversos relatos, Dios los envía para comunicar instrucciones o anunciar acontecimientos dentro de su plan.", references: "Lucas 1:11-20; Lucas 1:26-38"),
-      StudySection(title: "15. El anuncio del nacimiento de Jesús", content: "Gabriel anunció a María el nacimiento de Jesús y explicó la identidad del niño. El mensajero no es el centro del anuncio: la atención se dirige al Hijo que habría de nacer.", references: "Lucas 1:26-35"),
-      StudySection(title: "16. Los ángeles anunciaron el nacimiento del Salvador", content: "El anuncio a los pastores proclamó el nacimiento de Cristo y dio gloria a Dios. La escena muestra a los ángeles sirviendo al propósito redentor, no recibiendo la atención principal.", references: "Lucas 2:8-14"),
-      StudySection(title: "17. Los ángeles sirvieron a Jesús después de la tentación", content: "Después de la tentación en el desierto, los ángeles ministraron a Jesús. Este servicio no disminuye la dignidad del Hijo, sino que muestra su verdadera humanidad y la obediencia de los servidores celestiales.", references: "Mateo 4:1-11; Marcos 1:12-13"),
-      StudySection(title: "18. Los ángeles estuvieron presentes en momentos de la pasión", content: "En Getsemaní, un ángel fortaleció a Jesús según el relato de Lucas. La ayuda recibida no sustituyó la entrega voluntaria del Hijo ni el propósito de la cruz.", references: "Lucas 22:39-43; Mateo 26:36-46"),
-      StudySection(title: "19. Los ángeles anunciaron la resurrección", content: "Los mensajeros celestiales anunciaron que Jesús había resucitado. Su testimonio dirigió a las mujeres hacia la realidad de la tumba vacía y las palabras que el Señor había dicho.", references: "Mateo 28:1-7; Lucas 24:1-8"),
-      StudySection(title: "20. Los ángeles estuvieron presentes en la ascensión", content: "Dos varones con vestiduras blancas explicaron a los discípulos que Jesús volvería. El mensaje llamó a esperar su regreso sin abandonar la misión recibida.", references: "Hechos 1:9-11"),
-      StudySection(title: "21. Los ángeles sirven a los herederos de la salvación", content: "Hebreos describe a los ángeles como espíritus ministradores enviados para servicio de quienes heredarán la salvación. Su ministerio permanece subordinado a la obra salvadora de Cristo.", references: "Hebreos 1:13-14"),
-      StudySection(title: "22. Los ángeles ejecutan juicios de Dios", content: "En algunos relatos, los ángeles participan en actos de juicio. No actúan por venganza personal, sino como servidores dentro de la justicia y autoridad del Señor.", references: "2 Samuel 24:15-17; Hechos 12:21-23"),
-      StudySection(title: "23. Miguel aparece como un arcángel", content: "Miguel es llamado arcángel en Judas y aparece en el conflicto descrito en Daniel y Apocalipsis. La Escritura ofrece datos concretos, pero no autoriza construir jerarquías especulativas más allá de lo revelado.", references: "Daniel 10:13; Daniel 12:1; Judas 1:9; Apocalipsis 12:7"),
-      StudySection(title: "24. Gabriel aparece como mensajero", content: "Gabriel es identificado por nombre en los relatos de Daniel y Lucas. Su función destacada es comunicar mensajes relacionados con los propósitos de Dios.", references: "Daniel 8:15-17; Daniel 9:21-23; Lucas 1:19,26"),
-      StudySection(title: "25. Querubines y serafines en la visión bíblica", content: "Los querubines y serafines aparecen en escenas relacionadas con la santidad, la gloria y el trono de Dios. Los textos deben interpretarse en su contexto, sin convertir sus imágenes en mitologías ajenas a la Biblia.", references: "Génesis 3:24; Isaías 6:1-7; Ezequiel 10:1-22"),
-      StudySection(title: "26. Los ejércitos celestiales glorifican a Dios", content: "Las visiones bíblicas muestran multitudes celestiales proclamando la santidad y la gloria del Señor. Su adoración confirma que toda criatura debe reconocer la supremacía divina.", references: "Salmos 103:20-21; Isaías 6:2-3; Apocalipsis 5:11-12"),
-      StudySection(title: "27. Los ángeles no deben recibir adoración", content: "Cuando Juan intentó postrarse ante un ángel, este lo corrigió y le ordenó adorar a Dios. La honra religiosa y la adoración pertenecen al Señor, no a sus mensajeros.", references: "Apocalipsis 19:10; Apocalipsis 22:8-9"),
-      StudySection(title: "28. Cristo es el único mediador entre Dios y los seres humanos", content: "La función de los ángeles no los convierte en mediadores de la salvación ni en intermediarios necesarios para acceder al Padre. La mediación redentora pertenece a Jesucristo.", references: "1 Timoteo 2:5-6; Hebreos 7:25; Hebreos 9:15"),
-      StudySection(title: "29. Los ángeles no deben ser invocados como objeto de confianza", content: "La Escritura enseña a depender de Dios y a acudir a Él en oración. No establece una práctica de invocar ángeles ni de atribuirles protección independiente del Señor.", references: "Salmos 20:7; Colosenses 2:18; Mateo 6:9"),
-      StudySection(title: "30. La protección divina y el lenguaje de los ángeles", content: "Algunos pasajes describen el cuidado de Dios mediante sus ángeles. La confianza del creyente debe descansar en el Señor que protege, no en fórmulas ni afirmaciones que excedan el texto bíblico.", references: "Salmos 34:7; Salmos 91:11-12"),
-      StudySection(title: "31. Los ángeles se alegran por el arrepentimiento", content: "Jesús enseña que hay gozo delante de los ángeles de Dios por un pecador que se arrepiente. La imagen destaca el valor del arrepentimiento y la alegría asociada a la obra salvadora.", references: "Lucas 15:7,10"),
-      StudySection(title: "32. Los ángeles no reemplazan la proclamación del evangelio", content: "Dios puede utilizar mensajeros celestiales en momentos particulares, pero la Iglesia recibió el encargo de anunciar el evangelio y hacer discípulos. La misión cristiana no se delega a los ángeles.", references: "Mateo 28:18-20; Hechos 10:1-8; Romanos 10:14-17"),
-      StudySection(title: "33. La caída de algunos ángeles", content: "La Biblia menciona ángeles que pecaron y no conservaron su dignidad original. La rebelión de criaturas espirituales no representa una fuerza igual a Dios ni altera su autoridad.", references: "2 Pedro 2:4; Judas 1:6"),
-      StudySection(title: "34. Satanás es una criatura rebelde, no un poder equivalente a Dios", content: "La Escritura presenta a Satanás como adversario y engañador, pero nunca como rival de igual poder frente al Señor. Su actividad está limitada y su destino final está bajo el juicio divino.", references: "Job 1:6-12; Juan 8:44; Apocalipsis 20:10"),
-      StudySection(title: "35. Los creyentes deben evitar la especulación sobre el mundo angelical", content: "La Biblia no revela todos los detalles acerca de los ángeles. La enseñanza responsable distingue lo que el texto afirma de las tradiciones, leyendas y relatos que no pueden verificarse con las Escrituras.", references: "Deuteronomio 29:29; Colosenses 2:18"),
-      StudySection(title: "36. La autoridad de Cristo sobre todo poder creado", content: "Cristo está exaltado por encima de todo principado, autoridad y potestad. Ningún ser espiritual puede desplazar su señorío ni amenazar el cumplimiento de su propósito.", references: "Efesios 1:20-22; Colosenses 2:10,15; 1 Pedro 3:22"),
-      StudySection(title: "37. Los ángeles no participan en la redención como salvadores", content: "Los ángeles anuncian y sirven, pero no derraman sangre para redimir pecadores. La salvación fue realizada por Jesucristo mediante su encarnación, muerte y resurrección.", references: "Hebreos 2:14-17; 1 Pedro 1:18-20"),
-      StudySection(title: "38. La ley fue comunicada con intervención angelical", content: "Algunos textos relacionan la entrega de la ley con la participación de ángeles. Esto no convierte a los ángeles en autores últimos de la ley: Dios es quien revela y establece su voluntad.", references: "Hechos 7:53; Gálatas 3:19; Hebreos 2:2"),
-      StudySection(title: "39. Los ángeles observan aspectos de la obra de Dios", content: "El Nuevo Testamento presenta a los ángeles como observadores de la obra de Dios en la Iglesia y en la historia de la salvación. Esta perspectiva recuerda que la vida cristiana tiene relevancia ante la creación celestial.", references: "Efesios 3:10; 1 Corintios 4:9; 1 Timoteo 5:21"),
-      StudySection(title: "40. Los ángeles acompañan la consumación del reino", content: "Los relatos sobre la venida del Hijo del Hombre describen a los ángeles acompañándolo y participando en la reunión de los escogidos y en el juicio. Toda esa actividad se encuentra bajo la autoridad de Cristo.", references: "Mateo 13:39-43; Mateo 24:30-31; 2 Tesalonicenses 1:7-8"),
-      StudySection(title: "41. El destino de los ángeles rebeldes está bajo el juicio de Dios", content: "La Escritura afirma que los ángeles que pecaron enfrentan juicio. El mal no tendrá una victoria definitiva ni un reino eterno paralelo al de Dios.", references: "Mateo 25:41; 2 Pedro 2:4; Judas 1:6"),
-      StudySection(title: "42. La adoración celestial se dirige a Dios y al Cordero", content: "Apocalipsis muestra a los seres celestiales adorando al que está sentado en el trono y al Cordero. La escena destaca la dignidad divina del Hijo y la unidad de la adoración celestial.", references: "Apocalipsis 5:8-14; Apocalipsis 7:11-12"),
-      StudySection(title: "43. La existencia de ángeles no debe desplazar a Cristo del centro", content: "El interés por los ángeles nunca debe superar el lugar que corresponde a Jesucristo. La revelación bíblica dirige la fe hacia el Hijo y hacia la gloria del Dios trino.", references: "Colosenses 1:15-20; Hebreos 1:1-4"),
-      StudySection(title: "44. La enseñanza sobre los ángeles debe producir reverencia y sobriedad", content: "Conocer que existen servidores celestiales invita a reconocer la grandeza de Dios, no a alimentar curiosidad desordenada. La doctrina debe conducir a la obediencia y a la adoración bíblica.", references: "Salmos 148:1-5; Colosenses 2:18-19"),
-      StudySection(title: "45. Los ángeles son distintos de los seres humanos", content: "La Biblia distingue a los ángeles de la humanidad. Los creyentes no se convierten en ángeles al morir; la esperanza cristiana es la resurrección y la vida eterna con Cristo.", references: "Lucas 20:34-36; 1 Corintios 15:42-49"),
-      StudySection(title: "46. La encarnación no fue asumida por un ángel", content: "El Hijo eterno asumió verdadera naturaleza humana para salvar a los descendientes de Abraham. La obra de Cristo es singular y no puede atribuirse a ningún ser angelical.", references: "Juan 1:14; Hebreos 2:14-16"),
-      StudySection(title: "47. La obediencia de los ángeles contrasta con la rebelión", content: "Los ángeles fieles son descritos como quienes cumplen la palabra de Dios. Su servicio constituye un ejemplo de obediencia a la voluntad divina, sin convertirlos en modelos de salvación por méritos.", references: "Salmos 103:20-21; Mateo 6:10"),
-      StudySection(title: "48. La Iglesia debe probar toda enseñanza espiritual", content: "Las experiencias y afirmaciones sobre seres espirituales deben evaluarse a la luz de la verdad revelada. Ninguna visión, relato o enseñanza puede colocarse por encima de las Escrituras.", references: "1 Juan 4:1; Gálatas 1:8; 2 Timoteo 3:16-17"),
-      StudySection(title: "49. La esperanza cristiana no depende de los ángeles", content: "La seguridad del creyente descansa en el amor de Dios y en la obra de Cristo. Ningún ser creado puede separar a los que están en Cristo del amor de Dios.", references: "Romanos 8:31-39; Juan 10:27-30"),
-      StudySection(title: "50. Síntesis: los ángeles sirven, pero Dios recibe la gloria", content: "Los ángeles son criaturas espirituales que cumplen encargos bajo la autoridad divina. El Padre gobierna, el Hijo es Señor sobre toda potestad y el Espíritu obra conforme al propósito del Dios trino. La adoración pertenece únicamente a Dios.", references: "Colosenses 1:16-17; Hebreos 1:6-14; Apocalipsis 5:11-14")
-    ],
-    conclusion: "La enseñanza bíblica sobre los ángeles confirma que existe una creación espiritual real, pero también establece límites claros para comprenderla. Los ángeles fueron creados por Dios, dependen de Él, cumplen misiones bajo su autoridad y no deben ser adorados ni invocados como sustitutos de la confianza en el Señor. Jesucristo es superior a todos los seres celestiales y ejerce autoridad sobre toda potestad. Por eso, el estudio de los ángeles no debe producir especulación ni temor, sino reverencia al Dios trino, confianza en Cristo y fidelidad a las Escrituras."
-  ),
+  number: '70',
+  title: 'Los ángeles en la enseñanza bíblica: creación, naturaleza, servicio y límites',
+  subtitle: 'Los ángeles son criaturas espirituales al servicio de Dios y nunca deben recibir la adoración que pertenece al Creador.',
+  introduction:
+      'La Biblia enseña la existencia de seres espirituales creados por Dios, llamados ángeles, que cumplen funciones de servicio y mensajería dentro de su gobierno. Son criaturas personales, limitadas y dependientes del Señor; no son dioses, energías autónomas ni seres humanos que hayan alcanzado otra forma de existencia. La Escritura también habla de ángeles que se rebelaron y se oponen a los propósitos de Dios, pero su actividad permanece limitada bajo la soberanía divina. Jesucristo es superior a todos los seres angelicales y recibe la adoración que ninguna criatura debe aceptar. Este estudio examina la creación, naturaleza, servicio, límites, relación con Cristo y lugar de los ángeles en el testimonio bíblico, evitando especulaciones que excedan la revelación.',
+  sections: [
+    StudySection(
+      title: '1. Dios es el Creador de todos los seres angelicales',
+      content:
+          'Los ángeles no existen por sí mismos ni son eternos. La Escritura enseña que Dios creó todas las cosas visibles e invisibles, incluidos los seres espirituales. Por tanto, los ángeles dependen del Creador para su existencia y no comparten la eternidad propia de Dios. Esta verdad establece una diferencia fundamental entre el Señor y todo ser creado. Aunque los ángeles poseen capacidades que superan las humanas en determinados aspectos, siguen siendo criaturas y deben permanecer bajo la autoridad de Dios.',
+      references: 'Nehemías 9:6; Colosenses 1:16; Salmos 148:2-5',
+    ),
+    StudySection(
+      title: '2. Los ángeles son criaturas espirituales',
+      content:
+          'Hebreos los describe como espíritus ministradores enviados para servicio a favor de quienes heredarán la salvación. Esta descripción señala su naturaleza espiritual y su función, pero no autoriza a imaginar que sean manifestaciones de la esencia divina. Los ángeles pertenecen al orden creado y no deben confundirse con el Espíritu Santo. La Biblia utiliza a veces lenguaje visible para describir apariciones angelicales, pero tales manifestaciones no convierten a los ángeles en seres humanos ni eliminan su condición espiritual.',
+      references: 'Hebreos 1:7, 14; Salmos 104:4; Lucas 24:39',
+    ),
+    StudySection(
+      title: '3. Los ángeles poseen identidad personal',
+      content:
+          'En los relatos bíblicos, los ángeles hablan, reciben encargos, obedecen, anuncian mensajes y actúan de manera consciente. Gabriel se identifica y comunica una palabra recibida de Dios; otros ángeles aparecen para cumplir misiones concretas. Estas acciones muestran que no son simples fuerzas impersonales. Sin embargo, la Escritura no ofrece una psicología exhaustiva de los seres angelicales ni permite atribuirles cualquier capacidad imaginada. Debemos afirmar lo que el texto enseña y evitar construir doctrinas a partir de leyendas o experiencias no verificadas.',
+      references: 'Lucas 1:19, 26-38; Hechos 10:3-7; Hebreos 1:14',
+    ),
+    StudySection(
+      title: '4. Los ángeles son numerosos, pero su número es limitado',
+      content:
+          'La Biblia utiliza expresiones de multitud para describir los ejércitos celestiales. Daniel contempla miles que sirven delante del Anciano de días, y Apocalipsis presenta incontables ángeles alrededor del trono. Estas imágenes comunican la grandeza del mundo angelical, pero no enseñan que los ángeles sean infinitos. Solo Dios es infinito en su ser y poder. La multitud angelical debe conducir a reconocer la grandeza del Creador, no a desarrollar cálculos especulativos sobre cifras que la Escritura no proporciona.',
+      references: 'Daniel 7:9-10; Hebreos 12:22; Apocalipsis 5:11',
+    ),
+    StudySection(
+      title: '5. Los ángeles sirven a Dios y cumplen sus mandatos',
+      content:
+          'La función principal de los ángeles en la Escritura es servir a Dios y ejecutar las tareas que Él les encomienda. Los salmos los describen como poderosos que obedecen la voz del Señor, y Hebreos los presenta como servidores enviados conforme a su voluntad. No actúan como autoridades independientes ni pueden frustrar el propósito divino. Su servicio demuestra que el gobierno de Dios alcanza también el ámbito espiritual y que toda criatura debe responder a su autoridad.',
+      references: 'Salmos 103:20-21; Salmos 104:4; Hebreos 1:7, 14',
+    ),
+    StudySection(
+      title: '6. Los ángeles anuncian mensajes recibidos de Dios',
+      content:
+          'En distintos momentos de la historia bíblica, Dios utiliza ángeles para comunicar anuncios, instrucciones o advertencias. Gabriel anuncia el nacimiento de Juan y de Jesús, y otros mensajeros aparecen en momentos decisivos de la historia de la salvación. El mensajero no es el origen autónomo de la revelación: transmite lo que Dios le encarga. Por eso, la autoridad del mensaje procede del Señor. La Iglesia no debe considerar que una supuesta aparición o comunicación angelical tenga autoridad automática; todo mensaje debe ser examinado a la luz del evangelio apostólico.',
+      references: 'Lucas 1:11-20, 26-38; Gálatas 1:8; Hebreos 2:1-4',
+    ),
+    StudySection(
+      title: '7. Los ángeles adoran y glorifican a Dios',
+      content:
+          'Los ángeles aparecen en la Escritura adorando al Señor y proclamando su santidad. Apocalipsis los muestra alrededor del trono, atribuyendo bendición, honra y gloria a Dios y al Cordero. Su actividad confirma que la adoración pertenece al Creador y que los seres celestiales también están sujetos a Él. El ejemplo angelical no autoriza a dirigirles oraciones ni a atribuirles poder salvador. La adoración bíblica tiene como centro a Dios y reconoce a Jesucristo como digno de recibir honra divina.',
+      references: 'Isaías 6:1-3; Apocalipsis 4:8-11; Apocalipsis 5:11-14',
+    ),
+    StudySection(
+      title: '8. Los ángeles no deben recibir adoración',
+      content:
+          'Cuando Juan intenta postrarse ante el ángel que le muestra la visión, el mensajero lo reprende y le ordena adorar a Dios. El episodio establece un límite claro: los ángeles fieles no buscan culto ni aceptan el lugar que corresponde al Señor. Pablo también advierte contra prácticas que desplazan la centralidad de Cristo y promueven culto a los ángeles. La reverencia por la obra de Dios no debe transformarse en devoción religiosa hacia criaturas. La Iglesia debe mantener la adoración dirigida al Padre, por medio del Hijo, en el Espíritu Santo.',
+      references: 'Apocalipsis 19:10; Apocalipsis 22:8-9; Colosenses 2:18',
+    ),
+    StudySection(
+      title: '9. Jesucristo es superior a todos los ángeles',
+      content:
+          'Hebreos enseña que el Hijo posee un nombre y una dignidad superiores a los ángeles. Ellos son servidores; el Hijo es el heredero y Creador de todas las cosas. El autor cita pasajes del Antiguo Testamento para mostrar que los ángeles adoran al Hijo y que su trono permanece para siempre. Esta enseñanza impide reducir a Jesús a un ángel exaltado o a un ser espiritual creado. Cristo es el Hijo eterno, y los ángeles están sometidos a su autoridad.',
+      references: 'Hebreos 1:1-14; Colosenses 1:15-17; Juan 1:1-3',
+    ),
+    StudySection(
+      title: '10. Los ángeles no son omnipresentes ni omniscientes',
+      content:
+          'Los ángeles son criaturas y, por tanto, poseen límites. Los relatos bíblicos los muestran enviados a lugares y misiones concretas, mientras que la omnipresencia y el conocimiento perfecto pertenecen a Dios. Jesús declara que ciertas realidades del día final no son conocidas por los ángeles. Estas afirmaciones impiden atribuirles capacidades divinas. La Iglesia debe evitar el lenguaje que presenta a los ángeles como seres capaces de escuchar simultáneamente toda oración o conocer todos los pensamientos. Solo Dios posee esos atributos por naturaleza.',
+      references: 'Mateo 24:36; Daniel 9:20-23; Salmos 139:1-12',
+    ),
+    StudySection(
+      title: '11. Los ángeles no son seres humanos fallecidos',
+      content:
+          'La Biblia distingue entre la humanidad y los seres angelicales. Los ángeles fueron creados como una categoría distinta, mientras que los seres humanos fueron creados a imagen de Dios y poseen una historia y vocación propias. Jesús enseña que en la resurrección los redimidos serán como los ángeles en cuanto a que no se casarán ni morirán, pero no afirma que se conviertan en ángeles. La esperanza cristiana es la resurrección y la vida eterna con Dios, no una transformación de la identidad humana en otra especie espiritual.',
+      references: 'Mateo 22:29-30; Lucas 20:34-36; 1 Corintios 15:42-49',
+    ),
+    StudySection(
+      title: '12. La Escritura habla de ángeles fieles y de seres rebeldes',
+      content:
+          'El Nuevo Testamento menciona ángeles que no guardaron su dignidad y que quedaron bajo juicio. También habla del diablo y de sus ángeles como adversarios de los propósitos de Dios. La Biblia no presenta el mal como un poder eterno equivalente al Señor: los seres rebeldes son criaturas y su actividad está limitada. No debemos convertir estos pasajes en una mitología detallada ni atribuir al diablo atributos divinos. La enseñanza central es que existe oposición espiritual real, pero Dios sigue siendo soberano y Cristo ha vencido.',
+      references: '2 Pedro 2:4; Judas 6; Mateo 25:41; Apocalipsis 12:7-12',
+    ),
+    StudySection(
+      title: '13. Los ángeles participan en el servicio providencial de Dios',
+      content:
+          'La Escritura relata ocasiones en que los ángeles protegen, fortalecen o guían a personas conforme a la voluntad divina. Daniel recibe ayuda en medio de una situación difícil, Jesús es fortalecido en Getsemaní según el relato de Lucas y los apóstoles reciben liberación en Hechos. Estos ejemplos muestran que Dios puede utilizar a sus mensajeros en su providencia. No autorizan a prometer que cada creyente tendrá una intervención angelical visible ni a atribuir a un ángel específico toda circunstancia favorable. La confianza debe permanecer en Dios, quien gobierna y envía a sus servidores.',
+      references: 'Daniel 6:22; Lucas 22:43; Hechos 5:19-20; Hebreos 1:14',
+    ),
+    StudySection(
+      title: '14. La actividad angelical no reemplaza la obra de Cristo',
+      content:
+          'Los ángeles sirven dentro del propósito de Dios, pero no redimen, justifican ni reconcilian a los pecadores. La salvación pertenece al Señor y se realiza por medio de Jesucristo. Hebreos contrasta el servicio angelical con la supremacía del Hijo y enseña que el mensaje anunciado por medio de ángeles no puede compararse con la salvación proclamada por Cristo. La curiosidad por el mundo espiritual nunca debe desplazar el evangelio. El centro de la fe cristiana es el Hijo encarnado, crucificado y resucitado, no la búsqueda de experiencias angelicales.',
+      references: 'Hebreos 1:1-14; Hebreos 2:1-4; Colosenses 2:18-19',
+    ),
+    StudySection(
+      title: '15. Discernimiento y aplicación para la Iglesia',
+      content:
+          'La enseñanza bíblica sobre los ángeles llama a reconocer la grandeza de Dios, recibir con gratitud su providencia y evitar toda forma de culto a las criaturas. La Iglesia no debe basar doctrinas en relatos sensacionalistas ni aceptar mensajes que contradigan el evangelio, aunque se atribuyan a un ángel. Los creyentes deben examinar toda enseñanza, mantener a Cristo en el centro y confiar en el Señor por encima de cualquier ser espiritual. La doctrina produce reverencia, sobriedad y esperanza: el Creador gobierna sobre todas las criaturas visibles e invisibles.',
+      references: 'Gálatas 1:8; Colosenses 1:16-18; 1 Juan 4:1-3; Apocalipsis 22:8-9',
+    ),
+  ],
+  conclusion:
+      'Los ángeles son criaturas espirituales, personales y limitadas, creadas por Dios para servir conforme a su voluntad. No son eternos, omnipresentes ni omniscientes, y tampoco deben confundirse con seres humanos glorificados. La Escritura enseña que algunos se rebelaron, pero su oposición no iguala el poder del Creador. Los ángeles fieles adoran a Dios y sirven dentro de su providencia; nunca deben recibir culto. Jesucristo es superior a todos ellos, porque es el Hijo eterno y el centro de la redención. La Iglesia debe estudiar esta doctrina con sobriedad, rechazar la especulación y mantener su adoración centrada en el Dios trino.',
+),
 
-  Study(
+Study(
     number: '71',
     title: "El bautismo cristiano: significado bíblico, fundamento trinitario y vida de discipulado",
     subtitle: 'Un examen de la ordenanza de Cristo, su relación con la fe, el arrepentimiento, la unión con Jesucristo y la vida de la Iglesia.',
