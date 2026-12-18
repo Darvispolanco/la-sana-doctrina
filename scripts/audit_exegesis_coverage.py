@@ -300,6 +300,13 @@ def main() -> int:
     books, names = bible_refs.load_bible()
     pattern = bible_refs.build_pattern(names)
     corpus_data = json.loads(CORPUS.read_text(encoding="utf-8"))
+    addendum_path = ROOT / "assets" / "exegesis" / "study_068_addendum.json"
+    if addendum_path.is_file():
+        addendum_data = json.loads(addendum_path.read_text(encoding="utf-8"))
+        addendum_commentaries = addendum_data.get("commentaries", {})
+        if not isinstance(addendum_commentaries, dict):
+            raise SystemExit("El addendum exegético debe contener un objeto commentaries")
+        corpus_data.setdefault("commentaries", {}).update(addendum_commentaries)
     chapters_by_book = {bible_refs.norm(book): chapters for book, chapters in books.items()}
 
     corpus_scopes: list[Interval] = []
