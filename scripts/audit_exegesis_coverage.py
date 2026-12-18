@@ -334,6 +334,7 @@ def main() -> int:
         "study_089_addendum.json",
         "study_090_addendum.json",
         "study_091_addendum.json",
+        "study_093_addendum.json",
     ):
         addendum_path = ROOT / "assets" / "exegesis" / addendum_name
         if not addendum_path.is_file():
