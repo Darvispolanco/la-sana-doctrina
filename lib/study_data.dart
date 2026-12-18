@@ -15311,260 +15311,102 @@ Study(
   number: '64',
   title: 'La gloria de Dios: su excelencia suprema y su manifestación en la creación, la Trinidad y la redención',
   subtitle: 'La gloria pertenece eternamente al único Dios y se manifiesta en sus obras, en Jesucristo y en la obra del Espíritu Santo.',
-  introduction: 'La gloria de Dios expresa su grandeza, santidad, majestad y excelencia. No es algo que las criaturas añadan a su naturaleza, sino la manifestación de quién es Él. La creación anuncia su gloria, la historia bíblica muestra sus obras y Jesucristo revela al Padre. El Espíritu Santo glorifica al Hijo y transforma a los creyentes para que reflejen el carácter de Cristo. Esta doctrina debe estudiarse desde la unidad de Dios y la distinción personal del Padre, del Hijo y del Espíritu Santo, evitando confundir la gloria divina con fama humana, prosperidad material o experiencias emocionales.',
+  introduction:
+      'La gloria de Dios expresa la excelencia, santidad, majestad y dignidad incomparables de su ser. No es una cualidad que las criaturas añadan a Dios ni una fama que dependa de la aprobación humana; pertenece eternamente a su naturaleza y se manifiesta mediante sus obras y su revelación. La creación anuncia su grandeza, la historia de Israel muestra su presencia y fidelidad, y Jesucristo revela al Padre de manera culminante. El Espíritu Santo glorifica al Hijo y aplica la obra de Cristo en la Iglesia. Este estudio distingue la gloria esencial de Dios de sus manifestaciones históricas, examina la relación entre gloria y santidad y considera cómo la doctrina conduce a una adoración reverente y a una vida que honra al Señor.',
   sections: [
     StudySection(
-      title: "1. Qué significa la gloria de Dios",
-      content: "En la Biblia, la gloria de Dios expresa la grandeza, excelencia, santidad y majestad propias de su ser. No es un adorno que se añade a Dios, sino la manifestación de quién es. Cuando las Escrituras hablan de su gloria, llaman al lector a reconocer su incomparable dignidad.",
-      references: "Éxodo 15:11; Salmos 19:1; Isaías 6:3",
+      title: '1. El significado bíblico de la gloria de Dios',
+      content:
+          'En la Escritura, la gloria de Dios comunica su grandeza, honor, esplendor y excelencia. No se reduce a una luz visible ni a una experiencia emocional; expresa la dignidad incomparable del Señor. Cuando los salmos llaman a reconocer su gloria, convocan a las criaturas a confesar quién es Dios y a darle el honor que le corresponde. La gloria puede manifestarse de manera perceptible, pero no queda limitada a una señal física. Su fundamento es el propio ser de Dios: Él es glorioso antes de que cualquier criatura exista y seguirá siéndolo aunque alguien se niegue a reconocerlo.',
+      references: 'Éxodo 15:11; Salmos 19:1; Isaías 6:3',
     ),
     StudySection(
-      title: "2. La gloria esencial de Dios",
-      content: "Dios posee gloria por su propia naturaleza, independientemente de que las criaturas la reconozcan. Ningún ser humano puede aumentar su perfección ni disminuir su dignidad. La adoración reconoce una gloria que ya pertenece eternamente al Señor.",
-      references: "Salmos 24:7-10; Hechos 7:2; Romanos 11:36",
+      title: '2. La gloria esencial pertenece eternamente a Dios',
+      content:
+          'Dios no recibe su gloria de la creación ni depende de la alabanza humana para conservarla. Su perfección existe eternamente y no aumenta cuando los seres humanos lo adoran ni disminuye cuando lo rechazan. Romanos 11:36 concluye la exposición de Pablo sobre la misericordia y la sabiduría divina afirmando que todas las cosas proceden de Dios, existen por medio de Él y tienen como fin su gloria. La afirmación coloca al Señor como origen, sustentador y fin último de todo lo creado. La adoración reconoce esa realidad; no la produce.',
+      references: 'Salmos 24:7-10; Romanos 11:33-36; Hechos 7:2',
     ),
     StudySection(
-      title: "3. La gloria manifestada",
-      content: "La gloria puede hacerse visible o perceptible mediante las obras, palabras y presencia de Dios. La manifestación no significa que su esencia quede limitada a lo que una criatura alcanza a ver; significa que Dios se da a conocer de manera comprensible para sus criaturas.",
-      references: "Éxodo 16:7; 24:16-17; Juan 1:14",
+      title: '3. La gloria manifestada no limita la esencia divina',
+      content:
+          'Dios se da a conocer mediante palabras, obras y manifestaciones que las criaturas pueden percibir. Cuando la Escritura habla de la gloria que llena el tabernáculo o el templo, describe una señal real de su presencia y favor, no que la esencia infinita de Dios haya quedado encerrada en un edificio. Salomón reconoce que ni los cielos pueden contener al Señor. Por tanto, debe distinguirse entre la presencia y manifestación histórica de Dios y la totalidad de su ser. La revelación es verdadera y suficiente para conducirnos a Él, aunque no agota el misterio de su naturaleza.',
+      references: 'Éxodo 16:7; Éxodo 24:16-17; 1 Reyes 8:27-30',
     ),
     StudySection(
-      title: "4. La gloria y la santidad",
-      content: "La santidad de Dios y su gloria están estrechamente relacionadas. Los serafines proclaman que toda la tierra está llena de su gloria al declarar que el Señor es santo. Su gloria no puede separarse de su pureza moral y absoluta majestad.",
-      references: "Isaías 6:1-3; Salmos 29:2",
+      title: '4. La gloria de Dios y su santidad',
+      content:
+          'La gloria divina nunca está separada de la santidad. En Isaías 6, los serafines proclaman la santidad del Señor y la tierra llena de su gloria. El contexto muestra que su majestad revela también su pureza moral: el profeta reconoce su propia condición delante del Dios santo. La gloria no debe interpretarse como poder sin carácter ni como esplendor separado de la justicia. Dios es glorioso precisamente como el Santo, verdadero y justo. Toda enseñanza sobre su gloria que justifique el pecado, la manipulación o la injusticia contradice el carácter que las Escrituras revelan.',
+      references: 'Isaías 6:1-5; Salmos 29:2; 1 Pedro 1:15-16',
     ),
     StudySection(
-      title: "5. La gloria y la majestad",
-      content: "La majestad divina expresa su autoridad y grandeza como Rey sobre toda la creación. La gloria acompaña esa majestad y revela que ningún poder creado puede compararse con Él.",
-      references: "Salmos 93:1-2; 145:11-13",
+      title: '5. La gloria y la majestad del Rey',
+      content:
+          'La majestad describe la autoridad soberana de Dios como Rey sobre toda la creación. Su gloria manifiesta que su gobierno no procede de una concesión humana ni puede ser revocado por poderes creados. Los salmos describen al Señor revestido de majestad y estableciendo su trono con justicia. Esto no significa que toda autoridad humana sea una representación perfecta de Dios; los gobernantes siguen siendo responsables ante Él. La gloria del Rey llama a la obediencia y a la reverencia, y recuerda que ninguna institución, nación o dirigente debe recibir la adoración que pertenece exclusivamente al Señor.',
+      references: 'Salmos 93:1-2; Salmos 145:11-13; Salmos 99:1-4',
     ),
     StudySection(
-      title: "6. La gloria revelada en la creación",
-      content: "Los cielos anuncian la gloria de Dios porque muestran señales de su poder, sabiduría y orden. La creación no es Dios ni contiene toda su esencia; es obra suya y testimonio de su grandeza.",
-      references: "Salmos 19:1-6; Romanos 1:19-20",
+      title: '6. La creación anuncia la gloria del Creador',
+      content:
+          'Los cielos cuentan la gloria de Dios porque la creación manifiesta su poder, sabiduría y orden. El testimonio de la naturaleza no convierte al universo en divinidad ni autoriza a adorar las criaturas. Pablo explica que lo creado permite reconocer aspectos del poder y la deidad del Creador, aunque la humanidad puede rechazar esa verdad y cambiar la adoración debida a Dios por la idolatría. La creación es testigo, no objeto de culto. Su belleza y complejidad deben conducir a la gratitud y al reconocimiento del Señor que la hizo.',
+      references: 'Salmos 19:1-6; Romanos 1:19-23; Apocalipsis 4:11',
     ),
     StudySection(
-      title: "7. La gloria y la obra creadora",
-      content: "Dios creó todas las cosas por su voluntad y para su gloria. La existencia del universo dirige la atención hacia el Creador, no hacia la adoración de las cosas creadas.",
-      references: "Apocalipsis 4:11; Colosenses 1:16",
+      title: '7. La gloria en la historia de Israel',
+      content:
+          'En la historia de Israel, la gloria de Dios se relaciona con su presencia de pacto, su liberación y su fidelidad. En el éxodo, el Señor demuestra que no es una deidad local sometida a los poderes de Egipto; actúa para rescatar a su pueblo y revelar su nombre. En el tabernáculo y posteriormente en el templo, la manifestación de su gloria señala que Él habita en medio de su pueblo conforme a su promesa. Estos acontecimientos deben leerse dentro del pacto y no como si Dios dependiera de un santuario. El lugar de adoración sirve al encuentro del pueblo con el Señor, no contiene ni controla al Creador.',
+      references: 'Éxodo 14:17-18; Éxodo 40:34-38; 1 Reyes 8:10-13',
     ),
     StudySection(
-      title: "8. La gloria de Dios en la historia de Israel",
-      content: "La historia de Israel contiene manifestaciones de la gloria divina, especialmente en la liberación de Egipto, el desierto y la dedicación del tabernáculo. Estos acontecimientos muestran que Dios actúa en la historia y cumple sus promesas.",
-      references: "Éxodo 14:17-18; 16:10; 40:34-35",
+      title: '8. Jesucristo revela la gloria del Padre',
+      content:
+          'El Nuevo Testamento presenta a Jesucristo como la revelación culminante de la gloria divina. Juan afirma que el Verbo se hizo carne y que los discípulos contemplaron su gloria, llena de gracia y de verdad. El Hijo no es un mensajero ajeno a Dios ni una criatura que solo refleja de manera externa la divinidad: el prólogo de Juan lo identifica como el Verbo que estaba con Dios y era Dios. En la encarnación, el Hijo asumió verdadera humanidad y dio a conocer al Padre. La gloria de Dios se revela en Cristo mediante su carácter, sus palabras, sus señales, su muerte y su resurrección.',
+      references: 'Juan 1:1-3, 14-18; Hebreos 1:1-3; Colosenses 1:15-20',
     ),
     StudySection(
-      title: "9. La gloria en el tabernáculo",
-      content: "La nube cubrió el tabernáculo y la gloria del Señor lo llenó. Esta manifestación señalaba la presencia santa de Dios en medio de su pueblo, sin enseñar que la divinidad pudiera quedar encerrada en una construcción.",
-      references: "Éxodo 40:34-38; Levítico 9:23-24",
+      title: '9. La gloria del Padre, del Hijo y del Espíritu Santo',
+      content:
+          'La doctrina trinitaria enseña que el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única esencia divina. El Padre glorifica al Hijo y el Hijo glorifica al Padre; el Espíritu da testimonio de Cristo y lo glorifica. Estas relaciones no dividen la gloria esencial de Dios en tres glorias independientes ni confunden a las personas. En Juan 17, Jesús habla con el Padre y se refiere a la gloria que compartía con Él antes de la existencia del mundo. La distinción personal y la unidad divina deben mantenerse juntas al interpretar estos textos.',
+      references: 'Juan 17:1-5; Juan 16:13-14; Mateo 28:19; 2 Corintios 13:14',
     ),
     StudySection(
-      title: "10. La gloria en el templo",
-      content: "Cuando Salomón dedicó el templo, la gloria del Señor llenó la casa. La manifestación confirmó la importancia del culto y del pacto, pero Salomón reconoció que ni los cielos podían contener a Dios.",
-      references: "1 Reyes 8:10-13,27; 2 Crónicas 7:1-3",
+      title: '10. La gloria de Dios en la obra redentora',
+      content:
+          'La redención manifiesta la gloria de Dios porque revela su justicia, misericordia, sabiduría y amor en perfecta armonía. La salvación no se presenta como una obra humana que obliga a Dios a responder, sino como el propósito de gracia que Él realiza por medio de Jesucristo. Efesios 1 relaciona la elección, la redención y el sello del Espíritu con la alabanza de la gloria de la gracia divina. La cruz no es una derrota del carácter de Dios: en ella se manifiestan la gravedad del pecado y la provisión de salvación. La resurrección confirma la victoria del Hijo y la fidelidad del Padre.',
+      references: 'Efesios 1:3-14; Romanos 3:21-26; Juan 12:23-28',
     ),
     StudySection(
-      title: "11. La gloria no puede manipularse",
-      content: "La presencia y gloria de Dios no están bajo control humano. Los relatos bíblicos advierten contra tratar lo santo como instrumento de poder o como garantía automática de protección.",
-      references: "1 Samuel 4:3-11; Ezequiel 10:18-19",
+      title: '11. La gloria de Dios y la cruz de Cristo',
+      content:
+          'La cruz muestra que la gloria divina no debe definirse según los criterios humanos de prestigio, dominio o éxito visible. En el Evangelio de Juan, la hora de Jesús está relacionada con su glorificación, aunque esa hora incluye el sufrimiento y la muerte. La entrega del Hijo revela su obediencia, el amor del Padre y el propósito redentor de Dios. Pablo explica que el mensaje de la cruz parece debilidad para quienes rechazan el evangelio, pero es poder y sabiduría de Dios para los llamados. La gloria de Cristo no puede separarse de su identidad ni de su obra salvadora.',
+      references: 'Juan 12:23-33; Juan 13:31-32; 1 Corintios 1:18-25; Filipenses 2:5-11',
     ),
     StudySection(
-      title: "12. La gloria y la revelación a Moisés",
-      content: "Moisés pidió conocer la gloria de Dios y recibió una revelación de su bondad, nombre y carácter. El pasaje relaciona la gloria divina con su misericordia, justicia, compasión y fidelidad, no solo con una experiencia visible.",
-      references: "Éxodo 33:18-23; 34:5-7",
+      title: '12. El Espíritu Santo glorifica a Cristo',
+      content:
+          'Jesús enseña que el Espíritu de verdad lo glorificará, porque tomará de lo que pertenece al Hijo y lo hará conocer a los discípulos. Esta obra no presenta al Espíritu como inferior en naturaleza ni como una energía sin voluntad; muestra su misión personal dentro de la obra trinitaria. El Espíritu ilumina la comprensión del evangelio, da testimonio de Cristo y capacita a la Iglesia para vivir de acuerdo con la verdad. Por eso, una supuesta experiencia espiritual que desplace a Cristo, contradiga su enseñanza o promueva el engaño no puede justificarse apelando a la gloria del Espíritu.',
+      references: 'Juan 14:16-17, 26; Juan 15:26; Juan 16:13-15; 1 Corintios 12:4-11',
     ),
     StudySection(
-      title: "13. La gloria y el nombre de Dios",
-      content: "El nombre del Señor representa su identidad y reputación reveladas. Glorificar su nombre significa reconocerlo como santo y digno, y vivir de manera que no se contradiga el testimonio que se da acerca de Él.",
-      references: "Salmos 8:1; 29:2; Mateo 6:9",
+      title: '13. La Iglesia debe vivir para la gloria de Dios',
+      content:
+          'La Iglesia existe para honrar a Dios mediante la proclamación del evangelio, la adoración, la santidad, el amor fraternal y el servicio. Pablo enseña que aun las acciones ordinarias deben realizarse para la gloria de Dios. Esto excluye utilizar el ministerio para construir fama personal, manipular a los creyentes o buscar reconocimiento como fin principal. Los dones y capacidades son recibidos y deben emplearse para edificar a otros. La gloria pertenece al Señor; los servidores son administradores responsables. La vida comunitaria debe hacer visible el carácter de Cristo mediante la verdad, la justicia, la misericordia y la unidad.',
+      references: '1 Corintios 10:31; 1 Pedro 4:10-11; Mateo 5:14-16; Efesios 3:20-21',
     ),
     StudySection(
-      title: "14. La gloria y la palabra profética",
-      content: "Los profetas anunciaron la gloria de Dios y llamaron al pueblo a abandonar la idolatría y la injusticia. La verdadera honra al Señor exige escuchar su palabra y responder con obediencia.",
-      references: "Isaías 40:3-5; 42:8; Habacuc 2:14",
+      title: '14. La adoración responde a la gloria, no la produce',
+      content:
+          'La adoración bíblica reconoce el valor de Dios y responde a su revelación. No es un medio para controlar su voluntad, comprar favores o aumentar su poder. Los salmos llaman a dar al Señor la gloria debida a su nombre y a adorarlo en la hermosura de la santidad. La adoración verdadera incluye reverencia, obediencia y gratitud, no solamente palabras o expresiones musicales. Jesús enseña que el Padre busca adoradores en espíritu y en verdad. Por eso, la sinceridad debe ir unida a la verdad revelada y a una vida coherente con el evangelio.',
+      references: 'Salmos 29:1-2; Juan 4:23-24; Romanos 12:1-2',
     ),
     StudySection(
-      title: "15. La gloria y la idolatría",
-      content: "La idolatría atribuye a objetos o criaturas la honra que pertenece al Creador. La gloria de Dios es incomparable y no puede transferirse como si los ídolos tuvieran naturaleza divina.",
-      references: "Isaías 42:8; Romanos 1:21-25",
+      title: '15. Esperanza futura: la gloria que será plenamente manifestada',
+      content:
+          'La esperanza cristiana mira hacia la manifestación final del reino de Dios, cuando la creación sea renovada y el pueblo redimido participe de la gloria que el Señor concede por gracia. Romanos 8 enseña que los sufrimientos presentes no se comparan con la gloria venidera y que la creación espera su liberación. Esta esperanza no significa que los creyentes se conviertan en dioses ni que compartan la esencia divina; significa que serán transformados y vivirán en comunión con Dios. La gloria final conduce a perseverar, servir y mantener la mirada en Cristo, quien llevará a cumplimiento el propósito del Padre.',
+      references: 'Romanos 8:18-25; 2 Corintios 4:16-18; Apocalipsis 21:1-5',
     ),
-    StudySection(
-      title: "16. La gloria de Dios en el nacimiento de Jesús",
-      content: "Los anuncios del nacimiento de Jesús relacionan la llegada del Salvador con la gloria de Dios y la paz anunciada a los hombres. La encarnación introduce en la historia la misión salvadora del Hijo eterno.",
-      references: "Lucas 2:9-14",
-    ),
-    StudySection(
-      title: "17. El Verbo hecho carne y su gloria",
-      content: "Juan declara que el Verbo se hizo carne y que los discípulos contemplaron su gloria. La gloria de Cristo se revela en su identidad divina y en su misión, llena de gracia y verdad.",
-      references: "Juan 1:1-3,14",
-    ),
-    StudySection(
-      title: "18. La gloria del Hijo antes de la creación",
-      content: "Jesús habla de la gloria que tenía junto al Padre antes de que el mundo existiera. Este pasaje sostiene la preexistencia del Hijo y distingue su relación personal con el Padre.",
-      references: "Juan 17:1-5,24",
-    ),
-    StudySection(
-      title: "19. El Hijo revela al Padre",
-      content: "Jesús declara que quien lo ha visto ha visto al Padre, en el sentido de que el Hijo revela perfectamente al Padre. El texto no elimina la distinción personal, pues el mismo Evangelio muestra al Hijo hablando con el Padre.",
-      references: "Juan 1:18; 14:8-11",
-    ),
-    StudySection(
-      title: "20. La gloria de Cristo en sus señales",
-      content: "Las señales de Jesús revelan su identidad y conducen a la fe. En Caná, el Evangelio afirma que manifestó su gloria y sus discípulos creyeron en Él. Los milagros no son espectáculos, sino señales del reino y de la persona de Cristo.",
-      references: "Juan 2:11; 11:4,40",
-    ),
-    StudySection(
-      title: "21. La gloria y la transfiguración",
-      content: "En la transfiguración, los discípulos reciben una manifestación extraordinaria de la majestad de Jesús. La voz del Padre identifica al Hijo amado y ordena escucharlo, mostrando distinción personal y unidad en la revelación divina.",
-      references: "Mateo 17:1-8; 2 Pedro 1:16-18",
-    ),
-    StudySection(
-      title: "22. La gloria de Cristo en la cruz",
-      content: "La cruz parece una derrota según los criterios humanos, pero el Evangelio de Juan la presenta dentro de la hora en que el Hijo es glorificado. La gloria de Dios se manifiesta también en el amor sacrificial y la obediencia redentora de Cristo.",
-      references: "Juan 12:23-28; 13:31-32",
-    ),
-    StudySection(
-      title: "23. La gloria y la resurrección de Jesús",
-      content: "La resurrección manifiesta el poder de Dios y confirma la identidad y obra del Hijo. La gloria del Cristo resucitado no es una simple recuperación de la vida anterior, sino la victoria sobre la muerte y la confirmación de su señorío.",
-      references: "Romanos 6:4; 1 Corintios 15:3-8; Filipenses 2:9-11",
-    ),
-    StudySection(
-      title: "24. La gloria y la exaltación del Hijo",
-      content: "El Padre exaltó a Jesucristo y le dio el nombre sobre todo nombre. La exaltación no significa que el Hijo comenzara entonces a ser divino, sino que su victoria y señorío son proclamados públicamente.",
-      references: "Filipenses 2:9-11; Hebreos 1:3-4",
-    ),
-    StudySection(
-      title: "25. La gloria del Padre",
-      content: "El Padre es glorioso y fuente de toda obra divina. El Nuevo Testamento dirige hacia Él la alabanza y enseña que la obra del Hijo conduce a la gloria del Padre, sin separar sus voluntades en competencia.",
-      references: "Efesios 1:3-6; Filipenses 2:11",
-    ),
-    StudySection(
-      title: "26. La gloria del Hijo",
-      content: "El Hijo comparte la gloria divina y recibe adoración en el marco de la revelación bíblica. El honor dado al Hijo no compite con el honor del Padre, porque el Hijo participa plenamente de la única naturaleza divina.",
-      references: "Juan 5:22-23; Hebreos 1:6-8; Apocalipsis 5:11-14",
-    ),
-    StudySection(
-      title: "27. La gloria del Espíritu Santo",
-      content: "El Espíritu Santo glorifica al Hijo y comunica la verdad recibida de Él. Su obra no busca una gloria independiente o rival, sino que revela y aplica la obra de Cristo en perfecta unidad con el Padre y el Hijo.",
-      references: "Juan 15:26; 16:13-14",
-    ),
-    StudySection(
-      title: "28. La gloria y la Trinidad",
-      content: "La Biblia revela al Padre, al Hijo y al Espíritu Santo como personas distintas, sin dividir al único Dios. La gloria divina es una porque la esencia divina es una; las tres personas participan plenamente de esa misma gloria.",
-      references: "Mateo 28:19; Juan 17:5; 2 Corintios 13:14",
-    ),
-    StudySection(
-      title: "29. La gloria en la bendición apostólica",
-      content: "La bendición de 2 Corintios menciona la gracia del Señor Jesucristo, el amor de Dios y la comunión del Espíritu Santo. El texto muestra la acción coordinada de las tres personas en la vida de la Iglesia.",
-      references: "2 Corintios 13:14",
-    ),
-    StudySection(
-      title: "30. La gloria y la obra del Espíritu en el creyente",
-      content: "El Espíritu transforma al creyente para reflejar progresivamente el carácter de Cristo. La gloria recibida no convierte al ser humano en Dios; expresa una transformación por gracia y dependencia del Espíritu.",
-      references: "2 Corintios 3:17-18; Gálatas 5:22-23",
-    ),
-    StudySection(
-      title: "31. La gloria del evangelio",
-      content: "El evangelio anuncia la gloria de Cristo, quien es imagen de Dios. La proclamación cristiana no debe oscurecer a Cristo mediante orgullo humano, sino presentar con fidelidad la verdad de su persona y obra.",
-      references: "2 Corintios 4:3-6",
-    ),
-    StudySection(
-      title: "32. La gloria y la salvación",
-      content: "La salvación revela la gracia y la justicia de Dios. El propósito de la redención incluye que los creyentes alaben la gloria de su gracia, no que se atribuyan el mérito de su rescate.",
-      references: "Efesios 1:5-14; Tito 3:4-7",
-    ),
-    StudySection(
-      title: "33. La gloria y la justificación",
-      content: "La justificación excluye la jactancia humana. Todos han pecado y necesitan la gracia; por eso la salvación conduce a dar gloria a Dios y no a exaltar los méritos personales.",
-      references: "Romanos 3:23-28; 4:20",
-    ),
-    StudySection(
-      title: "34. La gloria y la santificación",
-      content: "La vida santa honra a Dios porque refleja su carácter en las decisiones, relaciones y conducta. La santificación no compra la salvación, sino que es fruto de la obra de Dios en quienes le pertenecen.",
-      references: "1 Pedro 1:14-16; 1 Corintios 6:19-20",
-    ),
-    StudySection(
-      title: "35. Glorificar a Dios con el cuerpo",
-      content: "La vida física y las acciones cotidianas pertenecen al ámbito de la obediencia cristiana. El creyente está llamado a honrar a Dios también con su cuerpo, evitando separar la adoración de la conducta.",
-      references: "1 Corintios 6:19-20; Romanos 12:1",
-    ),
-    StudySection(
-      title: "36. Glorificar a Dios en las obras",
-      content: "Jesús enseña que las buenas obras pueden llevar a otros a glorificar al Padre. La conducta cristiana debe señalar hacia Dios y no convertirse en una plataforma de orgullo personal.",
-      references: "Mateo 5:16; 1 Pedro 2:12",
-    ),
-    StudySection(
-      title: "37. La gloria y la humildad",
-      content: "La gloria pertenece a Dios; por eso el creyente debe rechazar la vanagloria y reconocer que toda capacidad y oportunidad proceden de Él. La humildad no niega los dones, sino que los administra para servir.",
-      references: "Jeremías 9:23-24; 1 Corintios 4:7",
-    ),
-    StudySection(
-      title: "38. La gloria y el servicio",
-      content: "Servir a Dios significa usar los dones recibidos para el bien de otros y la edificación de la Iglesia. El servicio fiel dirige la atención al Señor, no al prestigio del servidor.",
-      references: "1 Pedro 4:10-11; Colosenses 3:17",
-    ),
-    StudySection(
-      title: "39. La gloria y la adoración congregacional",
-      content: "La reunión de la Iglesia debe orientarse a la honra de Dios y a la edificación mutua. La música, la enseñanza y la oración tienen sentido cuando se realizan conforme a la verdad y con reverencia.",
-      references: "Salmos 96:1-9; 1 Corintios 14:26",
-    ),
-    StudySection(
-      title: "40. La gloria y la oración",
-      content: "La oración comienza reconociendo la santidad y grandeza del Padre. Pedir conforme a su voluntad no es buscar que Dios sirva a nuestros deseos, sino aprender a vivir bajo su gobierno.",
-      references: "Mateo 6:9-10; Juan 14:13",
-    ),
-    StudySection(
-      title: "41. La gloria y la evangelización",
-      content: "Anunciar el evangelio procura que las personas conozcan a Dios y respondan con fe y adoración. El mensajero no debe apropiarse de la gloria que corresponde al Señor.",
-      references: "Mateo 28:18-20; 2 Corintios 4:5",
-    ),
-    StudySection(
-      title: "42. La gloria frente al sufrimiento",
-      content: "La Biblia no enseña que el sufrimiento sea bueno en sí mismo ni que deba ocultarse. Enseña que Dios puede sostener a sus hijos y que la esperanza futura supera las aflicciones presentes.",
-      references: "Romanos 8:18; 2 Corintios 4:16-18",
-    ),
-    StudySection(
-      title: "43. La gloria futura de los creyentes",
-      content: "La esperanza cristiana incluye ser transformados y participar de la gloria que Dios concede por gracia. Esto no significa compartir la esencia divina, sino recibir la plenitud de la vida y comunión prometidas en Cristo.",
-      references: "Romanos 8:17-30; Colosenses 3:4",
-    ),
-    StudySection(
-      title: "44. La gloria en la segunda venida de Cristo",
-      content: "El Nuevo Testamento anuncia que Cristo volverá en gloria y que su señorío será manifestado públicamente. La Iglesia espera este acontecimiento con fidelidad y vigilancia, sin fijar fechas.",
-      references: "Mateo 24:30; Tito 2:13; 2 Tesalonicenses 1:7-10",
-    ),
-    StudySection(
-      title: "45. La gloria en la nueva creación",
-      content: "Apocalipsis describe la nueva Jerusalén iluminada por la gloria de Dios y del Cordero. La imagen comunica comunión plena, santidad y ausencia de todo aquello que destruye la vida.",
-      references: "Apocalipsis 21:1-5,22-23; 22:3-5",
-    ),
-    StudySection(
-      title: "46. La gloria pertenece solo a Dios",
-      content: "La Escritura rechaza la idolatría y la apropiación orgullosa del honor divino. Los seres humanos pueden recibir reconocimiento limitado por sus responsabilidades, pero la adoración suprema pertenece exclusivamente al Señor.",
-      references: "Isaías 42:8; Hechos 12:21-23",
-    ),
-    StudySection(
-      title: "47. Errores al comprender la gloria divina",
-      content: "No debe confundirse la gloria de Dios con brillo físico, éxito económico, fama ministerial o emociones intensas. Las manifestaciones visibles pueden aparecer en algunos relatos, pero la gloria divina abarca su carácter, presencia, obras y dignidad.",
-      references: "Éxodo 33:18-23; Juan 1:14; 2 Corintios 3:18",
-    ),
-    StudySection(
-      title: "48. La gloria no es una sustancia separada de Dios",
-      content: "La Biblia habla de la gloria como manifestación de la grandeza divina, pero no enseña que sea un ser independiente o una cuarta persona. Debe comprenderse en relación con el propio Dios y su revelación.",
-      references: "Éxodo 33:18-19; Isaías 6:3",
-    ),
-    StudySection(
-      title: "49. La gloria y la verdad doctrinal",
-      content: "Honrar a Dios exige hablar de Él conforme a la revelación bíblica. Una enseñanza que distorsiona su identidad no puede justificarse por su popularidad, intensidad emocional o apariencia religiosa.",
-      references: "Juan 4:23-24; 17:17",
-    ),
-    StudySection(
-      title: "50. Síntesis: vivir para la gloria de Dios",
-      content: "La gloria de Dios debe orientar la doctrina, la adoración y la vida diaria. El creyente reconoce la grandeza del Padre, honra al Hijo y vive en la obra del Espíritu Santo, dando testimonio del único Dios trino.",
-      references: "1 Corintios 10:31; 2 Corintios 3:18; 1 Pedro 4:11",
-    )
   ],
-  conclusion: 'La gloria pertenece eternamente a Dios y revela su excelencia, santidad, majestad y amor. La creación la anuncia, la historia de la redención la manifiesta y Jesucristo, el Hijo eterno encarnado, revela al Padre. El Espíritu Santo glorifica al Hijo y transforma a los creyentes para reflejar su carácter. El Padre, el Hijo y el Espíritu Santo no son tres dioses ni tres fuentes separadas de gloria, sino las tres personas del único Dios. Por eso, la respuesta correcta es adorarlo con reverencia, vivir en santidad, servir con humildad y hacer todas las cosas para su gloria.',
+  conclusion:
+      'La gloria pertenece eternamente al único Dios y manifiesta la excelencia de su naturaleza santa. La creación la anuncia, la historia de la redención la revela y Jesucristo la da a conocer de manera culminante. El Padre, el Hijo y el Espíritu Santo comparten la única gloria divina sin confundirse como personas. La Iglesia no produce ni aumenta esa gloria: está llamada a reconocerla, proclamarla y reflejar el carácter de Cristo mediante una vida santa. La esperanza futura descansa en la promesa de que Dios llevará su obra a plenitud. Toda adoración y servicio deben dirigirse al Señor, que es digno de gloria por los siglos.',
 ),
 
 Study(
