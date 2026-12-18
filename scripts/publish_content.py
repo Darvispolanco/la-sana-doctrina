@@ -441,6 +441,29 @@ if EXEGESIS_STUDY_078_SOURCE.is_file():
              "Comentarios complementarios del Estudio 78",
              f"{len(study_078)} comentarios exegéticos adicionales")
 
+EXEGESIS_QUALITY_REPAIRS_SOURCE = ROOT / "assets" / "exegesis" / "corpus_quality_repairs.json"
+if EXEGESIS_QUALITY_REPAIRS_SOURCE.is_file():
+    quality_repairs_raw = EXEGESIS_QUALITY_REPAIRS_SOURCE.read_bytes()
+    try:
+        quality_repairs_payload = json.loads(quality_repairs_raw)
+    except (UnicodeDecodeError, json.JSONDecodeError) as error:
+        raise SystemExit(f"El archivo de reparaciones exegéticas no contiene JSON válido: {error}") from error
+    quality_repairs = quality_repairs_payload.get("commentaries") if isinstance(quality_repairs_payload, dict) else None
+    if not isinstance(quality_repairs, dict) or not quality_repairs:
+        raise SystemExit("El archivo de reparaciones exegéticas debe contener comentarios")
+    for reference, commentary in quality_repairs.items():
+        if not isinstance(commentary, dict) or len(commentary.get("sections", [])) < 9:
+            raise SystemExit(f"Reparación exegética incompleta: {reference!r}")
+        if not commentary.get("bibliography"):
+            raise SystemExit(f"Reparación exegética sin bibliografía: {reference!r}")
+    quality_repairs_target = OUTPUT / "exegesis" / "corpus_quality_repairs.json"
+    quality_repairs_target.parent.mkdir(parents=True, exist_ok=True)
+    quality_repairs_target.write_bytes(quality_repairs_raw)
+    add_file("exegesis/corpus_quality_repairs.json", quality_repairs_raw,
+             "exegesis_corpus_quality_repairs", "exegesis",
+             "Correcciones de calidad del corpus exegético",
+             f"{len(quality_repairs)} comentarios exegéticos corregidos")
+
 bible_target = OUTPUT / "biblia" / "rv1909.json"
 bible_target.parent.mkdir(parents=True, exist_ok=True)
 bible_target.write_bytes(bible_raw)
