@@ -17914,45 +17914,108 @@ Study(
 ),
 
 Study(
-    number: '88',
-    title: "La unión con Cristo: fundamento de la identidad y de los beneficios de la salvación",
-    subtitle: "La relación salvadora con Jesucristo: pertenencia, vida nueva y participación por gracia en sus beneficios.",
-    introduction: "La Biblia describe repetidamente a los creyentes como personas que están «en Cristo». Esta expresión reúne una verdad central del evangelio: quienes confían en Jesús pertenecen a Él, reciben los beneficios de su obra y son llamados a vivir bajo su señorío. La unión con Cristo no es una fusión de identidades ni convierte al creyente en Dios; es una relación espiritual establecida por la gracia divina.\\n\\nEste estudio aborda la unión con Cristo como una dimensión propia de la salvación, distinta aunque estrechamente relacionada con la justificación, la adopción, la regeneración y la santificación ya estudiadas. También examina la obra del Padre, del Hijo y del Espíritu Santo: el Padre concede las bendiciones en su Hijo, Jesucristo realiza la redención y el Espíritu Santo aplica la obra divina y habita en el creyente. Las tres personas son distintas y obran en perfecta unidad como el único Dios.",
-    sections: [
-      StudySection(title: "1. El significado de estar en Cristo", content: "La expresión «en Cristo» describe una relación espiritual real con Jesucristo: el creyente pertenece a Él, recibe los beneficios de su obra y vive bajo su señorío. No significa que la persona pierda su identidad ni que se convierta en parte de la esencia divina.", references: "Ro 8:1; 2 Co 5:17; Ef 1:3-4"),
-      StudySection(title: "2. Una realidad central del evangelio", content: "La unión con Cristo no es un detalle secundario, sino una manera bíblica de explicar cómo la salvación llega a las personas. Dios no solo concede beneficios aislados: incorpora al creyente a una relación viva con su Hijo.", references: "Jn 15:4-5; Ef 1:3-7; Col 2:9-10"),
-      StudySection(title: "3. El fundamento está en la gracia de Dios", content: "Esta unión tiene su origen en el propósito misericordioso de Dios, no en una iniciativa humana que obligue al Señor. La salvación nace de la gracia y conduce a una vida de gratitud y obediencia.", references: "Ef 1:4-6; 2:4-10; 2 Ti 1:9"),
-      StudySection(title: "4. La obra del Padre", content: "El Padre llama, elige conforme a su propósito y concede al creyente toda bendición espiritual en Cristo. La relación con el Hijo no elimina la distinción personal entre el Padre y el Hijo.", references: "Jn 6:37-40; Ef 1:3-6; 1 P 1:2"),
-      StudySection(title: "5. La obra del Hijo", content: "Jesucristo es el mediador y fundamento de esta unión. Por su encarnación, muerte y resurrección, abre el camino de reconciliación y vida para quienes creen en Él.", references: "Ro 5:8-11; Ef 2:13-18; Col 1:19-22"),
-      StudySection(title: "6. La obra del Espíritu Santo", content: "El Espíritu Santo hace efectiva la obra de Dios en el creyente, lo incorpora al cuerpo de Cristo y habita en él. Su presencia no es la de una fuerza impersonal, sino la del Espíritu divino que glorifica a Cristo.", references: "Jn 14:16-17; 1 Co 12:13; Ef 1:13-14"),
-      StudySection(title: "7. La unión con Cristo y la Trinidad", content: "La salvación procede del único Dios trino: el Padre establece su propósito, el Hijo realiza la redención y el Espíritu aplica sus beneficios. Las personas actúan inseparablemente en la única obra divina, sin confundirse entre sí.", references: "Ef 1:3-14; 1 P 1:2; 2 Co 13:14"),
-      StudySection(title: "8. La unión no confunde al creyente con Cristo", content: "Estar unido a Cristo no significa que el creyente se vuelva Jesucristo, que comparta su identidad personal o que se convierta en Dios. La relación es por gracia: Cristo sigue siendo el Señor y el creyente permanece criatura redimida.", references: "Jn 17:20-23; 1 Co 6:17; 2 P 1:4"),
-      StudySection(title: "9. La imagen de la vid y los pámpanos", content: "Jesús compara la relación con Él con una vid y sus ramas. La rama depende de la vid para dar fruto; de igual manera, el discípulo necesita permanecer en Cristo y depender de su palabra y gracia.", references: "Jn 15:1-8"),
-      StudySection(title: "10. Permanecer en Cristo", content: "Permanecer en Cristo implica continuar confiando en Él, guardar su palabra y vivir en comunión con Él. No es una experiencia momentánea ni una fórmula verbal, sino una relación perseverante que se expresa en obediencia y amor.", references: "Jn 8:31; 15:4-10; 1 Jn 2:24-28"),
-      StudySection(title: "11. Participación en su muerte", content: "La Escritura enseña que el creyente ha sido unido a Cristo en la semejanza de su muerte. Esto significa que la obra de la cruz determina su nueva relación con el pecado y con la antigua manera de vivir.", references: "Ro 6:3-6; Gá 2:20"),
-      StudySection(title: "12. Participación en su resurrección", content: "Así como Cristo resucitó, quienes están en Él reciben una vida nueva y esperan la resurrección final. La unión con Cristo conecta la existencia presente del creyente con la victoria futura del Señor.", references: "Ro 6:4-11; Ef 2:4-6; Col 3:1-4"),
-      StudySection(title: "13. La unión y la justificación", content: "La justificación es el veredicto por el cual Dios declara justo al que cree en Cristo. La unión explica la relación con el Hijo en quien se recibe esa justicia; ambos conceptos se relacionan, pero no son sinónimos.", references: "Ro 3:21-26; 5:1; 8:1"),
-      StudySection(title: "14. La unión y la adopción", content: "Por medio de Jesucristo, los creyentes reciben condición de hijos de Dios. Cristo es el Hijo por naturaleza; los creyentes son adoptados por gracia y reciben el Espíritu de adopción.", references: "Jn 1:12-13; Gá 4:4-7; Ef 1:5"),
-      StudySection(title: "15. La unión y la regeneración", content: "La regeneración destaca el nuevo nacimiento que Dios concede. La unión con Cristo destaca la relación con el Salvador en quien se recibe vida nueva. Son aspectos relacionados de la salvación, no doctrinas intercambiables.", references: "Jn 3:3-8; 2 Co 5:17; Ef 2:5-6"),
-      StudySection(title: "16. La unión y la santificación", content: "La santificación describe la consagración y el crecimiento en santidad. La unión con Cristo es fundamento de esa transformación: el creyente aprende a vivir de acuerdo con la nueva identidad que ha recibido en Él.", references: "1 Co 1:2; 6:11; Heb 10:10; 1 Ts 4:3"),
-      StudySection(title: "17. Una nueva identidad", content: "La identidad cristiana no depende principalmente de logros, posición social o pasado, sino de pertenecer a Cristo. Esta verdad produce humildad, seguridad y responsabilidad para vivir de manera coherente con el evangelio.", references: "Gá 3:26-29; Col 3:1-4; 1 P 2:9-10"),
-      StudySection(title: "18. Libertad del dominio del pecado", content: "La unión con Cristo cambia la relación del creyente con el pecado: ya no debe obedecerlo como señor. Esta libertad no significa ausencia inmediata de lucha, sino una nueva pertenencia que llama a vivir para Dios.", references: "Ro 6:6-14; Gá 5:1"),
-      StudySection(title: "19. Cristo vive en el creyente", content: "Pablo habla de Cristo viviendo en él. Esta expresión describe la presencia y dirección de Cristo en la vida del creyente por el Espíritu, sin borrar la personalidad humana ni convertir al cristiano en una persona divina.", references: "Gá 2:20; Ef 3:16-17; Col 1:27"),
-      StudySection(title: "20. La fe como medio de recepción", content: "La unión con Cristo se recibe por la fe, que descansa en la persona y obra de Jesús. La fe no compra la salvación ni constituye un mérito; recibe lo que Dios concede por gracia.", references: "Jn 1:12; Gá 2:16; Ef 2:8-9"),
-      StudySection(title: "21. La unión y la obediencia", content: "La obediencia no es el precio para entrar en Cristo, sino fruto de pertenecerle. Quien confiesa a Jesús como Señor está llamado a someter sus decisiones, palabras y acciones a su enseñanza.", references: "Jn 14:15; Ro 6:17-18; 1 Jn 2:3-6"),
-      StudySection(title: "22. El amor como fruto de la unión", content: "La comunión con Cristo produce amor hacia Dios y hacia los demás. El amor cristiano no se reduce a sentimiento: se expresa en servicio, verdad, perdón y cuidado concreto del prójimo.", references: "Jn 13:34-35; 15:9-13; 1 Jn 4:7-12"),
-      StudySection(title: "23. La unión y la oración", content: "La relación con Cristo da confianza para acercarse al Padre. La oración cristiana se dirige al Padre, por medio del Hijo y en la ayuda del Espíritu, respetando la distinción personal que enseña la Escritura.", references: "Jn 16:23-27; Ef 2:18; Ro 8:26-27"),
-      StudySection(title: "24. La unión y la Iglesia", content: "Quienes pertenecen a Cristo forman un solo cuerpo con diversidad de miembros. La unión con el Señor no fomenta aislamiento individualista, sino comunión, servicio mutuo y edificación de la Iglesia.", references: "Ro 12:4-5; 1 Co 12:12-27; Ef 4:15-16"),
-      StudySection(title: "25. Unidad sin uniformidad", content: "La unidad de los creyentes no exige que todos tengan la misma función, personalidad o capacidad. En Cristo hay diversidad de dones y responsabilidades que deben contribuir al bien común.", references: "Ro 12:6-8; 1 Co 12:4-7; Ef 4:1-6"),
-      StudySection(title: "26. La Cena del Señor y la comunión", content: "La Cena anuncia la muerte de Cristo y expresa la comunión del pueblo redimido con Él. No debe confundirse el signo sacramental con una repetición del sacrificio único de Jesús.", references: "1 Co 10:16-17; 11:23-26; Heb 10:10-14"),
-      StudySection(title: "27. La unión y el sufrimiento", content: "Estar unido a Cristo no garantiza ausencia de dificultades. El creyente puede sufrir por causa de la fe, pero encuentra consuelo en la presencia del Señor y esperanza en la gloria que será revelada.", references: "Ro 8:17-18; Fil 1:29; 1 P 4:13"),
-      StudySection(title: "28. Seguridad y perseverancia", content: "La confianza del creyente descansa en la fidelidad de Dios y en la suficiencia de Cristo. Esta seguridad llama a permanecer en la fe y no debe utilizarse como excusa para vivir deliberadamente en desobediencia.", references: "Jn 10:27-30; Ro 8:31-39; Col 1:21-23"),
-      StudySection(title: "29. La esperanza de estar con Cristo", content: "La unión con Cristo no termina en la vida presente. La esperanza cristiana incluye estar con el Señor y participar de la resurrección y gloria que Él ha prometido a los suyos.", references: "Jn 14:1-3; Fil 3:20-21; 1 Ts 4:16-17"),
-      StudySection(title: "30. Vivir cada día en Cristo", content: "La doctrina debe conducir a una vida concreta: depender de Cristo, escuchar su palabra, andar por el Espíritu, amar a la Iglesia y dar gloria al Padre. La unión con Cristo es fundamento de identidad, comunión, servicio y esperanza.", references: "Col 2:6-7; 3:12-17; Gá 5:16, 22-25")
-    ],
-    conclusion: "La unión con Cristo describe la relación por gracia mediante la cual el creyente pertenece al Salvador y recibe en Él vida, identidad, comunión y esperanza. No significa que el cristiano se convierta en Cristo ni que participe de la esencia divina. Cristo permanece como el Hijo eterno y Señor; el creyente permanece como criatura redimida que depende de Él.\\n\\nEsta verdad se relaciona con la justificación, adopción, regeneración y santificación, pero no las reemplaza ni las confunde. El Padre nos bendice en su Hijo, Jesucristo realizó la obra redentora y el Espíritu Santo nos incorpora al cuerpo de Cristo y produce fruto en nosotros. Por tanto, estar en Cristo llama a permanecer en su palabra, andar en obediencia, amar a los hermanos, servir a la Iglesia y esperar su venida. Toda la gloria pertenece al único Dios: Padre, Hijo y Espíritu Santo.",
-  ),
-  Study(
+  number: '88',
+  title: 'La unión con Cristo: fundamento de la identidad y de los beneficios de la salvación',
+  subtitle: 'Por gracia, el creyente pertenece a Cristo y recibe en Él perdón, adopción, santificación, vida nueva y esperanza.',
+  introduction:
+      'La unión con Cristo es una manera central en que el Nuevo Testamento describe la salvación. El creyente pertenece al Hijo, participa de los beneficios de su obra y vive bajo su señorío. Esta unión no significa que la persona se convierta en Cristo ni que se funda con la esencia divina; es una relación real de gracia por la que Dios incorpora a los creyentes a su Hijo. El Padre establece el propósito salvador, el Hijo realiza la redención y el Espíritu Santo aplica sus beneficios. De esta unión proceden la justificación, la adopción, la santificación, la perseverancia y la esperanza de glorificación. Este estudio examina las imágenes bíblicas de la unión, su fundamento trinitario y sus consecuencias para la vida personal y comunitaria.',
+  sections: [
+    StudySection(
+      title: '1. El significado de estar en Cristo',
+      content:
+          'La expresión «en Cristo» describe una relación espiritual real con Jesucristo: el creyente pertenece a Él, recibe los beneficios de su obra y vive bajo su señorío. No significa que la persona pierda su identidad o se convierta en el Hijo, sino que queda unida a Él por gracia mediante la fe. Pablo utiliza esta expresión para hablar de la nueva condición del creyente, de las bendiciones recibidas y de la vida transformada. La unión con Cristo es más que una metáfora de admiración; expresa pertenencia y participación en la salvación que Él realizó.',
+      references: 'Romanos 8:1; 2 Corintios 5:17; Efesios 1:3-4',
+    ),
+    StudySection(
+      title: '2. Una realidad central del evangelio',
+      content:
+          'La unión con Cristo no es un detalle secundario, sino una manera bíblica de explicar cómo la salvación llega a las personas. Dios no solo concede beneficios aislados: incorpora al creyente a su Hijo y desde esa relación comunica perdón, vida y esperanza. Jesús utiliza la imagen de la vid y los pámpanos para mostrar la dependencia continua de sus discípulos. La vida cristiana no puede separarse del Salvador; todo fruto procede de permanecer en Él. Esta relación sostiene tanto la identidad como la práctica de la fe.',
+      references: 'Juan 15:1-8; Efesios 1:3-7; Colosenses 2:9-10',
+    ),
+    StudySection(
+      title: '3. El fundamento está en la gracia de Dios',
+      content:
+          'La unión con Cristo tiene su origen en el propósito misericordioso de Dios, no en una iniciativa humana que obligue al Señor. Efesios enseña que el Padre bendijo a su pueblo en Cristo y lo escogió conforme a su propósito de gracia. La salvación no comienza con el mérito o la superioridad de una persona, sino con la bondad divina. Esta verdad elimina la jactancia y conduce a gratitud. El creyente recibe su identidad en Cristo como un regalo que debe producir humildad y servicio.',
+      references: 'Efesios 1:3-6; Efesios 2:4-10; 2 Timoteo 1:9',
+    ),
+    StudySection(
+      title: '4. La obra del Padre en la unión con el Hijo',
+      content:
+          'El Padre llama y concede al creyente toda bendición espiritual en Cristo. Jesús enseña que quienes el Padre le da vienen a Él y que su misión incluye guardar a los que creen. La obra del Padre no elimina la distinción personal entre Él y el Hijo; muestra una relación real dentro del propósito redentor. La elección y el llamamiento deben conducir a adoración y seguridad, no a orgullo ni desprecio hacia otros. La unión con Cristo tiene su fuente en el amor y la voluntad del Padre.',
+      references: 'Juan 6:37-40; Efesios 1:3-6; 1 Pedro 1:2',
+    ),
+    StudySection(
+      title: '5. La obra del Hijo como fundamento de la unión',
+      content:
+          'Jesucristo es el mediador y fundamento de esta unión. Por su encarnación, muerte y resurrección abre el camino de reconciliación y vida para quienes creen en Él. La unión no se produce por una experiencia mística separada del evangelio, sino por la obra histórica del Hijo. Pablo enseña que los creyentes fueron reconciliados por la sangre de Cristo y que su nueva vida procede de la resurrección. El Hijo permanece distinto de los creyentes, pero los incorpora a los beneficios de su victoria.',
+      references: 'Romanos 5:8-11; Efesios 2:13-18; Colosenses 1:19-22',
+    ),
+    StudySection(
+      title: '6. La obra del Espíritu Santo aplica la salvación',
+      content:
+          'El Espíritu Santo hace efectiva la obra de Dios en el creyente, lo incorpora al cuerpo de Cristo y habita en él. Pablo enseña que por un solo Espíritu todos fuimos bautizados en un cuerpo y que el Espíritu es sello de la herencia prometida. Su presencia no es la de una fuerza impersonal, sino la del Espíritu divino que une a los creyentes con Cristo y produce vida nueva. La aplicación de la salvación es una obra del único Dios trino, en la que las personas actúan conforme a sus misiones sin dividir la esencia divina.',
+      references: 'Juan 14:16-17; 1 Corintios 12:13; Efesios 1:13-14',
+    ),
+    StudySection(
+      title: '7. La unión con Cristo y la Trinidad',
+      content:
+          'La salvación procede del único Dios trino: el Padre establece su propósito, el Hijo realiza la redención y el Espíritu aplica sus beneficios. Las personas actúan inseparablemente en la obra divina, sin confundirse entre sí ni dividir a Dios en tres seres. La unión con Cristo no es una relación aislada del Padre y del Espíritu; introduce al creyente en la comunión que Dios concede por gracia. La distinción personal permanece y la criatura nunca se convierte en parte de la esencia divina.',
+      references: 'Efesios 1:3-14; 1 Pedro 1:2; 2 Corintios 13:14',
+    ),
+    StudySection(
+      title: '8. La unión no confunde al creyente con Cristo',
+      content:
+          'Estar unido a Cristo no significa que el creyente se vuelva Jesús, que comparta su identidad personal o que se convierta en Dios. La relación es por gracia: Cristo sigue siendo el Hijo eterno y el creyente permanece criatura redimida. Las expresiones de participación y comunión deben interpretarse sin borrar la diferencia entre Creador y criatura. El propósito es que el creyente reciba vida y refleje el carácter del Salvador, no que adquiera atributos divinos por naturaleza.',
+      references: 'Juan 17:20-23; 1 Corintios 6:17; 2 Pedro 1:3-4',
+    ),
+    StudySection(
+      title: '9. La imagen de la vid y los pámpanos',
+      content:
+          'Jesús compara la relación con Él con una vid y sus ramas. La rama depende de la vid para dar fruto; de igual manera, el discípulo necesita permanecer en Cristo y depender de su palabra. La imagen no describe una unión física ni una fusión de identidades, sino una dependencia vital y continua. Permanecer implica confianza, obediencia y comunión. Separados de Cristo, los discípulos no pueden producir el fruto espiritual que Dios desea. La vida cristiana es fruto de una relación sostenida por el Señor.',
+      references: 'Juan 15:1-8',
+    ),
+    StudySection(
+      title: '10. Morir y resucitar con Cristo',
+      content:
+          'Pablo enseña que los creyentes han sido unidos a Cristo en su muerte y resurrección. Esta participación significa que la antigua vida dominada por el pecado ha perdido su autoridad definitiva y que el creyente está llamado a andar en vida nueva. No se trata de repetir físicamente la muerte de Jesús, sino de recibir los beneficios de su obra y vivir conforme a ellos. La unión con Cristo fundamenta una nueva identidad y una nueva manera de responder al pecado.',
+      references: 'Romanos 6:3-11; Colosenses 2:12-13; Gálatas 2:20',
+    ),
+    StudySection(
+      title: '11. La justificación y el perdón en Cristo',
+      content:
+          'La unión con Cristo está relacionada con la justificación y el perdón. El creyente recibe una nueva condición delante de Dios por la obra del Hijo, no por sus méritos. Pablo declara que no hay condenación para quienes están en Cristo Jesús y que la justificación se recibe por fe. Esta seguridad no significa que el creyente nunca necesite arrepentirse; significa que su aceptación descansa en Cristo y que puede acudir a Dios confiando en la suficiencia de su Salvador.',
+      references: 'Romanos 3:21-28; Romanos 8:1; Efesios 1:7',
+    ),
+    StudySection(
+      title: '12. La adopción y la pertenencia a la familia de Dios',
+      content:
+          'Quienes están unidos a Cristo reciben adopción como hijos de Dios. Pablo enseña que el Espíritu da testimonio de que pertenecemos al Padre y nos permite clamar con confianza filial. La adopción no elimina la distinción entre el Hijo eterno y los creyentes adoptados; el Hijo es único por naturaleza y los creyentes reciben filiación por gracia. Esta identidad produce seguridad, responsabilidad y una nueva relación con los hermanos en la fe.',
+      references: 'Romanos 8:14-17; Gálatas 4:4-7; Efesios 1:5',
+    ),
+    StudySection(
+      title: '13. La santificación como fruto de la unión',
+      content:
+          'La unión con Cristo produce una vida que crece en santidad. Jesús enseña que el pámpano que permanece en la vid da fruto, y Pablo llama a considerar al creyente muerto al pecado y vivo para Dios. La santificación no es una condición para comprar la unión, sino el fruto de la vida recibida. El Espíritu transforma los deseos, la conducta y las relaciones. El creyente debe cooperar con esa obra mediante obediencia, oración, comunión y atención a la Palabra.',
+      references: 'Juan 15:4-8; Romanos 6:11-14; Gálatas 5:16-25',
+    ),
+    StudySection(
+      title: '14. La unión con Cristo y la Iglesia',
+      content:
+          'La unión con Cristo también incorpora al creyente a su cuerpo, la Iglesia. No existe una relación saludable con el Señor que desprecie sistemáticamente a su pueblo. Los miembros reciben dones distintos y son llamados a servirse mutuamente bajo la autoridad de la cabeza, que es Cristo. La comunión no elimina diferencias personales, pero establece una pertenencia común y una responsabilidad de amor. La Iglesia debe reflejar esa unidad mediante enseñanza fiel, cuidado y servicio.',
+      references: '1 Corintios 12:12-27; Efesios 1:22-23; Efesios 4:15-16',
+    ),
+    StudySection(
+      title: '15. La perseverancia y la esperanza de glorificación',
+      content:
+          'La unión con Cristo sostiene la perseverancia y la esperanza futura. Pablo enseña que nada puede separar al creyente del amor de Dios en Cristo y que el propósito divino incluye conformar a su pueblo a la imagen del Hijo. La vida presente todavía incluye lucha y crecimiento, pero el destino final es la glorificación. La seguridad no descansa en la fuerza humana, sino en la fidelidad de Dios. Esta esperanza llama a permanecer en Cristo y a vivir con gratitud y obediencia.',
+      references: 'Romanos 8:28-39; Filipenses 1:6; Colosenses 3:1-4',
+    ),
+  ],
+  conclusion:
+      'La unión con Cristo es el fundamento de la identidad y de los beneficios de la salvación. Por gracia, el creyente pertenece al Hijo y recibe perdón, justificación, adopción, santificación y esperanza. El Padre establece el propósito, el Hijo realiza la redención y el Espíritu aplica sus beneficios. Esta unión no confunde al creyente con Cristo ni lo convierte en divinidad; produce una vida nueva y lo incorpora al cuerpo de la Iglesia. La respuesta es permanecer en el Salvador, obedecer su Palabra y vivir en la esperanza de la glorificación.',
+),
+
+Study(
     number: '89',
     title: "El Reino de Dios: su naturaleza, manifestación y consumación en Jesucristo",
     subtitle: "El gobierno soberano de Dios anunciado por los profetas, inaugurado en Jesucristo y esperado en su consumación final.",
