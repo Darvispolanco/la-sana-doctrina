@@ -16,6 +16,7 @@ CHAPTERS = {
     "judas": {1: set(range(1, 26))},
     "filemon": {1: set(range(1, 26))},
     "2 corintios": {13: set(range(1, 14))},
+    "salmos": {45: set(range(1, 18)), 82: set(range(1, 9))},
     "hechos": {19: set(range(1, 41))},
     "jonas": {1: set(range(1, 18)), 2: set(range(1, 11))},
     "job": {
@@ -33,6 +34,10 @@ class ReferenceParsingTests(unittest.TestCase):
                          ("judas", (1, 3), (1, 3)))
         self.assertEqual(parse_reference("filemon 7-9", CHAPTERS),
                          ("filemon", (1, 7), (1, 9)))
+
+    def test_singular_psalm_alias_resolves_to_canonical_book(self) -> None:
+        self.assertEqual(parse_reference("salmo 82:6", CHAPTERS),
+                         ("salmos", (82, 6), (82, 6)))
 
     def test_chapter_ranges_cover_whole_chapters(self) -> None:
         self.assertEqual(parse_reference("genesis 1-2", CHAPTERS),
