@@ -56,6 +56,7 @@ class ContentUpdateService {
         path == 'exegesis/study_079_addendum.json' ||
         path == 'exegesis/study_080_addendum.json' ||
         path == 'exegesis/study_081_addendum.json' ||
+        path == 'exegesis/study_082_addendum.json' ||
         RegExp(r'^defensa/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.md$')
             .hasMatch(path) ||
         RegExp(r'^estudios/[0-9]{2,3}\.json$').hasMatch(path) ||
@@ -84,6 +85,7 @@ class ContentUpdateService {
     if (path == 'exegesis/study_079_addendum.json') return 'assets/exegesis/study_079_addendum.json';
     if (path == 'exegesis/study_080_addendum.json') return 'assets/exegesis/study_080_addendum.json';
     if (path == 'exegesis/study_081_addendum.json') return 'assets/exegesis/study_081_addendum.json';
+    if (path == 'exegesis/study_082_addendum.json') return 'assets/exegesis/study_082_addendum.json';
     if (RegExp(r'^defensa/[A-Za-z0-9_-][A-Za-z0-9_.-]*\.md$')
         .hasMatch(path)) {
       return 'assets/defensa_doctrinal/' +
