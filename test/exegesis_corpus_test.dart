@@ -541,7 +541,7 @@ void main() {
     }
   });
 
-  test('las veintitrés unidades pendientes del Estudio 79 tienen exégesis completa', () async {
+  test('las veinticuatro unidades pendientes del Estudio 79 tienen exégesis completa', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/study_079_addendum.json',
     );
@@ -571,6 +571,7 @@ void main() {
       '2 tesalonicenses 3:3',
       'romanos 8:11-17',
       '1 corintios 15:57-58',
+      'judas 6',
     ]));
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
