@@ -43,6 +43,7 @@ class ContentUpdateService {
     return path == 'biblia/rv1909.json' ||
         path == 'exegesis/passage_commentaries.json' ||
         path == 'exegesis/study_054_addendum.json' ||
+        path == 'exegesis/study_056_addendum.json' ||
         path == 'exegesis/study_068_addendum.json' ||
         path == 'exegesis/study_069_addendum.json' ||
         path == 'exegesis/study_070_addendum.json' ||
@@ -87,6 +88,7 @@ class ContentUpdateService {
     if (path == 'biblia/rv1909.json') return 'assets/bible/rv1909.json';
     if (path == 'exegesis/passage_commentaries.json') return 'assets/exegesis/passage_commentaries.json';
     if (path == 'exegesis/study_054_addendum.json') return 'assets/exegesis/study_054_addendum.json';
+    if (path == 'exegesis/study_056_addendum.json') return 'assets/exegesis/study_056_addendum.json';
     if (path == 'exegesis/study_068_addendum.json') return 'assets/exegesis/study_068_addendum.json';
     if (path == 'exegesis/study_069_addendum.json') return 'assets/exegesis/study_069_addendum.json';
     if (path == 'exegesis/study_070_addendum.json') return 'assets/exegesis/study_070_addendum.json';
