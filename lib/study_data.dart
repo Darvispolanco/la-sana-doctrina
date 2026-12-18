@@ -17302,66 +17302,108 @@ Study(
 ),
 
 Study(
-    number: '82',
-    title: "La ley de Dios: propósito, cumplimiento en Cristo y vida bajo la gracia",
-    subtitle: "Un análisis bíblico de la ley mosaica, su propósito, su cumplimiento en Jesucristo y la obediencia cristiana bajo la gracia.",
-    introduction: "La ley de Dios ocupa un lugar importante en la historia bíblica. Fue dada a Israel dentro del pacto del Sinaí y reguló su adoración, su vida comunitaria y su responsabilidad moral. Sus mandamientos revelan la santidad y justicia del Señor, pero también ponen de manifiesto el pecado y la incapacidad humana para alcanzar justificación mediante sus propias obras.\n\nEl Nuevo Testamento no presenta a Jesucristo como enemigo de la ley: Él vino a cumplirla y a llevar a su propósito la historia de la redención. Por medio de su muerte y resurrección, inaugura el nuevo pacto; la salvación se recibe por gracia mediante la fe, y el Espíritu Santo transforma al creyente para vivir en obediencia.\n\nEste estudio distingue la función histórica de las disposiciones del pacto mosaico, la continuidad de la voluntad moral de Dios y la libertad cristiana. Evita dos extremos: convertir la observancia de la ley en medio de justificación o utilizar la gracia como excusa para el pecado. Desde la perspectiva trinitaria, el Padre llama a la santidad, el Hijo cumple la voluntad divina y el Espíritu capacita para una vida nueva, sin confundir sus personas ni dividir la única obra de Dios.",
-    sections: [
-      StudySection(title: "1. La ley revela la voluntad moral de Dios", content: "La ley comunica lo que el Señor considera justo y bueno. No es un medio para comprar su favor; debe comprenderse dentro del pacto y la historia de la redención.", references: "Salmos 19:7-11; Romanos 7:12"),
-      StudySection(title: "2. El carácter santo del Legislador", content: "La autoridad de la ley procede del carácter del Señor. Sus mandamientos expresan santidad y justicia; obedecer es responder con reverencia, no buscar superioridad.", references: "Levítico 19:1-2; Salmos 99:4"),
-      StudySection(title: "3. La ley después de la liberación de Egipto", content: "Dios dio sus mandamientos después de liberar a Israel. La obediencia no fue el precio de la liberación, sino la respuesta del pueblo rescatado.", references: "Éxodo 19:3-6; Éxodo 20:1-2"),
-      StudySection(title: "4. El pacto del Sinaí", content: "Israel recibió mandamientos como pueblo del pacto. La ley regulaba su adoración y vida comunitaria, distinguiéndolo como pueblo perteneciente al Señor.", references: "Éxodo 19:5-8; Éxodo 24:3-8"),
-      StudySection(title: "5. Las disposiciones morales, civiles y ceremoniales", content: "La ley contiene disposiciones con funciones distintas dentro de la alianza con Israel. Reconocerlas permite interpretar su contexto y cumplimiento en Cristo.", references: "Éxodo 20–23; Levítico 1–7; Hebreos 9:1-10"),
-      StudySection(title: "6. Los Diez Mandamientos", content: "Los Diez Mandamientos regulan la adoración, la familia, la verdad y el respeto al prójimo. Unen la lealtad a Dios con la responsabilidad hacia los demás.", references: "Éxodo 20:1-17; Deuteronomio 5:6-21"),
-      StudySection(title: "7. Amar a Dios con todo el ser", content: "El mandamiento principal exige lealtad integral al Señor. Jesús confirmó que este amor ocupa el primer lugar y orienta toda la vida del discípulo.", references: "Deuteronomio 6:4-5; Mateo 22:37-38"),
-      StudySection(title: "8. Amar al prójimo", content: "La ley exige tratar al prójimo con justicia y amor. Jesús unió este mandamiento al amor a Dios, mostrando que la devoción no se separa del trato digno.", references: "Levítico 19:18; Mateo 22:39-40"),
-      StudySection(title: "9. La protección de la vida", content: "La prohibición del homicidio enseña respeto por la vida. Jesús profundizó su alcance al confrontar el odio y llamar a buscar reconciliación.", references: "Éxodo 20:13; Mateo 5:21-24"),
-      StudySection(title: "10. Fidelidad y pureza", content: "La prohibición del adulterio protege la fidelidad. Jesús enseñó que la pureza también compromete las intenciones del corazón.", references: "Éxodo 20:14; Mateo 5:27-28"),
-      StudySection(title: "11. La verdad y el testimonio", content: "La prohibición del falso testimonio protege la justicia y la reputación del prójimo. El pueblo de Dios debe evitar calumnia, manipulación y engaño.", references: "Éxodo 20:16; Efesios 4:25"),
-      StudySection(title: "12. Propiedad y contentamiento", content: "Los mandamientos contra el robo y la codicia confrontan la explotación. La justicia incluye honestidad y respeto por los bienes ajenos.", references: "Éxodo 20:15,17; Efesios 4:28"),
-      StudySection(title: "13. El sábado en el pacto con Israel", content: "El sábado fue señal y ritmo de descanso dentro de la alianza mosaica, relacionado con creación y liberación. Su aplicación cristiana requiere considerar el contexto del pacto.", references: "Éxodo 20:8-11; Deuteronomio 5:12-15"),
-      StudySection(title: "14. Sacrificios y ceremonias", content: "Los sacrificios enseñaban acerca de santidad, culpa y expiación. Hebreos explica que señalaban la obra superior y definitiva de Jesucristo.", references: "Levítico 16; Hebreos 9:1-14; 10:1-14"),
-      StudySection(title: "15. Pureza ritual y transformación interior", content: "Las normas de pureza distinguían situaciones rituales en Israel. Jesús y los apóstoles explican la pureza a la luz de Cristo y de la transformación interior.", references: "Levítico 11–15; Marcos 7:14-23; Hechos 10:9-16"),
-      StudySection(title: "16. Justicia civil en Israel", content: "Las disposiciones civiles regulaban conflictos, propiedad y protección de vulnerables. Sus principios revelan preocupación por la justicia, aunque no son automáticamente el código de cada nación actual.", references: "Éxodo 21–23; Deuteronomio 16:18-20"),
-      StudySection(title: "17. Cuidado del extranjero y del vulnerable", content: "Dios prohibió aprovecharse del extranjero, la viuda, el huérfano y el pobre. La obediencia debía expresarse en justicia y protección de quienes carecían de poder.", references: "Éxodo 22:21-27; Levítico 19:9-10"),
-      StudySection(title: "18. La ley revela el pecado", content: "La ley hace visible la transgresión al nombrar lo que contradice la voluntad divina. No crea la maldad: la descubre y muestra la necesidad de redención.", references: "Romanos 3:19-20; Romanos 7:7-13"),
-      StudySection(title: "19. La incapacidad de justificarse por la ley", content: "La ley es buena, pero el pecado impide alcanzar justicia mediante esfuerzos humanos. Su función no es ofrecer méritos salvadores, sino evidenciar la necesidad de gracia.", references: "Romanos 3:20-24; Gálatas 2:16"),
-      StudySection(title: "20. La ley y la promesa a Abraham", content: "La ley no anuló la promesa anterior. La herencia depende de la promesa de Dios y se recibe por fe, no por mérito humano.", references: "Génesis 15:1-6; Gálatas 3:15-18"),
-      StudySection(title: "21. La función pedagógica de la ley", content: "Pablo presenta la ley como tutor que condujo a reconocer la necesidad de Cristo. Esta imagen explica una función histórica, no desacredita la santidad de los mandamientos.", references: "Gálatas 3:23-25; Romanos 7:12"),
-      StudySection(title: "22. Jesús cumple la ley", content: "Jesús declaró que no vino a abolir la Ley y los Profetas, sino a cumplirlos. Su vida, enseñanza y obra llevan la historia bíblica a su propósito.", references: "Mateo 5:17-20; Lucas 24:44-47"),
-      StudySection(title: "23. La autoridad de Jesús para interpretar la ley", content: "En el Sermón del Monte, Jesús expone la profundidad de los mandamientos y confronta interpretaciones superficiales, revelando su alcance en motivaciones y relaciones.", references: "Mateo 5:21-48; Mateo 7:28-29"),
-      StudySection(title: "24. El amor cumple la intención de la ley", content: "El amor no reemplaza la verdad ni vuelve opcionales los mandamientos. Quien ama al prójimo no busca dañarlo ni explotarlo.", references: "Romanos 13:8-10; Gálatas 5:13-14"),
-      StudySection(title: "25. Cristo y la maldición de la ley", content: "La maldición se relaciona con la condena que acompaña la transgresión. Cristo asumió esa carga para que la bendición llegara a las naciones y recibieran el Espíritu por fe.", references: "Gálatas 3:10-14; Deuteronomio 21:22-23"),
-      StudySection(title: "26. La justicia manifestada aparte de las obras de la ley", content: "La justicia de Dios se manifestó aparte de las obras de la ley, aunque cuenta con el testimonio de la Ley y los Profetas. Se recibe por la fe en Jesucristo.", references: "Romanos 3:21-26; Filipenses 3:9"),
-      StudySection(title: "27. La ley escrita en el corazón", content: "El nuevo pacto anuncia transformación interior: Dios escribe su ley en el corazón. No es conformidad externa, sino obediencia nacida de su obra.", references: "Jeremías 31:31-34; Ezequiel 36:26-27"),
-      StudySection(title: "28. El Espíritu capacita para obedecer", content: "La vida cristiana no depende solo de fuerza de voluntad. El Espíritu Santo obra en los creyentes para producir una vida que agrada a Dios.", references: "Romanos 8:3-4; Gálatas 5:16-25"),
-      StudySection(title: "29. La ley de Cristo y el servicio", content: "Pablo habla de la ley de Cristo al llamar a llevar las cargas de otros. La libertad no es egoísmo, sino vida guiada por el amor y el ejemplo del Señor.", references: "Gálatas 6:2; Juan 13:34-35"),
-      StudySection(title: "30. La gracia no autoriza a pecar", content: "La gracia no permite persistir en la maldad. Pablo rechaza continuar en pecado para que la gracia abunde y enseña una vida nueva.", references: "Romanos 6:1-4,12-18; Gálatas 5:13"),
-      StudySection(title: "31. Legalismo y obediencia genuina", content: "El legalismo busca mérito o superioridad mediante reglas. La obediencia cristiana nace de la fe, la gratitud y la dependencia de la gracia.", references: "Lucas 18:9-14; Gálatas 2:16; Efesios 2:8-10"),
-      StudySection(title: "32. Libertad sin desprecio de los mandamientos", content: "La libertad en Cristo no significa indiferencia moral. El creyente no se justifica por la ley, pero vive en justicia, dominio propio y amor.", references: "Romanos 6:15-18; Santiago 1:22-25"),
-      StudySection(title: "33. Días y alimentos en la comunidad cristiana", content: "El Nuevo Testamento enseña a no juzgar por disputas sobre comidas o días. La conciencia debe actuar delante del Señor, sin convertir preferencias en requisitos de salvación.", references: "Romanos 14:1-13; Colosenses 2:16-17"),
-      StudySection(title: "34. La circuncisión como señal del pacto", content: "La circuncisión fue señal del pacto con Abraham. Los apóstoles rechazaron imponerla como condición de salvación a los creyentes gentiles en Cristo.", references: "Génesis 17:9-14; Hechos 15:1-29"),
-      StudySection(title: "35. El concilio de Jerusalén", content: "La Iglesia discernió cómo recibir a los gentiles sin imponerles la ley mosaica como medio de salvación. La decisión protegió el evangelio y la comunión.", references: "Hechos 15:5-29; Gálatas 2:1-10"),
-      StudySection(title: "36. La conciencia debe formarse con la Palabra", content: "La conciencia puede dar testimonio moral, pero no es infalible ni sustituye la revelación. Debe formarse con la Escritura y no imponer convicciones humanas como mandamientos divinos.", references: "Romanos 2:14-16; Romanos 14:22-23"),
-      StudySection(title: "37. Justicia en la comunidad cristiana", content: "La imparcialidad, la verdad y el cuidado del vulnerable orientan a la Iglesia. Las comunidades deben resolver conflictos con justicia y evitar favoritismos.", references: "Santiago 2:1-9; Mateo 18:15-17"),
-      StudySection(title: "38. La ley y las autoridades civiles", content: "El Nuevo Testamento reconoce la función de las autoridades, pero no las convierte en autoridad suprema sobre la conciencia. No se debe obedecer una orden que exija desobedecer a Dios.", references: "Romanos 13:1-7; Hechos 5:29"),
-      StudySection(title: "39. La denuncia profética de la injusticia", content: "Los profetas denunciaron la religión que mantenía ceremonias mientras practicaba injusticia. El culto sin justicia y misericordia contradice la voluntad divina.", references: "Isaías 1:10-17; Miqueas 6:6-8; Amós 5:21-24"),
-      StudySection(title: "40. El resumen de la ley y los profetas", content: "Al resumir la ley en el amor a Dios y al prójimo, Jesús mostró la unidad de la voluntad divina. El resumen revela la orientación esencial de los mandamientos.", references: "Mateo 22:34-40; Lucas 10:25-28"),
-      StudySection(title: "41. La ley y la sabiduría cotidiana", content: "Los mandamientos y la literatura sapiencial enseñan prudencia, honestidad y responsabilidad. La sabiduría aplica la verdad de Dios a decisiones concretas.", references: "Proverbios 1:7-9; Salmos 119:97-105"),
-      StudySection(title: "42. La Escritura guía al discípulo", content: "El creyente debe estudiar la Escritura con atención, comprender su contexto y practicarla. La obediencia madura somete la vida a la enseñanza completa de Dios.", references: "2 Timoteo 3:16-17; Hechos 17:11; Santiago 1:22-25"),
-      StudySection(title: "43. La ley no puede justificar ni regenerar", content: "La ley señala el bien y denuncia el pecado, pero no regenera ni justifica. La salvación es obra de la gracia de Dios en Cristo y se recibe mediante la fe.", references: "Romanos 3:19-28; Gálatas 2:16; Efesios 2:8-9"),
-      StudySection(title: "44. La obediencia como fruto de la salvación", content: "Las buenas obras no son la raíz de la salvación, sino su fruto. Dios salva por gracia y crea en Cristo un pueblo dispuesto a practicar lo bueno.", references: "Efesios 2:8-10; Tito 2:11-14; Tito 3:4-8"),
-      StudySection(title: "45. La obra trinitaria en la obediencia cristiana", content: "El Padre llama a la santidad; el Hijo cumple la voluntad del Padre y es modelo de obediencia; el Espíritu transforma al creyente. Estas distinciones no dividen la obra del único Dios.", references: "Juan 6:38; Juan 14:26; Romanos 8:3-4; 1 Pedro 1:2"),
-      StudySection(title: "46. La obediencia perfecta de Jesucristo", content: "Jesucristo obedeció perfectamente al Padre y su obra constituye el fundamento de la justicia recibida por fe. El creyente depende de la obra suficiente del Hijo.", references: "Romanos 5:18-19; Filipenses 2:8; 2 Corintios 5:21"),
-      StudySection(title: "47. La ley y la santidad práctica", content: "La gracia enseña a renunciar a la impiedad y vivir con justicia. La santidad no consiste en fabricar reglas para aparentar superioridad, sino en pertenecer a Dios.", references: "Tito 2:11-14; 1 Pedro 1:14-16"),
-      StudySection(title: "48. Evitar el legalismo y el libertinaje", content: "La Iglesia debe evitar imponer la ley mosaica como requisito de justificación y usar la gracia para justificar el pecado. El evangelio une salvación gratuita y vida transformada.", references: "Gálatas 5:1-6; Romanos 6:1-14; Santiago 2:14-18"),
-      StudySection(title: "49. Vivir para agradar a Dios en el nuevo pacto", content: "La voluntad moral de Dios no es una carga arbitraria para quienes han sido reconciliados. En Cristo, el creyente sirve en novedad del Espíritu y espera la consumación de la justicia.", references: "Romanos 7:4-6; Romanos 8:1-4; Apocalipsis 21:1-4"),
-      StudySection(title: "50. La obediencia como testimonio ante el mundo", content: "Una comunidad transformada demuestra que la gracia produce fruto visible. La conducta cristiana debe adornar el evangelio y conducir a otros a glorificar al Padre.", references: "Mateo 5:14-16; Tito 2:7-10; 1 Pedro 2:12"),
-    ],
-    conclusion: "La ley de Dios revela su carácter santo y justo, ordenó la vida de Israel dentro del antiguo pacto y mostró la gravedad del pecado. Sus disposiciones ceremoniales, civiles y morales deben interpretarse respetando su contexto y la historia de la redención. Jesucristo no vino a desechar las Escrituras, sino a cumplirlas; mediante su obra redentora abrió el nuevo pacto prometido. Nadie es justificado por las obras de la ley: la salvación es un regalo de gracia recibido por la fe. Sin embargo, la gracia no conduce a la indiferencia moral. El Espíritu Santo transforma al creyente para amar a Dios, servir al prójimo y practicar la justicia. La obediencia es fruto de la salvación, no su precio. El Padre llama a su pueblo, el Hijo es el cumplimiento y modelo perfecto de obediencia, y el Espíritu capacita para andar conforme a la voluntad divina. La Iglesia debe rechazar tanto el legalismo como el libertinaje y vivir en la libertad responsable de quienes están en Cristo."
-  ),
+  number: '82',
+  title: 'La ley de Dios: propósito, cumplimiento en Cristo y vida bajo la gracia',
+  subtitle: 'La ley revela la santidad de Dios y nuestra necesidad de gracia; Cristo la cumple y el Espíritu forma obediencia en el creyente.',
+  introduction:
+      'La ley de Dios revela su voluntad moral y expresa la santidad y justicia de su carácter. En el Antiguo Testamento fue dada a Israel dentro del pacto del Sinaí, después de la liberación de Egipto, y reguló su adoración y vida comunitaria. La ley es buena, pero no fue dada como un medio por el cual los pecadores pudieran comprar la salvación. Expone el pecado, dirige al pueblo hacia la justicia y prepara el marco para comprender la obra de Cristo. Jesús no vino a abolir la revelación divina, sino a cumplirla. Bajo el nuevo pacto, los creyentes no viven para obtener justificación mediante la ley, sino que reciben gracia y son capacitados por el Espíritu para obedecer. Este estudio examina el propósito, las funciones, el cumplimiento y la aplicación de la ley en la vida cristiana.',
+  sections: [
+    StudySection(
+      title: '1. La ley revela la voluntad moral de Dios',
+      content:
+          'La ley comunica lo que el Señor considera justo y bueno. Sus mandamientos no son caprichos arbitrarios, sino expresiones de su carácter santo. Los salmos celebran la perfección de la ley porque instruye, corrige y orienta al ser humano. Sin embargo, debe interpretarse dentro de la historia del pacto y de la redención. La ley no es una escalera mediante la cual el pecador pueda obligar a Dios a aceptarlo; revela la voluntad divina y muestra la necesidad de una relación restaurada por gracia.',
+      references: 'Salmos 19:7-11; Romanos 7:12; Deuteronomio 10:12-13',
+    ),
+    StudySection(
+      title: '2. El carácter santo del Legislador',
+      content:
+          'La autoridad de la ley procede del Señor que la da. Levítico relaciona los mandamientos con la santidad de Dios y llama al pueblo a reflejar su carácter. La obediencia no consiste en buscar superioridad religiosa, sino en responder con reverencia al Dios del pacto. Cuando una persona separa la ley del carácter de Dios, puede convertirla en formalismo o instrumento de control. La Escritura presenta los mandamientos como guía para una vida de justicia, fidelidad y amor delante del Señor.',
+      references: 'Levítico 19:1-2; Salmos 99:4; Deuteronomio 6:4-6',
+    ),
+    StudySection(
+      title: '3. La ley fue dada después de la liberación de Egipto',
+      content:
+          'En Éxodo, Dios libera primero a Israel de la esclavitud y después entrega los mandamientos en el marco del pacto. La secuencia es teológicamente importante: la obediencia no compra la liberación, sino que responde a la gracia ya manifestada. El pueblo es llamado a vivir como propiedad especial del Señor y a reflejar su justicia entre las naciones. Este orden ayuda a comprender la relación entre gracia y obediencia en toda la Biblia. Dios salva y llama a una vida que corresponda a su pacto.',
+      references: 'Éxodo 19:3-6; Éxodo 20:1-2; Deuteronomio 7:6-8',
+    ),
+    StudySection(
+      title: '4. El pacto del Sinaí y la vida de Israel',
+      content:
+          'La ley fue entregada a Israel como pueblo del pacto y reguló su adoración, organización comunitaria y relaciones sociales. Éxodo 24 describe la ratificación del pacto y la respuesta del pueblo. La ley debe leerse en ese marco histórico, sin trasladar automáticamente cada disposición nacional a las sociedades actuales. El Nuevo Testamento enseña que Cristo inaugura el nuevo pacto y que los creyentes de todas las naciones son incorporados al pueblo de Dios por la fe. El contexto del Sinaí es indispensable para comprender la función original de los mandamientos.',
+      references: 'Éxodo 19:5-8; Éxodo 24:3-8; Jeremías 31:31-34',
+    ),
+    StudySection(
+      title: '5. Las distintas funciones de las disposiciones legales',
+      content:
+          'La ley contiene mandamientos relacionados con la moral, la vida civil de Israel, el culto y los sacrificios. Las categorías moral, civil y ceremonial son herramientas teológicas para describir funciones diferentes, aunque la Escritura no siempre presenta una división formal con esos nombres. Reconocer las funciones ayuda a interpretar el contexto y el cumplimiento en Cristo. No debe utilizarse una clasificación simplista para ignorar pasajes difíciles. Cada disposición debe estudiarse en su marco literario, histórico y dentro del desarrollo del pacto bíblico.',
+      references: 'Éxodo 20–23; Levítico 1–7; Hebreos 9:1-10',
+    ),
+    StudySection(
+      title: '6. Los Diez Mandamientos y la relación con Dios y el prójimo',
+      content:
+          'Los Diez Mandamientos reúnen deberes hacia Dios y responsabilidades hacia el prójimo. Prohíben la idolatría, el uso irreverente del nombre divino y la infidelidad, y protegen la vida, el matrimonio, la propiedad y la verdad. Su estructura muestra que la adoración no puede separarse de la conducta social. Jesús profundiza su significado y confronta tanto las acciones externas como las intenciones del corazón. Los mandamientos deben leerse a la luz de Cristo y de la enseñanza completa del Nuevo Testamento.',
+      references: 'Éxodo 20:1-17; Deuteronomio 5:6-21; Mateo 5:17-48',
+    ),
+    StudySection(
+      title: '7. Amar a Dios con todo el ser',
+      content:
+          'El mandamiento principal exige amar al Señor con todo el corazón, alma y fuerzas. Jesús lo identifica como el primero y mayor mandamiento. El amor a Dios no es una emoción separada de la obediencia; implica lealtad, adoración, confianza y disposición a guardar su palabra. La idolatría contradice ese amor porque atribuye a una criatura la confianza y honra que pertenecen al Creador. La ley orienta al pueblo hacia una relación integral con Dios, no hacia un cumplimiento mecánico de reglas.',
+      references: 'Deuteronomio 6:4-5; Mateo 22:34-38; Juan 14:15',
+    ),
+    StudySection(
+      title: '8. Amar al prójimo como cumplimiento de la ley',
+      content:
+          'Jesús une el amor al prójimo con el amor a Dios y afirma que de estos mandamientos depende la ley y los profetas. Pablo enseña que el amor no hace mal al prójimo y, por eso, cumple la ley. El amor bíblico no es permisividad ni aprobación de toda conducta; busca el bien verdadero del otro conforme a la verdad. La justicia, la honestidad, la fidelidad y la misericordia son expresiones concretas de ese amor. La ley y el evangelio no se oponen cuando se comprende que la obediencia nace de la gracia.',
+      references: 'Levítico 19:18; Mateo 22:39-40; Romanos 13:8-10; Gálatas 5:14',
+    ),
+    StudySection(
+      title: '9. La ley expone el pecado',
+      content:
+          'Pablo explica que por medio de la ley viene el conocimiento del pecado. El mandamiento identifica la transgresión y muestra que el problema humano no se resuelve mediante una apariencia externa de obediencia. La ley es santa, pero el pecado utiliza el mandamiento para revelar la rebelión del corazón. Esta función diagnóstica no convierte la ley en mala; demuestra que el ser humano necesita más que instrucciones: necesita perdón y transformación. La ley conduce a reconocer la necesidad de la gracia de Dios.',
+      references: 'Romanos 3:19-20; Romanos 7:7-13; Gálatas 3:19-24',
+    ),
+    StudySection(
+      title: '10. La ley no puede justificar al pecador',
+      content:
+          'La justificación no se obtiene por las obras de la ley, porque ningún ser humano cumple perfectamente la justicia que Dios exige. Pablo afirma que la persona es justificada por la fe en Jesucristo y no por las obras de la ley. Esto no significa que la ley carezca de valor, sino que no fue diseñada para ser un medio de mérito salvador para pecadores. La salvación procede de la gracia y se recibe por fe; la obediencia es fruto de esa nueva relación, no su precio.',
+      references: 'Romanos 3:20-28; Gálatas 2:16; Efesios 2:8-10',
+    ),
+    StudySection(
+      title: '11. Jesucristo cumple la ley',
+      content:
+          'Jesús declara que no vino a abolir la ley y los profetas, sino a cumplirlos. Su vida manifiesta obediencia perfecta y su obra lleva a cumplimiento las promesas y el propósito redentor de las Escrituras. El cumplimiento no significa que cada disposición del pacto nacional de Israel se aplique sin distinción a la Iglesia. Significa que la ley encuentra su lugar dentro del plan de Dios y debe interpretarse a la luz del Mesías. Cristo es el centro y la meta hacia la cual apunta la revelación.',
+      references: 'Mateo 5:17-20; Romanos 10:4; Gálatas 4:4-5',
+    ),
+    StudySection(
+      title: '12. Los sacrificios y las sombras encuentran cumplimiento en Cristo',
+      content:
+          'Hebreos explica que los sacrificios y las disposiciones del santuario eran figuras que señalaban una obra mayor. La muerte de Cristo ofrece el sacrificio suficiente y definitivo, por lo que el creyente no necesita repetir los ritos del antiguo sistema para obtener perdón. Las sombras no eran inútiles; preparaban y anunciaban la realidad que llega en el Hijo. La Iglesia debe leer esos pasajes con respeto por su función original y reconocer su cumplimiento en la obra redentora de Jesucristo.',
+      references: 'Hebreos 8:1-6; Hebreos 9:11-15; Hebreos 10:1-14; Colosenses 2:16-17',
+    ),
+    StudySection(
+      title: '13. El nuevo pacto y la ley escrita en el corazón',
+      content:
+          'Jeremías anuncia un nuevo pacto en el que Dios escribiría su ley en el corazón de su pueblo. Hebreos aplica esa promesa a la obra de Cristo y a la nueva relación que Él establece. La obediencia ya no se define por pertenecer al sistema nacional del Sinaí, sino por la vida renovada que Dios produce en quienes reciben su gracia. La promesa no significa que el creyente se vuelve incapaz de pecar, sino que recibe una nueva orientación y una relación transformada con la voluntad de Dios.',
+      references: 'Jeremías 31:31-34; Ezequiel 36:26-27; Hebreos 8:6-13',
+    ),
+    StudySection(
+      title: '14. El Espíritu Santo capacita para obedecer',
+      content:
+          'La vida cristiana no depende de la fuerza humana para cumplir la voluntad de Dios. El Espíritu Santo produce fruto, guía al creyente y capacita para vivir conforme al carácter de Cristo. Pablo contrasta las obras de la carne con el fruto del Espíritu y enseña que quienes son guiados por el Espíritu no están bajo condenación. La gracia no conduce a la indiferencia moral; crea una nueva vida en la que la obediencia nace de la obra divina. El creyente debe caminar por el Espíritu y cultivar una conducta coherente con el evangelio.',
+      references: 'Romanos 8:1-14; Gálatas 5:16-25; Ezequiel 36:26-27',
+    ),
+    StudySection(
+      title: '15. Vivir bajo la gracia y obedecer la ley de Cristo',
+      content:
+          'Estar bajo la gracia no significa vivir sin autoridad moral. Pablo habla de la ley de Cristo y llama a llevar las cargas unos de otros. El creyente obedece no para obtener justificación, sino porque pertenece al Señor y ha recibido el Espíritu. La enseñanza apostólica recoge el propósito moral de la ley y lo aplica a la vida de la nueva comunidad. La obediencia debe expresarse en amor, justicia, pureza, verdad y servicio. La gracia libera del intento de salvarse por méritos y capacita para vivir en fidelidad.',
+      references: 'Romanos 6:14-18; 1 Corintios 9:20-21; Gálatas 6:2; Santiago 2:8-12',
+    ),
+  ],
+  conclusion:
+      'La ley de Dios revela su santidad y justicia, reguló la vida de Israel dentro del pacto y expone el pecado humano. No puede justificar al pecador, porque la salvación es por gracia mediante la fe. Jesucristo cumple la ley y lleva a plenitud las promesas del antiguo pacto; el Espíritu escribe la voluntad de Dios en el corazón y capacita para obedecer. El creyente no vive en legalismo ni en anarquía moral, sino bajo la gracia y la ley de Cristo. La respuesta correcta es amar a Dios, amar al prójimo y caminar en santidad.',
+),
 
-  Study(
+Study(
   number: '83',
   title: 'La inspiración de las Escrituras: origen divino, autores humanos y autoridad de la Palabra',
   subtitle: 'Dios es la fuente de la Escritura y habló por medio de autores humanos guiados por el Espíritu Santo.',
