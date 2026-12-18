@@ -2060,4 +2060,18 @@ void main() {
       expect(section.references.trim(), isNotEmpty);
     }
   });
+
+  test('el Estudio 82 explica el cumplimiento de la ley en Cristo y la vida bajo la gracia', () {
+    final study = studyCatalog.singleWhere((item) => item.number == '82');
+    expect(study.sections, hasLength(15));
+    expect(study.introduction.length, greaterThan(300));
+    expect(study.conclusion.length, greaterThan(200));
+    final contents = study.sections.map((section) => section.content).toList();
+    expect(contents.toSet(), hasLength(contents.length));
+    for (final section in study.sections) {
+      expect(section.content.trim().length, greaterThan(400),
+          reason: 'El apartado ${section.title} requiere desarrollo suficiente.');
+      expect(section.references.trim(), isNotEmpty);
+    }
+  });
 }
