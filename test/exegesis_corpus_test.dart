@@ -1932,4 +1932,19 @@ void main() {
       expect(section.references.trim(), isNotEmpty);
     }
   });
+
+  test('el Estudio 74 incluye exégesis completa de Rut 1:16-17', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_074_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    final commentary = commentaries['rut 1:16-17'] as Map<String, dynamic>;
+    expect(commentary['sections'], hasLength(9));
+    expect(commentary['biblicalReferences'], isNotEmpty);
+    expect(commentary['bibliography'], isNotEmpty);
+    for (final section in commentary['sections'] as List<dynamic>) {
+      expect(section[1].toString().trim().length, greaterThan(120));
+    }
+  });
 }
