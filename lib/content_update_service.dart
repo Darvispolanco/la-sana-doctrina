@@ -48,6 +48,7 @@ class ContentUpdateService {
         path == 'exegesis/study_068_addendum.json' ||
         path == 'exegesis/study_069_addendum.json' ||
         path == 'exegesis/study_070_addendum.json' ||
+        path == 'exegesis/study_071_addendum.json' ||
         path == 'exegesis/study_072_addendum.json' ||
         path == 'exegesis/study_073_addendum.json' ||
         path == 'exegesis/study_074_addendum.json' ||
@@ -94,6 +95,7 @@ class ContentUpdateService {
     if (path == 'exegesis/study_068_addendum.json') return 'assets/exegesis/study_068_addendum.json';
     if (path == 'exegesis/study_069_addendum.json') return 'assets/exegesis/study_069_addendum.json';
     if (path == 'exegesis/study_070_addendum.json') return 'assets/exegesis/study_070_addendum.json';
+    if (path == 'exegesis/study_071_addendum.json') return 'assets/exegesis/study_071_addendum.json';
     if (path == 'exegesis/study_072_addendum.json') return 'assets/exegesis/study_072_addendum.json';
     if (path == 'exegesis/study_073_addendum.json') return 'assets/exegesis/study_073_addendum.json';
     if (path == 'exegesis/study_074_addendum.json') return 'assets/exegesis/study_074_addendum.json';
