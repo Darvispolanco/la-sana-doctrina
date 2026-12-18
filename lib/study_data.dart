@@ -18016,48 +18016,108 @@ Study(
 ),
 
 Study(
-    number: '89',
-    title: "El Reino de Dios: su naturaleza, manifestación y consumación en Jesucristo",
-    subtitle: "El gobierno soberano de Dios anunciado por los profetas, inaugurado en Jesucristo y esperado en su consumación final.",
-    introduction: "El Reino de Dios es una de las grandes líneas que atraviesan toda la Biblia. Desde el testimonio de que Dios reina eternamente hasta la promesa de que su dominio será reconocido plenamente, las Escrituras presentan al Señor como Rey soberano. Los profetas anunciaron un reinado de justicia y paz, y Jesucristo proclamó que el Reino se había acercado.\\n\\nEste estudio no repite la lección sobre la ascensión y exaltación de Cristo, que aborda su autoridad y ministerio celestial, ni los estudios sobre la segunda venida, el juicio final y la nueva creación. Aquí se examina el Reino como tema bíblico integral: su significado, promesas, manifestación en el ministerio de Jesús, relación con la Iglesia y consumación futura. Desde la fe trinitaria, reconocemos que el Padre cumple su propósito, el Hijo es el Rey mesiánico y el Espíritu obra en la manifestación del Reino, sin confundir a las personas del único Dios.",
-    sections: [
-      StudySection(title: "1. El significado del Reino de Dios", content: "El Reino de Dios expresa el gobierno soberano de Dios y el ejercicio de su autoridad. En la Biblia no se reduce a un territorio geográfico ni a una organización humana: señala el reinado de Dios que se manifiesta en sus obras y alcanza su expresión decisiva en Jesucristo.", references: "Sal 103:19; Dn 4:34-35; Mt 6:10"),
-      StudySection(title: "2. Dios es Rey desde la eternidad", content: "La autoridad divina no comienza cuando aparece el mundo ni depende del reconocimiento humano. Dios reina eternamente, y toda criatura existe bajo su autoridad, aunque no todas se sometan voluntariamente a ella.", references: "Sal 10:16; 29:10; 145:13; 1 Ti 1:17"),
-      StudySection(title: "3. El Reino en la historia de Israel", content: "La historia de Israel presenta a Dios como Rey y libertador de su pueblo. El éxodo, el pacto y la conducción divina muestran que el Señor gobierna, rescata y llama a su pueblo a vivir bajo su palabra.", references: "Ex 15:18; Dt 33:5; 1 S 8:7; Sal 47:6-8"),
-      StudySection(title: "4. La promesa del Rey descendiente de David", content: "Dios prometió a David una descendencia y un reino cuya estabilidad dependería de la fidelidad divina. Esta promesa alimenta la esperanza mesiánica y encuentra su cumplimiento definitivo en Jesucristo.", references: "2 S 7:12-16; Sal 89:3-4; Is 9:6-7"),
-      StudySection(title: "5. La esperanza profética del reinado de Dios", content: "Los profetas anunciaron que Dios intervendría para juzgar la maldad, restaurar a su pueblo y establecer su justicia. La esperanza del Reino incluye paz, rectitud y el reconocimiento universal del Señor.", references: "Is 2:2-4; 11:1-10; Miq 4:1-4; Zac 14:9"),
-      StudySection(title: "6. El Reino en la visión de Daniel", content: "Daniel contempla el dominio de Dios sobre los imperios humanos y anuncia un reino que no será destruido. La visión orienta la esperanza hacia el gobierno definitivo de Dios y la autoridad concedida al Hijo del Hombre.", references: "Dn 2:44; 7:13-14, 27"),
-      StudySection(title: "7. El Padre y el propósito del Reino", content: "Jesús habla del Reino como el Reino del Padre y enseña a sus discípulos a pedir que venga y que se haga su voluntad. El Padre es presentado como quien gobierna y lleva adelante su propósito santo.", references: "Mt 6:9-10, 32-33; Lc 12:32"),
-      StudySection(title: "8. Jesucristo anuncia que el Reino se ha acercado", content: "El ministerio público de Jesús comienza con el anuncio de que el Reino de Dios se ha acercado. Su llegada exige arrepentimiento y fe porque en la persona y obra del Mesías Dios está actuando de manera decisiva.", references: "Mr 1:14-15; Mt 4:17"),
-      StudySection(title: "9. Jesucristo, el Rey prometido", content: "Jesús es presentado como el Hijo de David y el Mesías esperado. Su realeza no depende de propaganda ni de poder militar: se revela en su identidad, sus palabras, sus obras y su obediencia al Padre.", references: "Mt 1:1; 21:1-9; Jn 18:36-37"),
-      StudySection(title: "10. El Reino y la persona del Hijo", content: "El Reino no puede separarse de Jesucristo. Él es el centro de su anuncio, el Rey prometido y quien revela con autoridad el carácter del gobierno de Dios.", references: "Lc 4:16-21; Col 1:13-20; Heb 1:8"),
-      StudySection(title: "11. El Espíritu Santo y el Reino", content: "Jesús relaciona su ministerio con la obra del Espíritu y declara que expulsa demonios por el Espíritu de Dios, señal de que el Reino ha llegado. El Espíritu no es una fuerza independiente: es la persona divina que obra conforme al propósito del único Dios.", references: "Mt 12:28; Lc 4:18; Ro 14:17"),
-      StudySection(title: "12. El Reino y la Trinidad", content: "El Reino pertenece al único Dios trino. El Padre gobierna y cumple su propósito, el Hijo es el Rey mesiánico que inaugura el Reino y el Espíritu manifiesta su poder y transforma a quienes participan de él. Las personas no se confunden ni se dividen en tres reinos.", references: "Mt 3:16-17; 12:28; 28:18-19; Ef 5:5"),
-      StudySection(title: "13. El Reino y el nuevo nacimiento", content: "Jesús enseña que es necesario nacer de nuevo para ver y entrar en el Reino de Dios. La entrada no se obtiene por linaje, prestigio o esfuerzo religioso, sino por la obra renovadora de Dios.", references: "Jn 3:3-8"),
-      StudySection(title: "14. El Reino y el arrepentimiento", content: "La cercanía del Reino llama a abandonar el pecado y volver a Dios. El arrepentimiento no compra el favor divino; es la respuesta apropiada ante el anuncio del gobierno salvador de Dios.", references: "Mr 1:15; Hch 2:37-38; 3:19"),
-      StudySection(title: "15. El Reino y la fe", content: "La persona recibe con fe el mensaje del Reino y confía en Jesucristo. La fe reconoce la autoridad del Rey y descansa en la gracia de Dios, no en méritos humanos.", references: "Mr 1:15; Jn 3:16-18; Hch 8:12"),
-      StudySection(title: "16. Las parábolas del Reino", content: "Jesús utiliza parábolas para revelar aspectos del Reino: su crecimiento, valor, alcance, oposición y separación final entre lo verdadero y lo falso. Cada parábola debe interpretarse en su contexto y no convertirse en una alegoría arbitraria.", references: "Mt 13:1-52; Mr 4:26-32"),
-      StudySection(title: "17. El Reino comienza de manera humilde", content: "La semilla de mostaza y la levadura ilustran un comienzo aparentemente pequeño cuyo resultado supera las expectativas. El Reino no siempre se manifiesta mediante grandeza visible, pero su avance depende del poder y propósito de Dios.", references: "Mt 13:31-33; Mr 4:30-32"),
-      StudySection(title: "18. El valor incomparable del Reino", content: "Jesús compara el Reino con un tesoro y una perla de gran precio. Quien comprende su valor reconoce que ninguna posesión terrenal debe ocupar el lugar de Dios.", references: "Mt 13:44-46; 6:19-21"),
-      StudySection(title: "19. El Reino y la justicia de Dios", content: "La justicia del Reino supera la apariencia religiosa y transforma las motivaciones, las relaciones y las acciones. Jesús llama a buscar primero el Reino y la justicia de Dios.", references: "Mt 5:6, 20; 6:33"),
-      StudySection(title: "20. El carácter de quienes pertenecen al Reino", content: "Las bienaventuranzas describen la vida de quienes reciben el Reino: humildad, misericordia, pureza de corazón, hambre de justicia y disposición a procurar la paz. No son un método para comprar la entrada, sino el retrato de una vida bajo el gobierno de Dios.", references: "Mt 5:1-12"),
-      StudySection(title: "21. El Reino y la misericordia", content: "El gobierno de Dios se manifiesta en la compasión de Jesús hacia los necesitados, marginados y quebrantados. La misericordia no niega la justicia; refleja el carácter del Rey y llama a sus discípulos a actuar de igual manera.", references: "Mt 9:35-36; 12:7; Lc 10:25-37"),
-      StudySection(title: "22. Los milagros como señales del Reino", content: "Las sanidades y liberaciones realizadas por Jesús muestran la autoridad del Mesías y anticipan la restauración prometida. Son señales del Reino, no un espectáculo ni una garantía de que todo sufrimiento desaparecerá ahora.", references: "Mt 11:2-6; 12:22-28; Lc 7:18-23"),
-      StudySection(title: "23. El Reino no es un proyecto de dominio humano", content: "Jesús rechazó la comprensión de su misión como una conquista política basada en la violencia o en la ambición de poder. Su Reino no procede de este mundo, aunque su autoridad tiene consecuencias para toda la vida humana.", references: "Jn 6:15; 18:36; Mt 20:25-28"),
-      StudySection(title: "24. El servicio como expresión de la autoridad del Rey", content: "En el Reino, la grandeza se expresa en servicio y no en opresión. Jesús, el Señor, dio ejemplo de humildad y enseñó a sus discípulos a servir en lugar de buscar superioridad.", references: "Mr 10:42-45; Jn 13:12-17"),
-      StudySection(title: "25. El Reino y la Iglesia", content: "La Iglesia anuncia el Reino, vive bajo la autoridad de Cristo y sirve como comunidad de discípulos. Sin embargo, la Iglesia no es idéntica a la totalidad del Reino: Dios reina sobre todo y llevará su propósito a plenitud más allá de las limitaciones presentes de la comunidad visible.", references: "Mt 16:18-19; Hch 8:12; Col 1:13, 18"),
-      StudySection(title: "26. El Reino y la misión a las naciones", content: "El evangelio del Reino debe anunciarse a todas las naciones. La misión cristiana llama a hacer discípulos de Jesucristo, enseñándoles a guardar sus mandamientos, sin imponer la fe mediante coerción humana.", references: "Mt 24:14; 28:18-20; Hch 1:8"),
-      StudySection(title: "27. El Reino y la vida cotidiana", content: "Vivir bajo el Reino implica reconocer el señorío de Dios en las decisiones, el trabajo, la familia, el uso de los recursos y el trato al prójimo. La fe no queda limitada a reuniones religiosas, sino que orienta toda la existencia.", references: "Ro 12:1-2; 14:17-19; Col 3:17"),
-      StudySection(title: "28. La oposición al Reino", content: "El anuncio del Reino encuentra rechazo, tentación y oposición. Jesús advierte que la palabra puede ser recibida superficialmente o ahogada por preocupaciones y deseos; por eso se requiere perseverancia y fidelidad.", references: "Mt 13:18-23; Jn 15:18-20; 2 Ti 3:12"),
-      StudySection(title: "29. El Reino ya está presente y todavía espera su plenitud", content: "El Nuevo Testamento presenta el Reino como una realidad inaugurada por la venida de Jesús y, al mismo tiempo, como una esperanza futura que aguarda su consumación. Esta tensión evita afirmar que todo se ha cumplido ya o que nada del Reino está presente.", references: "Mt 12:28; Lc 17:20-21; 1 Co 15:24-25"),
-      StudySection(title: "30. La herencia del Reino", content: "Dios llama a su pueblo a recibir una herencia que no se reduce a bienes materiales ni a prosperidad terrenal. La herencia del Reino está ligada a la vida eterna y a la fidelidad de Dios.", references: "Mt 25:34; Stg 2:5; 1 P 1:3-5"),
-      StudySection(title: "31. La venida del Reino en plenitud", content: "Jesús enseñó a orar por la venida del Reino y anunció su manifestación futura. La Iglesia vive entre la inauguración del Reino y la espera de su cumplimiento completo cuando Cristo vuelva.", references: "Mt 6:10; Lc 21:31; Ap 11:15"),
-      StudySection(title: "32. El juicio y la consumación del Reino", content: "Al final, Dios juzgará con justicia y el reinado de Cristo será manifestado sin oposición. Esta consumación está relacionada con la segunda venida, el juicio final y la nueva creación, temas que se estudian de manera específica en otras lecciones.", references: "Mt 13:40-43; 25:31-34; 1 Co 15:24-28; Ap 21:1-4")
-    ],
-    conclusion: "El Reino de Dios es su gobierno soberano, anunciado en las Escrituras, manifestado decisivamente en Jesucristo y esperado en su plenitud. Jesús es el Rey prometido: su enseñanza, autoridad, servicio, muerte y resurrección revelan el carácter del Reino. El Espíritu Santo obra en quienes reciben el evangelio, y el Padre conduce su propósito hasta el cumplimiento.\\n\\nEl Reino no debe confundirse con una institución humana, un proyecto político ni la Iglesia considerada en todos sus límites visibles. La Iglesia pertenece a Cristo, anuncia el evangelio y vive como comunidad bajo su señorío. El Reino ya ha sido inaugurado por la venida del Hijo, pero su consumación aguarda el regreso de Cristo. Por eso los discípulos oran, sirven, practican la justicia, anuncian el evangelio y perseveran con esperanza, dando gloria al Padre, al Hijo y al Espíritu Santo.",
-  ),
+  number: '89',
+  title: 'El Reino de Dios: su naturaleza, manifestación y consumación en Jesucristo',
+  subtitle: 'El gobierno soberano del Padre se ha acercado en el Hijo, se manifiesta por el Espíritu y será consumado plenamente.',
+  introduction:
+      'El Reino de Dios expresa el gobierno soberano del Señor y el ejercicio de su autoridad sobre toda la creación. No se reduce a un territorio geográfico, una institución humana o un proyecto político. La Escritura presenta a Dios como Rey desde la eternidad, anuncia por medio de los profetas un reino de justicia y señala a Jesucristo como el Mesías que inaugura su manifestación decisiva. El Reino está presente en la persona y obra del Hijo, pero espera su consumación futura cuando el mal sea juzgado y la creación renovada. El Padre establece el propósito, el Hijo reina como Mesías y el Espíritu capacita a la Iglesia para vivir como pueblo del Reino. Este estudio examina la naturaleza del Reino, su historia bíblica, su relación con Cristo, la ética de sus ciudadanos y su esperanza final.',
+  sections: [
+    StudySection(
+      title: '1. El significado bíblico del Reino de Dios',
+      content:
+          'El Reino de Dios expresa el gobierno soberano de Dios y el ejercicio de su autoridad. En la Biblia no se reduce a un territorio geográfico ni a una organización humana: se refiere al reinado del Señor y a la manifestación de su voluntad. Cuando Jesús anuncia que el Reino se ha acercado, declara que la acción salvadora de Dios irrumpe en la historia por medio de su ministerio. El Reino incluye tanto la autoridad eterna del Creador como la manifestación histórica de su gobierno redentor.',
+      references: 'Salmos 103:19; Daniel 4:34-35; Mateo 6:10',
+    ),
+    StudySection(
+      title: '2. Dios es Rey desde la eternidad',
+      content:
+          'La autoridad divina no comienza cuando aparece el mundo ni depende del reconocimiento humano. Dios reina eternamente, y toda criatura existe bajo su autoridad, aunque no siempre se someta voluntariamente a ella. Los salmos proclaman su trono y su dominio sobre las naciones. Esta verdad impide identificar el Reino con el poder de una institución particular o con un gobierno humano. La Iglesia anuncia el reinado de Dios, pero no ocupa su lugar ni puede apropiarse de su autoridad soberana.',
+      references: 'Salmos 10:16; Salmos 29:10; Salmos 145:13; 1 Timoteo 1:17',
+    ),
+    StudySection(
+      title: '3. El Reino en la historia de Israel',
+      content:
+          'La historia de Israel presenta a Dios como Rey y libertador de su pueblo. El éxodo, el pacto y la conducción divina muestran que el Señor gobierna, rescata y llama a su pueblo a vivir bajo su voluntad. La monarquía humana nunca reemplazó el reinado de Dios; los reyes debían gobernar con justicia y obedecer al Señor. Cuando Israel exigió un rey como las otras naciones, Samuel advirtió que el problema podía ser el rechazo del gobierno divino. El Reino pertenece al Señor y los gobernantes humanos son responsables delante de Él.',
+      references: 'Éxodo 15:18; Deuteronomio 33:5; 1 Samuel 8:7; Salmos 47:6-8',
+    ),
+    StudySection(
+      title: '4. La promesa del Rey descendiente de David',
+      content:
+          'Dios prometió a David una descendencia y un reino cuya estabilidad dependería de la fidelidad divina. La promesa alimentó la esperanza de un rey justo que gobernaría conforme al propósito del Señor. Los profetas relacionaron esa esperanza con un descendiente de David que traería justicia y paz. El Nuevo Testamento identifica a Jesús como el Hijo de David y el Mesías prometido. Su reino no se sostiene en la fuerza militar ni en la propaganda, sino en la autoridad y la obra salvadora del Hijo.',
+      references: '2 Samuel 7:12-16; Salmos 89:3-4; Isaías 9:6-7; Lucas 1:32-33',
+    ),
+    StudySection(
+      title: '5. La esperanza profética del reinado de Dios',
+      content:
+          'Los profetas anunciaron que Dios intervendría para juzgar la maldad, restaurar a su pueblo y establecer su justicia. La esperanza del Reino incluye paz, rectitud y el conocimiento del Señor extendido a las naciones. Estas promesas no deben reducirse a una prosperidad política inmediata ni separarse de la santidad. El gobierno de Dios confronta la idolatría y la injusticia, y promete una restauración que supera las capacidades humanas. La Iglesia lee estas promesas a la luz de Cristo y espera su cumplimiento pleno.',
+      references: 'Isaías 2:2-4; Isaías 11:1-10; Miqueas 4:1-4; Zacarías 14:9',
+    ),
+    StudySection(
+      title: '6. El Reino en la visión de Daniel',
+      content:
+          'Daniel contempla el dominio de Dios sobre los imperios humanos y anuncia un reino que no será destruido. La visión del Hijo del Hombre que recibe dominio eterno prepara el lenguaje que Jesús utiliza para hablar de su autoridad. Los reinos humanos son temporales y están sujetos al juicio divino; el Reino de Dios permanece. La visión fortalece a los creyentes que viven bajo poderes que parecen invencibles y recuerda que la historia no pertenece definitivamente a los imperios, sino al Señor.',
+      references: 'Daniel 2:44; Daniel 7:13-14, 27',
+    ),
+    StudySection(
+      title: '7. El Padre y el propósito del Reino',
+      content:
+          'Jesús habla del Reino como el Reino del Padre y enseña a sus discípulos a pedir que venga y que se haga su voluntad. El Padre es presentado como quien gobierna y lleva a cumplimiento el propósito salvador. La oración del Señor no solicita que Dios adquiera una autoridad que todavía no posee, sino que su gobierno sea reconocido y manifestado plenamente. El Padre da el Reino a su pueblo por gracia y llama a buscar primero su justicia, confiando en su cuidado.',
+      references: 'Mateo 6:9-10, 32-33; Lucas 12:32',
+    ),
+    StudySection(
+      title: '8. Jesucristo anuncia que el Reino se ha acercado',
+      content:
+          'El ministerio público de Jesús comienza con el anuncio de que el Reino de Dios se ha acercado. Su llegada exige arrepentimiento y fe porque en la persona y obra del Mesías Dios actúa de manera decisiva. Jesús no presenta el Reino como una teoría abstracta; sus enseñanzas, señales y autoridad muestran la presencia del gobierno salvador. El anuncio exige una respuesta: escuchar al Hijo, abandonar el pecado y confiar en el evangelio. La Iglesia continúa esa proclamación mientras espera la consumación.',
+      references: 'Marcos 1:14-15; Mateo 4:17; Lucas 4:16-21',
+    ),
+    StudySection(
+      title: '9. Jesucristo es el Rey prometido',
+      content:
+          'Los Evangelios presentan a Jesús como el Hijo de David y el Mesías esperado. Su entrada en Jerusalén cumple el testimonio profético y revela una realeza distinta de la dominación humana. Ante Pilato, Jesús declara que su Reino no procede de este mundo, lo cual no significa que carezca de autoridad sobre la creación, sino que su origen y modo de gobierno no dependen de los sistemas caídos. Cristo reina mediante la verdad, la justicia y la entrega redentora, y su autoridad será manifestada plenamente.',
+      references: 'Mateo 1:1; Mateo 21:1-9; Juan 18:36-37; Apocalipsis 19:11-16',
+    ),
+    StudySection(
+      title: '10. Las señales muestran la presencia del Reino',
+      content:
+          'Jesús relaciona sus obras de liberación y sanidad con la llegada del Reino de Dios. Cuando expulsa demonios por el Espíritu de Dios, declara que el Reino ha llegado a sus oyentes. Las señales no son espectáculos para obtener fama ni promesas de que todo sufrimiento desaparecerá inmediatamente. Son testimonios de la autoridad del Mesías y anticipaciones de la restauración futura. La Iglesia debe anunciar el Reino con compasión, oración y servicio, manteniendo a Cristo como centro y evitando manipular las necesidades humanas.',
+      references: 'Mateo 12:22-29; Lucas 7:18-23; Lucas 11:20',
+    ),
+    StudySection(
+      title: '11. El Reino está presente y espera su consumación',
+      content:
+          'El Nuevo Testamento presenta una tensión entre la presencia actual del Reino y su cumplimiento futuro. Cristo ya reina y su obra ha inaugurado la nueva era, pero todavía esperamos la derrota definitiva del mal y la renovación de todas las cosas. Esta realidad se describe como el «ya» y el «todavía no». La Iglesia vive bajo el señorío presente de Cristo, pero no debe afirmar que todas las promesas se han consumado ni atribuir a una comunidad humana la perfección del Reino.',
+      references: 'Lucas 17:20-21; Colosenses 1:13-14; 1 Corintios 15:24-28',
+    ),
+    StudySection(
+      title: '12. La ética de los ciudadanos del Reino',
+      content:
+          'Jesús describe en el Sermón del Monte el carácter de quienes pertenecen al Reino: humildad, misericordia, pureza, justicia, reconciliación y amor a los enemigos. Estas cualidades no compran la entrada al Reino; muestran la transformación que produce la gracia. Los ciudadanos del Reino deben vivir de manera distinta a los valores de orgullo, venganza y codicia. La obediencia cristiana es una respuesta al gobierno de Dios y debe manifestarse en relaciones, trabajo, palabras y decisiones cotidianas.',
+      references: 'Mateo 5:1-16; Mateo 5:21-48; Mateo 6:33',
+    ),
+    StudySection(
+      title: '13. El Espíritu Santo y la vida del Reino',
+      content:
+          'Pablo describe el Reino de Dios como justicia, paz y gozo en el Espíritu Santo. El Espíritu capacita a los creyentes para vivir bajo el señorío de Cristo y producir un carácter coherente con el evangelio. La vida del Reino no se reduce a prácticas externas ni a disputas sobre asuntos secundarios; busca edificación, amor y servicio. El Espíritu glorifica al Hijo y forma una comunidad que refleja la justicia y la paz del gobierno divino.',
+      references: 'Romanos 14:17-19; Gálatas 5:22-25; 1 Corintios 4:20',
+    ),
+    StudySection(
+      title: '14. La misión de la Iglesia y el anuncio del Reino',
+      content:
+          'La Iglesia anuncia el Reino y hace discípulos de todas las naciones bajo la autoridad de Cristo. Su misión incluye proclamar el evangelio, enseñar la Palabra y servir al prójimo, pero no consiste en imponer por fuerza un sistema político o utilizar la religión para dominar. La comunidad cristiana es testigo del Reino y anticipa sus valores, aunque no es la consumación misma. La misión debe realizarse con verdad, justicia, misericordia y dependencia del Espíritu Santo.',
+      references: 'Mateo 28:18-20; Hechos 1:8; Hechos 8:12; 1 Pedro 2:9-12',
+    ),
+    StudySection(
+      title: '15. La consumación futura del Reino',
+      content:
+          'La esperanza bíblica anuncia que Cristo entregará el Reino al Padre después de derrotar todo dominio contrario y que Dios será todo en todos. Apocalipsis describe el reinado eterno de Dios y del Cordero, la derrota del mal y la nueva creación. La consumación no depende de la capacidad humana para construir una sociedad perfecta, sino de la intervención soberana del Señor. Esta esperanza anima a perseverar, practicar justicia y anunciar el evangelio mientras se espera la venida de Cristo.',
+      references: '1 Corintios 15:24-28; Apocalipsis 11:15; Apocalipsis 21:1-5; Apocalipsis 22:1-5',
+    ),
+  ],
+  conclusion:
+      'El Reino de Dios es el gobierno soberano del Señor, anunciado por los profetas y manifestado de manera decisiva en Jesucristo. El Padre establece el propósito, el Hijo reina como Mesías y el Espíritu capacita a la Iglesia para vivir conforme a ese gobierno. El Reino está presente en la obra de Cristo, pero espera su consumación cuando el mal sea juzgado y la creación renovada. Sus ciudadanos son llamados a vivir en justicia, misericordia, paz y santidad. La Iglesia proclama el evangelio sin imponer dominio humano y espera con fidelidad el reinado pleno del Señor.',
+),
 
-  Study(
+Study(
     number: '90',
     title: "El pacto de Dios con Abraham: promesas, descendencia y cumplimiento en Jesucristo",
     subtitle: "La promesa divina a Abraham, su desarrollo en la historia bíblica y su cumplimiento en Cristo para bendición de las naciones.",
