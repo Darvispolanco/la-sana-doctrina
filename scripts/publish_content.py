@@ -209,6 +209,31 @@ add_file("exegesis/passage_commentaries.json", exegesis_raw,
          "Análisis exegético y contextual",
          f"{len(commentaries)} comentarios bíblicos documentados")
 
+# El corpus principal supera el tamaño práctico de algunas operaciones Git.
+# Los lotes nuevos se publican como addenda pequeños y se fusionan al cargarlos.
+EXEGESIS_ADDENDUM_SOURCE = ROOT / "assets" / "exegesis" / "study_068_addendum.json"
+if EXEGESIS_ADDENDUM_SOURCE.is_file():
+    addendum_raw = EXEGESIS_ADDENDUM_SOURCE.read_bytes()
+    try:
+        addendum_payload = json.loads(addendum_raw)
+    except (UnicodeDecodeError, json.JSONDecodeError) as error:
+        raise SystemExit(f"El addendum exegético no contiene JSON válido: {error}") from error
+    addendum = addendum_payload.get("commentaries") if isinstance(addendum_payload, dict) else None
+    if not isinstance(addendum, dict) or not addendum:
+        raise SystemExit("El addendum exegético debe contener comentarios")
+    for reference, commentary in addendum.items():
+        if not isinstance(commentary, dict) or len(commentary.get("sections", [])) < 9:
+            raise SystemExit(f"Addendum incompleto: {reference!r}")
+        if not commentary.get("bibliography"):
+            raise SystemExit(f"Addendum sin bibliografía: {reference!r}")
+    addendum_target = OUTPUT / "exegesis" / "study_068_addendum.json"
+    addendum_target.parent.mkdir(parents=True, exist_ok=True)
+    addendum_target.write_bytes(addendum_raw)
+    add_file("exegesis/study_068_addendum.json", addendum_raw,
+             "exegesis_study_068_addendum", "exegesis",
+             "Comentarios complementarios del Estudio 68",
+             f"{len(addendum)} comentarios exegéticos adicionales")
+
 bible_target = OUTPUT / "biblia" / "rv1909.json"
 bible_target.parent.mkdir(parents=True, exist_ok=True)
 bible_target.write_bytes(bible_raw)
