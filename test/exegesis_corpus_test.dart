@@ -744,9 +744,6 @@ void main() {
   test('las catorce unidades pendientes del Estudio 82 tienen exégesis completa', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/study_082_addendum.json',
-      'assets/exegesis/study_083_addendum.json',
-      'assets/exegesis/study_084_addendum.json',
-      'assets/exegesis/study_085_addendum.json',
     );
     final addendum = jsonDecode(source) as Map<String, dynamic>;
     final commentaries = addendum['commentaries'] as Map<String, dynamic>;
@@ -898,6 +895,9 @@ void main() {
       'assets/exegesis/study_080_addendum.json',
       'assets/exegesis/study_081_addendum.json',
       'assets/exegesis/study_082_addendum.json',
+      'assets/exegesis/study_083_addendum.json',
+      'assets/exegesis/study_084_addendum.json',
+      'assets/exegesis/study_085_addendum.json',
     ]) {
       final segmentSource = await rootBundle.loadString(asset);
       final segment = jsonDecode(segmentSource) as Map<String, dynamic>;
