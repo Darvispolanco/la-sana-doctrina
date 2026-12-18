@@ -435,7 +435,7 @@ void main() {
     }
   });
 
-  test('las siete unidades pendientes del Estudio 77 tienen exégesis completa', () async {
+  test('las ocho unidades pendientes del Estudio 77 tienen exégesis completa', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/study_077_addendum.json',
     );
@@ -449,6 +449,7 @@ void main() {
       '1 corintios 15:54-57',
       '2 timoteo 4:7-8',
       '1 corintios 16:22',
+      'galatas 5:5',
     ]));
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
