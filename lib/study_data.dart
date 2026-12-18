@@ -17098,64 +17098,106 @@ Study(
 ),
 
 Study(
-    number: '80',
-    title: "El juicio final de Dios: justicia, responsabilidad humana y destino eterno",
-    subtitle: "Un estudio bíblico sobre el juicio universal, la justicia divina, la autoridad de Jesucristo y la esperanza de quienes pertenecen a Él.",
-    introduction: "La Biblia enseña que Dios juzgará al mundo con justicia y que toda persona dará cuenta de su vida delante de Él. Este estudio no repite el estado intermedio ni la segunda venida, tratados anteriormente, sino que examina el juicio definitivo: su certeza, la santidad de Dios, la responsabilidad humana, la evaluación de las obras, la autoridad judicial del Hijo y el destino final. También explica la relación entre la salvación por gracia y el juicio según las obras: estas no compran la salvación, pero manifiestan la realidad de la fe. El propósito no es alimentar miedo ni especulaciones, sino llamar al arrepentimiento, fortalecer la esperanza de quienes están en Cristo y recordar a la Iglesia su responsabilidad de vivir y anunciar el evangelio. Desde la perspectiva trinitaria, el Padre es el Juez justo, el Hijo ejerce la autoridad judicial que le ha sido confiada y el Espíritu Santo convence al mundo de pecado, justicia y juicio. Estas distinciones personales expresan la unidad del único Dios en su obra santa y justa.",
-    sections: [
-      StudySection(title: "1. La certeza del juicio", content: "La historia humana culminará en un juicio justo de Dios; esta verdad llama a vivir responsablemente y no a especular sobre fechas.", references: "Hebreos 9:27; Hechos 17:30-31; Romanos 2:5-6"),
-      StudySection(title: "2. Dios, Juez de toda la tierra", content: "El juicio pertenece al carácter santo de Dios. El Juez de toda la tierra hará lo recto; su veredicto no es arbitrario.", references: "Génesis 18:25; Salmos 9:7-8; 96:13"),
-      StudySection(title: "3. La universalidad del juicio", content: "Todos comparecerán ante Dios. Ninguna posición social, riqueza o influencia coloca a alguien fuera de su autoridad.", references: "Romanos 14:10-12; 2 Corintios 5:10; Apocalipsis 20:12"),
-      StudySection(title: "4. La responsabilidad personal", content: "Cada persona dará cuenta de su propia vida. Nadie puede trasladar a otros la responsabilidad de sus decisiones.", references: "Romanos 14:12; Ezequiel 18:20; Gálatas 6:5"),
-      StudySection(title: "5. La imparcialidad del Juez", content: "Dios no puede ser sobornado por riquezas, reputación o favoritismos. Su juicio no está condicionado por apariencias.", references: "Romanos 2:2,11; 1 Pedro 1:17; Deuteronomio 10:17"),
-      StudySection(title: "6. El conocimiento perfecto de Dios", content: "Nada permanece oculto delante del Señor. Su conocimiento garantiza que el juicio considere la verdad completa de cada vida.", references: "Salmos 139:1-4; Hebreos 4:12-13; Eclesiastés 12:14"),
-      StudySection(title: "7. La santidad como norma moral", content: "Dios no define el bien y el mal por conveniencia. Su naturaleza santa expone el pecado y muestra la necesidad de redención.", references: "Levítico 19:2; Isaías 6:3; 1 Pedro 1:15-16"),
-      StudySection(title: "8. La justicia frente a la maldad", content: "La justicia final asegura que la violencia y la injusticia no tendrán la última palabra. Dios no ignora el sufrimiento.", references: "Salmos 9:7-10; Eclesiastés 3:16-17; Romanos 12:19"),
-      StudySection(title: "9. La paciencia antes del juicio", content: "La demora del juicio no significa aprobación del pecado. La paciencia divina ofrece oportunidad para el arrepentimiento.", references: "Romanos 2:4-5; 2 Pedro 3:9; Romanos 9:22-23"),
-      StudySection(title: "10. El llamado al arrepentimiento", content: "Dios llama a abandonar el pecado y volverse a Él. El anuncio del juicio comunica la urgencia del arrepentimiento y la esperanza del evangelio.", references: "Hechos 17:30-31; Hechos 3:19; Lucas 13:3"),
-      StudySection(title: "11. La conciencia y la responsabilidad moral", content: "La conciencia da testimonio de deberes morales, aunque puede equivocarse. Dios juzga con conocimiento perfecto.", references: "Romanos 2:14-16; Romanos 1:18-20; 1 Corintios 4:4-5"),
-      StudySection(title: "12. La responsabilidad conforme a la luz recibida", content: "La Escritura enseña que existe responsabilidad relacionada con el conocimiento recibido. El juicio de casos particulares pertenece a Dios.", references: "Lucas 12:47-48; Romanos 2:12-16; Juan 15:22"),
-      StudySection(title: "13. Las obras serán examinadas", content: "Las obras son evidencia de la vida y de la respuesta a Dios. No compran la salvación, pero manifiestan la realidad de la fe.", references: "Romanos 2:6-8; Mateo 16:27; Apocalipsis 20:12-13"),
-      StudySection(title: "14. La gracia y el juicio según las obras", content: "La salvación es regalo recibido por fe, no salario por méritos. El juicio manifiesta la vida sin convertir las obras en causa de justificación.", references: "Efesios 2:8-10; Romanos 3:23-28; 2 Corintios 5:10"),
-      StudySection(title: "15. La fe genuina produce fruto", content: "Las obras no sustituyen la fe, pero una fe viva produce obediencia. Santiago combate una profesión vacía sin misericordia.", references: "Santiago 2:14-26; Gálatas 5:6,22-23; Juan 15:5-8"),
-      StudySection(title: "16. Las palabras y las intenciones", content: "Jesús enseñó que las palabras revelan aspectos del corazón y que las motivaciones importan delante de Dios.", references: "Mateo 12:36-37; 1 Corintios 4:5; Romanos 2:16"),
-      StudySection(title: "17. Los secretos del corazón", content: "Dios puede revelar las intenciones que las personas ocultan. Esta verdad llama a la sinceridad y al abandono de la hipocresía.", references: "Romanos 2:16; 1 Corintios 4:5; Lucas 12:2-3"),
-      StudySection(title: "18. Jesucristo, Juez establecido por Dios", content: "El Padre ha confiado el juicio al Hijo. Jesucristo ejerce esta autoridad conforme a la voluntad del Padre.", references: "Juan 5:22-27; Hechos 10:42; Hechos 17:31"),
-      StudySection(title: "19. La autoridad judicial y la identidad del Hijo", content: "La autoridad de Jesús para juzgar está vinculada con su identidad y dignidad como Hijo. Los creyentes reconocen su señorío.", references: "Juan 5:23-27; Colosenses 1:15-20; Hebreos 1:8"),
-      StudySection(title: "20. El juicio del Hijo en unidad con el Padre", content: "El juicio de Jesucristo no contradice al Padre. Ambos actúan en perfecta unidad divina, sin confusión de personas.", references: "Juan 5:19-23; Juan 8:16; Juan 10:30"),
-      StudySection(title: "21. El Espíritu Santo y la convicción de juicio", content: "Jesús enseñó que el Espíritu convencería al mundo de pecado, justicia y juicio. Su obra señala la gravedad del rechazo a Cristo.", references: "Juan 16:7-11; Juan 15:26-27"),
-      StudySection(title: "22. La Trinidad en la obra de juzgar", content: "El Padre es Juez, el Hijo recibe autoridad judicial y el Espíritu convence al mundo. Estas distinciones personales no dividen al único Dios.", references: "Romanos 2:16; Juan 5:22-27; Juan 16:8-11"),
-      StudySection(title: "23. El tribunal de Cristo", content: "Los creyentes comparecerán ante el tribunal de Cristo. Esto destaca la responsabilidad de vivir para agradar al Señor.", references: "2 Corintios 5:9-10; Romanos 14:10-12"),
-      StudySection(title: "24. La evaluación de la obra de los creyentes", content: "La obra edificada sobre Jesucristo será probada. El pasaje llama a servir con fidelidad y calidad.", references: "1 Corintios 3:10-15; Colosenses 3:23-25"),
-      StudySection(title: "25. La recompensa y la fidelidad", content: "La Biblia habla de recompensa para quienes sirven fielmente, pero advierte contra buscar reconocimiento humano. La recompensa no compra la gracia.", references: "Mateo 6:1-4; 1 Corintios 3:8; 2 Timoteo 4:7-8"),
-      StudySection(title: "26. Ninguna condenación en Cristo", content: "Quienes pertenecen a Cristo reciben justificación y no están bajo condenación. Esta seguridad conduce a vivir por el Espíritu.", references: "Romanos 8:1-4,33-34; Juan 5:24"),
-      StudySection(title: "27. La seguridad y la perseverancia", content: "La seguridad cristiana descansa en Cristo y la fidelidad de Dios. Las advertencias llaman a perseverar y no caer en presunción.", references: "Juan 10:27-29; Colosenses 1:21-23; Hebreos 3:12-14"),
-      StudySection(title: "28. La disciplina presente y el juicio final", content: "La disciplina divina busca corregir a sus hijos, mientras el juicio final pertenece a la consumación de la justicia. No toda dificultad es castigo.", references: "Hebreos 12:5-11; 1 Corintios 11:31-32; Juan 9:1-3"),
-      StudySection(title: "29. El juicio de las naciones", content: "Mateo 25 presenta la separación de las naciones y relaciona la respuesta hacia los necesitados con la relación con el Rey.", references: "Mateo 25:31-46; Santiago 2:14-17"),
-      StudySection(title: "30. La separación entre justicia e injusticia", content: "La separación final hará manifiesta la diferencia entre quienes pertenecen al Señor y quienes persisten en rechazarlo. No anticipemos veredictos individuales.", references: "Mateo 13:40-43,47-50; Mateo 25:32-33"),
-      StudySection(title: "31. El libro de la vida", content: "Apocalipsis utiliza la imagen del libro de la vida para hablar de quienes pertenecen a Dios. No debemos pretender conocer información no revelada.", references: "Éxodo 32:32-33; Filipenses 4:3; Apocalipsis 20:12,15"),
-      StudySection(title: "32. Los libros y el registro de las obras", content: "Apocalipsis presenta libros abiertos y a las personas juzgadas según sus obras. Nada queda olvidado delante de la justicia divina.", references: "Daniel 7:9-10; Apocalipsis 20:11-13; Eclesiastés 12:14"),
-      StudySection(title: "33. El gran trono blanco", content: "Apocalipsis 20 describe el gran trono blanco y la comparecencia de los muertos ante Dios. Proclama la solemnidad del juicio universal.", references: "Apocalipsis 20:11-15"),
-      StudySection(title: "34. La muerte segunda y el destino final", content: "Apocalipsis utiliza la expresión muerte segunda para describir el destino final asociado con el lago de fuego. Es una advertencia solemne sin sensacionalismo.", references: "Apocalipsis 20:14-15; 21:8"),
-      StudySection(title: "35. El juicio de los ángeles rebeldes", content: "La Escritura enseña que los ángeles que pecaron no quedarán fuera de la justicia divina. Ninguna criatura puede rebelarse impunemente.", references: "2 Pedro 2:4; Judas 6; 1 Corintios 6:3"),
-      StudySection(title: "36. La justicia frente a las víctimas", content: "El juicio ofrece esperanza a quienes padecieron injusticia, porque Dios conoce su sufrimiento. La Iglesia debe defender al vulnerable.", references: "Salmos 10:14-18; Lucas 18:7-8; Romanos 12:19"),
-      StudySection(title: "37. El juicio no autoriza la venganza", content: "La certeza de que Dios juzgará no permite tomar justicia por las propias manos. La respuesta cristiana incluye hacer el bien.", references: "Romanos 12:17-21; 1 Pedro 2:21-23; Miqueas 6:8"),
-      StudySection(title: "38. La responsabilidad de quienes enseñan", content: "Quienes enseñan la Palabra tienen responsabilidad especial. El liderazgo exige fidelidad, integridad y cuidado de las personas.", references: "Santiago 3:1; 1 Pedro 5:2-3; 2 Timoteo 4:1-5"),
-      StudySection(title: "39. El juicio y la proclamación del evangelio", content: "Anunciar el juicio sin proclamar la gracia presenta un mensaje incompleto. El evangelio llama al arrepentimiento y ofrece perdón en Cristo.", references: "Marcos 1:14-15; Juan 3:16-18; Hechos 17:30-31"),
-      StudySection(title: "40. La esperanza cristiana ante el juicio", content: "El creyente espera el día de Dios con confianza reverente, porque su esperanza está en Cristo. Esta expectativa impulsa una vida santa.", references: "2 Pedro 3:11-14; 1 Juan 4:17-18; Tito 2:11-14"),
-      StudySection(title: "41. La santidad ante el juicio venidero", content: "La esperanza del juicio conduce a una vida apartada para Dios. La santidad es fruto de la gracia y respuesta al Señor justo.", references: "2 Pedro 3:10-14; 1 Pedro 1:13-17; Hebreos 12:14"),
-      StudySection(title: "42. La humildad ante el juicio de Dios", content: "No conocemos perfectamente las motivaciones ni el destino de otras personas. Debemos evitar condenas precipitadas y dejar el veredicto al Juez.", references: "Mateo 7:1-5; Romanos 14:4,10-13; 1 Corintios 4:5"),
-      StudySection(title: "43. La misericordia y la verdad", content: "Quien ha recibido misericordia debe actuar con misericordia, sin relativizar la verdad ni justificar injusticias. La fe se expresa en trato compasivo.", references: "Mateo 5:7; Mateo 23:23; Santiago 2:12-13"),
-      StudySection(title: "44. La resurrección y la comparecencia", content: "La enseñanza bíblica conecta la resurrección con el juicio: los muertos serán levantados y comparecerán ante Dios. Aquí se estudia su función judicial.", references: "Juan 5:28-29; Hechos 24:15; Apocalipsis 20:12-13"),
-      StudySection(title: "45. El juicio y la renovación de todas las cosas", content: "El juicio se relaciona con la eliminación definitiva del mal y la manifestación de justicia en la nueva creación, bajo el gobierno perfecto de Dios.", references: "2 Pedro 3:13; Apocalipsis 21:1-5; Romanos 8:19-23"),
-      StudySection(title: "46. El fin de la injusticia y la rebelión", content: "El juicio establece que la rebelión contra Dios no continuará. El mal será juzgado y la creación liberada de aquello que la corrompe.", references: "Apocalipsis 20:10-15; 21:4; 1 Corintios 15:24-26"),
-      StudySection(title: "47. La adoración al Juez justo", content: "La respuesta adecuada ante la justicia de Dios es reverencia y adoración. Su carácter perfecto es digno de confianza y alabanza.", references: "Apocalipsis 15:3-4; 19:1-2; Salmos 98:7-9"),
-      StudySection(title: "48. Vivir a la luz del juicio venidero", content: "Esta doctrina debe transformar las decisiones presentes: hablar con verdad, actuar con justicia, perdonar, servir y perseverar en la fe.", references: "2 Corintios 5:9-11; Colosenses 3:17; 1 Pedro 4:5-7"),
-      StudySection(title: "49. Anunciar a Cristo como Salvador y Juez", content: "La Iglesia anuncia a Jesucristo como Salvador y Juez, llamando a la reconciliación con Dios con claridad, respeto y compasión.", references: "2 Corintios 5:18-20; Hechos 10:42-43; 2 Timoteo 4:1-2"),
-      StudySection(title: "50. La consumación de la justicia y la gloria de Dios", content: "La justicia divina quedará plenamente manifestada. El Padre cumple su propósito, el Hijo ejerce el juicio confiado y el Espíritu da testimonio.", references: "Romanos 2:16; Juan 5:22-27; Apocalipsis 21:1-7"),
-    ],
-    conclusion: "El juicio final es una verdad central de la esperanza y la responsabilidad cristianas. Dios juzgará con conocimiento perfecto, sin parcialidad y conforme a su justicia. Jesucristo ha sido establecido como Juez, y toda persona comparecerá ante Él. Las obras serán examinadas como evidencia de la vida, pero la salvación sigue siendo por gracia mediante la fe, no por mérito humano. Para quienes están en Cristo no hay condenación, y esa seguridad debe producir perseverancia, santidad y servicio. El juicio sostiene también la esperanza de las víctimas de la injusticia, porque el mal no tendrá la última palabra. La Iglesia debe anunciar el evangelio con verdad y misericordia, evitar condenas precipitadas y dejar el veredicto definitivo en manos de Dios. El Padre juzga con justicia, el Hijo ejerce el juicio y el Espíritu Santo da testimonio de la verdad. Vivamos con reverencia, confianza y fidelidad, esperando la consumación de la justicia y la renovación de todas las cosas."
-  ),
+  number: '80',
+  title: 'El juicio final de Dios: justicia, responsabilidad humana y destino eterno',
+  subtitle: 'Dios juzgará con justicia por medio de Jesucristo, manifestará la verdad y pondrá fin definitivo al mal.',
+  introduction:
+      'La Biblia enseña que la historia humana culminará en el juicio justo de Dios. Todas las personas comparecerán delante del Señor y sus vidas serán evaluadas conforme a su verdad y justicia. El Nuevo Testamento presenta a Jesucristo como juez designado por el Padre y relaciona el juicio con la resurrección, la responsabilidad moral y la consumación del reino. La salvación es por gracia mediante la fe, pero esa gracia no vuelve irrelevantes las obras, que manifiestan la realidad de la respuesta humana a Dios. El juicio final ofrece esperanza a quienes sufren injusticia y advierte contra la indiferencia y el pecado. Este estudio examina su fundamento, el papel de Cristo, la imparcialidad divina, la evidencia de las obras, la seriedad del destino eterno y la esperanza de la nueva creación.',
+  sections: [
+    StudySection(
+      title: '1. Dios ha establecido un día de juicio',
+      content:
+          'La Escritura afirma que Dios juzgará al mundo con justicia y que la historia no continuará indefinidamente bajo el dominio del pecado. El juicio no es una reacción improvisada ante acontecimientos que sorprenden al Señor, sino parte de su gobierno santo. Pablo anuncia en Atenas que Dios ha establecido un día en el cual juzgará al mundo por medio del hombre que designó y cuya resurrección confirmó. La doctrina llama a tomar en serio la responsabilidad moral y a vivir delante de Dios con reverencia.',
+      references: 'Hechos 17:30-31; Eclesiastés 12:13-14; Romanos 2:5-6',
+    ),
+    StudySection(
+      title: '2. Jesucristo es el juez designado',
+      content:
+          'El Nuevo Testamento enseña que el Padre ha confiado el juicio al Hijo. Jesús no es solamente un maestro que ofrece consejos morales; es el Señor resucitado que posee autoridad para juzgar. Esta verdad mantiene la unidad de la obra divina y distingue a las personas: el Padre envía y el Hijo ejecuta el juicio conforme a la voluntad divina. El juez es el mismo Salvador que se entregó por los pecadores, por lo que su autoridad es justa y su conocimiento perfecto.',
+      references: 'Juan 5:22-29; Hechos 10:42; 2 Timoteo 4:1',
+    ),
+    StudySection(
+      title: '3. La resurrección precede a la manifestación final del juicio',
+      content:
+          'Jesús enseña que llegará la hora en que quienes están en los sepulcros oirán su voz y saldrán, unos para vida y otros para condenación. La esperanza bíblica incluye una resurrección real y no se limita a la continuidad de una existencia desencarnada. Dios hará comparecer a la humanidad y manifestará su justicia. Primera de Corintios 15 explica que Cristo es las primicias de la resurrección y que su victoria sobre la muerte sostiene la esperanza de los que le pertenecen.',
+      references: 'Juan 5:28-29; Hechos 24:15; 1 Corintios 15:20-26',
+    ),
+    StudySection(
+      title: '4. Todas las personas son responsables delante de Dios',
+      content:
+          'La Escritura presenta a Dios como juez de todos y enseña que nadie puede colocarse fuera de su autoridad. La posición social, el conocimiento, la riqueza o el prestigio no eliminan la responsabilidad moral. Romanos explica que Dios juzga sin favoritismo y que cada persona debe responder por sus acciones. Esta verdad no autoriza a los seres humanos a emitir sentencias definitivas sobre el destino eterno de otros; llama a reconocer que el juicio último pertenece al Señor, cuyo conocimiento es perfecto.',
+      references: 'Romanos 2:6-11; Romanos 14:10-12; 2 Corintios 5:10',
+    ),
+    StudySection(
+      title: '5. El juicio de Dios es imparcial y verdadero',
+      content:
+          'Los juicios humanos pueden estar limitados por información incompleta, prejuicios o corrupción. Dios, en cambio, conoce las acciones y motivaciones y juzga con perfecta justicia. No se deja comprar, intimidar ni engañar por apariencias religiosas. La imparcialidad divina no significa que ignore las diferencias de conocimiento y responsabilidad que la Escritura reconoce, sino que no muestra favoritismo injusto. Esta doctrina consuela a quienes han sufrido decisiones corruptas y advierte a quienes creen poder ocultar su conducta.',
+      references: 'Deuteronomio 10:17; Romanos 2:11-16; 1 Pedro 1:17',
+    ),
+    StudySection(
+      title: '6. Las obras manifiestan la realidad de la vida humana',
+      content:
+          'El Nuevo Testamento enseña que las obras serán consideradas en el juicio. Esto no significa que la salvación se compre mediante méritos, porque la justificación es por gracia. Las obras manifiestan la dirección de la vida y la autenticidad de la fe. Santiago advierte que una fe sin obras está muerta, y Pablo enseña que quienes han sido salvados por gracia fueron creados en Cristo para buenas obras. La relación correcta es que la gracia salva y transforma, y la vida transformada produce fruto.',
+      references: 'Romanos 2:6-8; Efesios 2:8-10; Santiago 2:14-18',
+    ),
+    StudySection(
+      title: '7. La salvación por gracia y la certeza del juicio',
+      content:
+          'La doctrina del juicio no contradice la salvación por gracia. Quienes están en Cristo reciben justificación por medio de la fe y no por una acumulación de obras. Sin embargo, la gracia no es permiso para vivir deliberadamente en el pecado. El creyente comparece delante de Dios confiando en la obra de Cristo y mostrando mediante su vida el fruto de esa gracia. La seguridad cristiana no descansa en la perfección propia, sino en el Salvador que justifica y transforma.',
+      references: 'Romanos 3:21-28; Romanos 8:1; Tito 2:11-14',
+    ),
+    StudySection(
+      title: '8. El juicio revela la verdad de las obras y motivaciones',
+      content:
+          'Jesús enseña que lo oculto será manifestado y que las palabras y acciones tienen importancia delante de Dios. El juicio final revelará la verdad completa, incluso aquello que los seres humanos han escondido o tergiversado. Esta enseñanza no debe alimentar una obsesión temerosa, sino una vida de integridad. El creyente está llamado a vivir con transparencia, arrepentirse cuando falla y evitar la hipocresía. Dios conoce el corazón y no puede ser manipulado por apariencias religiosas.',
+      references: 'Mateo 12:36-37; Lucas 12:2-3; 1 Corintios 4:5',
+    ),
+    StudySection(
+      title: '9. Los libros abiertos en la visión de Apocalipsis',
+      content:
+          'Apocalipsis describe una visión del juicio en la que se abren libros y los muertos son juzgados conforme a sus obras. La imagen comunica que la justicia divina es completa y que nada queda fuera de su conocimiento. El libro de la vida aparece en el mismo contexto como señal de pertenencia y destino. Por tratarse de literatura apocalíptica, los símbolos deben interpretarse según el propósito de la visión y no convertirse en una descripción administrativa literal de archivos celestiales. El mensaje central es la certeza del juicio de Dios.',
+      references: 'Apocalipsis 20:11-15; Daniel 7:9-10; Filipenses 4:3',
+    ),
+    StudySection(
+      title: '10. Dios hará justicia a quienes han sufrido injustamente',
+      content:
+          'El juicio final ofrece esperanza a quienes han padecido opresión, violencia o engaño sin recibir justicia humana. Dios conoce el sufrimiento y no permitirá que la maldad tenga la última palabra. Esta esperanza no prohíbe denunciar delitos, buscar protección o utilizar medios legales; impide que la venganza personal se convierta en el principio rector. La Iglesia debe acompañar a quienes sufren y trabajar por la justicia en el presente, confiando en que el Señor juzgará con rectitud.',
+      references: 'Lucas 18:1-8; Romanos 12:19; 2 Tesalonicenses 1:5-10',
+    ),
+    StudySection(
+      title: '11. La seriedad del destino eterno',
+      content:
+          'Jesús y los apóstoles advierten que el juicio tiene consecuencias eternas. La Biblia presenta la vida eterna como comunión con Dios y describe la exclusión final del reino para quienes permanecen en rebelión. Los detalles del lenguaje bíblico deben tratarse con reverencia y fidelidad, sin añadir imágenes sensacionalistas ni minimizar la gravedad de la advertencia. La doctrina llama al arrepentimiento, a recibir el evangelio y a proclamar la salvación con urgencia y compasión.',
+      references: 'Mateo 25:31-46; Juan 3:16-18; 2 Tesalonicenses 1:8-10',
+    ),
+    StudySection(
+      title: '12. El juicio y la derrota definitiva del mal',
+      content:
+          'El juicio final no se limita a evaluar acciones individuales; también manifiesta la victoria de Dios sobre los poderes que se oponen a su reino. Apocalipsis presenta el fin del diablo, de la muerte y de todo aquello que destruye la creación. La justicia divina pone término a la rebelión y establece un orden en el que la maldad no volverá a dominar. La Iglesia puede perseverar porque el futuro no pertenece a la injusticia, sino al Señor que reina.',
+      references: '1 Corintios 15:24-28; Apocalipsis 20:10-14; Apocalipsis 21:1-4',
+    ),
+    StudySection(
+      title: '13. La esperanza de quienes están en Cristo',
+      content:
+          'Para los creyentes, la esperanza ante el juicio se encuentra en Jesucristo, quien murió y resucitó por ellos. El Nuevo Testamento afirma que quienes están en Cristo no están bajo condenación y que el Salvador intercede por su pueblo. Esta seguridad no produce arrogancia ni indiferencia moral; conduce a gratitud, santidad y perseverancia. La confianza descansa en la suficiencia de la obra de Cristo, no en la pretensión de que el creyente nunca necesita arrepentirse o crecer.',
+      references: 'Romanos 8:1, 31-39; 1 Juan 2:1-2; Hebreos 7:24-25',
+    ),
+    StudySection(
+      title: '14. Vivir preparados para comparecer delante de Dios',
+      content:
+          'La enseñanza del juicio llama a vivir con sabiduría y responsabilidad. Jesús exhorta a estar preparados, y Pablo anima a procurar agradar al Señor. La preparación no consiste en calcular fechas ni en intentar comprar el favor divino mediante actos religiosos. Consiste en confiar en Cristo, arrepentirse del pecado, practicar justicia y servir con fidelidad. La doctrina debe transformar decisiones cotidianas y recordar que la vida pertenece a Dios.',
+      references: 'Eclesiastés 12:13-14; 2 Corintios 5:9-10; Mateo 24:42-44',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación',
+      content:
+          'El juicio final afirma que Dios hará justicia, que Jesucristo juzgará a vivos y muertos y que todas las personas son responsables delante del Creador. La salvación es por gracia mediante la fe, y las obras manifiestan la realidad de la respuesta humana al evangelio. El juicio consuela a quienes sufren injusticia, advierte contra la hipocresía y anuncia la derrota definitiva del mal. La Iglesia debe proclamar la salvación con compasión, vivir con integridad y mantener la esperanza en la nueva creación.',
+      references: 'Hechos 17:30-31; Romanos 2:6-11; Apocalipsis 20:11-15; Apocalipsis 21:1-5',
+    ),
+  ],
+  conclusion:
+      'El juicio final es la manifestación de la justicia perfecta de Dios por medio de Jesucristo. Todas las personas comparecerán delante del Señor y sus obras serán evaluadas con verdad e imparcialidad. La salvación sigue siendo por gracia mediante la fe, y las obras evidencian la respuesta al evangelio. El juicio traerá vindicación a quienes han sufrido injusticia y pondrá fin definitivo al mal. La Iglesia debe vivir preparada, anunciar a Cristo con compasión y esperar la nueva creación, confiando en el Juez que también es el Salvador.',
+),
 
 Study(
     number: '81',
