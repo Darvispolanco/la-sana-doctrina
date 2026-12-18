@@ -720,6 +720,15 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       );
       final corpus = jsonDecode(commentarySource) as Map<String, dynamic>;
       final commentaries = corpus['commentaries'] as Map<String, dynamic>;
+      final study54Source = await ContentUpdateService.loadTextLatest(
+        'exegesis/study_054_addendum.json',
+        fallbackAssetPath: 'assets/exegesis/study_054_addendum.json',
+      );
+      final study54Addendum =
+          jsonDecode(study54Source) as Map<String, dynamic>;
+      final study54Commentaries =
+          study54Addendum['commentaries'] as Map<String, dynamic>? ?? {};
+      commentaries.addAll(study54Commentaries);
       // Addendum segmentado: evita reescribir el corpus maestro de varios MB.
       final addendumSource = await ContentUpdateService.loadTextLatest(
         'exegesis/study_068_addendum.json',
