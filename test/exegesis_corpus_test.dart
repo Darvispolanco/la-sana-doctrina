@@ -192,11 +192,23 @@ void main() {
     );
     final corpus = jsonDecode(source) as Map<String, dynamic>;
     final commentaries = corpus['commentaries'] as Map<String, dynamic>;
+    for (final asset in <String>[
+      'assets/exegesis/study_068_addendum.json',
+      'assets/exegesis/study_069_addendum.json',
+      'assets/exegesis/study_070_addendum.json',
+    ]) {
+      final segmentSource = await rootBundle.loadString(asset);
+      final segment = jsonDecode(segmentSource) as Map<String, dynamic>;
+      commentaries.addAll(segment['commentaries'] as Map<String, dynamic>);
+    }
 
     expect(commentaries, isNotEmpty);
     expect(commentaries.length, greaterThanOrEqualTo(86),
         reason: 'El corpus debe conservar los comentarios ya incorporados.');
-    expect(commentaries, contains('2 timoteo 2:15'));
+    expect(
+      findCuratedCommentaryForReference(commentaries, '2 timoteo 2:15'),
+      isNotNull,
+    );
     for (final requiredPassage in <String>[
       'juan 1:1-18',
       'juan 14:16-26',
@@ -462,7 +474,11 @@ void main() {
       'santiago 1:26-27',
       'santiago 1:13-15',
     ]) {
-      expect(commentaries, contains(requiredPassage));
+      expect(
+        findCuratedCommentaryForReference(commentaries, requiredPassage),
+        isNotNull,
+        reason: requiredPassage,
+      );
     }
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
