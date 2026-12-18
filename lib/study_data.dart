@@ -16894,65 +16894,106 @@ Study(
 ),
 
 Study(
-    number: '78',
-    title: "La persecución de la Iglesia: sufrimiento, fidelidad y testimonio cristiano en medio de la oposición",
-    subtitle: "Un estudio bíblico sobre la oposición contra los creyentes, la respuesta de la Iglesia y la fidelidad del Dios trino en medio del sufrimiento.",
-    introduction: "La persecución de la Iglesia es una realidad que aparece desde los primeros relatos bíblicos hasta las enseñanzas de Jesús y los escritos apostólicos. El Señor advirtió que sus discípulos podrían enfrentar rechazo por causa de su nombre, y el libro de Hechos registra cómo la Iglesia respondió mediante oración, valentía, servicio y proclamación del evangelio. Este estudio examina las causas y formas de la oposición, la diferencia entre sufrir por hacer el bien y afrontar consecuencias de conductas incorrectas, y la manera bíblica de responder sin venganza ni violencia. También considera la responsabilidad de la comunidad cristiana de acompañar a quienes padecen injusticia, proteger a los vulnerables y mantener un testimonio íntegro. Desde la perspectiva trinitaria, el Padre consuela, Jesucristo es el ejemplo y Señor de la Iglesia, y el Espíritu Santo fortalece a los creyentes para testificar. La finalidad no es glorificar el sufrimiento, sino aprender a permanecer fieles a Cristo con verdad, prudencia, amor y esperanza.",
-    sections: [
-      StudySection(title: "1. La realidad de la persecución", content: "Jesús advirtió que sus discípulos enfrentarían oposición por causa de su nombre. La persecución puede adoptar distintas formas y debe comprenderse a la luz del testimonio bíblico.", references: "Juan 15:18-20; 2 Timoteo 3:12"),
-      StudySection(title: "2. La causa de la oposición", content: "La oposición surge cuando la fidelidad a Cristo confronta valores, prácticas o autoridades contrarias al evangelio. No todo desacuerdo es persecución; es necesario discernir con honestidad.", references: "Juan 3:19-21; 1 Pedro 4:15-16"),
-      StudySection(title: "3. Jesús, el perseguido y fiel", content: "Jesucristo sufrió rechazo e injusticia sin abandonar su misión. Su vida ofrece el modelo supremo de fidelidad, verdad y obediencia al Padre.", references: "Isaías 53:3; Hebreos 12:2-3"),
-      StudySection(title: "4. El anuncio de Jesús a sus discípulos", content: "Jesús no prometió una vida sin dificultades. Preparó a sus seguidores para responder con confianza, prudencia y perseverancia cuando fueran rechazados.", references: "Mateo 10:16-23; Juan 16:1-4"),
-      StudySection(title: "5. La persecución en el libro de Hechos", content: "Hechos muestra que la oposición no detuvo la proclamación apostólica. La Iglesia respondió con oración, valentía y dependencia del Espíritu Santo.", references: "Hechos 4:18-31; 5:40-42"),
-      StudySection(title: "6. La valentía de los apóstoles", content: "Pedro y Juan afirmaron que debían obedecer a Dios antes que a los hombres. Su respuesta muestra que la fidelidad a Dios tiene prioridad ante órdenes injustas que exigen desobediencia.", references: "Hechos 4:18-20; 5:27-29"),
-      StudySection(title: "7. Esteban y el testimonio hasta el final", content: "Esteban mantuvo su testimonio acerca de Cristo ante una oposición violenta. Su relato muestra la importancia de la verdad, el valor y la confianza en Dios.", references: "Hechos 6:8-15; 7:54-60"),
-      StudySection(title: "8. La conversión de Saulo", content: "Saulo participó en la persecución de la Iglesia, pero Cristo lo confrontó y transformó. Su historia demuestra que Dios puede cambiar a quien antes se oponía al evangelio.", references: "Hechos 8:1-3; 9:1-22"),
-      StudySection(title: "9. La Iglesia dispersada y la misión", content: "La dispersión de los creyentes llevó el mensaje a otros lugares. Dios puede obrar aun en circunstancias adversas, sin que eso signifique que la injusticia sea buena.", references: "Hechos 8:1-8; 11:19-21"),
-      StudySection(title: "10. La oración de la Iglesia perseguida", content: "Ante las amenazas, los creyentes oraron pidiendo valentía para anunciar la Palabra. No se concentraron únicamente en pedir que desapareciera la dificultad.", references: "Hechos 4:23-31"),
-      StudySection(title: "11. El poder del Espíritu Santo", content: "El Espíritu capacita a los creyentes para dar testimonio de Cristo con valor y sabiduría. La valentía cristiana no depende solo de fuerza de carácter.", references: "Hechos 1:8; 4:31"),
-      StudySection(title: "12. La persecución y la identidad cristiana", content: "La oposición no define el valor del creyente. Su identidad descansa en Cristo y en la gracia de Dios, no en la aceptación de la sociedad.", references: "1 Pedro 2:9-12; Romanos 8:15-17"),
-      StudySection(title: "13. Sufrir por hacer el bien", content: "Pedro distingue el sufrimiento por hacer el bien del sufrimiento causado por conductas injustas. El cristiano debe examinar su conducta y no atribuir automáticamente toda consecuencia a persecución.", references: "1 Pedro 3:14-17; 4:15-16"),
-      StudySection(title: "14. La diferencia entre persecución y consecuencias personales", content: "No toda crítica, conflicto o sanción constituye persecución religiosa. La Escritura llama a vivir con integridad y asumir las consecuencias de acciones incorrectas.", references: "1 Pedro 2:19-20; 4:15"),
-      StudySection(title: "15. La respuesta sin venganza", content: "El creyente no debe responder al mal con mal ni buscar venganza personal. Está llamado a confiar en la justicia de Dios y actuar con rectitud.", references: "Romanos 12:17-21; 1 Pedro 2:21-23"),
-      StudySection(title: "16. Amar a los enemigos", content: "Jesús ordenó amar y orar por quienes persiguen. Este mandato no aprueba la injusticia, sino que impide que el odio gobierne el corazón del discípulo.", references: "Mateo 5:43-48; Lucas 6:27-28"),
-      StudySection(title: "17. Bendecir y no maldecir", content: "La enseñanza apostólica llama a bendecir a quienes persiguen y evitar palabras de odio. La respuesta cristiana debe reflejar el carácter de Cristo.", references: "Romanos 12:14; 1 Corintios 4:12-13"),
-      StudySection(title: "18. La mansedumbre al defender la fe", content: "El creyente debe estar preparado para explicar su esperanza con mansedumbre y respeto. La defensa de la fe no autoriza insultos ni arrogancia.", references: "1 Pedro 3:15-16; 2 Timoteo 2:24-25"),
-      StudySection(title: "19. La prudencia ante el peligro", content: "Jesús enseñó a combinar la sencillez con la prudencia. Buscar seguridad, evitar riesgos innecesarios y actuar con sabiduría no equivale a negar la fe.", references: "Mateo 10:16,23; Proverbios 22:3"),
-      StudySection(title: "20. La obediencia a Dios y los límites de la autoridad", content: "Las autoridades cumplen funciones legítimas, pero ninguna autoridad humana debe ocupar el lugar de Dios. Cuando se exige desobedecer claramente al Señor, los creyentes deben mantener su fidelidad con responsabilidad.", references: "Hechos 5:29; Romanos 13:1-7"),
-      StudySection(title: "21. La libertad de conciencia", content: "La fe no debe imponerse mediante violencia o coerción. La convicción cristiana se comunica con verdad y respeto, reconociendo la responsabilidad personal delante de Dios.", references: "Romanos 14:4,12; 2 Corintios 4:2"),
-      StudySection(title: "22. La perseverancia en la prueba", content: "La Escritura llama a permanecer firmes cuando llega la oposición. La perseverancia no significa negar el dolor, sino continuar confiando en Dios.", references: "Santiago 1:2-4; Romanos 5:3-5"),
-      StudySection(title: "23. El consuelo de Dios", content: "Dios es presentado como Padre de misericordias y Dios de toda consolación. Su consuelo sostiene a quienes atraviesan aflicción y también los capacita para acompañar a otros.", references: "2 Corintios 1:3-7"),
-      StudySection(title: "24. La presencia de Cristo en el sufrimiento", content: "Jesús prometió estar con sus discípulos y no abandonarlos. La presencia del Señor sostiene la fe aun cuando las circunstancias no cambian de inmediato.", references: "Mateo 28:20; Juan 14:18"),
-      StudySection(title: "25. La esperanza que no avergüenza", content: "La esperanza cristiana se fundamenta en el amor de Dios derramado por el Espíritu Santo. La oposición presente no anula las promesas divinas.", references: "Romanos 5:1-5; 8:18"),
-      StudySection(title: "26. La perspectiva eterna", content: "Pablo enseña a mirar más allá de las aflicciones temporales hacia la gloria eterna. Esto no minimiza el sufrimiento, sino que sitúa la esperanza en la fidelidad de Dios.", references: "2 Corintios 4:16-18"),
-      StudySection(title: "27. La comunión de los creyentes", content: "La Iglesia debe acompañar a quienes sufren, orar por ellos y atender sus necesidades concretas. La persecución no debe enfrentarse en aislamiento.", references: "1 Corintios 12:25-26; Hebreos 13:3"),
-      StudySection(title: "28. Compartir las cargas", content: "Los creyentes son llamados a llevar las cargas unos de otros. El apoyo puede incluir oración, ayuda material, acompañamiento y defensa responsable de quienes padecen injusticia.", references: "Gálatas 6:2; Romanos 12:13"),
-      StudySection(title: "29. La responsabilidad de los pastores", content: "Quienes dirigen la Iglesia deben cuidar al rebaño, proteger a los vulnerables y no utilizar el sufrimiento ajeno para controlar o manipular.", references: "1 Pedro 5:1-4; Hechos 20:28"),
-      StudySection(title: "30. No abandonar a quienes sufren", content: "La comunidad cristiana no debe olvidar a quienes enfrentan prisión, rechazo o necesidad por su fe. La solidaridad es una expresión concreta del amor cristiano.", references: "Hebreos 10:32-34; 13:3"),
-      StudySection(title: "31. El testimonio público de la Iglesia", content: "La conducta de los creyentes puede dar testimonio incluso ante quienes no comparten su fe. La integridad y las buenas obras deben acompañar la proclamación.", references: "Mateo 5:14-16; 1 Pedro 2:12"),
-      StudySection(title: "32. La proclamación del evangelio sin violencia", content: "El evangelio se anuncia mediante la verdad, el amor y la persuasión, nunca mediante coacción o agresión. El poder de la misión procede de Dios.", references: "2 Corintios 4:1-2; 5:20"),
-      StudySection(title: "33. La fidelidad frente a la presión social", content: "La aprobación de las personas no debe convertirse en el criterio supremo del creyente. La fidelidad a Cristo requiere discernir y mantener convicciones bíblicas.", references: "Gálatas 1:10; Romanos 12:2"),
-      StudySection(title: "34. El peligro del temor humano", content: "El temor a la opinión de otros puede llevar a ocultar convicciones o actuar contra la conciencia. La Escritura llama a confiar en Dios por encima de la aprobación humana.", references: "Proverbios 29:25; Mateo 10:28"),
-      StudySection(title: "35. La negación de Cristo y la restauración", content: "Los relatos de Pedro muestran que una caída no tiene que ser el final de la historia. Cristo puede restaurar al arrepentido y llamarlo nuevamente al servicio.", references: "Lucas 22:54-62; Juan 21:15-19"),
-      StudySection(title: "36. La fidelidad de Pablo en las aflicciones", content: "Pablo describe dificultades y oposición mientras cumple su misión. Su ejemplo destaca la dependencia de Cristo y la centralidad del evangelio.", references: "2 Corintios 11:23-28; 2 Timoteo 4:6-8"),
-      StudySection(title: "37. La iglesia de Tesalónica", content: "Los creyentes de Tesalónica recibieron la Palabra en medio de aflicción y llegaron a ser ejemplo para otros. Su fe se manifestó en perseverancia y esperanza.", references: "1 Tesalonicenses 1:6-8; 2:14"),
-      StudySection(title: "38. Las iglesias de Asia y el llamado a vencer", content: "Los mensajes de Apocalipsis reconocen las dificultades de las iglesias y las llaman a permanecer fieles. La victoria se relaciona con la fidelidad a Cristo.", references: "Apocalipsis 2:8-11; 3:10-12"),
-      StudySection(title: "39. La promesa de recompensa", content: "Jesús anima a quienes sufren por causa de la justicia con la promesa del reino. La recompensa no convierte el sufrimiento en algo deseable por sí mismo, sino que afirma la justicia y fidelidad de Dios.", references: "Mateo 5:10-12; Lucas 6:22-23"),
-      StudySection(title: "40. La sangre de los mártires y la justicia divina", content: "Apocalipsis presenta a los testigos fieles clamando por justicia. El texto afirma que Dios conoce el sufrimiento y no permitirá que la injusticia tenga la última palabra.", references: "Apocalipsis 6:9-11"),
-      StudySection(title: "41. La verdad frente a la propaganda y el engaño", content: "En contextos hostiles pueden difundirse acusaciones falsas. El creyente debe evitar la mentira, verificar la información y responder con verdad y dominio propio.", references: "Éxodo 20:16; Efesios 4:25; 1 Pedro 2:12"),
-      StudySection(title: "42. La unidad en medio de la oposición", content: "La presión externa no debe convertirse en motivo de divisiones internas. La Iglesia está llamada a conservar la unidad en Cristo y a tratar sus diferencias con humildad.", references: "Efesios 4:1-6; Filipenses 1:27-28"),
-      StudySection(title: "43. La misión continúa en circunstancias difíciles", content: "La oposición no cancela el llamado a hacer discípulos. La Iglesia debe buscar formas responsables y pacíficas de continuar enseñando y sirviendo.", references: "Mateo 28:19-20; Hechos 5:42"),
-      StudySection(title: "44. El discernimiento ante falsas acusaciones", content: "Los cristianos deben distinguir entre una acusación verdadera, una crítica legítima y una calumnia. La humildad permite corregir errores propios y rechazar injusticias sin arrogancia.", references: "Proverbios 18:17; 1 Pedro 3:16"),
-      StudySection(title: "45. La protección de los vulnerables", content: "La comunidad debe prestar especial atención a niños, familias y personas expuestas a amenazas. La fe bíblica exige justicia, compasión y protección del débil.", references: "Salmo 82:3-4; Proverbios 31:8-9"),
-      StudySection(title: "46. La paz como testimonio", content: "En cuanto dependa del creyente, debe procurar la paz con todos. La paz no exige renunciar a la verdad, sino rechazar la hostilidad y buscar el bien.", references: "Romanos 12:18; Hebreos 12:14"),
-      StudySection(title: "47. El Padre sostiene a sus hijos", content: "La Escritura presenta al Padre como fuente de consuelo y fortaleza. Su cuidado no significa ausencia de pruebas, sino fidelidad durante ellas.", references: "2 Corintios 1:3-4; 1 Pedro 1:3-5"),
-      StudySection(title: "48. El Hijo es el ejemplo y Señor de la Iglesia", content: "Jesucristo sufrió injustamente, venció mediante la obediencia y es el Señor a quien la Iglesia confiesa. Seguirlo implica imitar su fidelidad y depender de su gracia.", references: "1 Pedro 2:21-24; Hebreos 12:2-3"),
-      StudySection(title: "49. El Espíritu Santo fortalece el testimonio", content: "El Espíritu Santo capacita para dar testimonio de Cristo y produce amor, dominio propio y valentía. Su obra no promueve violencia ni orgullo.", references: "Hechos 1:8; 2 Timoteo 1:7-8"),
-      StudySection(title: "50. La Trinidad y la esperanza de la Iglesia perseguida", content: "El Padre consuela, el Hijo acompaña y gobierna a su Iglesia, y el Espíritu la fortalece para testificar. La esperanza cristiana descansa en la fidelidad del Dios trino.", references: "2 Corintios 1:3-4; Mateo 28:20; Juan 15:26; Hechos 1:8"),
-    ],
-    conclusion: "La Escritura enseña que la Iglesia puede enfrentar oposición por causa de su fidelidad a Jesucristo, pero también establece cómo debe responder: con verdad, mansedumbre, prudencia, oración, amor a los enemigos y perseverancia. No todo conflicto es persecución, y el creyente debe examinar su conducta antes de atribuir a la fe cualquier consecuencia. La comunidad cristiana tiene la responsabilidad de acompañar a quienes sufren, proteger a los vulnerables y continuar anunciando el evangelio sin violencia ni coerción. El sufrimiento no debe buscarse ni romantizarse; cuando llega, la esperanza descansa en la presencia y fidelidad de Dios. El Padre consuela a sus hijos, el Hijo gobierna y acompaña a su Iglesia, y el Espíritu Santo fortalece su testimonio. Así, aun en circunstancias difíciles, la Iglesia está llamada a reflejar el carácter de Cristo y a permanecer firme en la verdad.",
-  ),
-
+  number: '78',
+  title: 'La persecución de la Iglesia: sufrimiento, fidelidad y testimonio cristiano en medio de la oposición',
+  subtitle: 'La Iglesia responde a la oposición con fidelidad a Cristo, amor, discernimiento y esperanza en la justicia de Dios.',
+  introduction:
+      'La persecución de la Iglesia aparece en las enseñanzas de Jesús y en la experiencia de las primeras comunidades cristianas. Los discípulos pueden enfrentar rechazo, amenazas, pérdida de oportunidades y sufrimiento por su fidelidad al evangelio. La Escritura no llama a buscar el sufrimiento ni a considerar toda crítica como persecución; enseña a discernir las causas de la oposición y a responder con verdad, amor y perseverancia. Cristo promete estar con los suyos y el Espíritu fortalece su testimonio. La Iglesia debe cuidar a quienes padecen, orar por sus perseguidores y mantener la esperanza en la justicia final de Dios.',
+  sections: [
+    StudySection(
+      title: '1. Jesús advirtió que sus discípulos enfrentarían oposición',
+      content:
+          'Jesús preparó a sus discípulos para la posibilidad de rechazo y persecución. Les explicó que el mundo podía odiarlos por causa de su relación con Él y que debían permanecer fieles. Esta advertencia no fue dada para producir miedo, sino para evitar que la oposición los sorprendiera y los apartara del evangelio. El discipulado implica seguir a Cristo aun cuando esa fidelidad tenga un costo. La Iglesia debe enseñar esta realidad con sobriedad y acompañar a quienes atraviesan situaciones difíciles.',
+      references: 'Juan 15:18-21; Mateo 10:16-23; Juan 16:1-4',
+    ),
+    StudySection(
+      title: '2. La persecución ocurre por causa de la fidelidad a Cristo',
+      content:
+          'El Nuevo Testamento relaciona la persecución con la identificación pública con Jesús y la proclamación de su evangelio. No toda consecuencia negativa de una decisión personal constituye persecución religiosa. Pedro distingue entre sufrir por hacer el bien y sufrir por una conducta incorrecta. La Iglesia debe examinar con honestidad las causas de cada conflicto y no utilizar el lenguaje de persecución para evitar correcciones legítimas. La fidelidad cristiana se demuestra mediante una conducta íntegra y una confesión clara de Cristo.',
+      references: 'Mateo 5:10-12; 1 Pedro 2:19-20; 1 Pedro 4:14-16',
+    ),
+    StudySection(
+      title: '3. La diferencia entre persecución y consecuencias de una mala conducta',
+      content:
+          'Pedro enseña que no hay honra en sufrir por ser ladrón, malhechor o entrometido, pero sí existe una forma de testimonio cuando alguien padece por hacer el bien. Esta distinción protege a la Iglesia del autoengaño y de la manipulación. Una persona no puede justificar acciones dañinas llamándolas persecución por su fe. El testimonio cristiano requiere honestidad, respeto a los demás y disposición a corregir errores. La oposición injusta debe enfrentarse con valentía, pero la responsabilidad personal no debe evadirse.',
+      references: '1 Pedro 2:19-23; 1 Pedro 4:15-16; Romanos 13:1-4',
+    ),
+    StudySection(
+      title: '4. La experiencia de persecución en la Iglesia apostólica',
+      content:
+          'Hechos relata amenazas y oposición contra los apóstoles cuando anunciaban la resurrección de Jesús. Las comunidades respondieron buscando a Dios en oración y pidiendo valentía para continuar proclamando la Palabra. La narración muestra que la Iglesia no dependía de la aprobación de las autoridades para confesar a Cristo, pero tampoco actuaba por venganza. Su respuesta estaba centrada en la misión y en la confianza en el Señor. Estos relatos ofrecen un modelo de fidelidad comunitaria en medio de la presión.',
+      references: 'Hechos 4:1-31; Hechos 5:17-42; Hechos 8:1-4',
+    ),
+    StudySection(
+      title: '5. El Espíritu Santo fortalece el testimonio',
+      content:
+          'Jesús prometió que el Espíritu Santo daría poder a sus discípulos para ser testigos. En Hechos, el Espíritu fortalece a la comunidad para hablar con valentía y permanecer fiel bajo oposición. Esta obra no elimina la responsabilidad humana ni garantiza que todo creyente experimente las mismas circunstancias. El Espíritu dirige a Cristo, produce carácter santo y capacita para anunciar la verdad. La valentía cristiana no consiste en agresividad, sino en hablar con fidelidad, respeto y confianza en Dios.',
+      references: 'Hechos 1:8; Hechos 4:29-31; Mateo 10:19-20',
+    ),
+    StudySection(
+      title: '6. Amar y orar por quienes persiguen',
+      content:
+          'Jesús ordena amar a los enemigos y orar por quienes persiguen a sus discípulos. Esta enseñanza distingue la respuesta cristiana de la venganza. Orar por quienes hacen mal no significa aprobar sus acciones, renunciar a la protección legítima ni impedir que se busque justicia. Significa rechazar el odio como principio rector y confiar el juicio final a Dios. La Iglesia debe proteger a las personas vulnerables y, al mismo tiempo, mantener una disposición de misericordia hacia quienes se oponen al evangelio.',
+      references: 'Mateo 5:43-48; Lucas 6:27-36; Romanos 12:14-21',
+    ),
+    StudySection(
+      title: '7. El sufrimiento no debe romantizarse',
+      content:
+          'La Biblia reconoce que la persecución produce dolor, cansancio y aflicción. Jesús lloró, Pablo expresó angustia y los salmos contienen lamentos sinceros. La esperanza cristiana no exige fingir que el sufrimiento es agradable ni prohíbe buscar ayuda. La Iglesia debe escuchar, acompañar y ofrecer apoyo práctico a quienes padecen. El gozo en medio de la prueba procede de la esperanza en Cristo, no de negar la realidad del daño. La fidelidad no requiere permanecer sin protección en situaciones de abuso.',
+      references: 'Juan 16:20-22; 2 Corintios 1:3-7; Romanos 12:15; 1 Pedro 1:6-7',
+    ),
+    StudySection(
+      title: '8. No se debe buscar la persecución ni provocarla innecesariamente',
+      content:
+          'El llamado a ser fiel no significa provocar conflictos para demostrar valentía o exponerse imprudentemente a un daño evitable. Jesús instruyó a sus discípulos a ser prudentes y sencillos, y Pablo utilizó medios legítimos para continuar su misión. La Iglesia debe hablar con claridad, actuar con sabiduría y evitar provocaciones inútiles. Cuando la fidelidad exige permanecer firmes, el creyente no debe negar a Cristo; cuando existe una vía legítima para proteger la vida y continuar el servicio, puede utilizarla sin vergüenza.',
+      references: 'Mateo 10:16; Hechos 9:23-25; Hechos 22:25-29',
+    ),
+    StudySection(
+      title: '9. La relación con las autoridades civiles',
+      content:
+          'La Escritura llama a respetar las autoridades y cumplir las responsabilidades civiles, pero también muestra que la obediencia a Dios tiene prioridad cuando una orden humana exige desobedecer al Señor. Los apóstoles explican que deben obedecer a Dios antes que a los hombres cuando se les prohíbe anunciar a Cristo. Esta enseñanza no autoriza la rebelión caprichosa ni la violencia; establece un límite moral frente a mandatos injustos. La respuesta cristiana debe ser firme, respetuosa y dispuesta a asumir las consecuencias de la fidelidad.',
+      references: 'Romanos 13:1-7; Hechos 4:18-20; Hechos 5:27-32; 1 Pedro 2:13-17',
+    ),
+    StudySection(
+      title: '10. La Iglesia debe sostener a quienes padecen',
+      content:
+          'La persecución no es solamente un asunto individual. Cuando un miembro sufre, toda la comunidad está llamada a mostrar solidaridad. Pablo agradece la ayuda de iglesias que participaron en sus necesidades y exhorta a compartir las cargas. El cuidado puede incluir oración, apoyo material, acompañamiento, defensa de la dignidad y atención a las familias afectadas. La Iglesia debe evitar dejar solos a quienes atraviesan oposición. La comunión cristiana se demuestra mediante acciones concretas y no solo mediante declaraciones de simpatía.',
+      references: '1 Corintios 12:26; Gálatas 6:2; Hebreos 13:3; Filipenses 4:14-18',
+    ),
+    StudySection(
+      title: '11. Las falsas acusaciones y el testimonio íntegro',
+      content:
+          'Jesús advirtió que sus discípulos podrían recibir acusaciones falsas. La respuesta cristiana debe mantener una conducta honesta para que las acusaciones no encuentren fundamento en prácticas corruptas. Pedro exhorta a conservar una buena conciencia y una conducta respetuosa, de modo que quienes calumnian sean confrontados por el testimonio de vida. Esto no significa que toda acusación será retirada ni que el creyente controle la opinión ajena. Significa que la Iglesia debe evitar dar motivos reales de reproche y responder a la falsedad con verdad.',
+      references: 'Mateo 5:11-12; 1 Pedro 3:14-17; Tito 2:7-8',
+    ),
+    StudySection(
+      title: '12. La perseverancia y la fidelidad hasta el fin',
+      content:
+          'El Nuevo Testamento exhorta a permanecer firmes en la fe y a no abandonar a Cristo por temor a la oposición. La perseverancia no es autosuficiencia ni una demostración de fuerza humana; depende de la gracia de Dios y se expresa en una confianza continua. Las iglesias deben animarse mutuamente, recordar las promesas y ayudar a quienes se sienten débiles. La fidelidad puede incluir buscar refugio, recibir apoyo y tomar decisiones prudentes. El objetivo es perseverar en Cristo, no demostrar resistencia sin necesidad.',
+      references: 'Mateo 24:13; Hebreos 10:32-39; Apocalipsis 2:10',
+    ),
+    StudySection(
+      title: '13. El testimonio de los mártires y el valor de la fidelidad',
+      content:
+          'La Escritura honra a quienes permanecieron fieles a Cristo aun cuando su testimonio les costó la vida. Apocalipsis presenta a los testigos como personas cuya fidelidad es conocida por Dios y cuya vindicación llegará. Este testimonio no debe convertirse en glorificación del sufrimiento ni en invitación a buscar la muerte. La enseñanza es que Cristo merece fidelidad por encima de cualquier presión y que Dios no olvida a quienes sufren por su nombre. La Iglesia debe honrar su memoria con sobriedad y cuidar a quienes siguen enfrentando oposición.',
+      references: 'Hechos 7:54-60; Apocalipsis 6:9-11; Apocalipsis 12:11',
+    ),
+    StudySection(
+      title: '14. La justicia final de Dios',
+      content:
+          'La esperanza cristiana afirma que Dios juzgará con rectitud y pondrá fin a la injusticia. Los creyentes no necesitan tomar venganza personal porque el Señor conoce lo ocurrido y actuará con justicia. Esta confianza no prohíbe denunciar delitos ni buscar protección mediante medios legítimos. Significa que la última palabra no pertenece a quienes persiguen, sino al Dios que resucitó a Jesucristo. La justicia final consuela a quienes han sido tratados injustamente y llama a todos a vivir con responsabilidad delante del Señor.',
+      references: 'Romanos 12:19; 2 Tesalonicenses 1:5-10; Apocalipsis 20:11-15',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación pastoral',
+      content:
+          'La persecución forma parte de la experiencia de la Iglesia en un mundo que puede rechazar el evangelio. La respuesta cristiana debe unir fidelidad a Cristo, conducta íntegra, amor a los enemigos, discernimiento y cuidado comunitario. No debe confundirse la persecución con las consecuencias de una mala conducta ni romantizarse el sufrimiento. La Iglesia debe proteger a los vulnerables, acompañar a quienes padecen y mantener la esperanza en la justicia de Dios. El testimonio se sostiene por el Espíritu Santo y mira hacia la victoria final de Jesucristo.',
+      references: 'Juan 15:18-21; Hechos 4:29-31; 1 Pedro 4:12-16; Apocalipsis 21:1-5',
+    ),
+  ],
+  conclusion:
+      'La persecución de la Iglesia es una realidad anunciada por Jesús y experimentada por los primeros creyentes. La Escritura llama a responder con fidelidad, verdad, amor y perseverancia, sin buscar el sufrimiento ni confundirlo con las consecuencias de una conducta incorrecta. El Espíritu fortalece el testimonio, la comunidad sostiene a quienes padecen y la esperanza descansa en la justicia final de Dios. La Iglesia debe proteger a los vulnerables, orar por quienes se oponen y continuar anunciando el evangelio hasta la venida de Cristo.',
+),
 
 Study(
     number: '79',
