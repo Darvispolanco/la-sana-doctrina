@@ -68,6 +68,26 @@ void main() {
       'salmos 4:1-8',
       'salmos 37:34-40',
     ]));
+    final baseSource = await rootBundle.loadString(
+      'assets/exegesis/passage_commentaries.json',
+    );
+    final base = jsonDecode(baseSource) as Map<String, dynamic>;
+    final merged = base['commentaries'] as Map<String, dynamic>;
+    merged.addAll(commentaries);
+    for (final reference in <String>[
+      'isaias 32:17',
+      'zacarias 8:16-19',
+      'ezequiel 37:26',
+      'isaias 26:3-4',
+      'salmos 4:8',
+      'salmos 37:37',
+    ]) {
+      expect(
+        findCuratedCommentaryForReference(merged, reference),
+        isNotNull,
+        reason: 'La referencia del Estudio 68 debe resolver un comentario.',
+      );
+    }
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
       expect(commentary['sections'], hasLength(9));
