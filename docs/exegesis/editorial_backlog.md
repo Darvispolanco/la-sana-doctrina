@@ -344,3 +344,14 @@ No se modificaron Estudios, Defensa, Evaluaciones ni Diccionario. No se fusionó
 - Se integró el addendum en la lista de recursos permitidos y fallback de `ContentUpdateService`, en el publicador de contenido y en el auditor de cobertura. Se añadió una prueba estructural de las tres fichas.
 - Estado editorial del Estudio 101: **PENDIENTE**. Los tres pasajes añadidos no resuelven el rango Job 4–27 ni certifican la cobertura de todas las referencias del estudio. Próximo paso: reconstruir el inventario de Job 4–27 desde el auditor, dividirlo por intervenciones y verificar cada unidad contra RV1909 antes de redactar el siguiente lote.
 - No se modificaron los archivos fuente de Estudios ni Defensa. No se publica ni se declara publicado un parche Shorebird o APK/AAB en este registro.
+
+
+## Continuidad — Estudio 101, cierre del diálogo de Job (18 de diciembre de 2026)
+
+- Se inspeccionó el Estudio 101 en `lib/study_data.dart`: contiene una sección que cita Job 4–27; no se modificó el archivo fuente.
+- Se completó la cobertura exegética de ese intervalo en `assets/exegesis/study_101_addendum.json` con tres unidades literarias no solapadas: Job 4:1–14:22 (primer ciclo dialogal), Job 15:1–21:34 (segundo ciclo) y Job 22:1–27:23 (tercer ciclo, cuya asimetría textual se conserva).
+- Cada unidad incluye los nueve apartados editoriales, referencias relacionadas y bibliografía identificable de Clines, Habel, Newsom y Hartley. Las voces de los amigos se atribuyen a sus personajes y no se presentan automáticamente como la conclusión narrativa del libro.
+- Se amplió `test/exegesis_corpus_test.dart` para exigir las tres claves adicionales y validar estructura, extensión de secciones y bibliografía.
+- La carga remota, el fallback local, el publicador y el auditor ya reconocían `study_101_addendum.json`; no fue necesario modificar código de la aplicación ni archivos fuente de Estudios o Defensa.
+- Estado: **CONTENIDO EXEGÉTICO COMPLETADO; PUBLICACIÓN PENDIENTE**. El commit que integra el contenido es `4819c8029634371366b16924855b84035253529f`; se requiere CI exitoso y confirmación del paso Shorebird antes de cerrar editorialmente el Estudio 101.
+- No se fusionó el PR ni se generó APK/AAB.
