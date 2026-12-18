@@ -1048,6 +1048,21 @@ void main() {
     }
   });
 
+  test('la unidad pendiente del Estudio 95 tiene exégesis completa', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_095_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    expect(commentaries.keys, contains('exodo 40:1-38'));
+    final commentary = commentaries['exodo 40:1-38'] as Map<String, dynamic>;
+    expect(commentary['sections'], hasLength(9));
+    expect(commentary['bibliography'], isNotEmpty);
+    for (final section in commentary['sections'] as List<dynamic>) {
+      expect(section[1].toString().trim().length, greaterThan(120));
+    }
+  });
+
   test('el corpus exegético contiene comentarios completos y documentados', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/passage_commentaries.json',
@@ -1081,6 +1096,7 @@ void main() {
       'assets/exegesis/study_091_addendum.json',
       'assets/exegesis/study_093_addendum.json',
       'assets/exegesis/study_094_addendum.json',
+      'assets/exegesis/study_095_addendum.json',
     ]) {
       final segmentSource = await rootBundle.loadString(asset);
       final segment = jsonDecode(segmentSource) as Map<String, dynamic>;
