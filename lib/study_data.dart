@@ -17506,65 +17506,108 @@ Study(
 ),
 
 Study(
-    number: '84',
-    title: "La evangelización cristiana: el anuncio del evangelio, el llamado al arrepentimiento y el testimonio de la Iglesia",
-    subtitle: 'El mandato de anunciar a Jesucristo, llamar a la fe y formar discípulos con fidelidad y compasión.',
-    introduction: "La evangelización es el anuncio de las buenas noticias de Dios acerca de Jesucristo. La Iglesia proclama que el Hijo vino, murió por los pecados, resucitó y reina; por medio de Él se ofrece reconciliación con Dios y se llama a todas las personas al arrepentimiento y a la fe.\n\nLa misión cristiana no consiste en imponer una cultura, manipular emociones, prometer prosperidad ni aumentar cifras institucionales. Consiste en comunicar fielmente el evangelio, vivir de manera coherente con él, escuchar con respeto y acompañar a quienes comienzan a seguir a Cristo. La proclamación debe estar unida al discipulado, la comunión de la Iglesia y el servicio al prójimo.\n\nEste estudio examina el fundamento bíblico de la evangelización, su contenido, sus formas de comunicación, la obra del Dios trino, la responsabilidad del mensajero y el alcance mundial de la misión.",
-    sections: [
-      StudySection(title: "1. El significado bíblico de evangelizar", content: "Evangelizar es anunciar buenas noticias. En el Nuevo Testamento el centro del anuncio es Jesucristo: su identidad, su muerte, su resurrección y el llamado a responder con fe.", references: "Marcos 1:14-15; 1 Corintios 15:1-4"),
-      StudySection(title: "2. El reino de Dios como contenido del anuncio", content: "Jesús anunció que el reino de Dios se había acercado. La Iglesia proclama el gobierno salvador de Dios inaugurado en Cristo y espera su manifestación plena.", references: "Marcos 1:14-15; Lucas 8:1"),
-      StudySection(title: "3. Jesucristo como centro del mensaje", content: "La proclamación cristiana no puede separarse de la persona y obra del Hijo. Un mensaje de espiritualidad que omite a Cristo no comunica el evangelio apostólico en su centro.", references: "Hechos 4:10-12; 1 Corintios 2:1-2"),
-      StudySection(title: "4. La cruz en la proclamación", content: "La muerte de Cristo no es un detalle secundario: es el sacrificio redentor anunciado por los apóstoles. La evangelización explica su significado sin convertirlo en una fórmula vacía.", references: "1 Corintios 1:18-24; 1 Pedro 2:24"),
-      StudySection(title: "5. La resurrección como fundamento de esperanza", content: "El anuncio apostólico afirma que Jesús resucitó. La resurrección confirma la victoria de Cristo y sostiene la esperanza y la fe de la Iglesia.", references: "1 Corintios 15:3-8,17-20; Hechos 2:24"),
-      StudySection(title: "6. La realidad del pecado", content: "El evangelio explica por qué necesitamos reconciliación con Dios: todos han pecado y no pueden justificarse por sus propios méritos. Esta verdad debe comunicarse sin humillar ni manipular.", references: "Romanos 3:9-23; Efesios 2:1-5"),
-      StudySection(title: "7. El llamado al arrepentimiento", content: "Arrepentirse implica reconocer el pecado y volverse a Dios. No es solo remordimiento ni una promesa de perfección inmediata, sino una respuesta sincera que produce frutos coherentes.", references: "Marcos 1:15; Hechos 3:19; 2 Corintios 7:10"),
-      StudySection(title: "8. La fe en Jesucristo", content: "La respuesta al evangelio incluye confiar en la persona y obra de Cristo. La fe no es mera aceptación intelectual, sino confianza que recibe la promesa de Dios y conduce al seguimiento.", references: "Juan 3:16-18; Hechos 16:30-31"),
-      StudySection(title: "9. La salvación como regalo de gracia", content: "La salvación no se compra con obras, donaciones ni adhesión institucional. La Iglesia debe anunciar que Dios salva por gracia y que las buenas obras son fruto, no precio, de esa salvación.", references: "Efesios 2:8-10; Tito 3:4-7"),
-      StudySection(title: "10. La invitación a todas las personas", content: "El mensaje debe anunciarse sin discriminación por origen, condición económica o pasado. La invitación del evangelio alcanza a personas de todas las naciones.", references: "Mateo 28:18-20; Hechos 17:30-31"),
-      StudySection(title: "11. La comisión de Jesucristo", content: "Jesús envió a sus discípulos a hacer discípulos de todas las naciones. La misión incluye proclamar, bautizar y enseñar a obedecer lo que Él mandó.", references: "Mateo 28:18-20; Juan 20:21"),
-      StudySection(title: "12. El poder del Espíritu Santo para testificar", content: "El Espíritu capacita a los creyentes para dar testimonio de Cristo. La misión requiere valentía y dependencia de Dios, sin usar la espiritualidad como excusa para la pasividad.", references: "Juan 15:26-27; Hechos 1:8"),
-      StudySection(title: "13. El propósito del Padre en la misión", content: "El Padre envió al Hijo por amor y llama a las personas a la vida en Cristo. La misión nace de la iniciativa salvadora de Dios, no de la ambición de una organización.", references: "Juan 3:16-17; Juan 6:44"),
-      StudySection(title: "14. La obra misionera del Hijo", content: "Jesús vino a buscar y salvar lo que se había perdido y entregó su vida en rescate. La Iglesia anuncia su obra suficiente y su autoridad, sin sustituirlo por líderes humanos.", references: "Marcos 10:45; Lucas 19:10"),
-      StudySection(title: "15. La obra trinitaria en la evangelización", content: "El Padre envía, el Hijo realiza la redención y comisiona a sus discípulos, y el Espíritu capacita el testimonio. Es la obra armoniosa del único Dios en la salvación.", references: "Mateo 28:19-20; Hechos 1:8; 1 Pedro 1:2"),
-      StudySection(title: "16. El modelo de la predicación apostólica", content: "Los apóstoles anunciaron a Jesús desde las Escrituras, explicaron su muerte y resurrección y llamaron a responder. Su ejemplo une fidelidad al mensaje y atención a la audiencia.", references: "Hechos 2:14-41; Hechos 13:16-41"),
-      StudySection(title: "17. La conversación evangelística personal", content: "El encuentro personal permite escuchar preguntas y explicar el evangelio con claridad. Como Felipe con el funcionario etíope, el creyente puede partir de las inquietudes reales de quien escucha.", references: "Hechos 8:26-35; Colosenses 4:5-6"),
-      StudySection(title: "18. La proclamación en espacios públicos", content: "La proclamación pública permite comunicar el mensaje a muchas personas. Debe realizarse con respeto, claridad y prudencia, sin intimidación ni interrupciones abusivas.", references: "Hechos 2:14-36; Hechos 17:16-17"),
-      StudySection(title: "19. El testimonio dentro de la familia", content: "Compartir la fe en el hogar requiere paciencia, coherencia y amor. La enseñanza cotidiana puede hablar de Dios, pero nadie debe ser controlado o amenazado para producir una respuesta religiosa.", references: "Deuteronomio 6:6-9; Marcos 5:19"),
-      StudySection(title: "20. La misión entre culturas y pueblos", content: "El evangelio se dirige a todas las naciones. El mensajero debe escuchar y comprender el contexto, evitando confundir costumbres propias con requisitos bíblicos.", references: "Hechos 10:34-35; 1 Corintios 9:19-23"),
-      StudySection(title: "21. La claridad para distintas audiencias", content: "La comunicación debe explicar términos y evitar lenguaje innecesariamente técnico. Adaptar la forma de hablar ayuda a comprender, pero no autoriza a cambiar el contenido del evangelio.", references: "Hechos 17:22-23; 1 Corintios 14:8-9"),
-      StudySection(title: "22. La compasión por quienes escuchan", content: "Las personas no son cifras ni objetivos. La compasión de Jesús enseña a escuchar, respetar la dignidad humana y comunicar la verdad sin desprecio.", references: "Mateo 9:35-38; Marcos 6:34"),
-      StudySection(title: "23. La coherencia de la conducta cristiana", content: "La conducta puede confirmar o desacreditar el anuncio. La integridad y el amor no reemplazan la predicación, pero muestran el fruto de una vida transformada por Cristo.", references: "Mateo 5:14-16; 1 Pedro 2:12"),
-      StudySection(title: "24. La defensa razonada de la esperanza", content: "El creyente puede explicar las razones de su esperanza con mansedumbre. La apologética sirve al testimonio, pero no debe convertirse en competencia para humillar.", references: "Hechos 17:16-34; 1 Pedro 3:15-16"),
-      StudySection(title: "25. La escucha de objeciones y preguntas", content: "Las preguntas deben escucharse antes de responder. Algunas nacen de dudas intelectuales y otras de experiencias dolorosas; una respuesta fiel reconoce límites y evita caricaturizar al interlocutor.", references: "Proverbios 18:13; Colosenses 4:6"),
-      StudySection(title: "26. La verdad y la honestidad del mensaje", content: "No se deben prometer riqueza, ausencia de problemas ni resultados que Dios no ha garantizado. El evangelio debe comunicarse sin engaño, exageración ni manipulación.", references: "2 Corintios 4:1-2; 1 Tesalonicenses 2:3-5"),
-      StudySection(title: "27. La libertad de quien escucha", content: "La Iglesia presenta la verdad y llama a responder, pero no debe manipular mediante amenazas humanas o presión emocional. La respuesta debe ser responsable delante de Dios.", references: "Hechos 17:32-34; Filemón 8-9"),
-      StudySection(title: "28. La paciencia en la evangelización", content: "No todos comprenden ni responden al mismo tiempo. El creyente anuncia y persevera, dejando a Dios el crecimiento y evitando controlar los resultados.", references: "Marcos 4:26-29; 1 Corintios 3:5-7"),
-      StudySection(title: "29. La oración por oportunidades y valentía", content: "La Iglesia ora para que Dios abra puertas y dé valor para hablar claramente. La oración sostiene la misión y reconoce la dependencia de la gracia divina.", references: "Colosenses 4:2-4; Efesios 6:18-20"),
-      StudySection(title: "30. La preparación de quienes anuncian", content: "La formación incluye conocimiento bíblico, carácter, capacidad de escuchar y disposición para servir. No basta dominar técnicas de persuasión; el mensajero debe comprender el evangelio.", references: "2 Timoteo 2:2; Tito 2:1-8"),
-      StudySection(title: "31. El discipulado después de recibir el mensaje", content: "La misión no termina con una profesión inicial de fe. Jesús mandó formar discípulos que aprendan a obedecer; el acompañamiento ayuda a crecer y perseverar.", references: "Mateo 28:19-20; Colosenses 1:28"),
-      StudySection(title: "32. La comunión de la iglesia local", content: "La fe cristiana no está diseñada como aislamiento. Los nuevos creyentes necesitan enseñanza, comunión, oración y servicio dentro de una comunidad responsable.", references: "Hechos 2:41-47; Hebreos 10:24-25"),
-      StudySection(title: "33. El bautismo como confesión pública", content: "El bautismo acompaña la incorporación del discípulo a la comunidad cristiana y expresa su identificación con Cristo. No debe sustituir la fe ni utilizarse como herramienta de presión.", references: "Mateo 28:19; Romanos 6:3-4"),
-      StudySection(title: "34. La misericordia como expresión de la misión", content: "La Iglesia anuncia y sirve al prójimo. Las obras de misericordia no compran salvación ni reemplazan el evangelio, pero expresan el amor recibido en Cristo.", references: "Mateo 5:16; Gálatas 6:9-10"),
-      StudySection(title: "35. La justicia como parte del testimonio", content: "No se puede anunciar reconciliación mientras se tolera deliberadamente la explotación y la corrupción. La vida cristiana debe reflejar justicia y cuidado del prójimo.", references: "Miqueas 6:8; Santiago 2:1-9"),
-      StudySection(title: "36. La evangelización sin favoritismo", content: "El evangelio no autoriza despreciar por procedencia, riqueza o pasado. La Iglesia debe anunciar con igual dignidad a todas las personas.", references: "Hechos 10:34-35; Santiago 2:1-4"),
-      StudySection(title: "37. La protección de personas vulnerables", content: "La actividad evangelística debe proteger la dignidad y seguridad de quienes participan. Nunca debe utilizarse la religión para obtener favores, dinero, silencio o acceso indebido.", references: "Mateo 18:5-6; 1 Tesalonicenses 2:7-8"),
-      StudySection(title: "38. La integridad económica de la misión", content: "El evangelio no es un negocio. El apoyo legítimo a quienes sirven requiere transparencia y nunca debe manipularse la fe para enriquecerse o vender bendiciones.", references: "Mateo 10:8; Hechos 20:33-35; 2 Corintios 8:20-21"),
-      StudySection(title: "39. La cooperación entre congregaciones", content: "La cooperación misionera requiere respeto, verdad y acuerdos claros. Las diferencias secundarias no deben destruir el trabajo común, pero tampoco se deben ocultar desacuerdos esenciales.", references: "Juan 17:20-23; Filipenses 1:15-18"),
-      StudySection(title: "40. La oposición y la respuesta cristiana", content: "La oposición no justifica violencia ni venganza. Los creyentes perseveran, hablan con mansedumbre y actúan con prudencia, aun cuando no todos acepten el mensaje.", references: "Mateo 5:11-12; 1 Pedro 3:14-16"),
-      StudySection(title: "41. La prudencia del mensajero", content: "El celo debe acompañarse de sabiduría. Hay momentos para hablar, escuchar, retirarse o buscar ayuda; la prudencia protege al mensajero y a quienes reciben el mensaje.", references: "Mateo 10:16,23; Colosenses 4:5-6"),
-      StudySection(title: "42. La contextualización sin cambiar el evangelio", content: "Pablo adaptó su acercamiento a distintas audiencias sin abandonar la fidelidad a Cristo. La contextualización cambia formas de comunicación, no el contenido esencial de la cruz y la resurrección.", references: "1 Corintios 9:19-23; Gálatas 1:8-9"),
-      StudySection(title: "43. El discernimiento ante falsos evangelios", content: "Deben rechazarse mensajes que sustituyen a Cristo por prosperidad garantizada, méritos humanos o líderes incuestionables. El evangelio apostólico no puede modificarse para ganar popularidad.", references: "Gálatas 1:6-9; Colosenses 2:8"),
-      StudySection(title: "44. La esperanza en medio del sufrimiento", content: "El evangelio ofrece esperanza, pero no promete que toda dificultad desaparecerá de inmediato. El mensajero debe escuchar con compasión y anunciar con honestidad la esperanza en Cristo.", references: "Romanos 8:18-25; 2 Corintios 1:3-7"),
-      StudySection(title: "45. La perseverancia sin medir solo cifras", content: "La fidelidad no se mide únicamente por resultados visibles. El creyente anuncia y sirve, confiando en Dios y evitando la competencia, la manipulación y el desaliento.", references: "Isaías 55:10-11; Gálatas 6:9"),
-      StudySection(title: "46. La responsabilidad misionera de la congregación", content: "La misión pertenece a toda la comunidad mediante oración, formación, hospitalidad, servicio y proclamación. No es tarea exclusiva de una persona ni un evento aislado.", references: "Hechos 13:1-3; 1 Pedro 2:9"),
-      StudySection(title: "47. El alcance mundial del evangelio", content: "La Iglesia debe mantener una visión que supere su localidad y apoyar la proclamación entre los pueblos. La diversidad de naciones forma parte del propósito redentor de Dios.", references: "Mateo 24:14; Apocalipsis 7:9-10"),
-      StudySection(title: "48. La esperanza de la consumación de la misión", content: "La misión continuará hasta el cumplimiento del propósito de Dios. La esperanza futura impulsa la fidelidad presente y recuerda que la historia está bajo el señorío de Cristo.", references: "Mateo 24:14; Apocalipsis 5:9-10"),
-      StudySection(title: "49. La evangelización como amor al prójimo", content: "Anunciar a Cristo comparte la noticia de la reconciliación. El amor no obliga ni manipula: busca el bien del otro y comunica la verdad con paciencia.", references: "Mateo 22:37-39; Romanos 10:13-15"),
-      StudySection(title: "50. El testimonio cotidiano de cada creyente", content: "Cada cristiano puede dar razón de su esperanza según sus capacidades y oportunidades. Todos están llamados a vivir con coherencia y hablar con verdad cuando corresponda.", references: "1 Pedro 3:15-16; Colosenses 4:6"),
-    ],
-    conclusion: "La evangelización cristiana anuncia a Jesucristo crucificado y resucitado, llama al arrepentimiento y a la fe, y conduce a formar discípulos que aprenden a obedecer al Señor. Su fundamento está en la autoridad de Cristo y en la obra del único Dios: el Padre envía y llama, el Hijo realiza la redención y comisiona a su Iglesia, y el Espíritu Santo capacita el testimonio.\n\nLa fidelidad evangelística exige comunicar el mensaje completo sin manipulación, discriminación, engaño ni intereses económicos. También demanda escuchar, responder con mansedumbre, proteger a las personas vulnerables, servir al prójimo y acompañar a quienes reciben el evangelio.\n\nLa Iglesia debe perseverar en la misión, formar a sus miembros, colaborar con prudencia y mirar hacia todas las naciones, confiando en que Dios da el crecimiento. El propósito final no es la fama del mensajero ni el prestigio de una institución, sino que las personas conozcan a Jesucristo y glorifiquen a Dios.",
-  ),
-  Study(
+  number: '84',
+  title: 'La evangelización cristiana: el anuncio del evangelio, el llamado al arrepentimiento y el testimonio de la Iglesia',
+  subtitle: 'La Iglesia anuncia a Jesucristo crucificado y resucitado, dependiendo del Espíritu Santo y llamando a todas las personas a la fe.',
+  introduction:
+      'La evangelización es la proclamación de las buenas noticias de Dios acerca de Jesucristo y de la salvación que Él ofrece por gracia. Su contenido no es una espiritualidad genérica ni un mensaje de prosperidad, sino la identidad del Hijo, su muerte por los pecadores, su resurrección y su señorío. El anuncio llama al arrepentimiento y a la fe, y conduce al discipulado dentro de la comunidad cristiana. La Iglesia evangeliza con palabras y obras coherentes, dependiendo del poder del Espíritu Santo y respetando la dignidad de quienes escuchan. Este estudio examina el contenido del evangelio, el llamado a responder, la misión de la Iglesia, la contextualización, la apologética y el testimonio perseverante.',
+  sections: [
+    StudySection(
+      title: '1. El significado bíblico de evangelizar',
+      content:
+          'Evangelizar significa anunciar buenas noticias. En el Nuevo Testamento, el centro de ese anuncio es Jesucristo: quién es, qué hizo mediante su muerte y resurrección y qué significa su señorío para la humanidad. La evangelización no se reduce a invitar a una actividad religiosa, transmitir valores generales o prometer bienestar material. Proclama la acción salvadora de Dios y llama a responder con arrepentimiento y fe. La Iglesia debe mantener ese contenido central y no sustituirlo por mensajes diseñados únicamente para agradar a la audiencia.',
+      references: 'Marcos 1:14-15; Romanos 1:1-4; 1 Corintios 15:1-4',
+    ),
+    StudySection(
+      title: '2. El reino de Dios como contenido del anuncio',
+      content:
+          'Jesús anunció que el reino de Dios se había acercado y llamó a las personas a arrepentirse y creer en el evangelio. El reino expresa el gobierno salvador de Dios que irrumpe en la historia mediante la persona y obra del Hijo. La evangelización anuncia tanto la gracia presente como la esperanza de la consumación futura. No debe confundirse el reino con un proyecto político o con la promesa de éxito económico. La Iglesia proclama el señorío de Cristo y llama a vivir bajo la voluntad del Padre.',
+      references: 'Marcos 1:14-15; Lucas 4:16-21; Mateo 6:9-10',
+    ),
+    StudySection(
+      title: '3. Jesucristo es el centro del mensaje',
+      content:
+          'La proclamación cristiana no puede separarse de la persona del Hijo. Los apóstoles anunciaron que Jesús es el Mesías, el Señor y el Salvador resucitado. Un mensaje que habla de espiritualidad pero omite a Cristo no comunica el evangelio apostólico. La evangelización debe presentar su identidad divina, su verdadera humanidad, su obediencia al Padre y su obra redentora. El Espíritu Santo glorifica al Hijo y conduce a las personas a reconocerlo, por lo que la misión cristiana debe mantenerlo en el centro.',
+      references: 'Hechos 2:22-36; Juan 1:1-14; Juan 16:13-14; Colosenses 1:15-20',
+    ),
+    StudySection(
+      title: '4. La cruz y el perdón de los pecados',
+      content:
+          'La muerte de Cristo es parte esencial del evangelio. Pablo recuerda que Jesús murió por nuestros pecados conforme a las Escrituras y que su entrega no fue una tragedia sin propósito. La cruz manifiesta la gravedad del pecado, la justicia de Dios y su amor hacia los pecadores. Evangelizar exige explicar por qué la humanidad necesita reconciliación y cómo Dios la concede por medio del Hijo. No basta con presentar a Jesús como ejemplo moral; debe anunciarse su sacrificio redentor y el perdón que se recibe por gracia.',
+      references: 'Isaías 53:4-12; Romanos 3:21-26; 1 Corintios 15:3; 1 Pedro 2:24',
+    ),
+    StudySection(
+      title: '5. La resurrección como fundamento de la esperanza',
+      content:
+          'El anuncio apostólico afirma que Jesús resucitó al tercer día y fue visto por testigos. La resurrección confirma la identidad del Hijo, la eficacia de su obra y la esperanza de la vida futura. Sin ella, la proclamación cristiana quedaría vacía, como Pablo explica en 1 Corintios 15. Evangelizar no es invitar a seguir a un maestro muerto, sino anunciar al Señor vivo que reina y volverá. La Iglesia debe presentar la resurrección como una afirmación central del testimonio cristiano y no como un detalle opcional.',
+      references: 'Lucas 24:1-12; Hechos 2:32-36; 1 Corintios 15:12-20',
+    ),
+    StudySection(
+      title: '6. El llamado al arrepentimiento y a la fe',
+      content:
+          'La respuesta al evangelio incluye arrepentimiento y fe. Arrepentirse significa reconocer el pecado y volverse a Dios; creer significa confiar en Jesucristo y recibir el mensaje acerca de Él. No son méritos que compren la salvación, sino la respuesta que la gracia produce mediante la proclamación. La evangelización no debe limitarse a provocar una emoción momentánea ni a obtener una decisión sin comprensión. Debe explicar el contenido del evangelio e invitar a una respuesta consciente que se manifieste en una vida nueva.',
+      references: 'Marcos 1:15; Hechos 2:37-41; Hechos 20:20-21; Efesios 2:8-10',
+    ),
+    StudySection(
+      title: '7. La salvación es por gracia, no por coerción',
+      content:
+          'La salvación procede de la gracia de Dios y no puede producirse mediante presión psicológica, amenazas humanas o manipulación emocional. La Iglesia debe presentar con claridad la seriedad del pecado y la urgencia del evangelio, pero respetando la dignidad de quienes escuchan. La fe no puede imponerse por fuerza. Pablo describe su ministerio como una proclamación de la verdad delante de Dios y de la conciencia humana. La evangelización fiel confía en la obra del Espíritu y rechaza métodos que utilizan el miedo o la vergüenza para controlar a las personas.',
+      references: 'Efesios 2:8-10; 2 Corintios 4:1-6; 1 Pedro 3:15-16',
+    ),
+    StudySection(
+      title: '8. El Espíritu Santo capacita para el testimonio',
+      content:
+          'Jesús prometió que el Espíritu Santo daría poder a sus discípulos para ser testigos hasta lo último de la tierra. La misión no depende únicamente de la elocuencia, la estrategia o los recursos humanos. El Espíritu convence de pecado, da testimonio de Cristo y fortalece a la Iglesia para anunciar la verdad. Esta dependencia no elimina la preparación ni el trabajo responsable; enseña que el resultado espiritual pertenece a Dios. La Iglesia debe orar, estudiar, servir y proclamar con confianza en la obra del Espíritu.',
+      references: 'Hechos 1:8; Juan 15:26-27; Juan 16:8-11; 1 Corintios 2:1-5',
+    ),
+    StudySection(
+      title: '9. La Iglesia como comunidad evangelizadora',
+      content:
+          'La evangelización es una responsabilidad de toda la Iglesia y no solamente de quienes ocupan un cargo público. Cada creyente puede dar testimonio mediante sus palabras, conducta y servicio, mientras la congregación organiza y sostiene la misión común. La comunidad debe formar discípulos, enseñar las Escrituras y acompañar a quienes reciben el evangelio. La misión no termina con una primera respuesta; continúa en la incorporación a la vida de la Iglesia y en el crecimiento hacia la madurez en Cristo.',
+      references: 'Mateo 28:18-20; Hechos 2:41-47; Efesios 4:11-16',
+    ),
+    StudySection(
+      title: '10. Palabras y obras coherentes con el evangelio',
+      content:
+          'La proclamación verbal debe acompañarse de una conducta que refleje el carácter de Cristo. Jesús enseñó que las buenas obras pueden conducir a otros a glorificar al Padre, y Santiago advierte contra una fe que no responde a las necesidades reales. Las obras no sustituyen el anuncio de la cruz ni compran la salvación, pero dan testimonio de la transformación que produce el evangelio. La Iglesia debe servir con justicia, misericordia y honestidad, evitando utilizar la ayuda material como condición para obtener una decisión religiosa.',
+      references: 'Mateo 5:14-16; Santiago 2:14-17; 1 Juan 3:16-18',
+    ),
+    StudySection(
+      title: '11. Contextualizar sin alterar el mensaje',
+      content:
+          'Pablo muestra disposición para comprender a distintos grupos y comunicar el evangelio de manera que puedan escucharlo, sin abandonar la ley de Cristo. La contextualización considera idioma, cultura, preguntas y circunstancias de la audiencia. No significa modificar el contenido para evitar toda confrontación ni aceptar prácticas contrarias a la Escritura. La Iglesia debe comunicar con claridad y sensibilidad, distinguiendo el mensaje inmutable de las formas culturales que pueden variar. La fidelidad y la comprensión deben mantenerse juntas.',
+      references: '1 Corintios 9:19-23; Hechos 17:22-31; Colosenses 4:5-6',
+    ),
+    StudySection(
+      title: '12. La apologética y la respuesta a las preguntas',
+      content:
+          'La evangelización puede incluir respuestas razonadas a objeciones y preguntas acerca de la fe. Pedro llama a estar preparados para presentar defensa de la esperanza con mansedumbre y reverencia. La apologética no debe convertirse en una competencia para humillar al interlocutor; su propósito es explicar la verdad y quitar obstáculos intelectuales cuando sea posible. La Iglesia debe reconocer los límites de su conocimiento, estudiar con honestidad y evitar argumentos falsos. La defensa cristiana debe reflejar el carácter de Cristo y permanecer subordinada al evangelio.',
+      references: '1 Pedro 3:15-16; Hechos 17:16-34; 2 Corintios 10:3-5',
+    ),
+    StudySection(
+      title: '13. La evangelización en medio de oposición',
+      content:
+          'La proclamación puede enfrentar rechazo, burlas o persecución. Jesús preparó a sus discípulos para esa posibilidad y les enseñó a responder con fidelidad. La Iglesia no debe medir el éxito exclusivamente por el número de respuestas inmediatas ni abandonar el mensaje para conseguir aceptación. Tampoco debe provocar conflictos innecesarios. La perseverancia requiere oración, apoyo comunitario y una conducta respetuosa. El resultado pertenece a Dios, y la responsabilidad del mensajero es anunciar fielmente a Cristo.',
+      references: 'Mateo 10:16-23; Hechos 4:29-31; 2 Timoteo 4:1-5',
+    ),
+    StudySection(
+      title: '14. La evangelización y la misión a todas las naciones',
+      content:
+          'La comisión de Jesús dirige la misión hacia todas las naciones. El evangelio no pertenece a una sola cultura, idioma o grupo étnico. La Iglesia está llamada a cruzar fronteras, traducir las Escrituras, formar comunidades y enseñar a guardar los mandamientos de Cristo. La misión mundial debe respetar a las personas y rechazar la coerción, el desprecio cultural y la explotación. La visión de Apocalipsis presenta una multitud de toda nación y lengua adorando al Cordero, mostrando el alcance universal de la redención.',
+      references: 'Mateo 28:18-20; Hechos 1:8; Apocalipsis 7:9-10',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación',
+      content:
+          'La evangelización anuncia a Jesucristo crucificado y resucitado, llama al arrepentimiento y a la fe y conduce al discipulado. La Iglesia depende del Espíritu Santo, comunica el mensaje con claridad y acompaña la proclamación con una vida de justicia, misericordia y servicio. Debe contextualizar sin alterar el evangelio, responder preguntas con mansedumbre y perseverar ante la oposición. La misión no busca prestigio ni manipula decisiones; procura que personas de todas las naciones conozcan al Hijo, reciban la gracia del Padre y vivan por el Espíritu.',
+      references: 'Mateo 28:18-20; Hechos 1:8; 1 Corintios 15:1-4; 1 Pedro 3:15-16',
+    ),
+  ],
+  conclusion:
+      'La evangelización cristiana es el anuncio de las buenas noticias de Jesucristo, su muerte redentora y su resurrección. Llama al arrepentimiento y a la fe, y conduce al discipulado dentro de la Iglesia. El Espíritu Santo capacita el testimonio y el Padre reúne un pueblo por medio del Hijo. La proclamación debe acompañarse de una conducta coherente, contextualizarse sin alterar el mensaje y responder a las preguntas con mansedumbre. La Iglesia persevera en la misión sin coerción ni sensacionalismo, confiando en que Dios salva por gracia.',
+),
+
+Study(
     number: '85',
     title: "El discipulado cristiano: seguir, aprender y obedecer a Jesucristo",
     subtitle: 'La formación integral de quienes responden al llamado de Jesús y viven bajo su señorío.',
