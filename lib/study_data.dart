@@ -17710,47 +17710,108 @@ Study(
 ),
 
 Study(
-    number: '86',
-    title: "La iluminación del Espíritu Santo: comprensión, recepción y aplicación de las Escrituras",
-    subtitle: 'La obra del Espíritu Santo para comprender, recibir y vivir conforme a la verdad revelada en la Palabra de Dios.',
-    introduction: "La inspiración de las Escrituras, estudiada anteriormente, trata de la obra divina por la que la Palabra fue comunicada mediante autores humanos. Este estudio aborda una cuestión relacionada, pero distinta: cómo el Espíritu Santo ayuda a las personas a comprender y recibir esa Palabra. La Biblia enseña que el ser humano necesita la acción de Dios para discernir las verdades espirituales, y también manda leer, examinar, comparar y obedecer las Escrituras con responsabilidad.\\n\\nLa iluminación no convierte las impresiones privadas en nueva revelación normativa, no reemplaza el estudio cuidadoso y no concede infalibilidad a ningún intérprete. El Espíritu glorifica a Jesucristo, conduce a la verdad y aplica la Palabra al corazón. Desde una perspectiva trinitaria, veremos la obra del Padre que concede sabiduría, del Hijo que revela al Padre y del Espíritu Santo que enseña y transforma, sin confundir sus personas ni dividir la esencia del único Dios.",
-    sections: [
-      StudySection(title: "1. La diferencia entre inspiración e iluminación", content: "La inspiración se refiere a la obra por la que Dios guio a los autores humanos para comunicar su Palabra. La iluminación describe la obra del Espíritu Santo al ayudar a los lectores a comprender y recibir correctamente esa Palabra. Son doctrinas relacionadas, pero no idénticas.", references: "2 Ti 3:16; 2 P 1:20-21; 1 Co 2:12-14"),
-      StudySection(title: "2. La Palabra inspirada sigue siendo la autoridad", content: "La iluminación no añade nuevos libros a la Biblia ni convierte las impresiones personales en Escritura. El Espíritu ayuda a comprender el texto que Dios ya ha dado; por eso, toda enseñanza debe someterse a la autoridad bíblica.", references: "2 Ti 3:16-17; Sal 119:160"),
-      StudySection(title: "3. El Espíritu Santo es el maestro divino", content: "Jesús prometió que el Espíritu enseñaría y recordaría a sus discípulos lo que Él había dicho. Esta promesa se relaciona de manera especial con el testimonio apostólico y muestra que el Espíritu no dirige a una verdad contraria a Cristo.", references: "Jn 14:26; Jn 16:13-14"),
-      StudySection(title: "4. El propósito cristocéntrico de la iluminación", content: "El Espíritu glorifica al Hijo y conduce a comprender su enseñanza. Una supuesta revelación que desplaza a Jesucristo, contradice su evangelio o niega la Palabra no puede atribuirse al Espíritu de verdad.", references: "Jn 15:26; Jn 16:14"),
-      StudySection(title: "5. La necesidad humana de comprender", content: "La dificultad para recibir la verdad no se resuelve solo con capacidad intelectual. El pecado afecta el entendimiento y las inclinaciones humanas; por eso necesitamos que Dios obre en nosotros para recibir con humildad lo que comunica.", references: "1 Co 2:14; Ef 4:17-18"),
-      StudySection(title: "6. El Espíritu y la mente renovada", content: "La obra del Espíritu no anula la mente, sino que transforma la manera de pensar. El creyente aprende a evaluar sus ideas, deseos y decisiones a la luz de la voluntad revelada de Dios.", references: "Ro 12:2; Ef 4:23"),
-      StudySection(title: "7. El Padre concede sabiduría", content: "La Escritura presenta al Padre como aquel a quien se pide sabiduría y conocimiento espiritual. La iluminación ocurre dentro de la obra del único Dios: el Padre concede, el Hijo revela y el Espíritu enseña y aplica la verdad.", references: "Ef 1:17-18; Stg 1:5"),
-      StudySection(title: "8. El Hijo revela al Padre", content: "Jesucristo es la revelación culminante de Dios. Leer la Biblia correctamente requiere atender a la manera en que toda la historia de la redención encuentra su cumplimiento en la persona y obra del Hijo.", references: "Mt 11:27; Lc 24:27; Heb 1:1-3"),
-      StudySection(title: "9. El Espíritu escudriña las profundidades de Dios", content: "Pablo enseña que el Espíritu conoce las cosas profundas de Dios y que los creyentes reciben el Espíritu para conocer lo que Dios ha concedido. Esto no significa que el ser humano alcance omnisciencia, sino que depende de la revelación divina.", references: "1 Co 2:10-12"),
-      StudySection(title: "10. Iluminación y lectura responsable", content: "La dependencia del Espíritu no justifica leer versículos aislados ni ignorar el contexto. La oración debe acompañar el estudio cuidadoso de las palabras, el argumento, el género literario y el lugar del pasaje en el conjunto bíblico.", references: "Neh 8:8; Lc 24:32; Hch 17:11"),
-      StudySection(title: "11. El contexto histórico y literario", content: "Comprender quién habla, a quién se dirige, qué situación enfrenta y qué tipo de texto se está leyendo ayuda a evitar interpretaciones arbitrarias. El Espíritu no necesita que descuidemos los medios razonables de estudio.", references: "Lc 1:1-4; 1 Co 10:11"),
-      StudySection(title: "12. La unidad de toda la Escritura", content: "Los pasajes deben interpretarse considerando el testimonio completo de la Biblia. Ninguna interpretación válida puede hacer que un texto contradiga la verdad enseñada claramente en otros pasajes.", references: "Sal 119:160; 2 P 1:20"),
-      StudySection(title: "13. La oración antes y durante el estudio", content: "El creyente puede pedir que Dios abra su entendimiento, le conceda humildad y le permita obedecer lo aprendido. La oración no sustituye la lectura; expresa dependencia del Señor mientras se estudia.", references: "Sal 119:18; Ef 1:16-19"),
-      StudySection(title: "14. El Espíritu y la memoria de la enseñanza de Cristo", content: "El Espíritu recordó a los apóstoles las palabras de Jesús conforme a la promesa del Señor. La Iglesia recibe ese testimonio apostólico en las Escrituras y vuelve continuamente a él para aprender de Cristo.", references: "Jn 14:26; 1 Jn 1:1-4"),
-      StudySection(title: "15. Iluminación no significa nuevas doctrinas", content: "Ninguna experiencia privada tiene autoridad para corregir, completar o reemplazar la enseñanza bíblica. Las impresiones deben examinarse y nunca imponerse a otros como si tuvieran el mismo rango que la Escritura.", references: "Gá 1:8; 1 Co 4:6"),
-      StudySection(title: "16. El discernimiento de las enseñanzas", content: "La Iglesia debe examinar lo que escucha, comparar las afirmaciones con la Palabra y retener lo que es bueno. La sinceridad de quien enseña no garantiza que su interpretación sea correcta.", references: "Hch 17:11; 1 Ts 5:21; 1 Jn 4:1"),
-      StudySection(title: "17. La iluminación y la humildad", content: "El conocimiento bíblico no debe alimentar orgullo ni desprecio. Quien reconoce que depende de la gracia de Dios escucha, aprende, acepta corrección y evita presentarse como dueño infalible de la verdad.", references: "1 Co 8:1-2; Stg 1:19-21"),
-      StudySection(title: "18. El Espíritu produce obediencia", content: "Comprender la Escritura no es acumular datos. La verdad recibida debe conducir a obedecer a Dios, abandonar el pecado y practicar la justicia, el amor y la misericordia.", references: "Jn 14:21; Stg 1:22-25"),
-      StudySection(title: "19. La iluminación y la santificación", content: "El Espíritu usa la verdad de Dios para apartar al creyente para Él y formar un carácter semejante al de Cristo. La transformación cristiana no se separa de la Palabra que el Señor ha dado.", references: "Jn 17:17; 2 Co 3:18"),
-      StudySection(title: "20. La comprensión del evangelio", content: "El Espíritu convence de pecado y dirige hacia la verdad acerca de Jesucristo. La comprensión salvadora del evangelio no es motivo de superioridad, sino razón para agradecer la misericordia de Dios.", references: "Jn 16:8-11; 1 Co 12:3"),
-      StudySection(title: "21. La iluminación y la lectura comunitaria", content: "Dios también edifica a su pueblo mediante la enseñanza, la exhortación y el intercambio responsable entre creyentes. La comunidad no reemplaza la Escritura, sino que aprende junta bajo su autoridad.", references: "Col 3:16; Ef 4:11-16"),
-      StudySection(title: "22. La función de quienes enseñan", content: "Los maestros de la Iglesia deben explicar fielmente el texto y formar a otros para manejar correctamente la Palabra. Su autoridad es ministerial y está limitada por la verdad bíblica.", references: "2 Ti 2:15; Tit 2:1"),
-      StudySection(title: "23. La responsabilidad de cada creyente", content: "La dependencia del Espíritu no exime a nadie de leer y aprender. Cada creyente debe crecer en conocimiento, comprobar lo que recibe y estar preparado para dar razón de su esperanza con respeto.", references: "1 P 3:15; Heb 5:12-14"),
-      StudySection(title: "24. La iluminación y los pasajes difíciles", content: "Algunos textos requieren estudio paciente, comparación y reconocimiento de los límites propios. No se debe fabricar una explicación segura cuando la información disponible no permite afirmarla.", references: "2 P 3:15-16; Pr 18:13"),
-      StudySection(title: "25. El peligro de sacar textos de contexto", content: "Usar una frase bíblica para justificar una idea previa puede distorsionar el mensaje. La interpretación responsable busca lo que el pasaje comunica en su contexto, no lo que el lector desea encontrar.", references: "Mt 4:5-7; 2 Co 4:2"),
-      StudySection(title: "26. El Espíritu no contradice la Escritura", content: "El Espíritu Santo es el autor divino de la Escritura y no puede guiar a una conclusión que niegue su propio testimonio. Por ello, las supuestas direcciones espirituales deben evaluarse a la luz de la Palabra.", references: "2 P 1:21; Jn 17:17"),
-      StudySection(title: "27. La iluminación y la Trinidad", content: "El Padre concede sabiduría y abre el entendimiento; el Hijo es la verdad revelada y el centro del mensaje; el Espíritu Santo enseña, recuerda y aplica esa verdad. No son tres dioses ni tres modos de una sola persona, sino las tres personas del único Dios obrando inseparablemente según su relación personal.", references: "Ef 1:17-18; Jn 14:26; Jn 16:13-14"),
-      StudySection(title: "28. La diferencia entre convicción y preferencia personal", content: "Una idea puede parecernos intensa o convincente sin proceder de Dios. La convicción cristiana debe estar formada por la verdad bíblica, la conciencia instruida y una evaluación humilde, no solo por emociones o deseos.", references: "Jer 17:9; Sal 19:12-14"),
-      StudySection(title: "29. La iluminación y la libertad cristiana", content: "En asuntos donde la Escritura no establece un mandato específico, el creyente debe aplicar principios bíblicos con conciencia responsable, amor y sabiduría, sin convertir preferencias personales en reglas universales.", references: "Ro 14:1-13; 1 Co 10:23-24"),
-      StudySection(title: "30. La Palabra como lámpara para el camino", content: "La Escritura guía las decisiones y muestra el camino de fidelidad. La iluminación permite reconocer y aplicar sus principios, pero no promete conocer anticipadamente cada detalle del futuro.", references: "Sal 119:105; 2 P 1:19"),
-      StudySection(title: "31. Perseverar en el aprendizaje", content: "El crecimiento en comprensión es progresivo. El creyente debe continuar en la enseñanza apostólica, corregir errores y crecer en la gracia y el conocimiento de Jesucristo.", references: "2 P 3:18; Col 1:9-10"),
-      StudySection(title: "32. La finalidad: conocer y glorificar a Dios", content: "El propósito de la iluminación no es la fama del intérprete ni la discusión interminable, sino conocer mejor a Dios, amarle, obedecerle y edificar a la Iglesia mediante la verdad.", references: "Ef 1:17-19; Col 1:9-12; 1 Co 10:31")
-    ],
-    conclusion: "La iluminación del Espíritu Santo es la ayuda divina por la cual los creyentes comprenden y reciben la verdad de las Escrituras. No agrega autoridad a la Biblia ni permite contradecirla; impulsa a leer con atención, interpretar en contexto, examinar toda enseñanza y obedecer lo que Dios ha revelado. La dependencia del Espíritu y el estudio responsable no compiten: se complementan.\\n\\nEsta obra pertenece al único Dios trino: el Padre concede sabiduría y abre el entendimiento, el Hijo es la revelación culminante y el centro del mensaje, y el Espíritu Santo enseña, recuerda y aplica la verdad. El resultado esperado es una fe más firme, un carácter transformado, amor por Cristo y edificación de la Iglesia para la gloria de Dios."
-  ),
-  Study(
+  number: '86',
+  title: 'La iluminación del Espíritu Santo: comprensión, recepción y aplicación de las Escrituras',
+  subtitle: 'El Espíritu ilumina al creyente para comprender y obedecer la Palabra inspirada, sin añadir otra autoridad a la Escritura.',
+  introduction:
+      'La iluminación del Espíritu Santo es su obra en los creyentes para que comprendan, reciban y apliquen correctamente la Palabra de Dios. Debe distinguirse de la inspiración, por la cual Dios guio a los autores humanos al comunicar las Escrituras. La iluminación no produce nuevos libros bíblicos ni convierte las impresiones privadas en revelación con autoridad igual a la Biblia. El Espíritu enseña, recuerda las palabras de Cristo, convence de pecado y transforma la mente para obedecer la verdad. Esta obra no anula el estudio responsable: requiere atender al contexto, al género literario y al conjunto de la revelación. Este estudio examina la función del Espíritu, la necesidad humana, la centralidad de Cristo, la lectura comunitaria, la oración, el discernimiento y el fruto práctico de la comprensión bíblica.',
+  sections: [
+    StudySection(
+      title: '1. La diferencia entre inspiración e iluminación',
+      content:
+          'La inspiración se refiere a la obra por la que Dios guio a los autores humanos para comunicar su Palabra. La iluminación describe la obra del Espíritu Santo al ayudar a los lectores a comprender y recibir correctamente esa Palabra. Son doctrinas relacionadas, pero no idénticas. La inspiración pertenece al origen de las Escrituras; la iluminación se refiere a la comprensión y aplicación por parte de quienes las leen. Confundirlas puede llevar a atribuir autoridad bíblica a opiniones personales o a pensar que la Biblia necesita ser completada por nuevas revelaciones.',
+      references: '2 Timoteo 3:16-17; 2 Pedro 1:20-21; 1 Corintios 2:12-14',
+    ),
+    StudySection(
+      title: '2. La Palabra inspirada sigue siendo la autoridad',
+      content:
+          'La iluminación no añade nuevos libros a la Biblia ni convierte las impresiones personales en Escritura. El Espíritu ayuda a comprender el texto que Dios ya ha dado; por eso, toda enseñanza debe someterse a la autoridad bíblica. La Iglesia no debe aceptar una afirmación como infalible solo porque alguien diga haberla recibido espiritualmente. La verdad revelada permanece como norma para evaluar interpretaciones, experiencias y decisiones. La dependencia del Espíritu conduce a una mayor fidelidad a la Palabra, no a desplazarla.',
+      references: '2 Timoteo 3:16-17; Salmos 119:160; Gálatas 1:8-9',
+    ),
+    StudySection(
+      title: '3. El Espíritu Santo es el maestro divino',
+      content:
+          'Jesús prometió que el Espíritu enseñaría y recordaría a sus discípulos lo que Él había dicho. Esta promesa se relaciona de manera especial con el testimonio apostólico y muestra que el Espíritu no dirige a una verdad contraria a Cristo. El Espíritu es una persona divina que enseña, guía y da testimonio del Hijo. Su ministerio no debe reducirse a una sensación emocional ni a una fuerza impersonal. La iluminación es parte de su obra de llevar al pueblo de Dios a comprender y obedecer la revelación recibida.',
+      references: 'Juan 14:26; Juan 15:26; Juan 16:13-14',
+    ),
+    StudySection(
+      title: '4. El propósito cristocéntrico de la iluminación',
+      content:
+          'El Espíritu glorifica al Hijo y conduce a comprender su enseñanza. Una supuesta revelación que desplaza a Jesucristo, contradice su evangelio o niega la Palabra no puede atribuirse al Espíritu de verdad. Jesús enseñó que las Escrituras dan testimonio de Él y que su obra cumple el propósito redentor de Dios. La iluminación ayuda a reconocer esa unidad y a comprender cómo cada pasaje se relaciona con la historia de la salvación. El resultado es una fe centrada en Cristo, no la exaltación del intérprete.',
+      references: 'Juan 5:39; Juan 16:14; Lucas 24:27, 44-47',
+    ),
+    StudySection(
+      title: '5. La necesidad humana de comprender',
+      content:
+          'La dificultad para recibir la verdad no se resuelve solo con capacidad intelectual. El pecado afecta el entendimiento y las inclinaciones humanas; por eso necesitamos que Dios obre en nosotros para recibir con humildad lo que comunica. Pablo distingue entre la sabiduría humana y la verdad revelada por el Espíritu. Esto no significa que el creyente deje de pensar, estudiar o razonar, sino que reconoce su dependencia de Dios. La iluminación corrige el orgullo y dispone al lector a escuchar la Palabra con fe y obediencia.',
+      references: '1 Corintios 2:12-14; Efesios 4:17-18; 2 Corintios 4:3-6',
+    ),
+    StudySection(
+      title: '6. El Espíritu renueva la mente',
+      content:
+          'La obra del Espíritu no anula la mente, sino que transforma la manera de pensar. Pablo llama a no conformarse a este siglo, sino a ser transformados mediante la renovación del entendimiento para comprobar la voluntad de Dios. La iluminación ayuda a evaluar ideas, deseos y decisiones a la luz de la verdad revelada. La renovación es progresiva y se manifiesta en una vida que discierne lo bueno y abandona patrones contrarios al carácter de Cristo. El conocimiento bíblico debe producir humildad y obediencia.',
+      references: 'Romanos 12:1-2; Efesios 4:20-24; Colosenses 3:9-10',
+    ),
+    StudySection(
+      title: '7. El Padre concede sabiduría y entendimiento',
+      content:
+          'La Escritura presenta al Padre como aquel a quien se pide sabiduría y conocimiento espiritual. Pablo ora para que los creyentes reciban espíritu de sabiduría y revelación en el conocimiento de Dios y para que sean alumbrados los ojos de su entendimiento. La oración reconoce que comprender la verdad es un don de gracia. El creyente puede estudiar con diligencia y, al mismo tiempo, pedir que Dios le conceda humildad, claridad y disposición para obedecer lo aprendido.',
+      references: 'Efesios 1:17-18; Santiago 1:5; Colosenses 1:9-10',
+    ),
+    StudySection(
+      title: '8. El Hijo revela al Padre',
+      content:
+          'Jesucristo es la revelación culminante de Dios. El Hijo da a conocer al Padre y es la Palabra hecha carne. Leer la Biblia correctamente requiere atender a la manera en que la historia de la redención encuentra su cumplimiento en la persona y obra de Cristo. Esto no significa forzar cada versículo para que mencione directamente a Jesús, sino interpretar cada pasaje dentro del conjunto de la revelación. La iluminación permite comprender la centralidad del Hijo y reconocer la coherencia del propósito divino.',
+      references: 'Mateo 11:27; Lucas 24:27; Hebreos 1:1-3; Juan 1:14-18',
+    ),
+    StudySection(
+      title: '9. El Espíritu conoce las profundidades de Dios',
+      content:
+          'Pablo enseña que el Espíritu escudriña las profundidades de Dios y que los creyentes reciben el Espíritu para conocer lo que Dios ha concedido. Esto no significa que el ser humano alcance omnisciencia ni que pueda conocer todos los secretos divinos. Significa que la comprensión espiritual depende de la revelación que Dios concede. El Espíritu conoce plenamente a Dios porque es divino; el creyente recibe conocimiento de manera limitada y por gracia. Esta distinción debe producir reverencia y evitar afirmaciones exageradas sobre experiencias personales.',
+      references: '1 Corintios 2:10-12; Romanos 11:33-36; Deuteronomio 29:29',
+    ),
+    StudySection(
+      title: '10. La iluminación requiere lectura responsable',
+      content:
+          'La dependencia del Espíritu no justifica leer versículos aislados ni ignorar el contexto. La oración debe acompañar el estudio cuidadoso de las palabras, el argumento, el género literario y el lugar del pasaje en el conjunto bíblico. Nehemías describe a los maestros explicando el sentido para que el pueblo comprendiera la lectura. El Espíritu no necesita que descuidemos los medios razonables de interpretación. La diligencia exegética y la dependencia espiritual se complementan, porque el propósito es entender con fidelidad lo que Dios comunicó.',
+      references: 'Nehemías 8:8; Lucas 1:1-4; Hechos 17:11; 2 Timoteo 2:15',
+    ),
+    StudySection(
+      title: '11. El contexto histórico y literario',
+      content:
+          'Comprender quién habla, a quién se dirige, qué situación enfrenta y qué tipo de texto se está leyendo ayuda a evitar interpretaciones arbitrarias. La narración, la poesía, la profecía, la carta y la literatura apocalíptica comunican de maneras distintas. El lector debe identificar el género y respetar el propósito del autor. La iluminación no reemplaza la investigación histórica ni convierte las preferencias personales en sentido del texto. Una interpretación responsable procura descubrir lo que el pasaje comunicaba en su contexto antes de formular aplicaciones actuales.',
+      references: 'Lucas 1:1-4; 1 Corintios 10:11; 2 Pedro 3:15-16',
+    ),
+    StudySection(
+      title: '12. La unidad de toda la Escritura',
+      content:
+          'Los pasajes deben interpretarse considerando el testimonio completo de la Biblia. Ninguna interpretación válida puede hacer que un texto contradiga la verdad enseñada claramente en otros pasajes. La unidad no elimina la diversidad de autores y géneros, sino que reconoce el propósito coherente de Dios a través de la historia de la redención. La iluminación ayuda a comparar las Escrituras, reconocer conexiones y evitar doctrinas basadas en frases aisladas. La Iglesia debe corregir interpretaciones que contradigan el evangelio apostólico.',
+      references: 'Salmos 119:160; Lucas 24:44-47; 2 Pedro 1:20-21',
+    ),
+    StudySection(
+      title: '13. La oración antes y durante el estudio',
+      content:
+          'El creyente puede pedir que Dios abra su entendimiento, le conceda humildad y le permita obedecer lo aprendido. El salmista pide que el Señor abra sus ojos para contemplar las maravillas de su ley. La oración no sustituye la lectura ni garantiza que cada impresión sea correcta; expresa dependencia del Señor mientras se estudia. La oración bíblica incluye disposición para ser corregido y para aplicar la verdad. El estudio sin humildad puede alimentar orgullo, mientras que la oración unida a la diligencia promueve una comprensión reverente.',
+      references: 'Salmos 119:18; Efesios 1:16-19; Santiago 1:5-6',
+    ),
+    StudySection(
+      title: '14. La iluminación produce obediencia y santificación',
+      content:
+          'Comprender la Escritura no es acumular datos. La verdad recibida debe conducir a obedecer a Dios, abandonar el pecado y practicar justicia, amor y misericordia. Jesús relaciona el amor hacia Él con guardar sus mandamientos, y Santiago advierte contra escuchar la Palabra sin ponerla por obra. El Espíritu utiliza la verdad para santificar al creyente y formar un carácter semejante al de Cristo. La iluminación auténtica se reconoce por su fruto, no por la pretensión de poseer conocimientos secretos.',
+      references: 'Juan 14:21; Juan 17:17; Santiago 1:22-25; 2 Corintios 3:18',
+    ),
+    StudySection(
+      title: '15. Discernimiento, humildad y vida comunitaria',
+      content:
+          'La Iglesia debe examinar lo que escucha, comparar las afirmaciones con la Palabra y retener lo que es bueno. La sinceridad de quien enseña no garantiza que su interpretación sea correcta. El creyente debe reconocer sus límites, aceptar corrección y evitar presentarse como dueño infalible de la verdad. El Espíritu también edifica a la comunidad mediante maestros y exhortación mutua, pero toda enseñanza permanece bajo la autoridad de las Escrituras. La finalidad es conocer y glorificar a Dios, obedecer a Cristo y edificar a la Iglesia.',
+      references: 'Hechos 17:11; 1 Tesalonicenses 5:19-22; 1 Juan 4:1-3; Efesios 4:11-16',
+    ),
+  ],
+  conclusion:
+      'La iluminación del Espíritu Santo es su obra para que los creyentes comprendan, reciban y apliquen la Palabra inspirada. No añade nuevas doctrinas con autoridad bíblica ni reemplaza el estudio responsable. El Espíritu glorifica a Cristo, renueva la mente, concede sabiduría y produce obediencia. La lectura fiel requiere oración, atención al contexto, comparación de las Escrituras y disposición para ser corregidos. La iluminación auténtica conduce a humildad, santidad y edificación de la Iglesia bajo la autoridad de la Palabra de Dios.',
+),
+
+Study(
     number: '87',
     title: "La regeneración espiritual: el nuevo nacimiento y la obra vivificadora del Espíritu Santo",
     subtitle: 'La vida nueva que Dios concede por su gracia mediante Jesucristo y por la obra del Espíritu Santo.',
