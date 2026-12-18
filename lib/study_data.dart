@@ -15412,522 +15412,106 @@ Study(
 Study(
   number: '65',
   title: 'La bienaventuranza de Dios: la plenitud de su gozo, felicidad y perfecta satisfacción en sí mismo',
-  subtitle: 'Dios es eternamente pleno y bienaventurado; el gozo del creyente es un don que procede de Él.',
-  introduction: 'La bienaventuranza de Dios expresa que Él posee en sí mismo plenitud perfecta, gozo eterno y completa satisfacción. Su felicidad no depende de la creación, de la aprobación humana ni de circunstancias cambiantes. La Biblia presenta al Padre, al Hijo y al Espíritu Santo como las tres personas distintas del único Dios, que comparten plenamente la misma naturaleza divina. También enseña que el gozo de los creyentes es recibido por gracia y sostenido por el Espíritu. Este estudio distingue la plenitud esencial de Dios del gozo derivado de sus criaturas, y evita confundir la alegría bíblica con prosperidad material, euforia constante o ausencia de sufrimiento.',
+  subtitle: 'Dios es eternamente pleno y bienaventurado; el gozo de sus criaturas procede de su bondad y comunión.',
+  introduction:
+      'La bienaventuranza divina expresa que Dios posee en sí mismo plenitud perfecta, gozo eterno y completa satisfacción. Su felicidad no depende de la creación, de la aprobación humana ni de circunstancias cambiantes. La Escritura llama bienaventurado al Dios soberano y presenta su gozo como una perfección coherente con su santidad, amor y sabiduría. La doctrina también debe comprenderse trinitariamente: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten plenamente la única naturaleza divina y viven en comunión eterna. El gozo que reciben los creyentes no convierte a Dios en dependiente de ellos; es un don que procede de su gracia. Este estudio distingue la plenitud esencial de Dios de las emociones humanas cambiantes y examina cómo su gozo fundamenta la adoración, la esperanza y la vida cristiana.',
   sections: [
     StudySection(
-      title: "1. El significado bíblico de bienaventurado",
-      content: "La Escritura llama bienaventurado a Dios para expresar que posee plenitud perfecta y no está sujeto a carencia ni dependencia. Su felicidad no es pasajera, sino una perfección constante de su ser.",
-      references: "1 Timoteo 1:11; 6:15",
+      title: '1. El significado bíblico de bienaventurado',
+      content:
+          'La Escritura utiliza el lenguaje de bienaventuranza para expresar una condición de plenitud y dignidad. Cuando Pablo llama a Dios «bienaventurado» y «solo Soberano», no está atribuyéndole una felicidad pasajera ni una emoción producida por circunstancias favorables. Afirma que Dios posee una plenitud que no necesita ser completada. Su felicidad corresponde a la perfección de su ser: conoce perfectamente, ama sin defecto, obra con justicia y cumple sus propósitos con sabiduría. Por eso, la bienaventuranza divina no debe reducirse a una versión ilimitada de las emociones humanas.',
+      references: '1 Timoteo 1:11; 1 Timoteo 6:13-16; Salmos 16:11',
     ),
     StudySection(
-      title: "2. Dios es feliz en sí mismo",
-      content: "Dios no necesita que algo externo complete su existencia. Padre, Hijo y Espíritu Santo poseen eternamente la plenitud de la única naturaleza divina.",
-      references: "Hechos 17:24-25; Juan 17:5",
+      title: '2. Dios es plenamente feliz en sí mismo',
+      content:
+          'La felicidad de Dios no depende de que las criaturas existan, lo aprueben o respondan a su voluntad. Antes de la creación, el Señor ya poseía toda perfección. Hechos 17 enseña que Dios no necesita ser servido como si le faltara algo, porque Él es quien da vida y aliento a todos. Esta afirmación permite comprender que la creación no fue un remedio para una carencia divina. Dios crea libremente y comunica bienes por generosidad. Su plenitud no se reduce cuando una criatura lo rechaza ni aumenta cuando recibe alabanza; permanece eternamente perfecto.',
+      references: 'Hechos 17:24-25; Romanos 11:35-36; Salmos 90:2',
     ),
     StudySection(
-      title: "3. La bienaventuranza como atributo",
-      content: "La bienaventuranza describe la perfección de Dios desde la perspectiva de su plenitud. No es simplemente una emoción humana elevada, sino una realidad propia del Dios eterno.",
-      references: "1 Timoteo 1:11; Salmos 16:11",
+      title: '3. La bienaventuranza pertenece a la naturaleza eterna de Dios',
+      content:
+          'Dios no pasa de tristeza a felicidad por cambios que corrijan una imperfección de su ser. La Escritura lo presenta como eterno e inmutable, fiel en su carácter y perfecto en sus obras. Esto no significa que los textos bíblicos que hablan del agrado, la compasión o el celo de Dios sean expresiones vacías; comunican verdaderamente su relación moral con las criaturas. Significa que debemos interpretarlos sin atribuirle ignorancia, corrupción o inestabilidad. La bienaventuranza divina es la plenitud constante del Dios vivo, cuya voluntad siempre corresponde a su santidad y sabiduría.',
+      references: 'Salmos 90:1-2; Malaquías 3:6; Santiago 1:17',
     ),
     StudySection(
-      title: "4. La eternidad del gozo divino",
-      content: "Dios no pasa de carencia a plenitud por cambios circunstanciales. Su gozo es eterno porque su naturaleza permanece y sus perfecciones son completas.",
-      references: "Salmos 90:2; Santiago 1:17",
+      title: '4. La comunión eterna del Padre, del Hijo y del Espíritu Santo',
+      content:
+          'La fe cristiana confiesa un solo Dios en tres personas distintas. La comunión del Padre, del Hijo y del Espíritu Santo no comenzó cuando Dios creó el universo. Juan presenta al Verbo junto a Dios desde el principio y Jesús habla de la gloria que compartía con el Padre antes de que el mundo existiera. La vida trinitaria no es una asociación de tres seres que buscan juntos una felicidad que les falta, sino la comunión eterna del único Dios. La creación y la redención manifiestan libremente esa bondad; no son condiciones necesarias para que Dios sea pleno.',
+      references: 'Juan 1:1-2; Juan 17:5, 24; Mateo 28:19; 2 Corintios 13:14',
     ),
     StudySection(
-      title: "5. La independencia de la felicidad divina",
-      content: "Las criaturas dependen de Dios, pero Dios no depende de ellas para ser pleno. La creación no satisface una necesidad divina, sino que existe por su voluntad libre y bondad.",
-      references: "Hechos 17:24-25; Romanos 11:35-36",
+      title: '5. El amor eterno del Padre hacia el Hijo',
+      content:
+          'Jesús declara que el Padre lo amó antes de la fundación del mundo. Esta afirmación muestra que la relación entre el Padre y el Hijo es eterna y personal, no un vínculo que comenzó con la encarnación. El amor del Padre hacia el Hijo no es una necesidad que la creación vino a satisfacer. Es parte de la comunión divina que el Evangelio revela. La distinción entre el Padre y el Hijo debe mantenerse: quien ama y quien es amado no son la misma persona, aunque ambos comparten la única naturaleza divina. El amor eterno de Dios fundamenta la confianza cristiana en su carácter.',
+      references: 'Juan 17:24-26; Juan 3:35; Juan 5:20',
     ),
     StudySection(
-      title: "6. La comunión eterna de la Trinidad",
-      content: "La fe cristiana confiesa un solo Dios en tres personas distintas. La comunión del Padre, del Hijo y del Espíritu no surgió en el tiempo, sino que es eterna.",
-      references: "Mateo 28:19; Juan 1:1-2; 17:5",
+      title: '6. El Hijo comparte la gloria y la plenitud divina',
+      content:
+          'El Hijo no es un ser creado que necesite alcanzar una felicidad divina que antes no poseía. Juan 1 identifica al Verbo como Dios y afirma que todas las cosas fueron hechas por medio de Él. En Juan 17, Jesús pide que el Padre lo glorifique con la gloria que tenía junto a Él antes de que el mundo existiera. El texto distingue a las personas y, al mismo tiempo, presenta la gloria compartida. Durante la encarnación, el Hijo asumió una verdadera naturaleza humana y experimentó las condiciones propias de ella, sin dejar de ser eternamente el Hijo divino.',
+      references: 'Juan 1:1-3, 14; Juan 17:1-5; Colosenses 2:9; Hebreos 1:1-3',
     ),
     StudySection(
-      title: "7. El amor eterno entre Padre e Hijo",
-      content: "Jesús habla del amor del Padre hacia Él antes de la fundación del mundo. Su relación no comenzó con la encarnación ni depende de la existencia humana.",
-      references: "Juan 17:24; 3:35",
+      title: '7. El Espíritu Santo y el gozo de Dios',
+      content:
+          'El Espíritu Santo es una persona divina, no una fuerza impersonal que complete una supuesta carencia en Dios. El Nuevo Testamento lo presenta actuando, hablando, guiando y distribuyendo dones conforme a su voluntad. En Lucas, Jesús se regocija en el Espíritu Santo y alaba al Padre, mostrando la relación personal que existe en la obra de salvación. La Escritura también enseña que el Espíritu produce gozo en los creyentes. Debemos distinguir el gozo que Dios posee eternamente de la alegría que el Espíritu comunica a la Iglesia como fruto de la gracia.',
+      references: 'Lucas 10:21; Juan 14:16-17, 26; Juan 16:13-14; Gálatas 5:22',
     ),
     StudySection(
-      title: "8. El gozo del Padre en el Hijo",
-      content: "En el bautismo y la transfiguración, el Padre declara su complacencia en el Hijo amado. Esto revela una relación personal real y la aprobación perfecta del Padre.",
-      references: "Mateo 3:16-17; 17:5",
+      title: '8. La complacencia del Padre en el Hijo',
+      content:
+          'En el bautismo de Jesús, el Padre declara su complacencia en el Hijo amado. La declaración no significa que el Padre comenzó a amar a Jesús en ese momento, pues otros textos hablan del amor eterno entre ambos. En el bautismo, el Padre identifica públicamente al Hijo y aprueba su misión mesiánica. La escena muestra distinción personal: el Hijo está siendo bautizado, el Espíritu desciende y el Padre habla desde los cielos. La complacencia divina en el Hijo confirma la unidad de propósito en la obra redentora y no debe confundirse con una aprobación que convierta a Jesús en una criatura.',
+      references: 'Mateo 3:16-17; Mateo 17:5; Marcos 1:9-11',
     ),
     StudySection(
-      title: "9. El Hijo en comunión con el Padre",
-      content: "Jesús cumple la voluntad del Padre en su misión encarnada. Su obediencia no niega su naturaleza divina, sino que expresa su misión como Hijo hecho hombre.",
-      references: "Juan 5:19-23; 6:38; 8:29",
+      title: '9. El gozo de Dios en sus obras justas y misericordiosas',
+      content:
+          'La Biblia habla del agrado de Dios en lo que corresponde a su carácter. El Señor se complace en la justicia, la verdad y la misericordia, y se presenta como quien se deleita en hacer bien a su pueblo. Estas expresiones no indican que Dios necesite las obras de las criaturas para sentirse completo. Revelan que sus acciones son coherentes con su bondad y que su relación con el mundo no es indiferente. También advierten que Dios no se complace en la maldad. Su gozo es santo y no debe interpretarse como aprobación indiscriminada de todo lo que ocurre.',
+      references: 'Jeremías 9:23-24; Miqueas 7:18; Sofonías 3:17; Salmos 147:10-11',
     ),
     StudySection(
-      title: "10. El Espíritu Santo y la vida divina",
-      content: "El Espíritu Santo no es una fuerza impersonal ni una criatura. La Escritura lo presenta como persona divina que conoce, habla, guía y glorifica al Hijo.",
-      references: "Hechos 5:3-4; 1 Corintios 2:10-11; Juan 16:13-14",
+      title: '10. El gozo de Dios no debe confundirse con prosperidad material',
+      content:
+          'La bienaventuranza divina no significa que Dios prometa a cada creyente una vida libre de enfermedad, pérdida o dificultades. La Escritura reconoce el sufrimiento de los justos y enseña a perseverar con esperanza. El gozo cristiano procede de la comunión con Dios y de sus promesas, no de la posesión constante de bienes o de circunstancias cómodas. Jesús habló de la aflicción de sus discípulos y, al mismo tiempo, les prometió una alegría que nadie podría quitarles. Una enseñanza que mida la aprobación de Dios exclusivamente por la prosperidad material contradice el testimonio bíblico.',
+      references: 'Juan 16:20-22; Romanos 5:1-5; Filipenses 4:11-13; 1 Pedro 1:6-9',
     ),
     StudySection(
-      title: "11. Gozo y santidad",
-      content: "La felicidad divina nunca consiste en aprobar el mal. Dios se complace en lo que corresponde a su carácter santo y justo.",
-      references: "Salmos 5:4; 11:7; Habacuc 1:13",
+      title: '11. El gozo del creyente procede de Dios',
+      content:
+          'El gozo cristiano es fruto de la gracia y de la obra del Espíritu Santo. No es una emoción que el creyente pueda fabricar a voluntad ni una obligación de aparentar felicidad cuando atraviesa una prueba. La Biblia permite expresar tristeza y lamentación, mientras llama a confiar en el Señor. El gozo puede coexistir con el dolor porque se apoya en la fidelidad de Dios y en la esperanza de la salvación. Por eso, la Iglesia debe acompañar con compasión a quienes sufren y no utilizar la doctrina del gozo para silenciar preguntas, duelo o necesidad de ayuda.',
+      references: 'Nehemías 8:10; Romanos 14:17; Gálatas 5:22; 1 Tesalonicenses 5:16-18',
     ),
     StudySection(
-      title: "12. Dios se complace en la verdad",
-      content: "La verdad corresponde a la naturaleza de Dios. Su deleite no está en el engaño ni en la apariencia religiosa, sino en la integridad que refleja su carácter.",
-      references: "Salmos 51:6; Proverbios 12:22",
+      title: '12. La bienaventuranza divina y la adoración',
+      content:
+          'La adoración responde a la dignidad y plenitud de Dios. Los creyentes no cantan, oran ni sirven para completar la felicidad divina, sino porque han recibido vida y gracia de Él. La alabanza bíblica incluye verdad doctrinal, gratitud, reverencia y obediencia. También evita convertir la música o las expresiones emocionales en una medida absoluta de espiritualidad. Una persona puede adorar con profunda reverencia en medio de una etapa de tristeza. La bienaventuranza de Dios ofrece un fundamento firme para la adoración porque el Señor permanece digno y fiel más allá de las circunstancias humanas.',
+      references: 'Salmos 16:8-11; Salmos 100:1-5; Juan 4:23-24; Romanos 12:1',
     ),
     StudySection(
-      title: "13. Dios se complace en la justicia",
-      content: "La justicia no es una regla superior que obligue a Dios; expresa su propio carácter recto. Por eso se opone a la opresión y llama a practicar la justicia.",
-      references: "Salmos 11:7; Jeremías 9:24; Miqueas 6:8",
+      title: '13. La salvación invita a participar del gozo que Dios concede',
+      content:
+          'El evangelio anuncia que Dios salva por gracia y lleva a los creyentes a una relación reconciliada con Él. La participación en el gozo de la salvación no significa que las criaturas compartan la esencia divina ni que se conviertan en iguales a Dios. Significa que reciben comunión, adopción y esperanza por medio de Jesucristo. Las parábolas de Jesús describen el gozo relacionado con el arrepentimiento y el regreso del perdido. La alegría del cielo ante el arrepentimiento revela la misericordia divina y el valor de la restauración, sin convertir a Dios en alguien dependiente de la respuesta humana.',
+      references: 'Lucas 15:4-10, 20-24; Romanos 5:1-2; Romanos 8:14-17',
     ),
     StudySection(
-      title: "14. Dios se complace en la misericordia",
-      content: "La Escritura presenta a Dios como compasivo y misericordioso. Su disposición a perdonar manifiesta su carácter y su propósito redentor en Cristo.",
-      references: "Miqueas 7:18-20; Efesios 2:4-7",
+      title: '14. La esperanza futura y la plenitud del gozo',
+      content:
+          'La esperanza cristiana mira hacia la consumación del reino de Dios, cuando el pecado, la muerte y el sufrimiento sean vencidos. La promesa de la nueva creación no enseña que Dios alcance entonces una felicidad que antes le faltaba; enseña que su propósito redentor llegará a su cumplimiento y que su pueblo disfrutará plenamente de la comunión prometida. La alegría futura de los redimidos será un don de Dios y estará centrada en su presencia. Esta esperanza sostiene la perseverancia presente y recuerda que la aflicción actual no tiene la última palabra.',
+      references: 'Apocalipsis 21:1-5; Apocalipsis 22:1-5; Romanos 8:18-25',
     ),
     StudySection(
-      title: "15. El gozo de Dios en sus obras",
-      content: "Al concluir la creación, Dios vio que todo era bueno en gran manera. La creación no completó una carencia divina, sino que correspondió a su propósito sabio.",
-      references: "Génesis 1:31; Salmos 104:31",
+      title: '15. Consecuencias doctrinales y pastorales',
+      content:
+          'La bienaventuranza de Dios enseña que el Señor no necesita ser completado por nuestras obras, emociones o reconocimiento. Por eso, el servicio cristiano debe nacer de la gratitud y no del intento de comprar su favor. También enseña que la alegría del creyente descansa en Dios, pero no exige negar el sufrimiento ni fingir una emoción constante. La Iglesia está llamada a anunciar la esperanza, acompañar con compasión y cultivar el fruto del Espíritu. La plenitud divina dirige la mirada hacia el carácter de Dios: santo, fiel, amoroso y digno de confianza en toda circunstancia.',
+      references: 'Filipenses 4:4-7; 1 Pedro 1:8-9; Judas 24-25; 1 Timoteo 1:11',
     ),
-    StudySection(
-      title: "16. La creación no aumenta la plenitud de Dios",
-      content: "Dios ya era plenamente Dios antes de crear. Las criaturas pueden reconocer su gloria y recibir su bondad, pero no añadir perfección al Creador.",
-      references: "Salmos 50:10-12; Hechos 17:24-25",
-    ),
-    StudySection(
-      title: "17. El gozo de Dios en la redención",
-      content: "La salvación revela la gracia de Dios y su propósito de reunir un pueblo para sí. La redención procede de su voluntad amorosa y santa, no de una necesidad que deba suplir.",
-      references: "Efesios 1:3-10; Tito 3:4-7",
-    ),
-    StudySection(
-      title: "18. El gozo del Hijo al cumplir su misión",
-      content: "Jesús perseveró en la misión recibida del Padre y puso delante de sí el gozo relacionado con el resultado de su obra. Su entrega revela obediencia y confianza.",
-      references: "Hebreos 12:2; Juan 4:34",
-    ),
-    StudySection(
-      title: "19. La alegría anunciada en el evangelio",
-      content: "El nacimiento del Salvador fue anunciado como buenas nuevas de gran gozo. La alegría cristiana se funda en la llegada del Mesías y su salvación, no en la ausencia de dificultades.",
-      references: "Lucas 2:10-11",
-    ),
-    StudySection(
-      title: "20. El reino de Dios y el gozo",
-      content: "El reino de Dios se caracteriza por justicia, paz y gozo en el Espíritu Santo. Este gozo nace de la reconciliación con Dios y de la vida bajo su gobierno.",
-      references: "Romanos 14:17",
-    ),
-    StudySection(
-      title: "21. El gozo como fruto del Espíritu",
-      content: "El Espíritu produce gozo en el creyente. Esto no significa que toda emoción difícil desaparezca, sino que Dios sostiene una esperanza profunda en diversas circunstancias.",
-      references: "Gálatas 5:22-23; Romanos 15:13",
-    ),
-    StudySection(
-      title: "22. El gozo de Jesús en sus discípulos",
-      content: "Jesús habló para que su gozo estuviera en sus discípulos. La alegría cristiana se relaciona con permanecer en Cristo, guardar su palabra y vivir en su amor.",
-      references: "Juan 15:9-11",
-    ),
-    StudySection(
-      title: "23. Permanecer en Cristo",
-      content: "Permanecer en Cristo implica depender de su palabra y obedecerle. El gozo no se obtiene mediante fórmulas, sino como fruto de la comunión con el Señor.",
-      references: "Juan 15:4-11",
-    ),
-    StudySection(
-      title: "24. El gozo durante las pruebas",
-      content: "La fe puede perseverar con esperanza durante las pruebas. Esto no exige negar el dolor ni fingir emociones, sino confiar en Dios mientras se atraviesan circunstancias difíciles.",
-      references: "Santiago 1:2-4; 1 Pedro 1:6-9",
-    ),
-    StudySection(
-      title: "25. Gozo no significa comodidad",
-      content: "El gozo bíblico no equivale a una vida sin problemas, recursos abundantes o reconocimiento social. Puede coexistir con lágrimas porque su fundamento está en Dios.",
-      references: "Habacuc 3:17-19; 2 Corintios 6:10",
-    ),
-    StudySection(
-      title: "26. El gozo y la esperanza futura",
-      content: "La esperanza de la gloria fortalece al creyente en el presente. La plenitud prometida aún no se ha manifestado por completo, pero la fidelidad divina sostiene la confianza.",
-      references: "Romanos 5:1-5; 8:18-25",
-    ),
-    StudySection(
-      title: "27. El gozo de la salvación",
-      content: "La salvación produce gratitud porque Dios rescata por gracia. La seguridad del creyente descansa en la obra de Cristo, no en la intensidad de sus emociones.",
-      references: "Salmos 51:12; Lucas 10:20; Filipenses 3:1",
-    ),
-    StudySection(
-      title: "28. El gozo ante el arrepentimiento",
-      content: "La Biblia describe el gozo que hay delante de Dios cuando el pecador se arrepiente. Esta enseñanza revela el valor de la restauración y llama a recibir con misericordia al que vuelve.",
-      references: "Lucas 15:7,10,20-24",
-    ),
-    StudySection(
-      title: "29. Gozo y obediencia",
-      content: "La obediencia no compra el favor de Dios. Es la respuesta agradecida de quienes han recibido su gracia y desean andar en la voluntad del Señor.",
-      references: "Juan 14:15; 1 Juan 5:3",
-    ),
-    StudySection(
-      title: "30. Gozo y adoración",
-      content: "La adoración expresa gratitud y reconocimiento de la bondad divina. No debe medirse solo por intensidad musical, sino por verdad, reverencia y sinceridad.",
-      references: "Salmos 100:1-5; Juan 4:23-24",
-    ),
-    StudySection(
-      title: "31. Gozo y oración",
-      content: "La oración permite presentar peticiones y agradecer. La paz prometida no depende de controlar cada circunstancia, sino de confiar en el Señor.",
-      references: "Filipenses 4:4-7; 1 Tesalonicenses 5:16-18",
-    ),
-    StudySection(
-      title: "32. Gozo y comunión de la Iglesia",
-      content: "La comunidad cristiana comparte cargas, consuelos y motivos de gratitud. El gozo de unos fortalece a otros cuando se practica el amor y se evita la comparación.",
-      references: "Romanos 12:15; Filipenses 2:1-4",
-    ),
-    StudySection(
-      title: "33. Gozo y servicio",
-      content: "Servir con alegría significa reconocer el privilegio de pertenecer al Señor y ayudar a otros. No implica ocultar el cansancio, sino servir con fidelidad y responsabilidad.",
-      references: "Salmos 100:2; Colosenses 3:23-24",
-    ),
-    StudySection(
-      title: "34. Gozo y generosidad",
-      content: "La generosidad cristiana nace de una disposición voluntaria, no de presión o manipulación. Dios ama al dador alegre y permite compartir con otros.",
-      references: "2 Corintios 9:7-11",
-    ),
-    StudySection(
-      title: "35. Gozo en la verdad del evangelio",
-      content: "La verdad de Cristo es motivo de alegría porque libera del engaño y orienta hacia la vida eterna. La alegría nunca justifica alterar el mensaje bíblico.",
-      references: "Juan 8:31-32; 3 Juan 3-4",
-    ),
-    StudySection(
-      title: "36. Dios no necesita al ser humano",
-      content: "La Biblia rechaza que Dios dependa de la actividad humana para subsistir o alcanzar plenitud. El servicio cristiano es respuesta a la gracia, no una contribución que complete a Dios.",
-      references: "Hechos 17:24-25; Job 22:2-3",
-    ),
-    StudySection(
-      title: "37. No siempre se debe sentir euforia",
-      content: "La Escritura reconoce el lamento, el cansancio y la tristeza. La fe no obliga a aparentar felicidad permanente ni a juzgar la espiritualidad por el estado emocional.",
-      references: "Salmos 42:5; Juan 11:33-36; 2 Corintios 1:8-9",
-    ),
-    StudySection(
-      title: "38. Bienaventuranza e inmutabilidad",
-      content: "Dios no pierde su plenitud ni necesita recuperarla. Su perfección permanece estable y sus obras en la historia son coherentes con su carácter eterno.",
-      references: "Malaquías 3:6; Santiago 1:17",
-    ),
-    StudySection(
-      title: "39. Bienaventuranza y soberanía",
-      content: "Dios gobierna con libertad y sabiduría, sin estar sometido a poderes superiores. Su soberanía no es caprichosa: corresponde a su naturaleza santa y perfecta.",
-      references: "Salmos 115:3; Daniel 4:35; Efesios 1:11",
-    ),
-    StudySection(
-      title: "40. Bienaventuranza y bondad",
-      content: "La plenitud divina no hace a Dios indiferente a su creación. Su bondad se manifiesta al sostener, proveer y llamar a las personas a recibir su gracia.",
-      references: "Salmos 145:8-9; Mateo 5:45",
-    ),
-    StudySection(
-      title: "41. Bienaventuranza y gloria",
-      content: "La gloria expresa la excelencia divina y la bienaventuranza su plenitud perfecta. Son conceptos relacionados, pero distintos: Dios es glorioso y bienaventurado por quien es.",
-      references: "1 Timoteo 1:11; 6:15-16",
-    ),
-    StudySection(
-      title: "42. Adoración trinitaria",
-      content: "La Iglesia honra al único Dios: al Padre, por medio del Hijo, en el Espíritu Santo. Esto reconoce la distinción personal sin dividir la esencia divina.",
-      references: "Efesios 2:18; 1 Pedro 1:2; Judas 20-21",
-    ),
-    StudySection(
-      title: "43. El gozo del creyente es recibido por gracia",
-      content: "El creyente no posee la autosuficiencia de Dios. Recibe vida, comunión y esperanza como dones; su felicidad es dependiente y derivada, mientras que la de Dios es esencial.",
-      references: "Salmos 16:11; Juan 15:5; Romanos 8:32",
-    ),
-    StudySection(
-      title: "44. Gozo pleno en la presencia de Dios",
-      content: "La esperanza final es estar con el Señor y disfrutar de su presencia. Esto no significa convertirse en divinidad, sino recibir vida eterna en comunión con Dios.",
-      references: "Salmos 16:11; Apocalipsis 21:3-4",
-    ),
-    StudySection(
-      title: "45. Cultivar el gozo cristiano",
-      content: "La confianza en las promesas, la oración, la comunión y la obediencia alimentan una esperanza sostenida por el Espíritu. No son técnicas para controlar emociones, sino respuestas de fe.",
-      references: "Romanos 12:12; Filipenses 4:4-7; Colosenses 3:16",
-    ),
-    StudySection(
-      title: "46. No usar el gozo para sentirse superior",
-      content: "Nadie debe declararse más espiritual por su estado emocional. La Escritura llama a consolar, acompañar y llevar las cargas mutuamente.",
-      references: "Gálatas 6:2; Romanos 12:15",
-    ),
-    StudySection(
-      title: "47. Bienaventuranza y misión cristiana",
-      content: "La misión anuncia al Dios vivo que ofrece reconciliación y vida en Cristo. No promete felicidad superficial, sino que llama a conocer al Padre, al Hijo y al Espíritu Santo.",
-      references: "Mateo 28:19-20; Juan 17:3",
-    ),
-    StudySection(
-      title: "48. La diferencia entre plenitud divina y alegría humana",
-      content: "La plenitud de Dios es esencial, eterna e independiente. La alegría humana es creada, variable y sostenida por la gracia; confundirlas borra la diferencia entre Creador y criatura.",
-      references: "Salmos 16:11; Hechos 17:24-25",
-    ),
-    StudySection(
-      title: "49. El gozo como testimonio cristiano",
-      content: "Una esperanza firme, acompañada de amor y paciencia, puede dar testimonio del evangelio. El creyente no necesita fingir que todo está bien, sino mostrar una confianza sincera en Dios.",
-      references: "1 Pedro 3:15; Filipenses 2:14-16",
-    ),
-    StudySection(
-      title: "50. Síntesis: Dios, fuente eterna de plenitud",
-      content: "Dios es eternamente bienaventurado: nada puede añadir o quitar perfección a su naturaleza. El Padre ama al Hijo, el Hijo vive en comunión perfecta con el Padre y el Espíritu participa plenamente de la única vida divina. El creyente recibe gozo por gracia y aprende a vivir en esperanza aun en las pruebas.",
-      references: "1 Timoteo 1:11; Juan 17:5,24; Romanos 15:13",
-    )
   ],
-  conclusion: 'La bienaventuranza pertenece a la naturaleza eterna de Dios. Él no necesita nada creado para alcanzar plenitud, porque su ser es perfecto y su comunión trinitaria es eterna. El Padre, el Hijo y el Espíritu Santo comparten la única naturaleza divina; por eso no existen tres felicidades divinas separadas, sino la plenitud del único Dios. El gozo que recibe el creyente es distinto: es un don de gracia que nace de la salvación, la comunión con Cristo y la obra del Espíritu. Puede permanecer como esperanza en medio de las pruebas, sin exigir que se niegue el dolor ni que se aparente una emoción permanente. La respuesta bíblica es confiar en Dios, obedecer su palabra y vivir agradecidos delante de Él.',
+  conclusion:
+      'Dios es eternamente bienaventurado: posee plenitud, gozo y satisfacción perfectos en su propia naturaleza. Su felicidad no depende de la creación ni de la aprobación humana. El Padre, el Hijo y el Espíritu Santo viven en comunión eterna como personas distintas del único Dios. El gozo que reciben los creyentes es un don de gracia y no una contribución que complete a Dios. Esta doctrina conduce a la adoración reverente, la gratitud, la perseverancia y una esperanza que no depende de la prosperidad material. El Señor permanece plenamente digno de confianza y llevará a término su propósito redentor.',
 ),
+
 Study(
-  number: '66',
-  title: "La voluntad de Dios: su naturaleza, sus propósitos eternos y su expresión en la vida de la Trinidad y de la creación",
-  subtitle: "La voluntad de Dios expresa sus propósitos santos y sabios; el Padre, el Hijo y el Espíritu Santo actúan en perfecta unidad divina.",
-  introduction: "La voluntad de Dios es el ejercicio perfecto de su decisión, conforme a su naturaleza santa, sabia y eterna. La Biblia revela que Dios tiene propósitos, da mandamientos y llama a sus criaturas a responder con fe y obediencia. Este estudio distingue entre el propósito que Dios determina y los preceptos que ordena, sin confundir lo que permite con lo que aprueba. Considera la relación entre la voluntad del Padre, la misión del Hijo encarnado y la obra personal del Espíritu Santo. La doctrina trinitaria confiesa un solo Dios en tres personas: no tres voluntades divinas rivales, sino la única voluntad de la única naturaleza divina. A la vez, la humanidad verdadera de Jesucristo incluye una voluntad humana que se somete perfectamente al Padre. El propósito es aprender a discernir la voluntad revelada de Dios y vivir responsablemente delante de Él.",
-  sections: [
-    StudySection(
-      title: "1. La voluntad de Dios en la revelación bíblica",
-      content: "La Escritura presenta a Dios como personal y activo; su voluntad expresa decisiones sabias y santas, coherentes con su naturaleza. Conocerla exige atender al conjunto del testimonio bíblico.",
-      references: "Efesios 1:11; Romanos 12:2; Salmo 143:10.",
-    ),
-    StudySection(
-      title: "2. La voluntad y la naturaleza divina",
-      content: "La voluntad de Dios nunca contradice su santidad, justicia, amor ni verdad. Él no decide caprichosamente ni puede actuar contra su carácter perfecto.",
-      references: "Deuteronomio 32:4; Salmo 145:17; Santiago 1:13.",
-    ),
-    StudySection(
-      title: "3. Dios quiere con conocimiento perfecto",
-      content: "Dios conoce plenamente todas las cosas; su voluntad no nace de ignorancia, improvisación ni error de cálculo.",
-      references: "Salmo 147:5; Isaías 46:9-10; Hebreos 4:13.",
-    ),
-    StudySection(
-      title: "4. La voluntad eterna de Dios",
-      content: "Los propósitos divinos no comenzaron con la creación. La Biblia habla de un propósito eterno y de la gracia dada en Cristo antes de los tiempos de los siglos.",
-      references: "Efesios 3:11; 2 Timoteo 1:9; Tito 1:2.",
-    ),
-    StudySection(
-      title: "5. La voluntad del Padre",
-      content: "Jesús habló de la voluntad del Padre y vivió en obediencia a ella. El Padre envía al Hijo y establece el propósito salvador que Cristo cumple.",
-      references: "Juan 6:38-40; Juan 4:34; Gálatas 1:4.",
-    ),
-    StudySection(
-      title: "6. La voluntad del Hijo en comunión con el Padre",
-      content: "El Hijo encarnado vino a hacer la voluntad del que lo envió. Su obediencia en la misión redentora manifiesta su relación filial y su misión asumida voluntariamente.",
-      references: "Juan 5:19, 30; Juan 6:38; Filipenses 2:5-8.",
-    ),
-    StudySection(
-      title: "7. La obra del Espíritu Santo y la voluntad divina",
-      content: "El Espíritu distribuye dones como quiere y guía a los creyentes. La Escritura lo presenta actuando personalmente, no como energía impersonal.",
-      references: "1 Corintios 12:11; Hechos 13:2; Hechos 16:6-7.",
-    ),
-    StudySection(
-      title: "8. Una sola voluntad divina y tres personas",
-      content: "Padre, Hijo y Espíritu Santo no poseen voluntades divinas rivales: comparten la única naturaleza y voluntad divina, distinguiéndose personalmente.",
-      references: "Deuteronomio 6:4; Juan 10:30; Efesios 4:4-6.",
-    ),
-    StudySection(
-      title: "9. La voluntad divina y la voluntad humana de Cristo",
-      content: "El Hijo eterno asumió humanidad completa. En Getsemaní, Jesús expresa una voluntad humana real que se somete al propósito del Padre, sin oposición pecaminosa dentro de la Trinidad.",
-      references: "Mateo 26:39; Lucas 22:42; Filipenses 2:8.",
-    ),
-    StudySection(
-      title: "10. La voluntad decretiva: lo que Dios determina",
-      content: "La teología llama decretiva a la voluntad por la que Dios determina lo que ciertamente llevará a cabo. El término debe permanecer subordinado al testimonio bíblico.",
-      references: "Efesios 1:11; Isaías 46:10; Daniel 4:35.",
-    ),
-    StudySection(
-      title: "11. La voluntad preceptiva: lo que Dios manda",
-      content: "La voluntad preceptiva se refiere a lo que Dios ordena: amar, obedecer, hacer justicia y apartarse del mal. Sus mandamientos revelan lo agradable a su carácter.",
-      references: "Deuteronomio 10:12-13; Miqueas 6:8; 1 Tesalonicenses 4:3.",
-    ),
-    StudySection(
-      title: "12. La voluntad divina y la responsabilidad humana",
-      content: "Los propósitos de Dios no convierten a las personas en seres sin responsabilidad. La Biblia llama a obedecer, arrepentirse y responder a la verdad.",
-      references: "Ezequiel 18:30-32; Hechos 17:30; Romanos 2:6-8.",
-    ),
-    StudySection(
-      title: "13. La desobediencia a los mandamientos",
-      content: "La desobediencia humana es real y condenada por Dios. El pecado no debe atribuirse a una orden divina de hacer el mal.",
-      references: "Génesis 2:16-17; Deuteronomio 11:26-28; Santiago 1:13-15.",
-    ),
-    StudySection(
-      title: "14. La voluntad de Dios y lo que permite",
-      content: "La Biblia distingue entre lo que Dios manda y aquello que permite dentro de su gobierno. No todo acontecimiento es moralmente aprobado por Dios.",
-      references: "Génesis 50:20; Job 1:12; Hechos 2:23.",
-    ),
-    StudySection(
-      title: "15. La voluntad de Dios y el problema del pecado",
-      content: "Dios es santo y no es autor de la maldad. La existencia del pecado no transforma la maldad en bien ni elimina la responsabilidad humana.",
-      references: "Habacuc 1:13; Santiago 1:13-14; 1 Juan 1:5.",
-    ),
-    StudySection(
-      title: "16. La voluntad divina en la creación",
-      content: "La creación existe porque Dios quiso y habló con autoridad. El universo no es producto de una necesidad que obligara a Dios.",
-      references: "Génesis 1:1-3; Apocalipsis 4:11; Salmo 33:6-9.",
-    ),
-    StudySection(
-      title: "17. La voluntad divina y la conservación de lo creado",
-      content: "La existencia continua de la creación depende de Dios. Todas las cosas subsisten por su poder, sin confundir al Creador con lo creado.",
-      references: "Colosenses 1:16-17; Hebreos 1:3; Nehemías 9:6.",
-    ),
-    StudySection(
-      title: "18. La voluntad de Dios en la historia de los pueblos",
-      content: "Los cambios de reinos y épocas no sorprenden a Dios. Su autoridad sobre la historia no convierte decisiones injustas en actos moralmente correctos.",
-      references: "Daniel 2:20-21; Daniel 4:17; Hechos 17:26.",
-    ),
-    StudySection(
-      title: "19. La voluntad de Dios en el llamamiento de Abraham",
-      content: "Dios llamó a Abraham y estableció promesas para bendecir a las naciones. Su respuesta de fe muestra la importancia de escuchar y obedecer.",
-      references: "Génesis 12:1-3; Génesis 15:5-6; Hebreos 11:8.",
-    ),
-    StudySection(
-      title: "20. La voluntad de Dios en la historia de Israel",
-      content: "La elección y formación de Israel muestran la fidelidad de Dios a sus promesas. Recibir privilegios no autorizaba al pueblo a vivir en desobediencia.",
-      references: "Deuteronomio 7:6-8; Deuteronomio 10:12-15; Romanos 9:4-5.",
-    ),
-    StudySection(
-      title: "21. La voluntad divina anunciada por los profetas",
-      content: "Los profetas llamaron al pueblo a abandonar la injusticia y volver a Dios. Él no se complace en una religiosidad externa que desprecia justicia y misericordia.",
-      references: "Isaías 1:16-18; Jeremías 7:23; Miqueas 6:8.",
-    ),
-    StudySection(
-      title: "22. La voluntad de Dios en la encarnación",
-      content: "La venida de Jesucristo responde al propósito salvador de Dios. El Hijo asumió humanidad verdadera y cumplió la misión que el Padre le encomendó.",
-      references: "Lucas 1:35; Gálatas 4:4-5; Hebreos 10:5-10.",
-    ),
-    StudySection(
-      title: "23. La voluntad de Dios en la cruz",
-      content: "La muerte de Jesús ocurrió conforme al consejo de Dios, pero quienes lo entregaron actuaron con responsabilidad. La cruz revela el propósito redentor sin absolver la injusticia.",
-      references: "Hechos 2:23; Hechos 4:27-28; 1 Pedro 1:18-20.",
-    ),
-    StudySection(
-      title: "24. La voluntad de Dios en la resurrección",
-      content: "La resurrección manifiesta que la muerte no frustró el propósito divino. El Padre levantó al Hijo y confirmó la victoria que sostiene la esperanza cristiana.",
-      references: "Hechos 2:24; Hechos 3:15; Romanos 6:4.",
-    ),
-    StudySection(
-      title: "25. La voluntad de Dios y la salvación",
-      content: "Dios llama a las personas a la salvación y ofrece vida en su Hijo. La salvación no debe reducirse al mérito humano ni usarse la soberanía como excusa para rechazar el evangelio.",
-      references: "1 Timoteo 2:3-4; Juan 6:40; 2 Pedro 3:9.",
-    ),
-    StudySection(
-      title: "26. La voluntad de Dios y la santificación",
-      content: "Dios llama a los creyentes a apartarse del pecado y vivir para Él. La obediencia es fruto de la gracia y respuesta a la Palabra.",
-      references: "1 Tesalonicenses 4:3-7; 1 Pedro 1:14-16; 1 Tesalonicenses 5:23-24.",
-    ),
-    StudySection(
-      title: "27. La renovación de la mente para discernir",
-      content: "El discernimiento cristiano requiere una mente renovada por la verdad. No consiste en adivinar señales ocultas, sino en pensar y vivir de acuerdo con la Palabra.",
-      references: "Romanos 12:1-2; Efesios 4:22-24; Colosenses 3:1-2.",
-    ),
-    StudySection(
-      title: "28. La voluntad revelada en los mandamientos",
-      content: "La Escritura ofrece principios y mandatos para orientar la conducta moral. No se necesita una revelación extraordinaria para obedecer lo que Dios ya expresó claramente.",
-      references: "Salmo 119:9-11; Deuteronomio 29:29; 1 Juan 5:3.",
-    ),
-    StudySection(
-      title: "29. La voluntad de Dios y la sabiduría práctica",
-      content: "La sabiduría bíblica ayuda a evaluar motivos, consecuencias y responsabilidades. Pedir sabiduría no sustituye el estudio, el consejo prudente ni la obediencia.",
-      references: "Santiago 1:5; Proverbios 3:5-6; Efesios 5:15-17.",
-    ),
-    StudySection(
-      title: "30. La voluntad de Dios y los planes personales",
-      content: "Nuestros conocimientos y control son limitados. Someter los proyectos a Dios implica humildad, responsabilidad y disposición a corregir el rumbo.",
-      references: "Proverbios 16:9; Proverbios 19:21; Santiago 4:13-15.",
-    ),
-    StudySection(
-      title: "31. El sentido bíblico de decir «si Dios quiere»",
-      content: "Esta expresión reconoce que los planes humanos son limitados y que la vida debe vivirse con dependencia y humildad ante el Señor.",
-      references: "Santiago 4:15; Hechos 18:21; 1 Corintios 4:19.",
-    ),
-    StudySection(
-      title: "32. La voluntad de Dios y la oración",
-      content: "Jesús enseñó a pedir que la voluntad del Padre se haga en la tierra como en el cielo. La oración presenta peticiones sinceras y confianza en la sabiduría divina.",
-      references: "Mateo 6:9-10; 1 Juan 5:14-15; Lucas 22:42.",
-    ),
-    StudySection(
-      title: "33. La oración de Jesús en Getsemaní",
-      content: "Jesús expresó la angustia propia de su humanidad y se sometió al propósito del Padre. Su oración muestra obediencia real, no una actuación ni ruptura de la unidad divina.",
-      references: "Mateo 26:36-46; Marcos 14:32-36; Lucas 22:39-44.",
-    ),
-    StudySection(
-      title: "34. La voluntad de Dios y el sufrimiento",
-      content: "No todo sufrimiento es señal de desaprobación divina ni debemos llamar bueno al mal. En las pruebas, el creyente puede buscar ayuda, actuar con sabiduría y confiar en Dios.",
-      references: "Romanos 8:18, 28; 2 Corintios 1:3-5; Santiago 1:2-4.",
-    ),
-    StudySection(
-      title: "35. La voluntad de Dios y la perseverancia",
-      content: "La perseverancia se sostiene en las promesas de Dios y se expresa mediante fe obediente. La seguridad bíblica no promueve pasividad, sino fidelidad continua a Cristo.",
-      references: "Juan 10:27-29; Filipenses 2:12-13; Hebreos 10:36.",
-    ),
-    StudySection(
-      title: "36. La voluntad de Dios y el amor al prójimo",
-      content: "La voluntad moral de Dios se refleja en el amor que busca el bien del prójimo. El egoísmo y la injusticia contradicen el mandamiento del amor.",
-      references: "Mateo 22:37-40; Romanos 13:8-10; Gálatas 5:13-14.",
-    ),
-    StudySection(
-      title: "37. La voluntad de Dios y la justicia",
-      content: "Dios exige justicia y rechaza la opresión. Buscar su voluntad incluye tratar rectamente a las personas y abandonar prácticas deshonestas.",
-      references: "Isaías 1:17; Amós 5:24; Zacarías 7:9-10.",
-    ),
-    StudySection(
-      title: "38. La voluntad de Dios y la vida de la iglesia",
-      content: "La iglesia debe ordenar enseñanza, servicio y comunión conforme a la Palabra. La voluntad de Dios no justifica manipulación, rivalidad ni prácticas contrarias a Cristo.",
-      references: "1 Corintios 14:26, 40; Efesios 4:1-6; Colosenses 3:12-17.",
-    ),
-    StudySection(
-      title: "39. La voluntad de Dios y los dones espirituales",
-      content: "El Espíritu distribuye los dones según su voluntad para edificación del cuerpo. Ningún don hace superior a una persona ni autoriza a abandonar el orden bíblico.",
-      references: "1 Corintios 12:4-11; Romanos 12:4-8; 1 Pedro 4:10-11.",
-    ),
-    StudySection(
-      title: "40. La voluntad de Dios y el servicio cristiano",
-      content: "El servicio nace de la gratitud y busca agradar al Señor, no conseguir reconocimiento humano. Cada creyente debe servir con fidelidad según sus capacidades.",
-      references: "Colosenses 3:23-24; Efesios 6:6-8; 1 Pedro 4:10.",
-    ),
-    StudySection(
-      title: "41. La voluntad de Dios y la conducta laboral",
-      content: "La ética cristiana incluye honestidad, diligencia y respeto en las responsabilidades ordinarias. La fe se demuestra también en las tareas cotidianas.",
-      references: "Colosenses 3:22-25; Efesios 6:5-8; Proverbios 11:1.",
-    ),
-    StudySection(
-      title: "42. La voluntad de Dios y la familia",
-      content: "Las relaciones familiares deben reflejar amor, respeto, fidelidad y responsabilidad. La autoridad nunca justifica abuso ni trato contrario a la dignidad humana.",
-      references: "Efesios 5:21-33; Efesios 6:1-4; Colosenses 3:18-21.",
-    ),
-    StudySection(
-      title: "43. La voluntad de Dios y el discernimiento doctrinal",
-      content: "Toda enseñanza debe examinarse a la luz de la Escritura. Decir «Dios me dijo» no vuelve incuestionable una idea ni exime de comprobar su fidelidad bíblica.",
-      references: "Hechos 17:11; 1 Tesalonicenses 5:19-22; 1 Juan 4:1.",
-    ),
-    StudySection(
-      title: "44. La voluntad de Dios y las impresiones personales",
-      content: "Los sentimientos pueden ser intensos, pero no son infalibles. Deben evaluarse con la Escritura, los hechos y el consejo responsable, sin imponerlos como mandatos divinos.",
-      references: "Proverbios 14:12; Jeremías 17:9; 1 Juan 4:1.",
-    ),
-    StudySection(
-      title: "45. La voluntad de Dios y las circunstancias",
-      content: "Las circunstancias pueden orientar decisiones, pero no prueban por sí solas aprobación o rechazo divino. Pablo encontró oportunidades y obstáculos y evaluó su misión a la luz del evangelio.",
-      references: "Hechos 16:6-10; 1 Corintios 16:8-9; 2 Corintios 2:12-13.",
-    ),
-    StudySection(
-      title: "46. La voluntad de Dios y el consejo sabio",
-      content: "El consejo prudente puede ayudar a decidir. Buscarlo no reemplaza la responsabilidad personal ni la evaluación de cada recomendación según la Palabra.",
-      references: "Proverbios 11:14; Proverbios 15:22; Proverbios 19:20.",
-    ),
-    StudySection(
-      title: "47. La voluntad de Dios y la libertad cristiana",
-      content: "Donde la Escritura no establece un mandato específico, el creyente debe actuar con conciencia limpia, amor y consideración. La libertad no debe ser ocasión para pecar ni despreciar al hermano.",
-      references: "Romanos 14:1-19; 1 Corintios 10:23-33; Gálatas 5:13.",
-    ),
-    StudySection(
-      title: "48. La voluntad de Dios y la esperanza futura",
-      content: "El propósito divino culminará en la renovación de todas las cosas y la manifestación plena del reino de Cristo. Esta esperanza anima a vivir con fidelidad hoy.",
-      references: "Efesios 1:9-10; Apocalipsis 21:1-5; 1 Corintios 15:24-28.",
-    ),
-    StudySection(
-      title: "49. La voluntad de Dios y la misión evangelizadora",
-      content: "El anuncio del evangelio forma parte del llamado de Cristo a su iglesia. La obediencia a Dios incluye dar testimonio con verdad, amor y respeto, sin manipular a quienes escuchan.",
-      references: "Mateo 28:18-20; Hechos 1:8; 2 Timoteo 4:2.",
-    ),
-    StudySection(
-      title: "50. Vivir cada día procurando agradar a Dios",
-      content: "No necesitamos conocer anticipadamente cada detalle del futuro para obedecer hoy. Podemos caminar en fe, practicar justicia, amar al prójimo y someter nuestros planes al Señor.",
-      references: "Colosenses 1:9-10; 1 Tesalonicenses 4:1; Hebreos 13:20-21.",
-    )
-  ],
-  conclusion: "La voluntad de Dios es santa, sabia y coherente con todo lo que Él es. El Padre, el Hijo y el Espíritu Santo comparten la única voluntad divina, aunque cada persona actúa según su relación personal y su misión en la obra de Dios. La obediencia de Jesús en su humanidad revela la perfecta sumisión del Hijo encarnado al Padre, sin dividir la esencia divina. La Escritura llama al creyente a abandonar el pecado, renovar su mente, amar al prójimo y someter sus planes al Señor. No debemos atribuir a Dios la maldad humana ni convertir nuestras impresiones en mandamientos divinos. Con humildad, estudio bíblico, oración y sabiduría, podemos procurar aquello que agrada al Señor y confiar en que sus propósitos permanecen."
-  ),
-  Study(
     number: '67',
     title: 'La belleza de Dios: su hermosura perfecta, su excelencia y el resplandor de su santidad',
     subtitle: 'La perfección divina como fuente de toda belleza y fundamento de una adoración reverente.',
