@@ -2088,4 +2088,19 @@ void main() {
       expect(section.references.trim(), isNotEmpty);
     }
   });
+
+  test('el Estudio 84 incluye exégesis completa de 2 Corintios 10:3-5', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_084_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    final commentary = commentaries['2 corintios 10:3-5'] as Map<String, dynamic>;
+    expect(commentary['sections'], hasLength(9));
+    expect(commentary['biblicalReferences'], isNotEmpty);
+    expect(commentary['bibliography'], isNotEmpty);
+    for (final section in commentary['sections'] as List<dynamic>) {
+      expect(section[1].toString().trim().length, greaterThan(120));
+    }
+  });
 }
