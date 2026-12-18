@@ -2213,6 +2213,9 @@ void main() {
       'salmos 37:1-40',
       'job 29:1-31:40',
       'job 32:1-37:24',
+      'job 4:1-14:22',
+      'job 15:1-21:34',
+      'job 22:1-27:23',
     ]));
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
