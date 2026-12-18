@@ -850,6 +850,7 @@ void main() {
   test('las ocho unidades pendientes del Estudio 85 tienen exégesis completa', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/study_085_addendum.json',
+      'assets/exegesis/study_086_addendum.json',
     );
     final addendum = jsonDecode(source) as Map<String, dynamic>;
     final commentaries = addendum['commentaries'] as Map<String, dynamic>;
@@ -862,6 +863,28 @@ void main() {
       '1 timoteo 4:7-8',
       'santiago 3:1-12',
       '1 tesalonicenses 2:7-12',
+    ]));
+    for (final entry in commentaries.entries) {
+      final commentary = entry.value as Map<String, dynamic>;
+      expect(commentary['sections'], hasLength(9));
+      expect(commentary['bibliography'], isNotEmpty);
+      for (final section in commentary['sections'] as List<dynamic>) {
+        expect(section[1].toString().trim().length, greaterThan(120));
+      }
+    }
+  });
+
+  test('las cuatro unidades pendientes del Estudio 86 tienen exégesis completa', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_086_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    expect(commentaries.keys, containsAll(<String>[
+      'efesios 1:16-19',
+      '1 corintios 4:6',
+      'santiago 1:19-21',
+      'salmos 19:12-14',
     ]));
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
