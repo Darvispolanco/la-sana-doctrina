@@ -540,6 +540,73 @@ void main() {
     }
   });
 
+  test('las veintitrés unidades pendientes del Estudio 79 tienen exégesis completa', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_079_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    expect(commentaries.keys, containsAll(<String>[
+      'zacarias 3:1-5',
+      'apocalipsis 12:10-11',
+      'isaias 14:4-15',
+      'ezequiel 28:1-19',
+      '1 tesalonicenses 3:5',
+      'job 2:1-10',
+      'lucas 8:26-39',
+      'mateo 8:28-32',
+      'marcos 5:1-20',
+      'salmos 103:20-21',
+      'lucas 4:36',
+      'lucas 11:20',
+      'hebreos 2:14-15',
+      'efesios 1:20-23',
+      '2 corintios 10:3-5',
+      '1 juan 5:4',
+      'salmos 119:105',
+      '1 timoteo 4:1-5',
+      '2 pedro 2:1-3',
+      'juan 9:1-3',
+      '2 tesalonicenses 3:3',
+      'romanos 8:11-17',
+      '1 corintios 15:57-58',
+    ]));
+    for (final entry in commentaries.entries) {
+      final commentary = entry.value as Map<String, dynamic>;
+      expect(commentary['sections'], hasLength(9));
+      expect(commentary['bibliography'], isNotEmpty);
+      for (final section in commentary['sections'] as List<dynamic>) {
+        expect(section[1].toString().trim().length, greaterThan(120));
+      }
+    }
+    final baseSource = await rootBundle.loadString(
+      'assets/exegesis/passage_commentaries.json',
+    );
+    final base = jsonDecode(baseSource) as Map<String, dynamic>;
+    final merged = base['commentaries'] as Map<String, dynamic>;
+    for (final asset in <String>[
+      'assets/exegesis/study_068_addendum.json',
+      'assets/exegesis/study_069_addendum.json',
+      'assets/exegesis/study_070_addendum.json',
+      'assets/exegesis/study_072_addendum.json',
+      'assets/exegesis/study_073_addendum.json',
+      'assets/exegesis/study_074_addendum.json',
+      'assets/exegesis/study_075_addendum.json',
+      'assets/exegesis/study_076_addendum.json',
+      'assets/exegesis/study_077_addendum.json',
+      'assets/exegesis/study_078_addendum.json',
+      'assets/exegesis/corpus_quality_repairs.json',
+    ]) {
+      final segmentSource = await rootBundle.loadString(asset);
+      final segment = jsonDecode(segmentSource) as Map<String, dynamic>;
+      merged.addAll(segment['commentaries'] as Map<String, dynamic>);
+    }
+    merged.addAll(commentaries);
+    for (final reference in commentaries.keys) {
+      expect(findCuratedCommentaryForReference(merged, reference), isNotNull);
+    }
+  });
+
   test('el corpus exegético contiene comentarios completos y documentados', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/passage_commentaries.json',
@@ -558,6 +625,7 @@ void main() {
       'assets/exegesis/study_077_addendum.json',
       'assets/exegesis/study_078_addendum.json',
       'assets/exegesis/corpus_quality_repairs.json',
+      'assets/exegesis/study_079_addendum.json',
     ]) {
       final segmentSource = await rootBundle.loadString(asset);
       final segment = jsonDecode(segmentSource) as Map<String, dynamic>;
