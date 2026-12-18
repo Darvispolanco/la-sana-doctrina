@@ -317,3 +317,16 @@ No se modificaron Estudios, Defensa, Evaluaciones ni Diccionario. No se fusionó
 - El corpus se serializó íntegramente con 1.083 entradas y 4.608.309 caracteres. La escritura mediante la API de contenidos (`update_file`) volvió a fallar antes de devolver SHA o commit: `h2 protocol error: error reading a body from connection`. No se incorporó ninguna de las seis fichas; no se debe confundir la preparación local con una modificación del repositorio.
 - El workflow asociado al commit de seguimiento anterior terminó con conclusión `skipped`; no constituye aprobación de pruebas. No se ejecutó Shorebird ni se publicó APK/AAB.
 - Estado del Estudio 68: **PENDIENTE / BLOQUEADO POR LÍMITE DE TRANSPORTE DEL CONECTOR PARA EL JSON COMPLETO**. La próxima operación debe usar un canal de escritura que admita el tamaño del archivo o una operación Git de actualización por fragmentos/patch; no repetir el mismo envío de 4,6 MB. Mantener el orden y no avanzar al Estudio 69 hasta que las seis fichas estén guardadas y validadas.
+
+
+---
+
+# Continuidad por estudio — Estudio 68 integrado en addendum (18 de diciembre de 2026)
+
+- Se incorporaron seis unidades literarias pendientes del Estudio 68: Isaías 32:15-20; Zacarías 8:14-19; Ezequiel 37:24-28; Isaías 26:1-6; Salmos 4:1-8; Salmos 37:34-40.
+- Cada ficha contiene nueve apartados exegéticos, referencias relacionadas y bibliografía identificable.
+- Para evitar reescribir el corpus maestro de aproximadamente 4,6 MB —operación que falló por límite de transporte— se creó `assets/exegesis/study_068_addendum.json` y se integró su carga con el corpus principal.
+- Se habilitó la ruta incremental `exegesis/study_068_addendum.json` en ContentUpdateService y en `scripts/publish_content.py`.
+- Se añadieron pruebas para las seis fichas y para resolver las referencias del Estudio 68 contra el corpus fusionado.
+- Se ajustó el workflow para ejecutar análisis y pruebas en cada push de esta rama sin disparar automáticamente un parche Shorebird.
+- Estado: **contenido incorporado; pendiente resultado de CI**. No se declara publicado ningún parche ni APK/AAB.
