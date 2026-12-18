@@ -16180,64 +16180,108 @@ Study(
 ),
 
 Study(
-    number: '71',
-    title: "El bautismo cristiano: significado bíblico, fundamento trinitario y vida de discipulado",
-    subtitle: 'Un examen de la ordenanza de Cristo, su relación con la fe, el arrepentimiento, la unión con Jesucristo y la vida de la Iglesia.',
-    introduction: "El bautismo cristiano es una práctica ordenada por Jesucristo y presente en la misión de la Iglesia apostólica. Su significado no puede reducirse a una ceremonia externa ni separarse del evangelio que anuncia la muerte y resurrección del Señor. La Escritura lo relaciona con la respuesta de fe, el arrepentimiento, la identificación con Cristo y la incorporación visible a la comunidad de discípulos. Jesús mandó bautizar en el nombre del Padre, del Hijo y del Espíritu Santo, por lo que esta ordenanza también expresa la confesión trinitaria de la fe cristiana. En este estudio examinaremos los textos principales, distinguiendo la señal visible de la obra salvadora de Dios y evitando tanto el ritualismo como la indiferencia ante el mandato del Señor.",
-    sections: [
-      StudySection(title: "1. El bautismo fue instituido por Jesucristo", content: "El bautismo forma parte de la enseñanza y misión que Jesús confió a sus discípulos. No es una costumbre inventada por la Iglesia, sino una práctica ordenada por el Señor resucitado.", references: "Mateo 28:18-20; Marcos 16:15-16"),
-      StudySection(title: "2. El bautismo debe comprenderse a la luz del evangelio", content: "El anuncio de la muerte y resurrección de Cristo constituye el fundamento del bautismo cristiano. La ceremonia no sustituye la fe en el Salvador ni añade mérito humano a su obra perfecta.", references: "Romanos 6:3-4; 1 Corintios 15:1-4"),
-      StudySection(title: "3. El bautismo y la respuesta de fe", content: "En Hechos, quienes recibían el mensaje respondían con arrepentimiento y bautismo. El texto presenta una respuesta consciente al evangelio y una identificación pública con Jesucristo.", references: "Hechos 2:37-41; Hechos 8:12"),
-      StudySection(title: "4. El arrepentimiento y el bautismo", content: "El llamado apostólico une el arrepentimiento con la respuesta bautismal. El arrepentimiento implica volverse a Dios, abandonar el pecado y confiar en Cristo.", references: "Hechos 2:38; Hechos 3:19"),
-      StudySection(title: "5. La fe personal y el bautismo", content: "Los relatos de conversiones muestran la recepción del mensaje y la fe en Cristo como elementos centrales. El bautismo expresa públicamente esa respuesta de fe.", references: "Hechos 8:35-38; Hechos 16:30-34"),
-      StudySection(title: "6. El bautismo en el nombre del Padre, del Hijo y del Espíritu Santo", content: "Jesús mandó bautizar en el nombre singular del Padre, del Hijo y del Espíritu Santo. La fórmula manifiesta la identidad trinitaria del Dios en quien entra el discípulo.", references: "Mateo 28:19; 2 Corintios 13:14"),
-      StudySection(title: "7. El único Dios y las tres personas en la confesión bautismal", content: "La referencia conjunta al Padre, al Hijo y al Espíritu Santo no presenta tres dioses, sino al único Dios revelado en tres personas distintas. El bautismo confiesa la fe cristiana trinitaria.", references: "Mateo 28:19; Efesios 4:4-6"),
-      StudySection(title: "8. El bautismo identifica al creyente con Jesucristo", content: "Pablo explica que el bautismo representa la unión con Cristo en su muerte y resurrección. La vida cristiana se define por pertenecer al Señor y caminar en novedad de vida.", references: "Romanos 6:3-5; Gálatas 3:27"),
-      StudySection(title: "9. La muerte al pecado representada en el bautismo", content: "La imagen de ser sepultados con Cristo señala que el dominio del pecado no debe gobernar al creyente. El bautismo llama a vivir de acuerdo con la nueva identidad recibida en Cristo.", references: "Romanos 6:6-11; Colosenses 2:12"),
-      StudySection(title: "10. La nueva vida en Cristo", content: "La resurrección de Jesús fundamenta la esperanza y la nueva conducta del bautizado. La señal externa debe corresponder a una vida transformada por la gracia de Dios.", references: "Romanos 6:4; 2 Corintios 5:17"),
-      StudySection(title: "11. El bautismo y la unión con el cuerpo de Cristo", content: "La incorporación a la comunidad cristiana se relaciona con la obra del Espíritu y la pertenencia al cuerpo de Cristo. El bautismo no convierte al creyente en un miembro aislado, sino en parte de una comunidad de fe.", references: "1 Corintios 12:12-13; Gálatas 3:26-28"),
-      StudySection(title: "12. El bautismo de Jesús", content: "Jesús recibió el bautismo de Juan para cumplir toda justicia. En ese acontecimiento se distinguen el Hijo bautizado, el Espíritu que desciende y la voz del Padre, una escena importante para la doctrina trinitaria.", references: "Mateo 3:13-17; Marcos 1:9-11"),
-      StudySection(title: "13. La diferencia entre el bautismo de Juan y el bautismo cristiano", content: "El bautismo de Juan preparaba al pueblo para la llegada del Mesías y llamaba al arrepentimiento. La enseñanza apostólica anuncia el cumplimiento en Jesucristo y la recepción del Espíritu Santo.", references: "Hechos 19:1-6; Mateo 3:1-11"),
-      StudySection(title: "14. El bautismo y el perdón de los pecados", content: "Los textos relacionan el bautismo con el arrepentimiento y el perdón, pero la salvación descansa en la gracia de Dios y en la obra de Cristo recibida por fe. El agua no tiene poder independiente para limpiar la culpa.", references: "Hechos 2:38; Hechos 10:43-48; Efesios 2:8-9"),
-      StudySection(title: "15. La limpieza espiritual y la obra de Cristo", content: "El lenguaje de lavamiento apunta a la purificación que Dios concede por medio de Jesucristo y del Espíritu. No debe atribuirse al agua una eficacia separada de la promesa divina.", references: "1 Corintios 6:11; Tito 3:4-7; Hebreos 9:14"),
-      StudySection(title: "16. El bautismo como confesión pública", content: "Al bautizarse, el creyente declara públicamente que ha recibido el evangelio y desea seguir a Jesús. Esta confesión debe ser sincera y acompañarse de perseverancia.", references: "Hechos 8:12; Romanos 10:9-10"),
-      StudySection(title: "17. El bautismo y la obediencia del discípulo", content: "Jesús relacionó hacer discípulos con bautizarlos y enseñarles a guardar sus mandamientos. El bautismo se integra en un proceso de discipulado que continúa durante toda la vida.", references: "Mateo 28:19-20; Juan 14:15"),
-      StudySection(title: "18. El bautismo y la enseñanza apostólica", content: "Los apóstoles practicaron el bautismo en el marco de la proclamación de Cristo. Sus relatos deben leerse atendiendo a cada contexto y sin convertir una narración aislada en una regla contraria al conjunto bíblico.", references: "Hechos 2:41; Hechos 8:12; Hechos 10:47-48"),
-      StudySection(title: "19. El bautismo del eunuco etíope", content: "El encuentro de Felipe con el funcionario etíope muestra la explicación de las Escrituras, la proclamación de Jesús y la respuesta bautismal del oyente. La comprensión del evangelio ocupa un lugar central en el relato.", references: "Hechos 8:26-39"),
-      StudySection(title: "20. El bautismo de Cornelio y su casa", content: "El Espíritu Santo descendió sobre quienes escuchaban el mensaje antes de que fueran bautizados en agua. El episodio muestra que Dios no está limitado por el orden que los seres humanos esperan y que la señal bautismal sigue a la obra divina.", references: "Hechos 10:34-48"),
-      StudySection(title: "21. El bautismo del carcelero de Filipos", content: "Pablo y Silas anunciaron la palabra del Señor al carcelero y a los de su casa. El relato vincula la fe en Cristo con una respuesta inmediata y una vida transformada.", references: "Hechos 16:25-34"),
-      StudySection(title: "22. El bautismo y la unidad de la Iglesia", content: "Pablo llama a conservar la unidad porque hay un solo Señor, una fe y un bautismo. La práctica bautismal debe señalar la pertenencia común a Cristo, no alimentar divisiones orgullosas.", references: "Efesios 4:1-6; 1 Corintios 1:10-13"),
-      StudySection(title: "23. El bautismo no es motivo de orgullo denominacional", content: "Pablo corrigió a quienes convertían los nombres de los ministros que los bautizaron en motivo de división. La gloria pertenece a Cristo, no al ministro ni a una identidad humana.", references: "1 Corintios 1:12-17; 3:4-7"),
-      StudySection(title: "24. El bautismo y la responsabilidad de la congregación", content: "La comunidad cristiana acompaña al nuevo discípulo con enseñanza, oración y cuidado. El bautismo no debe reducirse a un acto aislado sin integración en la vida de la Iglesia.", references: "Hechos 2:41-42; Hebreos 10:24-25"),
-      StudySection(title: "25. El bautismo y la madurez espiritual", content: "Después del bautismo, el discípulo necesita crecer en conocimiento, obediencia y amor. La señal inicial no reemplaza la formación continua en la Palabra.", references: "Colosenses 2:6-7; 2 Pedro 3:18"),
-      StudySection(title: "26. El bautismo y la conciencia delante de Dios", content: "Primera de Pedro explica que el bautismo se relaciona con una buena conciencia hacia Dios por la resurrección de Jesucristo. El pasaje dirige la confianza a la victoria del Salvador, no a una acción ritual aislada.", references: "1 Pedro 3:18-22"),
-      StudySection(title: "27. El bautismo y la resurrección de Jesucristo", content: "La esperanza cristiana se apoya en que Cristo resucitó. El bautismo representa la identificación con Él y anuncia que la vida del creyente depende del poder de Dios que levantó a Jesús.", references: "Colosenses 2:12; Romanos 6:4-5"),
-      StudySection(title: "28. La inmersión y el lenguaje bíblico de sepultura", content: "Romanos 6 y Colosenses 2 emplean imágenes de sepultura y resurrección con Cristo. Estas figuras han sido importantes en la comprensión histórica de la inmersión, aunque la doctrina central es la unión con Cristo y la obediencia a su mandato.", references: "Romanos 6:3-5; Colosenses 2:12"),
-      StudySection(title: "29. El bautismo y el significado del agua", content: "El agua funciona como signo visible en el acto bautismal. Su uso debe entenderse según el mandato de Cristo y el testimonio apostólico, sin atribuirle poder mágico ni convertirla en objeto de veneración.", references: "Mateo 28:19; Hechos 8:36-38"),
-      StudySection(title: "30. El bautismo no compra la salvación", content: "La salvación es un regalo de gracia y no puede comprarse ni ganarse mediante obras. La obediencia bautismal es una respuesta de fe, no un precio pagado para obtener el favor de Dios.", references: "Efesios 2:8-10; Romanos 3:24-28"),
-      StudySection(title: "31. La relación entre fe, gracia y obediencia", content: "La fe verdadera recibe la gracia de Dios y produce obediencia. Por eso, no se debe separar el bautismo de la fe ni convertirlo en sustituto de una confianza genuina en Jesucristo.", references: "Santiago 2:17-18; Efesios 2:8-10"),
-      StudySection(title: "32. El bautismo y los niños: responsabilidad de interpretar los textos", content: "Los pasajes sobre familias bautizadas deben estudiarse en su contexto, sin afirmar detalles que el texto no declara. Las iglesias cristianas mantienen distintas prácticas respecto a la edad del bautismo; la enseñanza debe exponerse con fidelidad bíblica y respeto.", references: "Hechos 16:31-34; Hechos 18:8; Marcos 16:16"),
-      StudySection(title: "33. La preparación para el bautismo", content: "La preparación debe incluir explicación del evangelio, comprensión del significado del acto y disposición a seguir a Cristo. No se trata de exigir conocimiento exhaustivo, sino de procurar una respuesta consciente y sincera.", references: "Hechos 8:12; Hechos 8:35-38"),
-      StudySection(title: "34. El bautismo y la confesión de pecados", content: "La confesión y el arrepentimiento acompañan la respuesta al evangelio. El bautismo no debe usarse para ocultar una vida deliberadamente contraria a la fe que se profesa.", references: "Marcos 1:4-5; Hechos 2:38"),
-      StudySection(title: "35. El bautismo y la perseverancia", content: "La vida cristiana continúa después del bautismo mediante la fe, la obediencia y la dependencia de Dios. La perseverancia no compra la salvación, sino que evidencia una fe viva que permanece en Cristo.", references: "Colosenses 1:21-23; Hebreos 3:14"),
-      StudySection(title: "36. El bautismo y la santidad cotidiana", content: "Quienes han sido unidos a Cristo son llamados a considerarse muertos al pecado y vivos para Dios. La identidad bautismal debe reflejarse en decisiones, relaciones y conducta diaria.", references: "Romanos 6:11-14; 1 Pedro 1:14-16"),
-      StudySection(title: "37. El bautismo y el testimonio ante el mundo", content: "La confesión pública de Cristo debe ir acompañada de una conducta honorable. El creyente anuncia con palabras y hechos que pertenece al Señor.", references: "Mateo 5:14-16; 1 Pedro 2:9-12"),
-      StudySection(title: "38. El bautismo y la misión de hacer discípulos", content: "El mandato bautismal está unido a la misión de enseñar a todas las naciones. La Iglesia no debe separar la ceremonia de la evangelización y la formación de discípulos obedientes.", references: "Mateo 28:18-20; Hechos 14:21-23"),
-      StudySection(title: "39. El bautismo y la obra del Espíritu Santo", content: "El Espíritu Santo regenera, santifica y capacita al creyente. El bautismo en agua no debe confundirse automáticamente con todas las enseñanzas bíblicas acerca del bautismo o llenura del Espíritu; cada pasaje debe examinarse en su contexto.", references: "Juan 3:5-8; Tito 3:5-6; Hechos 1:5"),
-      StudySection(title: "40. El Espíritu Santo no es el agua bautismal", content: "La persona del Espíritu Santo no puede reducirse a un símbolo material. Él es Dios, actúa con voluntad y poder propios y aplica la obra de Cristo en la vida del creyente.", references: "Hechos 5:3-4; 1 Corintios 12:11; Juan 14:16-17"),
-      StudySection(title: "41. El bautismo y la distinción entre señal y realidad espiritual", content: "La señal externa apunta a la realidad de la fe y la unión con Cristo. La Escritura no autoriza confiar en el rito mientras se rechaza al Señor al que el rito señala.", references: "Romanos 2:28-29; Colosenses 2:11-13"),
-      StudySection(title: "42. El bautismo en la historia de la Iglesia apostólica", content: "Hechos presenta el bautismo como práctica habitual en la expansión del evangelio. La Iglesia debe aprender de ese testimonio sin añadir requisitos humanos que oscurezcan la sencillez del mandato de Cristo.", references: "Hechos 2:41; 8:12; 10:48; 18:8"),
-      StudySection(title: "43. La autoridad de Cristo en la práctica bautismal", content: "La Iglesia debe practicar el bautismo conforme a la enseñanza del Señor y no según preferencias que contradigan las Escrituras. Cristo es la autoridad suprema de la comunidad cristiana.", references: "Mateo 28:18-20; Colosenses 1:18"),
-      StudySection(title: "44. El bautismo y la esperanza futura", content: "La unión con Cristo apunta a la esperanza de participar plenamente en la vida de resurrección. El bautismo recuerda que la historia del creyente está ligada al triunfo definitivo de Jesús.", references: "Romanos 6:5; Filipenses 3:20-21"),
-      StudySection(title: "45. El bautismo no debe convertirse en espectáculo", content: "La solemnidad del bautismo debe dirigir la atención a Cristo y al testimonio de fe. La presentación pública puede ser gozosa, pero no debe transformarse en exhibición personal ni competencia.", references: "Gálatas 6:14; 1 Corintios 10:31"),
-      StudySection(title: "46. El cuidado pastoral de quienes desean bautizarse", content: "Los responsables de la congregación deben enseñar con paciencia, escuchar preguntas y acompañar sin manipulación. La decisión debe responder a la fe y convicción del discípulo, no a presión social.", references: "1 Pedro 5:2-3; 2 Timoteo 2:24-25"),
-      StudySection(title: "47. La unidad y las diferencias de práctica entre cristianos", content: "Existen diferencias históricas entre comunidades respecto al modo y momento del bautismo. El diálogo debe distinguir las convicciones doctrinales de los juicios precipitados sobre la fe de otras personas, manteniendo la centralidad del evangelio.", references: "Romanos 14:1-13; Efesios 4:1-6"),
-      StudySection(title: "48. Errores que deben evitarse al enseñar sobre el bautismo", content: "Debe evitarse afirmar que el agua actúa mágicamente, que el rito sustituye la fe, que el bautismo otorga méritos humanos o que una tradición particular puede colocarse por encima de la Escritura. La enseñanza debe conservar el equilibrio bíblico entre mandato, fe y gracia.", references: "Efesios 2:8-10; 1 Pedro 3:21; Mateo 28:19-20"),
-      StudySection(title: "49. Síntesis: el bautismo como obediencia y confesión de fe", content: "El bautismo cristiano es una ordenanza instituida por Jesús, practicada por la Iglesia apostólica y vinculada a la confesión de fe, el arrepentimiento y la identificación con Cristo. Se realiza en el nombre del Padre, del Hijo y del Espíritu Santo, y debe conducir a una vida de discipulado, unidad y fidelidad.", references: "Mateo 28:19-20; Hechos 2:38-42; Romanos 6:3-11")
-    ],
-    conclusion: "El bautismo cristiano es una ordenanza del Señor Jesús que expresa públicamente la fe y la identificación del discípulo con su muerte y resurrección. Se administra en el nombre del Padre, del Hijo y del Espíritu Santo y pertenece a la misión de hacer discípulos. El agua no es un poder independiente ni el bautismo compra la salvación: la salvación es por gracia, mediante la fe en Jesucristo. Sin embargo, la gracia recibida llama a la obediencia, y el bautismo es una respuesta importante a la autoridad de Cristo. Por tanto, la Iglesia debe enseñarlo con fidelidad bíblica, acompañar pastoralmente a quienes lo reciben y recordar que la vida bautismal continúa en santidad, comunión y perseverancia, para gloria del Dios trino."
-  ),
-  Study(
+  number: '71',
+  title: 'El bautismo cristiano: significado bíblico, fundamento trinitario y vida de discipulado',
+  subtitle: 'El bautismo en agua es la señal pública de fe y unión con Cristo, realizada bajo el nombre del Padre, del Hijo y del Espíritu Santo.',
+  introduction:
+      'El bautismo cristiano fue instituido por Jesucristo y forma parte de la misión de hacer discípulos. En el Nuevo Testamento aparece unido al arrepentimiento, la fe en Cristo, la recepción del evangelio y la incorporación visible a la comunidad de creyentes. Jesús ordena bautizar en el nombre del Padre, del Hijo y del Espíritu Santo, mostrando el fundamento trinitario de la vida cristiana. Los relatos de Hechos también describen bautismos realizados en el nombre de Jesús, expresión que señala la autoridad y confesión de Cristo, no una negación de la enseñanza trinitaria. El bautismo no debe convertirse en una obra humana que compre la salvación ni reducirse a un rito vacío. Este estudio examina su institución, significado, relación con la fe, práctica en la Iglesia y vínculo con el discipulado.',
+  sections: [
+    StudySection(
+      title: '1. El bautismo fue instituido por Jesucristo',
+      content:
+          'Después de su resurrección, Jesús comisionó a sus discípulos para hacer discípulos de todas las naciones, bautizándolos y enseñándoles a guardar sus mandamientos. El bautismo no es una invención posterior de la Iglesia ni una costumbre cultural que pueda redefinirse libremente. Forma parte de la instrucción del Señor a su pueblo. La orden aparece unida a la misión evangelizadora y a la enseñanza continua, de modo que el bautismo debe comprenderse dentro del proceso de hacer discípulos y no como un acto aislado sin relación con la fe y la obediencia.',
+      references: 'Mateo 28:18-20; Marcos 16:15-16; Hechos 2:38-41',
+    ),
+    StudySection(
+      title: '2. El significado de bautizar en agua',
+      content:
+          'El bautismo en agua es una señal pública mediante la cual el creyente confiesa su fe en Jesucristo y se identifica con su muerte y resurrección. El acto visible comunica una realidad espiritual que depende de la obra de Cristo. No es un espectáculo ni una ceremonia que otorgue prestigio religioso. Su sentido debe explicarse con la enseñanza apostólica y practicarse con reverencia. La Iglesia debe evitar tanto minimizarlo como atribuirle un poder independiente de la gracia de Dios y de la fe en el evangelio.',
+      references: 'Romanos 6:3-5; Colosenses 2:12; 1 Pedro 3:21',
+    ),
+    StudySection(
+      title: '3. El fundamento trinitario del bautismo',
+      content:
+          'Jesús ordena bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. La fórmula identifica al Dios trino y sitúa al discípulo bajo la autoridad y el señorío del único Dios. El texto distingue a las tres personas sin enseñar tres dioses. El Padre, el Hijo y el Espíritu Santo comparten la única esencia divina, y el bautismo confiesa la fe cristiana en esa revelación. La Iglesia no debe borrar la distinción personal ni convertir la mención de las tres personas en tres fuentes separadas de salvación.',
+      references: 'Mateo 28:19; 2 Corintios 13:14; Efesios 4:4-6',
+    ),
+    StudySection(
+      title: '4. Bautizar en el nombre de Jesús en el libro de Hechos',
+      content:
+          'Hechos describe bautismos realizados en el nombre de Jesucristo o del Señor Jesús. Estas expresiones destacan la autoridad de Cristo, la identificación de los convertidos con Él y la diferencia respecto de otras lealtades religiosas. No deben tratarse automáticamente como transcripciones de una fórmula litúrgica que contradiga Mateo 28:19. Lucas narra la respuesta al evangelio y la pertenencia a Jesús; Mateo registra la instrucción explícita del Señor sobre el nombre del Padre, del Hijo y del Espíritu Santo. Una interpretación fiel permite que ambos testimonios se expliquen mutuamente.',
+      references: 'Hechos 2:38; Hechos 8:16; Hechos 10:48; Hechos 19:5; Mateo 28:19',
+    ),
+    StudySection(
+      title: '5. El bautismo y el arrepentimiento',
+      content:
+          'Pedro llama a sus oyentes a arrepentirse y ser bautizados en el nombre de Jesucristo. El arrepentimiento implica reconocer el pecado y volverse a Dios; no es simplemente sentir remordimiento ni cumplir una ceremonia. En Hechos, la respuesta al anuncio del evangelio incluye recibir la palabra, arrepentirse y manifestar públicamente la fe. El bautismo no sustituye la conversión del corazón. Tampoco debe separarse del llamado a una vida nueva, porque el discípulo que confiesa a Cristo está llamado a abandonar el pecado y seguir al Señor.',
+      references: 'Hechos 2:37-41; Hechos 3:19; Hechos 17:30',
+    ),
+    StudySection(
+      title: '6. El bautismo y la fe en Jesucristo',
+      content:
+          'Los relatos de conversiones en Hechos vinculan la recepción del evangelio con la fe y el bautismo. La persona cree en Cristo y expresa públicamente esa confianza mediante el acto ordenado por Jesús. El bautismo no es una sustitución de la fe ni una garantía automática independiente de ella. La salvación es por gracia, y el bautismo es una respuesta de obediencia que confiesa esa gracia. La Iglesia debe enseñar con claridad el evangelio para que nadie confunda el rito externo con una confianza real en el Salvador.',
+      references: 'Hechos 8:12-13, 36-38; Hechos 16:30-34; Efesios 2:8-10',
+    ),
+    StudySection(
+      title: '7. Unión con Cristo en su muerte y resurrección',
+      content:
+          'Romanos 6 explica que el bautismo representa la identificación del creyente con la muerte y resurrección de Cristo. La imagen comunica que la vida anterior bajo el dominio del pecado no debe continuar como si nada hubiera ocurrido. El creyente está llamado a andar en vida nueva porque pertenece al Señor resucitado. Pablo no enseña que el agua posea poder autónomo para transformar el corazón; el argumento descansa en la obra de Cristo y en la unión con Él. La señal bautismal apunta a una realidad que debe expresarse en la conducta.',
+      references: 'Romanos 6:1-11; Colosenses 2:11-13; Gálatas 3:26-27',
+    ),
+    StudySection(
+      title: '8. El bautismo y el perdón de los pecados',
+      content:
+          'Hechos 2 relaciona el arrepentimiento, el bautismo y el perdón dentro de la respuesta al evangelio. Primera de Pedro aclara que el bautismo no consiste en quitar suciedad corporal, sino que se relaciona con una buena conciencia delante de Dios por la resurrección de Jesucristo. Estos pasajes deben leerse en conjunto para no reducir el bautismo a un mecanismo físico ni separar la señal de la fe. El perdón tiene su fundamento en la obra redentora de Cristo y se recibe por gracia. El bautismo confiesa públicamente esa confianza y obediencia.',
+      references: 'Hechos 2:38; Hechos 22:16; 1 Pedro 3:18-22; Efesios 1:7',
+    ),
+    StudySection(
+      title: '9. El bautismo y la incorporación a la comunidad cristiana',
+      content:
+          'En Hechos, quienes reciben el mensaje y son bautizados se incorporan a una comunidad que persevera en la enseñanza apostólica, la comunión, el partimiento del pan y las oraciones. El bautismo tiene una dimensión pública y comunitaria: el creyente confiesa su pertenencia a Cristo y es recibido en la vida visible de la Iglesia. No debe tratarse como un acto privado desligado de la congregación. La comunidad, por su parte, asume la responsabilidad de enseñar, acompañar y ayudar al nuevo discípulo a crecer en la fe.',
+      references: 'Hechos 2:41-47; 1 Corintios 12:12-13; Gálatas 3:26-28',
+    ),
+    StudySection(
+      title: '10. El bautismo como comienzo visible de una vida de discipulado',
+      content:
+          'Jesús une el bautismo con la enseñanza de guardar todo lo que Él mandó. Por tanto, el bautismo no es la meta final de la vida cristiana, sino una señal vinculada al seguimiento continuo de Cristo. El discípulo aprende, obedece, sirve y crece en santidad dentro de la comunidad. La Iglesia no debe limitar su labor a organizar ceremonias; debe acompañar a quienes bautiza para que comprendan las Escrituras y desarrollen una vida coherente con el evangelio. La señal apunta a una existencia entera bajo el señorío de Jesús.',
+      references: 'Mateo 28:19-20; Hechos 2:42; Colosenses 2:6-7',
+    ),
+    StudySection(
+      title: '11. La práctica del bautismo y la responsabilidad de la Iglesia',
+      content:
+          'La Iglesia debe administrar el bautismo conforme a la enseñanza de Cristo, explicando su significado y procurando que quienes lo reciben comprendan la confesión que realizan. El Nuevo Testamento presenta bautismos asociados a la recepción del evangelio y a la fe. Las comunidades cristianas han debatido aspectos de la práctica, pero ninguna costumbre debe colocarse por encima de la Escritura. La preparación pastoral debe incluir enseñanza, claridad sobre el evangelio y acompañamiento posterior. El bautismo no debe convertirse en presión social, competencia numérica ni instrumento de control.',
+      references: 'Hechos 8:12-13, 35-38; Hechos 10:44-48; 1 Corintios 1:13-17',
+    ),
+    StudySection(
+      title: '12. El bautismo no es una obra para comprar la salvación',
+      content:
+          'La salvación se recibe por gracia mediante la fe y no por obras con las que una persona pueda exigir reconocimiento ante Dios. El bautismo es un mandato de Cristo y, por ello, no debe despreciarse; sin embargo, tampoco debe convertirse en un mérito humano que obligue a Dios. La obediencia cristiana es fruto de la gracia, no su precio. Esta distinción protege tanto la importancia del bautismo como la centralidad de la obra redentora de Jesús. La Iglesia debe enseñar la obediencia sin convertirla en una nueva forma de justificación por méritos.',
+      references: 'Efesios 2:8-10; Romanos 3:21-28; Tito 3:4-7',
+    ),
+    StudySection(
+      title: '13. El bautismo y la nueva identidad en Cristo',
+      content:
+          'Pablo enseña que quienes han sido bautizados en Cristo se han revestido de Cristo. Esta imagen expresa una nueva identidad y pertenencia: el creyente ya no define su vida por las antiguas divisiones que dominaban su condición, sino por su unión con el Salvador. La unidad en Cristo no borra las diferencias personales o culturales, pero impide convertirlas en motivo de superioridad dentro de la Iglesia. El bautismo señala una vida nueva que debe expresarse en amor, santidad y servicio mutuo.',
+      references: 'Gálatas 3:26-29; Romanos 6:4; Colosenses 3:9-11',
+    ),
+    StudySection(
+      title: '14. Errores que deben evitarse al enseñar el bautismo',
+      content:
+          'La enseñanza bíblica debe evitar dos extremos: tratar el bautismo como un rito vacío sin relación con la fe, o atribuir al agua un poder automático que sustituya la obra de Cristo. También debe evitarse presentar los relatos de Hechos como una negación de la fórmula trinitaria de Mateo, ignorar el llamado al arrepentimiento o utilizar el bautismo para controlar a las personas. Toda explicación debe respetar el contexto de cada pasaje y el testimonio completo del Nuevo Testamento. La doctrina correcta conduce a obediencia, claridad y confianza en Cristo.',
+      references: 'Mateo 28:19-20; Hechos 2:38-41; 1 Pedro 3:21; Gálatas 1:8-9',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación',
+      content:
+          'El bautismo cristiano es una ordenanza instituida por Jesús, vinculada a la fe, el arrepentimiento, la confesión pública y la vida de discipulado. Su fundamento es trinitario y su significado está relacionado con la muerte y resurrección de Cristo. No compra la salvación ni reemplaza la transformación del corazón; señala la pertenencia al Salvador y la incorporación visible a su pueblo. La Iglesia debe practicarlo con fidelidad bíblica, explicarlo con claridad y acompañar a los bautizados en su crecimiento. La obediencia bautismal debe conducir a una vida que honra al Padre, sigue al Hijo y camina por el Espíritu.',
+      references: 'Mateo 28:18-20; Romanos 6:3-11; Hechos 2:41-42; 2 Corintios 13:14',
+    ),
+  ],
+  conclusion:
+      'El bautismo cristiano fue instituido por Jesucristo y expresa públicamente la fe y la identificación del discípulo con su muerte y resurrección. Su fundamento trinitario confiesa al único Dios: Padre, Hijo y Espíritu Santo. Los bautismos descritos en Hechos en el nombre de Jesús destacan la autoridad y pertenencia a Cristo y deben leerse en armonía con la instrucción de Mateo 28:19. El bautismo no compra la salvación ni sustituye el arrepentimiento, pero tampoco debe despreciarse como un rito vacío. Es una señal de obediencia que introduce visiblemente al creyente en una vida de discipulado y comunión con la Iglesia.',
+),
+
+Study(
     number: '72',
     title: "Los dones espirituales en la Iglesia: diversidad, propósito, discernimiento y edificación bajo la obra del Espíritu Santo",
     subtitle: "Un estudio bíblico sobre el origen, la diversidad, el propósito y el ejercicio responsable de los dones espirituales para la edificación de la Iglesia y la gloria del Dios trino.",
