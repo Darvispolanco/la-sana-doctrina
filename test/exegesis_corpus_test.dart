@@ -669,7 +669,7 @@ void main() {
     }
   });
 
-  test('las veintidós unidades pendientes del Estudio 81 tienen exégesis completa', () async {
+  test('las veintiséis unidades pendientes del Estudio 81 tienen exégesis completa', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/study_081_addendum.json',
     );
@@ -698,6 +698,10 @@ void main() {
       'salmos 24:1',
       '2 pedro 1:19-21',
       'romanos 8:26-27',
+      'ezequiel 37:26-27',
+      '1 juan 5:4-5',
+      'isaias 32:16-18',
+      'isaias 60:3-11',
     ]));
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
