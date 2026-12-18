@@ -98,6 +98,45 @@ void main() {
     }
   });
 
+  test('las dos unidades pendientes del Estudio 69 tienen exégesis completa', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_069_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    expect(commentaries.keys, containsAll(<String>[
+      'ezequiel 34:2-4',
+      '1 tesalonicenses 2:3-5',
+    ]));
+    for (final entry in commentaries.entries) {
+      final commentary = entry.value as Map<String, dynamic>;
+      expect(commentary['sections'], hasLength(9));
+      expect(commentary['bibliography'], isNotEmpty);
+      for (final section in commentary['sections'] as List<dynamic>) {
+        expect(section[1].toString().trim().length, greaterThan(120));
+      }
+    }
+    final baseSource = await rootBundle.loadString(
+      'assets/exegesis/passage_commentaries.json',
+    );
+    final base = jsonDecode(baseSource) as Map<String, dynamic>;
+    final merged = base['commentaries'] as Map<String, dynamic>;
+    final study68Source = await rootBundle.loadString(
+      'assets/exegesis/study_068_addendum.json',
+    );
+    final study68 = jsonDecode(study68Source) as Map<String, dynamic>;
+    merged.addAll(study68['commentaries'] as Map<String, dynamic>);
+    merged.addAll(commentaries);
+    expect(
+      findCuratedCommentaryForReference(merged, 'ezequiel 34:2-4'),
+      isNotNull,
+    );
+    expect(
+      findCuratedCommentaryForReference(merged, '1 tesalonicenses 2:3-5'),
+      isNotNull,
+    );
+  });
+
   test('el corpus exegético contiene comentarios completos y documentados', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/passage_commentaries.json',
