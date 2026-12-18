@@ -16690,67 +16690,108 @@ Study(
 ),
 
 Study(
-    number: '76',
-    title: "La Cena del Señor: institución, significado del nuevo pacto, comunión y esperanza del regreso de Cristo",
-    subtitle: "Un estudio bíblico sobre la institución de la Cena del Señor, su significado en el nuevo pacto, la comunión de la Iglesia y la esperanza del regreso de Jesucristo.",
-    introduction: "La Cena del Señor fue instituida por Jesucristo y entregada a sus discípulos como una práctica de memoria, proclamación y comunión. El pan y la copa remiten al cuerpo entregado y a la sangre del nuevo pacto, anunciando la muerte del Señor hasta que él venga. La enseñanza apostólica muestra que esta celebración no debe convertirse en un rito vacío, un acto mágico, una repetición del sacrificio de Cristo ni una ocasión de división social o espiritual. La Cena llama a recordar con fe, examinarse, discernir el cuerpo, vivir en unidad y esperar la consumación del reino. Este estudio desarrolla su institución en el contexto de la Pascua, su fundamento en la obra suficiente de Cristo, su dimensión congregacional, las correcciones de Pablo a la iglesia de Corinto y su orientación hacia el regreso del Señor. También distingue la Cena del bautismo y considera la participación del Padre, del Hijo y del Espíritu Santo en la comunión del pueblo redimido.",
-    sections: [
-      StudySection(title: "1. Instituida por Jesucristo", content: "La Cena fue establecida por instrucción directa del Señor Jesús durante su última cena con los discípulos. Su práctica debe permanecer ligada a sus palabras y propósito.", references: "Mateo 26:26-29; Lucas 22:14-20"),
-      StudySection(title: "2. El contexto de la última cena", content: "Jesús instituyó esta ordenanza en el contexto de la Pascua y dirigió la atención hacia su entrega y el cumplimiento del propósito redentor de Dios.", references: "Mateo 26:17-20; Lucas 22:7-16"),
-      StudySection(title: "3. La Pascua y su cumplimiento en Cristo", content: "La Pascua recordaba la liberación de Israel de Egipto. Jesús relacionó su muerte con una liberación mayor y con el cumplimiento de las promesas de Dios.", references: "Éxodo 12:1-14; Lucas 22:14-20; 1 Corintios 5:7"),
-      StudySection(title: "4. El pan tomado por Jesús", content: "Jesús tomó el pan, dio gracias, lo partió y lo entregó a sus discípulos. Sus palabras establecen el sentido memorial de la ordenanza.", references: "Mateo 26:26; Marcos 14:22"),
-      StudySection(title: "5. El significado del pan", content: "El pan señala el cuerpo de Cristo entregado por nosotros. La Iglesia recuerda la entrega real del Hijo y proclama el evangelio de su sacrificio.", references: "Lucas 22:19; 1 Corintios 11:23-24"),
-      StudySection(title: "6. La copa y la sangre del pacto", content: "Jesús relacionó la copa con su sangre derramada. Su muerte establece el fundamento del nuevo pacto prometido por Dios.", references: "Mateo 26:27-28; Jeremías 31:31-34"),
-      StudySection(title: "7. El nuevo pacto en la sangre de Cristo", content: "El perdón y la reconciliación se fundamentan en la obra sacrificial de Jesús. Su entrega cumple la promesa del nuevo pacto.", references: "Lucas 22:20; Hebreos 8:6-13; 9:15"),
-      StudySection(title: "8. Memorial de la obra de Cristo", content: "Jesús mandó hacer esto en memoria de él. La Cena dirige la memoria de la Iglesia hacia su persona, su muerte y el significado salvador de su entrega.", references: "Lucas 22:19; 1 Corintios 11:24-25"),
-      StudySection(title: "9. Anunciar la muerte del Señor", content: "Cada vez que la Iglesia participa, anuncia la muerte del Señor hasta que él venga. La Cena es una proclamación visible del evangelio.", references: "1 Corintios 11:26"),
-      StudySection(title: "10. La Cena no repite el sacrificio", content: "El sacrificio de Jesús fue ofrecido una vez y es suficiente. La Cena recuerda y proclama esa obra consumada; no añade otro sacrificio ni repite la crucifixión.", references: "Hebreos 9:24-28; 10:10-14"),
-      StudySection(title: "11. La suficiencia de la cruz", content: "La confianza del creyente descansa en la obra completa de Jesucristo. Ningún acto litúrgico puede completar el sacrificio perfecto del Hijo.", references: "Juan 19:30; Hebreos 10:12-14"),
-      StudySection(title: "12. La participación de la congregación", content: "La Cena es una práctica de la comunidad reunida. Su dimensión corporativa recuerda que los creyentes participan de un mismo Señor y forman un solo cuerpo.", references: "1 Corintios 10:16-17; 11:18-20"),
-      StudySection(title: "13. Comunión con Cristo", content: "Pablo habla de la participación en el cuerpo y la sangre de Cristo. La Cena expresa comunión con el Señor y debe comprenderse a la luz de la fe.", references: "1 Corintios 10:16"),
-      StudySection(title: "14. Un solo pan y un solo cuerpo", content: "Participar de un mismo pan señala la unidad de la Iglesia. No es coherente acercarse a la mesa mientras se alimentan divisiones o rivalidades.", references: "1 Corintios 10:17; 11:18-22"),
-      StudySection(title: "15. Unidad y diversidad en la Iglesia", content: "La comunión de la mesa no exige idénticas funciones o circunstancias. Sí exige reconocer que todos dependen de Cristo y deben tratarse con amor y dignidad.", references: "Romanos 12:4-5; 1 Corintios 12:12-27"),
-      StudySection(title: "16. Corrección de los abusos en Corinto", content: "Pablo corrigió las divisiones y comportamientos egoístas que deshonraban la Cena. La práctica externa contradice su propósito cuando se desprecia a otros creyentes.", references: "1 Corintios 11:17-22"),
-      StudySection(title: "17. Esperar a los demás", content: "La instrucción de esperarse unos a otros muestra que la Cena no debía convertirse en una comida de privilegio para algunos. La consideración mutua forma parte de su celebración.", references: "1 Corintios 11:21-22,33"),
-      StudySection(title: "18. Examinarse a uno mismo", content: "Pablo llama a cada participante a examinarse. Esto implica reconocer la seriedad de la ordenanza, revisar la propia conducta y acercarse con fe y reverencia.", references: "1 Corintios 11:27-28"),
-      StudySection(title: "19. Discernir el cuerpo", content: "La advertencia sobre no discernir el cuerpo exige tomar en serio lo que la Cena significa y la comunidad que participa. No debe reducirse a un gesto automático.", references: "1 Corintios 11:29"),
-      StudySection(title: "20. Reverencia sin terror servil", content: "Participar con reverencia significa reconocer la santidad de Cristo y el significado de su sacrificio. No significa creer que la gracia se obtiene por miedo o mérito ceremonial.", references: "Hebreos 4:14-16; 1 Corintios 11:27-29"),
-      StudySection(title: "21. Confesión y arrepentimiento", content: "La mesa invita a una respuesta sincera ante Dios. Quien reconoce su pecado debe acudir a Cristo con arrepentimiento y fe, buscando vivir conforme al evangelio.", references: "1 Juan 1:7-9; 1 Corintios 11:28"),
-      StudySection(title: "22. La Cena y el perdón", content: "La Cena recuerda que el perdón se fundamenta en la sangre de Cristo. No debe presentarse como mecanismo automático al margen de la fe y el arrepentimiento.", references: "Mateo 26:28; Efesios 1:7"),
-      StudySection(title: "23. La Cena y la fe", content: "La participación debe expresar confianza en Jesucristo y su obra. El acto externo no reemplaza la fe ni convierte los elementos en garantía independiente de la gracia.", references: "Romanos 5:1; 1 Corintios 11:26"),
-      StudySection(title: "24. La Cena y la gracia", content: "La mesa anuncia una salvación recibida por gracia. Participar no es pagar por el favor divino, sino recordar agradecidamente lo que Cristo hizo.", references: "Efesios 2:8-9; 1 Corintios 11:24-26"),
-      StudySection(title: "25. La Cena y la gratitud", content: "Jesús dio gracias antes de repartir el pan y la copa. La gratitud debe caracterizar la celebración porque recuerda el amor de Dios demostrado en Cristo.", references: "Mateo 26:26-27; Colosenses 3:15-17"),
-      StudySection(title: "26. La Cena y el amor fraternal", content: "La mesa confronta el egoísmo y llama a reconocer las necesidades de otros. La comunión con Cristo debe expresarse en servicio y cuidado de los hermanos.", references: "Juan 13:1-17; 1 Corintios 11:20-22"),
-      StudySection(title: "27. La Cena y la reconciliación", content: "La unidad alrededor de Cristo exige buscar la paz y atender responsablemente los conflictos. La ordenanza no debe usarse para ocultar divisiones persistentes.", references: "Mateo 5:23-24; Efesios 4:1-3"),
-      StudySection(title: "28. La mesa y la santidad de la Iglesia", content: "La comunión cristiana está llamada a reflejar la santidad de Dios. La Cena no aprueba el pecado persistente ni reemplaza la disciplina bíblica restauradora.", references: "1 Corintios 5:6-8; 11:27-32"),
-      StudySection(title: "29. La disciplina y la restauración", content: "Pablo explica que la corrección del Señor busca que su pueblo no sea condenado con el mundo. La disciplina debe conducir al arrepentimiento, no a la humillación.", references: "1 Corintios 11:31-32; Gálatas 6:1"),
-      StudySection(title: "30. La Cena y la esperanza futura", content: "Jesús habló de un cumplimiento futuro en el reino de su Padre. La Cena mira hacia atrás, al sacrificio de la cruz, y hacia adelante, a la consumación del reino.", references: "Mateo 26:29; Lucas 22:16-18"),
-      StudySection(title: "31. Hasta que Cristo venga", content: "La Iglesia celebra la Cena mientras espera el regreso del Señor. La ordenanza mantiene viva la esperanza y recuerda que Cristo cumplirá sus promesas.", references: "1 Corintios 11:26; Tito 2:13"),
-      StudySection(title: "32. El banquete del reino", content: "La Biblia presenta la consumación como celebración de comunión con Dios. La Cena anticipa la plenitud del reino y la presencia del Señor.", references: "Mateo 8:11; Apocalipsis 19:6-9"),
-      StudySection(title: "33. La nueva comunidad del pacto", content: "La mesa identifica a una comunidad que vive bajo el nuevo pacto inaugurado por Cristo. La Iglesia debe reflejar la gracia, fidelidad y unidad recibidas.", references: "Jeremías 31:31-34; Hebreos 12:22-24"),
-      StudySection(title: "34. La relación entre Cena y bautismo", content: "El bautismo identifica públicamente al discípulo con Cristo, mientras la Cena recuerda y proclama su sacrificio en la vida congregacional. Son prácticas distintas.", references: "Mateo 28:19; Lucas 22:19-20; Hechos 2:41-42"),
-      StudySection(title: "35. La Cena en la Iglesia primitiva", content: "Los primeros creyentes perseveraban en la enseñanza apostólica, la comunión, el partimiento del pan y las oraciones. La mesa formaba parte de la vida compartida.", references: "Hechos 2:42,46; 20:7"),
-      StudySection(title: "36. La frecuencia de la celebración", content: "El Nuevo Testamento muestra a la Iglesia participando de la Cena, pero no fija en todos los pasajes una frecuencia universal. La congregación debe actuar con fidelidad y orden.", references: "Hechos 2:42; 20:7; 1 Corintios 11:25-26"),
-      StudySection(title: "37. Los elementos y su significado", content: "El pan y la copa deben comprenderse desde las palabras de Jesús y la enseñanza apostólica. Su significado está ligado a la entrega de Cristo.", references: "Mateo 26:26-28; 1 Corintios 11:23-26"),
-      StudySection(title: "38. Evitar afirmaciones que excedan la Escritura", content: "Las tradiciones cristianas han explicado de diversas maneras la relación entre los elementos y Cristo. La Iglesia debe exponer con precisión los textos y no afirmar más de lo revelado.", references: "Lucas 22:19-20; 1 Corintios 10:16-17; 11:23-26"),
-      StudySection(title: "39. La Cena no es un acto mágico", content: "La participación no actúa automáticamente sin fe, discernimiento ni obediencia. La confianza está en Cristo y su obra, no en una fórmula ceremonial.", references: "1 Corintios 11:27-29; Hebreos 10:19-22"),
-      StudySection(title: "40. La Cena proclama el evangelio", content: "El pan y la copa ofrecen una proclamación visible de la muerte del Señor. La celebración debe acompañarse de enseñanza clara para que su significado sea comprendido.", references: "1 Corintios 11:26; Romanos 10:14-17"),
-      StudySection(title: "41. Responsabilidad de quienes sirven", content: "Quienes preparan y administran la celebración deben hacerlo con reverencia, claridad y consideración. El liderazgo no debe usar la mesa para favoritismo o control.", references: "1 Corintios 11:20-22,33-34; 1 Pedro 5:2-3"),
-      StudySection(title: "42. La participación y la conciencia", content: "La Iglesia debe enseñar con claridad cómo participar, evitando reglas arbitrarias y también la indiferencia ante las instrucciones apostólicas. La orientación pastoral debe fundarse en la Escritura.", references: "1 Corintios 11:27-29; Romanos 14:1-4"),
-      StudySection(title: "43. La mesa no crea clases de creyentes", content: "La Cena no debe convertirse en símbolo de superioridad social, económica o ministerial. En Cristo, la comunidad rechaza el favoritismo y honra a todos.", references: "Santiago 2:1-9; 1 Corintios 11:21-22"),
-      StudySection(title: "44. La Cena y el servicio de Cristo", content: "El Señor que instituyó la mesa también lavó los pies de sus discípulos. La memoria de su entrega llama a servir con humildad, no a buscar posiciones de honor.", references: "Juan 13:1-17; Marcos 10:42-45"),
-      StudySection(title: "45. La Cena y la obra del Espíritu Santo", content: "El Espíritu forma y fortalece la comunión del pueblo de Dios. La celebración debe vivirse en dependencia del Espíritu, quien dirige a la Iglesia a glorificar a Cristo.", references: "1 Corintios 12:13; Efesios 4:3-4; Juan 16:14"),
-      StudySection(title: "46. El Padre recibe gloria por medio del Hijo", content: "La Cena anuncia la obra del Hijo conforme al propósito salvador del Padre. La gratitud de la Iglesia debe conducir a glorificar a Dios por Jesucristo.", references: "Juan 6:38-40; Efesios 1:3-7; 1 Corintios 11:26"),
-      StudySection(title: "47. La mesa y la unidad del Dios trino", content: "El Padre llama y salva, el Hijo entrega su vida y el Espíritu une a los creyentes. La Cena proclama la obra de Cristo dentro de la comunión trinitaria.", references: "Efesios 2:18-22; 1 Corintios 10:16-17"),
-      StudySection(title: "48. La Cena como memoria activa", content: "Recordar a Cristo no es un ejercicio vacío del pasado. La memoria bíblica lleva a confesar su señorío, vivir en obediencia y anunciar su obra.", references: "Lucas 22:19; 1 Corintios 11:26; Colosenses 3:1-4"),
-      StudySection(title: "49. Una celebración que edifica", content: "La Cena debe contribuir al crecimiento de la comunidad cuando se celebra con comprensión, amor, orden y fidelidad a la enseñanza apostólica.", references: "1 Corintios 10:17; 14:26; 11:33"),
-      StudySection(title: "50. La esperanza sostiene a la Iglesia", content: "Cada celebración recuerda que Cristo volverá y que su pueblo no espera en vano. La mesa fortalece fe, unidad y perseverancia mientras la Iglesia aguarda su venida.", references: "1 Corintios 11:26; Apocalipsis 22:20"),
-    ],
-    conclusion: "La Cena del Señor es una ordenanza instituida por Jesucristo para que su Iglesia recuerde y proclame su sacrificio hasta que él vuelva. El pan y la copa señalan su cuerpo entregado y su sangre del nuevo pacto; no repiten ni completan la obra perfecta de la cruz. La participación debe realizarse con fe, reverencia, examen personal, discernimiento y amor fraternal. La mesa no admite orgullo, favoritismo ni divisiones, porque quienes participan confiesan a un mismo Señor y forman un solo cuerpo. La Cena mira al pasado, anunciando la muerte de Cristo; al presente, fortaleciendo la comunión y el servicio; y al futuro, esperando el banquete del reino. En la obra del Dios trino, el Padre cumple su propósito salvador, el Hijo entrega su vida y el Espíritu une y edifica a la Iglesia. Por eso, cada celebración debe conducir a gratitud, fidelidad y esperanza, para gloria de Dios por medio de Jesucristo.",
-  ),
+  number: '76',
+  title: 'La Cena del Señor: institución, significado del nuevo pacto, comunión y esperanza del regreso de Cristo',
+  subtitle: 'La Iglesia participa de la mesa instituida por Jesús para recordar su sacrificio, proclamar su muerte y esperar su venida.',
+  introduction:
+      'La Cena del Señor fue instituida por Jesucristo la noche en que fue entregado. El pan y la copa recuerdan su cuerpo entregado y su sangre del nuevo pacto, y la participación congregacional proclama su muerte hasta que Él venga. La Cena no es una ceremonia vacía ni un acto destinado a obtener mérito humano; es una ordenanza de Cristo que expresa memoria, fe, comunión, gratitud y esperanza. Pablo corrige los abusos que habían convertido la reunión en una ocasión de egoísmo y desprecio hacia los necesitados. Este estudio examina el contexto pascual, las palabras de institución, el significado del pan y la copa, la unidad de la Iglesia, el autoexamen y la esperanza del regreso de Jesucristo.',
+  sections: [
+    StudySection(
+      title: '1. La Cena del Señor fue instituida por Jesucristo',
+      content:
+          'Los Evangelios relatan que Jesús tomó el pan y la copa durante la última cena con sus discípulos y les dio instrucciones para continuar esa práctica en memoria de Él. Pablo transmite la misma tradición recibida acerca de la institución. La Cena no surge de una iniciativa posterior de la Iglesia, sino del mandato del Señor. Por eso, su significado debe determinarse por las palabras de Cristo y por la enseñanza apostólica, no por preferencias ceremoniales o costumbres que desplacen el evangelio.',
+      references: 'Mateo 26:26-29; Marcos 14:22-25; Lucas 22:14-20; 1 Corintios 11:23-26',
+    ),
+    StudySection(
+      title: '2. El contexto de la Pascua',
+      content:
+          'La última cena de Jesús se desarrolla en el contexto de la Pascua judía y de la memoria de la liberación de Israel de Egipto. La Pascua recordaba la intervención de Dios para rescatar a su pueblo y establecer su identidad de pacto. Jesús toma ese marco y dirige la atención hacia su propia entrega, mediante la cual realizará la redención anunciada. La Cena del Señor no borra la historia de Israel, sino que muestra el cumplimiento de la obra salvadora en Jesucristo y el establecimiento del nuevo pacto.',
+      references: 'Éxodo 12:1-14; Lucas 22:7-20; 1 Corintios 5:7-8',
+    ),
+    StudySection(
+      title: '3. El pan y el cuerpo entregado de Cristo',
+      content:
+          'Jesús toma el pan, da gracias, lo parte y lo identifica con su cuerpo entregado por los discípulos. La acción señala la realidad de su muerte y la entrega voluntaria del Hijo. El pan no debe separarse del significado que Jesús le atribuye ni convertirse en un objeto de superstición. Las tradiciones cristianas han explicado de distintas maneras la presencia de Cristo en la Cena, pero el texto exige que la comunidad recuerde la entrega del Salvador y participe con fe y reverencia. El centro es Cristo y su obra redentora.',
+      references: 'Lucas 22:19; 1 Corintios 10:16-17; 1 Corintios 11:23-24',
+    ),
+    StudySection(
+      title: '4. La copa y la sangre del nuevo pacto',
+      content:
+          'Jesús identifica la copa con el nuevo pacto en su sangre. La expresión relaciona su muerte con la promesa profética de un pacto en el que Dios perdonaría el pecado y escribiría su ley en el corazón de su pueblo. La sangre señala la entrega sacrificial de Cristo y el fundamento de la reconciliación. La copa no es un símbolo de una alianza humana, sino una proclamación de la obra que el Hijo realiza conforme al propósito del Padre. Participar de ella recuerda que el perdón procede de la gracia divina.',
+      references: 'Lucas 22:20; Jeremías 31:31-34; Hebreos 9:11-15; 1 Corintios 11:25',
+    ),
+    StudySection(
+      title: '5. La Cena como memoria de Cristo',
+      content:
+          'Jesús ordena hacer esto en memoria de Él. La memoria bíblica no es un recuerdo distraído ni una evocación sentimental; implica traer a la conciencia la obra de Cristo y responder con fe, gratitud y obediencia. La Iglesia recuerda su muerte porque de ella depende su salvación. La Cena mantiene el evangelio en el centro de la reunión y corrige toda tendencia a convertir la vida cristiana en una búsqueda de méritos propios. Recordar a Cristo significa reconocer que la comunidad existe por su entrega.',
+      references: 'Lucas 22:19; 1 Corintios 11:24-25; Gálatas 6:14',
+    ),
+    StudySection(
+      title: '6. La Cena proclama la muerte del Señor',
+      content:
+          'Pablo afirma que cada vez que la Iglesia come el pan y bebe la copa anuncia la muerte del Señor hasta que Él venga. La Cena es una proclamación visible del evangelio: Cristo murió por los pecadores y su sacrificio es el fundamento de la nueva alianza. La práctica no reemplaza la predicación verbal, sino que la acompaña mediante una señal instituida por Jesús. La comunidad no anuncia su propia virtud ni su éxito, sino la muerte redentora del Salvador y la esperanza de su regreso.',
+      references: '1 Corintios 11:26; 1 Corintios 15:1-4; Gálatas 2:20',
+    ),
+    StudySection(
+      title: '7. La comunión con Cristo',
+      content:
+          'Pablo llama a la copa y al pan participación o comunión en la sangre y el cuerpo de Cristo. La Cena expresa una relación real de fe con el Salvador y no debe reducirse a un acto individual sin dimensión espiritual. La forma precisa en que distintas tradiciones describen la presencia de Cristo ha sido objeto de debate, pero el texto destaca que la participación debe dirigirse al Señor y realizarse con fe. La comunión no es un mecanismo que pueda controlarse; depende de la gracia de Dios y de la obra de Cristo.',
+      references: '1 Corintios 10:16-17; Juan 6:35-40; 1 Corintios 11:27-29',
+    ),
+    StudySection(
+      title: '8. La Cena expresa la unidad del cuerpo de Cristo',
+      content:
+          'Pablo explica que, aunque los creyentes son muchos, participan de un solo pan y forman un solo cuerpo. La Cena no puede separarse de la manera en que la comunidad trata a sus miembros. Quienes participan de la misma mesa no deben despreciarse, crear divisiones ni excluir injustamente a los necesitados. La unidad no significa uniformidad en cada asunto secundario, pero sí una pertenencia común a Cristo. La mesa del Señor confronta el orgullo y llama a la reconciliación, la generosidad y el cuidado mutuo.',
+      references: '1 Corintios 10:17; 1 Corintios 11:17-22; Efesios 4:1-6',
+    ),
+    StudySection(
+      title: '9. El autoexamen y la participación digna',
+      content:
+          'Pablo exhorta a examinarse antes de participar. La advertencia no significa que solo puedan acercarse personas que nunca han pecado, pues entonces nadie podría participar. Llama a reconocer el significado de la Cena, abandonar la actitud egoísta y acercarse con arrepentimiento y fe. El autoexamen incluye considerar la relación con Cristo y el trato hacia los hermanos. La gracia no elimina la reverencia ni la responsabilidad; permite acercarse con humildad, confiando en la obra suficiente del Salvador.',
+      references: '1 Corintios 11:27-32; Salmos 139:23-24; 1 Juan 1:8-9',
+    ),
+    StudySection(
+      title: '10. La corrección de los abusos en Corinto',
+      content:
+          'En Corinto, algunos convertían la reunión en una ocasión de egoísmo: unos comían abundantemente mientras otros quedaban humillados. Pablo denuncia esa conducta porque desprecia a la Iglesia y contradice el significado de la mesa. La Cena no debe utilizarse para exhibir recursos, prestigio o superioridad. La comunidad debe organizarse de manera que todos sean tratados con dignidad y que la participación refleje el amor de Cristo. El apóstol corrige el abuso sin abandonar la ordenanza; llama a restaurar su sentido.',
+      references: '1 Corintios 11:17-22, 33-34; Santiago 2:1-9',
+    ),
+    StudySection(
+      title: '11. La Cena y el perdón en el nuevo pacto',
+      content:
+          'La copa recuerda que el perdón se fundamenta en la sangre de Cristo. El creyente no participa porque haya alcanzado una perfección moral propia, sino porque depende de la gracia del Salvador. Esto no convierte la Cena en una autorización para persistir deliberadamente en el pecado. La memoria de la cruz llama al arrepentimiento y a una vida coherente con el nuevo pacto. La comunidad recibe perdón y, por tanto, debe practicar el perdón, la verdad y la reconciliación con responsabilidad.',
+      references: 'Mateo 26:28; Efesios 1:7; Hebreos 10:19-22; Colosenses 3:12-13',
+    ),
+    StudySection(
+      title: '12. La Cena dentro de la adoración congregacional',
+      content:
+          'La Cena forma parte de la vida reunida de la Iglesia y debe celebrarse con reverencia, enseñanza y cuidado pastoral. No es un acto privado que cada persona redefine a su gusto ni una ceremonia que deba convertirse en espectáculo. La congregación participa como cuerpo, recordando la obra de Cristo y proclamando el evangelio. La organización práctica puede variar entre comunidades, pero debe respetar la institución del Señor, la claridad de su significado y el trato digno a todos los participantes.',
+      references: 'Hechos 2:42; Hechos 20:7; 1 Corintios 11:23-26',
+    ),
+    StudySection(
+      title: '13. La Cena y la esperanza del regreso de Cristo',
+      content:
+          'Pablo enseña que la Iglesia proclama la muerte del Señor hasta que Él venga. La Cena mira hacia atrás, recordando la cruz, y hacia adelante, esperando el regreso de Jesucristo. No es una ceremonia encerrada en el pasado. Cada celebración recuerda que la obra redentora será llevada a su consumación y que el pueblo de Dios participará del banquete del reino. Esta esperanza anima a perseverar, vivir en santidad y mantener la mirada en el Salvador que prometió volver.',
+      references: '1 Corintios 11:26; Mateo 26:29; Apocalipsis 19:6-9',
+    ),
+    StudySection(
+      title: '14. Errores que deben evitarse al enseñar la Cena',
+      content:
+          'La Iglesia debe evitar tratar la Cena como un rito mágico, como un simple recuerdo sin significado espiritual o como una ocasión para dividir a los creyentes por prestigio y poder. También debe evitar convertir la participación en un mérito que compre la salvación. Las diferencias históricas sobre la presencia de Cristo deben abordarse con precisión y respeto, sin ocultar el sentido claro del texto: Jesús instituyó la mesa, su muerte es proclamada y la comunidad participa con fe y reverencia. Toda práctica debe someterse a la Escritura.',
+      references: '1 Corintios 10:16-17; 1 Corintios 11:23-34; Gálatas 1:8-9',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación',
+      content:
+          'La Cena del Señor recuerda la entrega de Cristo, proclama su muerte, expresa comunión con Él y manifiesta la unidad de su Iglesia. El pan y la copa remiten al cuerpo entregado y a la sangre del nuevo pacto. La participación requiere fe, reverencia, autoexamen y consideración por los demás. La mesa no compra la salvación ni debe convertirse en un rito vacío. La Iglesia celebra con gratitud y esperanza, esperando el regreso del Señor y procurando vivir conforme al evangelio que proclama.',
+      references: 'Lucas 22:14-20; 1 Corintios 10:16-17; 1 Corintios 11:23-34',
+    ),
+  ],
+  conclusion:
+      'La Cena del Señor fue instituida por Jesucristo como señal de memoria, comunión y proclamación. El pan y la copa recuerdan su cuerpo entregado y su sangre del nuevo pacto. La Iglesia participa con fe y reverencia, examina su conducta, cuida la unidad del cuerpo y anuncia la muerte del Señor hasta que Él venga. La ordenanza no compra la salvación ni debe reducirse a un rito vacío; dirige la mirada hacia la gracia de Cristo y la esperanza de su regreso. La mesa llama a gratitud, reconciliación y fidelidad al evangelio.',
+),
 
-
-  Study(
+Study(
     number: '77',
     title: "La segunda venida de Jesucristo: promesa, propósito, esperanza y preparación de la Iglesia",
     subtitle: "Un estudio bíblico sobre la promesa del regreso glorioso de Jesucristo, su propósito, la esperanza de la Iglesia y la preparación fiel de los creyentes.",
