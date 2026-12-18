@@ -746,6 +746,7 @@ void main() {
       'assets/exegesis/study_082_addendum.json',
       'assets/exegesis/study_083_addendum.json',
       'assets/exegesis/study_084_addendum.json',
+      'assets/exegesis/study_085_addendum.json',
     );
     final addendum = jsonDecode(source) as Map<String, dynamic>;
     final commentaries = addendum['commentaries'] as Map<String, dynamic>;
@@ -838,6 +839,32 @@ void main() {
       '1 tesalonicenses 2:7-8',
       'filipenses 1:15-18',
       'filemon 8-9',
+    ]));
+    for (final entry in commentaries.entries) {
+      final commentary = entry.value as Map<String, dynamic>;
+      expect(commentary['sections'], hasLength(9));
+      expect(commentary['bibliography'], isNotEmpty);
+      for (final section in commentary['sections'] as List<dynamic>) {
+        expect(section[1].toString().trim().length, greaterThan(120));
+      }
+    }
+  });
+
+  test('las ocho unidades pendientes del Estudio 85 tienen exégesis completa', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_085_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    expect(commentaries.keys, containsAll(<String>[
+      'mateo 4:19',
+      'lucas 14:25-33',
+      'lucas 11:1-4',
+      'proverbios 9:9',
+      '1 pedro 5:5',
+      '1 timoteo 4:7-8',
+      'santiago 3:1-12',
+      '1 tesalonicenses 2:7-12',
     ]));
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
