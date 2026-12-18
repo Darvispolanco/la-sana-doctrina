@@ -189,7 +189,6 @@ void main() {
   test('la referencia pendiente del Estudio 72 tiene exégesis completa', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/study_072_addendum.json',
-      'assets/exegesis/study_073_addendum.json',
     );
     final addendum = jsonDecode(source) as Map<String, dynamic>;
     final commentaries = addendum['commentaries'] as Map<String, dynamic>;
