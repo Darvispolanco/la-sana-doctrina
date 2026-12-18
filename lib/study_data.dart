@@ -15208,261 +15208,103 @@ Study(
 Study(
   number: '63',
   title: 'La autosuficiencia de Dios: su independencia absoluta y la ausencia de necesidades en su naturaleza divina',
-  subtitle: 'Dios existe por sí mismo y no depende de la creación; su plenitud eterna se revela en la comunión del Padre, del Hijo y del Espíritu Santo.',
-  introduction: 'La autosuficiencia divina enseña que Dios no necesita recibir de sus criaturas aquello que le falta, porque su existencia y perfección no dependen de nada externo. Él no creó por soledad, no necesita adoración para subsistir ni requiere recursos humanos para conservar su poder. Sin embargo, su independencia no significa indiferencia: libremente crea, sostiene, ama, salva y se relaciona con su pueblo. El Padre, el Hijo y el Espíritu Santo comparten la única naturaleza divina eterna y no dependen de la creación para ser Dios.',
+  subtitle: 'Dios existe por sí mismo, posee plenitud eterna y obra libremente sin depender de la creación.',
+  introduction:
+      'La autosuficiencia divina enseña que Dios existe por sí mismo y que no necesita recibir de sus criaturas aquello que le falte. Su ser, vida, gloria, poder y felicidad no dependen del universo ni de la aprobación humana. La creación no fue necesaria para completar a Dios, y la adoración no es un recurso con el que los seres humanos sostengan su existencia. Sin embargo, la independencia divina no significa indiferencia: Dios crea, conserva, gobierna, ama y salva por decisión libre y bondadosa. La doctrina también debe expresarse trinitariamente: el Padre, el Hijo y el Espíritu Santo son personas distintas que poseen plenamente la única naturaleza divina. Este estudio distingue la plenitud de Dios de la dependencia propia de las criaturas y examina sus consecuencias para la adoración, la oración, el servicio y la confianza cristiana.',
   sections: [
     StudySection(
-      title: "1. Qué significa la autosuficiencia divina",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «qué significa la autosuficiencia divina», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Éxodo 3:14; Hechos 17:24-25",
+      title: '1. Qué significa la autosuficiencia divina',
+      content:
+          'La autosuficiencia significa que Dios tiene en sí mismo la razón de su existencia y no depende de una causa, recurso o realidad superior. Las criaturas reciben la existencia y necesitan condiciones que las sostengan; Dios, en cambio, no recibe su ser de nadie. Esta doctrina no presenta a Dios como aislado o incapaz de relacionarse, sino como el Creador libre que no necesita de la creación para ser plenamente Dios. La independencia divina fundamenta la adoración: el ser humano no añade perfección al Señor cuando lo honra, sino que reconoce la perfección que siempre le pertenece.',
+      references: 'Éxodo 3:14; Hechos 17:24-25; Salmos 90:2',
     ),
     StudySection(
-      title: "2. Dios existe sin causa anterior",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «dios existe sin causa anterior», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 90:2; Génesis 1:1",
+      title: '2. Dios existe por sí mismo y eternamente',
+      content:
+          'Cuando Dios se revela a Moisés como «YO SOY», el texto comunica su identidad y existencia incomparable. No recibe vida ni identidad de una fuente externa. Salmos 90:2 contrasta la eternidad del Señor con la existencia temporal de montes y tierra: antes de que la creación apareciera, Dios ya era Dios. La autosuficiencia se relaciona, por tanto, con la eternidad y la aseidad divina. No debemos imaginar que Dios comenzó a existir o que fue producido por una fuerza anterior. Todo lo creado tiene origen; el Creador no pertenece a esa categoría de seres dependientes.',
+      references: 'Éxodo 3:13-15; Salmos 90:1-2; Génesis 1:1',
     ),
     StudySection(
-      title: "3. La vida de Dios en sí mismo",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «la vida de dios en sí mismo», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Juan 5:26; Juan 1:4",
+      title: '3. La vida divina no procede de la creación',
+      content:
+          'Jesús declara que el Padre tiene vida en sí mismo y que ha dado al Hijo tener vida en sí mismo. La afirmación debe leerse dentro del discurso sobre la relación del Padre y el Hijo, su autoridad y su obra vivificadora. No enseña que el Hijo sea una criatura ni que la naturaleza divina haya comenzado a existir; el mismo Evangelio presenta al Verbo como existente en el principio y como Dios. La vida divina no depende de organismos, alimento, energía física ni condiciones externas. La vida de las criaturas es recibida y sostenida; Dios es la fuente de toda vida.',
+      references: 'Juan 5:19-26; Juan 1:1-4; Hechos 17:24-25',
     ),
     StudySection(
-      title: "4. Dios no necesita sustento",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «dios no necesita sustento», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hechos 17:24-25",
+      title: '4. Dios no necesita sustento ni recursos externos',
+      content:
+          'Pablo enseña en Atenas que Dios no habita en templos hechos por manos humanas como si necesitara algo, pues Él mismo da a todos vida, aliento y todas las cosas. El argumento corrige la idea de que la divinidad depende de edificios, ofrendas o servicios humanos para mantenerse. Los templos podían tener una función dentro de la historia de Israel, pero nunca fueron recipientes capaces de contener o alimentar al Dios infinito. El Señor recibe la adoración de su pueblo por gracia y pacto, no por necesidad. El servicio cristiano tampoco convierte a Dios en deudor de quienes trabajan para Él.',
+      references: 'Hechos 17:22-25; 1 Reyes 8:27; Salmos 50:9-12',
     ),
     StudySection(
-      title: "5. La creación no completa a Dios",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «la creación no completa a dios», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 19:1; Hechos 17:24-25",
+      title: '5. La creación no completa ni aumenta la perfección de Dios',
+      content:
+          'El universo existe por la voluntad creadora de Dios, no porque el Señor necesitara un complemento. Apocalipsis presenta a las criaturas adorando porque Dios creó todas las cosas y por su voluntad existen. La creación manifiesta su sabiduría y bondad, pero no corrige una carencia en su naturaleza. Tampoco debemos afirmar que Dios se volvió más perfecto después de crear: sus obras revelan su excelencia sin producirla. Esta distinción protege la diferencia entre Creador y criatura y evita imaginar que el mundo es una parte necesaria de Dios o una extensión de su esencia.',
+      references: 'Génesis 1:1; Apocalipsis 4:9-11; Romanos 11:35-36',
     ),
     StudySection(
-      title: "6. Dios no creó por soledad",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «dios no creó por soledad», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Juan 1:1-2; 17:24",
+      title: '6. Dios no creó por soledad ni por necesidad de compañía',
+      content:
+          'La Escritura presenta al Padre, al Hijo y al Espíritu Santo en una comunión personal que no comenzó con la creación. Jesús habla de la gloria que compartía con el Padre antes de que el mundo existiera y del amor del Padre hacia Él antes de la fundación del mundo. Por eso, no es correcto afirmar que Dios creó a los seres humanos para remediar una soledad o una carencia afectiva. La creación es un acto libre de su voluntad y bondad. La comunión trinitaria es eterna; las criaturas son invitadas por gracia a participar de la vida que Dios concede, no a completar una necesidad divina.',
+      references: 'Juan 1:1-2; Juan 17:5, 24; Mateo 28:19',
     ),
     StudySection(
-      title: "7. La autosuficiencia y la Trinidad",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «la autosuficiencia y la trinidad», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Mateo 28:19; Juan 14:16-17",
+      title: '7. La autosuficiencia y la unidad de la Trinidad',
+      content:
+          'La autosuficiencia pertenece al único Dios. El Padre, el Hijo y el Espíritu Santo no son tres seres independientes que se reparten la divinidad, sino tres personas distintas que poseen plenamente la misma esencia divina. Sus relaciones personales y misiones en la historia de la salvación no implican que una persona sea una criatura o que la naturaleza divina dependa de otra realidad. La unidad de Dios excluye tres dioses y la distinción personal excluye confundir al Padre con el Hijo o con el Espíritu. La plenitud divina es una, eterna e indivisible.',
+      references: 'Deuteronomio 6:4; Mateo 28:19; 2 Corintios 13:14',
     ),
     StudySection(
-      title: "8. La autosuficiencia del Padre",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «la autosuficiencia del padre», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Efesios 1:3; 1 Corintios 8:6",
+      title: '8. La plena divinidad del Hijo',
+      content:
+          'La autosuficiencia no puede utilizarse para disminuir la divinidad del Hijo. Juan afirma que el Verbo estaba con Dios y era Dios; también presenta al Hijo como aquel por medio de quien fueron hechas todas las cosas. Colosenses declara que en Cristo habita corporalmente toda la plenitud de la Deidad. La encarnación implica que el Hijo asumió una verdadera naturaleza humana, con las condiciones propias de esa humanidad, sin dejar de ser quien eternamente es. Su hambre, cansancio y obediencia durante su misión terrenal no demuestran que la naturaleza divina sea dependiente, sino la realidad de su humanidad y de su misión redentora.',
+      references: 'Juan 1:1-3, 14; Colosenses 2:9; Filipenses 2:5-11',
     ),
     StudySection(
-      title: "9. La vida divina del Hijo",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «la vida divina del hijo», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Juan 1:1-3; Colosenses 2:9",
+      title: '9. La plena divinidad del Espíritu Santo',
+      content:
+          'El Espíritu Santo no es una fuerza impersonal que Dios necesita utilizar para completar su obra. En Hechos 5, mentir al Espíritu Santo es descrito también como mentir a Dios. Primera de Corintios 2 presenta al Espíritu como quien conoce las profundidades de Dios, y el contexto de la carta le atribuye voluntad y distribución de dones. Estos textos deben leerse junto con las referencias en las que el Espíritu habla, enseña y guía. Su actividad personal no lo separa de la única esencia divina. El Espíritu Santo es plenamente Dios y no depende de la creación para existir.',
+      references: 'Hechos 5:3-4; 1 Corintios 2:10-11; 1 Corintios 12:11',
     ),
     StudySection(
-      title: "10. La divinidad del Espíritu Santo",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «la divinidad del espíritu santo», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hechos 5:3-4; 1 Corintios 2:10-11",
+      title: '10. Dios no necesita adoración para conservar su gloria',
+      content:
+          'La adoración es la respuesta debida de las criaturas ante el valor y la santidad del Señor. No es una energía que aumente la gloria esencial de Dios ni un tributo que evite que Él pierda su autoridad. Salmos 50 rechaza la idea de que Dios necesite animales ofrecidos como alimento y recuerda que todo le pertenece. Apocalipsis 4 presenta la adoración celestial como reconocimiento de su dignidad creadora. La enseñanza corrige tanto la manipulación religiosa como la vanidad humana: Dios merece adoración por quien es, no porque dependa de nuestras palabras, música o ceremonias.',
+      references: 'Salmos 29:1-2; Salmos 50:9-12; Apocalipsis 4:11',
     ),
     StudySection(
-      title: "11. Dios no necesita adoración para existir",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «dios no necesita adoración para existir», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 29:1-2; Apocalipsis 4:11",
+      title: '11. El servicio humano no completa la obra ni el poder de Dios',
+      content:
+          'El Señor puede utilizar a sus siervos para anunciar el evangelio, enseñar, cuidar y edificar a la Iglesia, pero ninguna tarea humana añade capacidad a Dios. En 1 Corintios 3, Pablo describe a los ministros como servidores por medio de los cuales otros creyeron; el crecimiento pertenece a Dios. Esta imagen impide convertir el ministerio en una competencia por prestigio o en una pretensión de indispensabilidad. Dios concede el privilegio de servir y puede cumplir sus propósitos sin quedar limitado por una persona concreta. La respuesta adecuada es fidelidad humilde, cooperación y gratitud.',
+      references: '1 Corintios 3:5-9; Hechos 17:25; 1 Pedro 4:10-11',
     ),
     StudySection(
-      title: "12. El servicio humano no completa a Dios",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «el servicio humano no completa a dios», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hechos 17:25; 1 Corintios 3:5-9",
+      title: '12. La generosidad divina nace de su plenitud',
+      content:
+          'Dios da sin que sus criaturas puedan enriquecerlo primero. Hageo declara que la plata y el oro le pertenecen, mientras que Pablo pregunta quién le dio algo al Señor para que este tenga que devolverlo. La gracia no es el pago de una deuda que el ser humano haya impuesto a Dios. El Señor concede vida, sustento y salvación conforme a su bondad. Esta verdad excluye la idea de comprar bendiciones mediante ofrendas o prácticas religiosas. La generosidad cristiana es una respuesta agradecida a lo recibido, no un mecanismo para obligar a Dios.',
+      references: 'Hageo 2:8; Romanos 11:35-36; Santiago 1:5, 17',
     ),
     StudySection(
-      title: "13. Dios no necesita consejo",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «dios no necesita consejo», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Isaías 40:13-14; Romanos 11:33-34",
+      title: '13. La autosuficiencia y la oración',
+      content:
+          'Que Dios no necesite nuestras peticiones no significa que la oración sea inútil. La oración es una relación de dependencia, confianza y obediencia por la cual el creyente presenta sus necesidades al Padre. Jesús enseñó a pedir el pan cotidiano y a buscar la voluntad de Dios; también mostró una vida de comunión constante con el Padre. La oración no informa a Dios de algo que desconoce ni lo manipula para que actúe contra su carácter. Él conoce las necesidades de sus hijos y, en su sabiduría, responde conforme a su voluntad. Orar es reconocer que dependemos de quien no depende de nosotros.',
+      references: 'Mateo 6:8-13; Filipenses 4:6-7; 1 Juan 5:14-15',
     ),
     StudySection(
-      title: "14. Dios no necesita aprender",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «dios no necesita aprender», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 147:5; Isaías 46:9-10",
+      title: '14. La independencia divina no significa distancia ni indiferencia',
+      content:
+          'Dios no necesita a la creación, pero libremente se acerca a ella y sostiene a sus criaturas. La trascendencia no debe separarse de la providencia, la revelación y el amor. En Cristo, el Hijo asumió la naturaleza humana para realizar la obra de redención; el Espíritu habita en los creyentes y los guía; el Padre adopta y cuida a su pueblo. Estas obras no surgen de una carencia en Dios, sino de su voluntad misericordiosa. Por eso, la autosuficiencia no conduce al deísmo ni a imaginar un Dios distante, sino a confiar en su libertad y fidelidad.',
+      references: 'Juan 1:14; Romanos 8:14-17; Gálatas 4:4-7',
     ),
     StudySection(
-      title: "15. Dios no necesita poder externo",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «dios no necesita poder externo», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Job 42:2; Jeremías 32:17",
+      title: '15. Consecuencias para la humildad, la gratitud y la confianza',
+      content:
+          'Si Dios no depende de nosotros, no podemos acercarnos con orgullo ni reclamar que Él esté obligado a recompensarnos. Todo lo que somos y tenemos procede de su generosidad. La autosuficiencia divina también libera del temor de que el propósito de Dios fracase si una persona, congregación o institución pierde influencia. El creyente sirve con responsabilidad, pero reconoce que el poder y el crecimiento pertenecen al Señor. Esta doctrina produce humildad sin pasividad, gratitud sin orgullo y confianza sin presunción. La Iglesia necesita a Dios; Dios no necesita a la Iglesia para seguir siendo plenamente Dios.',
+      references: 'Romanos 11:33-36; 1 Corintios 4:7; 1 Pedro 5:5-7',
     ),
-    StudySection(
-      title: "16. Dios no necesita protección",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «dios no necesita protección», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 46:1-3; Isaías 40:28",
-    ),
-    StudySection(
-      title: "17. Dios no necesita riquezas materiales",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «dios no necesita riquezas materiales», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hageo 2:8; Salmos 50:10-12",
-    ),
-    StudySection(
-      title: "18. La generosidad divina no nace de carencia",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «la generosidad divina no nace de carencia», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Santiago 1:5,17; Romanos 8:32",
-    ),
-    StudySection(
-      title: "19. La creación como acto libre",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «la creación como acto libre», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Apocalipsis 4:11; Génesis 1:1",
-    ),
-    StudySection(
-      title: "20. La creación manifiesta su gloria",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «la creación manifiesta su gloria», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 19:1-4; Romanos 1:20",
-    ),
-    StudySection(
-      title: "21. Dios no depende de templos",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «dios no depende de templos», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Éxodo 3:14; Hechos 17:24-25",
-    ),
-    StudySection(
-      title: "22. Dios no depende de instituciones humanas",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «dios no depende de instituciones humanas», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 90:2; Génesis 1:1",
-    ),
-    StudySection(
-      title: "23. Dios no depende de aprobación humana",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «dios no depende de aprobación humana», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Juan 5:26; Juan 1:4",
-    ),
-    StudySection(
-      title: "24. Autosuficiencia no significa egoísmo",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «autosuficiencia no significa egoísmo», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hechos 17:24-25",
-    ),
-    StudySection(
-      title: "25. El amor eterno dentro de la Trinidad",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «el amor eterno dentro de la trinidad», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 19:1; Hechos 17:24-25",
-    ),
-    StudySection(
-      title: "26. La relación eterna entre Padre e Hijo",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «la relación eterna entre padre e hijo», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Juan 1:1-2; 17:24",
-    ),
-    StudySection(
-      title: "27. El Espíritu y la comunión divina",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «el espíritu y la comunión divina», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Mateo 28:19; Juan 14:16-17",
-    ),
-    StudySection(
-      title: "28. La misión del Hijo no niega su divinidad",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «la misión del hijo no niega su divinidad», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Efesios 1:3; 1 Corintios 8:6",
-    ),
-    StudySection(
-      title: "29. La misión del Espíritu Santo",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «la misión del espíritu santo», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Juan 1:1-3; Colosenses 2:9",
-    ),
-    StudySection(
-      title: "30. La autosuficiencia y la encarnación",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «la autosuficiencia y la encarnación», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hechos 5:3-4; 1 Corintios 2:10-11",
-    ),
-    StudySection(
-      title: "31. La obediencia de Jesús durante su misión",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «la obediencia de jesús durante su misión», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 29:1-2; Apocalipsis 4:11",
-    ),
-    StudySection(
-      title: "32. Dios no necesita el pecado",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «dios no necesita el pecado», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hechos 17:25; 1 Corintios 3:5-9",
-    ),
-    StudySection(
-      title: "33. Dios no necesita el sufrimiento",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «dios no necesita el sufrimiento», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Isaías 40:13-14; Romanos 11:33-34",
-    ),
-    StudySection(
-      title: "34. La autosuficiencia y la providencia",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «la autosuficiencia y la providencia», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 147:5; Isaías 46:9-10",
-    ),
-    StudySection(
-      title: "35. La autosuficiencia y la oración",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «la autosuficiencia y la oración», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Job 42:2; Jeremías 32:17",
-    ),
-    StudySection(
-      title: "36. La autosuficiencia y la gratitud",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «la autosuficiencia y la gratitud», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 46:1-3; Isaías 40:28",
-    ),
-    StudySection(
-      title: "37. La dependencia humana",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «la dependencia humana», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hageo 2:8; Salmos 50:10-12",
-    ),
-    StudySection(
-      title: "38. La salvación es por gracia",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «la salvación es por gracia», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Santiago 1:5,17; Romanos 8:32",
-    ),
-    StudySection(
-      title: "39. Dios no puede comprarse",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «dios no puede comprarse», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Apocalipsis 4:11; Génesis 1:1",
-    ),
-    StudySection(
-      title: "40. La autosuficiencia y la justicia divina",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «la autosuficiencia y la justicia divina», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 19:1-4; Romanos 1:20",
-    ),
-    StudySection(
-      title: "41. La autosuficiencia y la fidelidad",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «la autosuficiencia y la fidelidad», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Éxodo 3:14; Hechos 17:24-25",
-    ),
-    StudySection(
-      title: "42. La adoración verdadera",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «la adoración verdadera», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 90:2; Génesis 1:1",
-    ),
-    StudySection(
-      title: "43. El servicio cristiano",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «el servicio cristiano», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Juan 5:26; Juan 1:4",
-    ),
-    StudySection(
-      title: "44. Errores al comprender la autosuficiencia",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «errores al comprender la autosuficiencia», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hechos 17:24-25",
-    ),
-    StudySection(
-      title: "45. Independencia divina y cercanía",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «independencia divina y cercanía», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Salmos 19:1; Hechos 17:24-25",
-    ),
-    StudySection(
-      title: "46. La misión de la Iglesia",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «la misión de la iglesia», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Juan 1:1-2; 17:24",
-    ),
-    StudySection(
-      title: "47. La autosuficiencia y la esperanza futura",
-      content: "En el contexto bíblico, esta enseñanza debe mantenerse unida a la santidad, sabiduría y amor divinos. No debemos extraer una conclusión que contradiga otros pasajes, sino reconocer la plenitud del único Dios y su obra en la historia. Al estudiar «la autosuficiencia y la esperanza futura», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Mateo 28:19; Juan 14:16-17",
-    ),
-    StudySection(
-      title: "48. Depender de Dios sin intentar manipularlo",
-      content: "La doctrina también tiene una dimensión trinitaria: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única naturaleza divina. Sus relaciones y misiones no significan que la esencia de Dios sea incompleta o dependa del universo. Al estudiar «depender de dios sin intentar manipularlo», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Efesios 1:3; 1 Corintios 8:6",
-    ),
-    StudySection(
-      title: "49. Gratitud y generosidad del creyente",
-      content: "Dios posee existencia y plenitud por sí mismo. El pasaje enseña que ninguna criatura puede convertirse en fuente de su ser ni añadir perfección a su naturaleza. Esta verdad distingue al Creador de todo lo creado y conduce a una adoración reverente. Al estudiar «gratitud y generosidad del creyente», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Juan 1:1-3; Colosenses 2:9",
-    ),
-    StudySection(
-      title: "50. Síntesis trinitaria de la autosuficiencia",
-      content: "La Escritura presenta a Dios como independiente de las necesidades humanas. No significa que sea distante: libremente se revela, sostiene y salva. La criatura depende de Él, mientras que el Señor no depende de aquello que ha creado. Al estudiar «síntesis trinitaria de la autosuficiencia», observamos que Dios no recibe de la creación aquello que le falta; por el contrario, sus criaturas reciben de Él existencia, sustento y gracia. La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.",
-      references: "Hechos 5:3-4; 1 Corintios 2:10-11",
-    )
   ],
-  conclusion: 'Dios es absolutamente autosuficiente: existe por sí mismo, posee vida en sí mismo y no necesita que la creación complete su plenitud. La adoración, el servicio y las ofrendas no satisfacen una carencia divina; son respuestas humanas a su dignidad y generosidad. Esta independencia no convierte a Dios en un ser distante: Él crea, sostiene, ama y salva por voluntad libre. El Padre, el Hijo y el Espíritu Santo comparten la única esencia divina eterna. Por tanto, la autosuficiencia nos llama a la humildad, la gratitud, la confianza y una vida de servicio que depende de la gracia de Dios.',
+  conclusion:
+      'Dios es absolutamente autosuficiente: existe por sí mismo, posee vida y plenitud eternas y no necesita que la creación complete su ser. La adoración, las ofrendas, la oración y el servicio no satisfacen una carencia divina; son respuestas de criaturas que dependen de su Creador. Esta independencia no significa indiferencia, porque Dios libremente crea, sostiene, se revela y salva. El Padre, el Hijo y el Espíritu Santo son personas distintas que comparten plenamente la única esencia divina. Por tanto, la autosuficiencia de Dios llama a la humildad, la gratitud, la confianza y el servicio fiel.',
 ),
 
 Study(
