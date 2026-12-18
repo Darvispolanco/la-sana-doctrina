@@ -1737,4 +1737,19 @@ void main() {
       expect(section.content.toLowerCase(), isNot(contains('la ley no puede justificar ni regenerar')));
     }
   });
+
+  test('el Estudio 83 conserva el tema de inspiración y autoridad de las Escrituras', () {
+    final study = studyCatalog.singleWhere((item) => item.number == '83');
+    expect(study.sections, hasLength(15));
+    expect(study.introduction.length, greaterThan(300));
+    expect(study.conclusion.length, greaterThan(200));
+    final contents = study.sections.map((section) => section.content).toList();
+    expect(contents.toSet(), hasLength(contents.length));
+    for (final section in study.sections) {
+      expect(section.content.trim().length, greaterThan(400),
+          reason: 'El apartado ${section.title} requiere desarrollo suficiente.');
+      expect(section.references.trim(), isNotEmpty);
+      expect(section.content.toLowerCase(), isNot(contains('ministerio profético')));
+    }
+  });
 }
