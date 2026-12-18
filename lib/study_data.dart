@@ -16792,67 +16792,108 @@ Study(
 ),
 
 Study(
-    number: '77',
-    title: "La segunda venida de Jesucristo: promesa, propósito, esperanza y preparación de la Iglesia",
-    subtitle: "Un estudio bíblico sobre la promesa del regreso glorioso de Jesucristo, su propósito, la esperanza de la Iglesia y la preparación fiel de los creyentes.",
-    introduction: "La segunda venida de Jesucristo es una esperanza central del Nuevo Testamento. El mismo Señor que murió, resucitó y ascendió prometió volver, y los apóstoles enseñaron a la Iglesia a esperar ese acontecimiento con fe, paciencia y santidad. La doctrina no fue dada para alimentar cálculos de fechas, rumores o temor constante, sino para consolar a los creyentes, afirmar la justicia de Dios, fortalecer la perseverancia y orientar la vida presente. Este estudio examina las promesas de Jesús, el testimonio apostólico, la reunión de los creyentes con el Señor, la resurrección vinculada a su venida, el juicio y la consumación de la esperanza cristiana. También considera las advertencias contra los falsos cristos, el engaño y la especulación profética. Desde la perspectiva trinitaria, el Padre establece su propósito, el Hijo volverá con gloria y el Espíritu sostiene a la Iglesia en la esperanza. La respuesta bíblica es vivir fielmente mientras aguardamos al Señor.",
-    sections: [
-      StudySection(title: "1. La promesa del regreso", content: "Jesús prometió que volvería. La esperanza cristiana no se apoya en especulaciones humanas, sino en la palabra del Señor resucitado, quien aseguró que reuniría a los suyos.", references: "Juan 14:1-3; Hechos 1:9-11"),
-      StudySection(title: "2. La enseñanza de Jesús", content: "En los Evangelios, Jesús habló de su venida y llamó a sus discípulos a vivir preparados. Sus enseñanzas buscan formar fidelidad, vigilancia y confianza, no curiosidad desordenada.", references: "Mateo 24:30-44; Lucas 21:25-28"),
-      StudySection(title: "3. La confirmación apostólica", content: "Los apóstoles anunciaron el retorno de Cristo como parte de la esperanza de la Iglesia. La doctrina pertenece al testimonio del Nuevo Testamento y no a una tradición aislada.", references: "1 Tesalonicenses 4:13-18; Tito 2:11-13"),
-      StudySection(title: "4. El mismo Jesús que ascendió", content: "Los mensajeros declararon que Jesús vendría de la misma manera en que fue visto ascender. El que regresará es el mismo Hijo encarnado, crucificado, resucitado y exaltado.", references: "Hechos 1:9-11"),
-      StudySection(title: "5. Un acontecimiento futuro y real", content: "La segunda venida no es solamente una metáfora de la influencia de Jesús ni una descripción de su presencia espiritual en los creyentes. La Escritura la presenta como una intervención futura del Señor.", references: "Hechos 1:11; Apocalipsis 1:7"),
-      StudySection(title: "6. La venida será manifiesta", content: "El Nuevo Testamento presenta el regreso de Cristo como un acontecimiento reconocible y glorioso. No debe confundirse con apariciones secretas atribuidas a supuestos salvadores o líderes humanos.", references: "Mateo 24:23-27; Apocalipsis 1:7"),
-      StudySection(title: "7. La gloria del Hijo", content: "Cristo volverá en gloria y majestad. Su humillación durante la primera venida no significa falta de autoridad; el Padre le ha dado honra y autoridad universal.", references: "Mateo 25:31; Filipenses 2:9-11"),
-      StudySection(title: "8. El Padre conoce el tiempo", content: "Jesús enseñó que el día y la hora no han sido revelados a los seres humanos. La autoridad sobre los tiempos pertenece a Dios, por lo que fijar fechas contradice la enseñanza de Cristo.", references: "Mateo 24:36; Hechos 1:7"),
-      StudySection(title: "9. No calcular fechas", content: "Las señales y exhortaciones bíblicas no autorizan establecer calendarios exactos. Los intentos de anunciar fechas han desviado la atención de la obediencia y han producido falsas expectativas.", references: "Mateo 24:36,42; Marcos 13:32-33"),
-      StudySection(title: "10. La vigilancia cristiana", content: "Velar significa vivir atentos a la voluntad de Dios, perseverar en la fe y no permitir que la indiferencia espiritual domine. No significa vivir aterrorizados ni abandonar las responsabilidades cotidianas.", references: "Mateo 24:42-44; Lucas 21:34-36"),
-      StudySection(title: "11. La parábola de las diez vírgenes", content: "Jesús utilizó la parábola para enseñar la necesidad de estar preparados. La demora aparente no debe conducir al descuido, porque la responsabilidad espiritual no puede delegarse en otros.", references: "Mateo 25:1-13"),
-      StudySection(title: "12. El siervo fiel y prudente", content: "La espera del Señor debe reflejarse en fidelidad a las responsabilidades recibidas. Jesús contrapone al siervo responsable con quien utiliza la demora como excusa para actuar injustamente.", references: "Mateo 24:45-51"),
-      StudySection(title: "13. Los talentos y la responsabilidad", content: "La parábola de los talentos enseña que los siervos deben administrar fielmente lo que recibieron. La esperanza futura impulsa servicio responsable, no pasividad.", references: "Mateo 25:14-30"),
-      StudySection(title: "14. El juicio de las naciones", content: "La enseñanza de Mateo 25 relaciona la venida gloriosa del Hijo del Hombre con su autoridad para juzgar. La fe debe expresarse en misericordia y atención al prójimo.", references: "Mateo 25:31-46"),
-      StudySection(title: "15. Consuelo para los creyentes", content: "Pablo presentó la venida del Señor como consuelo para creyentes que enfrentaban la muerte y la separación. La esperanza futura sostiene a la comunidad en el duelo y la perseverancia.", references: "1 Tesalonicenses 4:13-18"),
-      StudySection(title: "16. Los que murieron en Cristo", content: "La esperanza cristiana incluye a quienes murieron perteneciendo a Cristo. Pablo enseña que Dios no los olvida y que participarán de la consumación que acompaña el regreso del Señor.", references: "1 Tesalonicenses 4:14-16"),
-      StudySection(title: "17. La resurrección de los creyentes", content: "En relación con la venida de Cristo, los muertos en él resucitarán. Este acontecimiento debe distinguirse de la resurrección histórica de Jesús, que es su fundamento y garantía.", references: "1 Corintios 15:20-23,51-54; 1 Tesalonicenses 4:16"),
-      StudySection(title: "18. La transformación de los creyentes vivos", content: "Pablo enseña que los creyentes que estén vivos serán transformados. La esperanza no depende de escapar de la condición humana por esfuerzo propio, sino del poder de Dios.", references: "1 Corintios 15:51-53; 1 Tesalonicenses 4:17"),
-      StudySection(title: "19. El encuentro con el Señor", content: "La Iglesia será reunida con Cristo. El centro de esta esperanza no es satisfacer curiosidad sobre detalles, sino estar para siempre con el Señor.", references: "1 Tesalonicenses 4:17-18"),
-      StudySection(title: "20. La esperanza de la reunión", content: "La venida de Cristo significa que la separación y la muerte no tendrán la última palabra sobre quienes le pertenecen. La comunión definitiva con el Señor sostiene la esperanza cristiana.", references: "Juan 14:3; 1 Tesalonicenses 4:17"),
-      StudySection(title: "21. La manifestación de Cristo y la vida nueva", content: "Cuando Cristo se manifieste, los creyentes serán manifestados con él en gloria. Esta esperanza impulsa a vivir ahora de acuerdo con la identidad recibida en el Hijo.", references: "Colosenses 3:1-4; 1 Juan 3:2-3"),
-      StudySection(title: "22. La purificación de la esperanza", content: "Juan relaciona la esperanza de ver a Cristo con la purificación de la vida. Esperar su venida no es una excusa para descuidar la santidad, sino un llamado a vivir en ella.", references: "1 Juan 3:2-3; 2 Pedro 3:11-14"),
-      StudySection(title: "23. La gracia que enseña a esperar", content: "La gracia de Dios educa al creyente para renunciar a la impiedad y vivir sobriamente mientras espera la manifestación gloriosa de Jesucristo.", references: "Tito 2:11-14"),
-      StudySection(title: "24. La perseverancia bajo presión", content: "La esperanza del regreso de Cristo fortalece a los creyentes que atraviesan dificultades. La perseverancia no nace de negar el sufrimiento, sino de confiar en la fidelidad del Señor.", references: "Santiago 5:7-8; 1 Pedro 1:6-9"),
-      StudySection(title: "25. La paciencia del Señor", content: "La aparente demora no significa que Dios haya olvidado su promesa. Pedro enseña que la paciencia divina ofrece oportunidad para el arrepentimiento y debe ser comprendida con reverencia.", references: "2 Pedro 3:8-9,15"),
-      StudySection(title: "26. Rechazar las burlas", content: "La Escritura advierte que algunos se burlarán de la promesa del regreso de Cristo. La Iglesia debe responder con fidelidad bíblica y no con disputas orgullosas o afirmaciones sin fundamento.", references: "2 Pedro 3:3-7"),
-      StudySection(title: "27. La venida no es motivo de especulación", content: "Los pasajes proféticos deben interpretarse con cuidado, respetando su contexto y propósito. La doctrina no debe convertirse en fuente de rumores, cálculos o sensacionalismo.", references: "Mateo 24:4-5,23-27; 2 Tesalonicenses 2:1-3"),
-      StudySection(title: "28. Advertencia contra los falsos cristos", content: "Jesús advirtió que surgirían personas que afirmarían ser el Cristo o anunciarían su presencia en lugares ocultos. La Iglesia debe permanecer fiel al testimonio bíblico.", references: "Mateo 24:23-26"),
-      StudySection(title: "29. La apostasía y el engaño", content: "Pablo advirtió sobre el engaño y la rebelión antes del día del Señor. Estos pasajes requieren interpretación responsable y no deben usarse para identificar arbitrariamente a personas o acontecimientos actuales.", references: "2 Tesalonicenses 2:1-3"),
-      StudySection(title: "30. La revelación del hombre de pecado", content: "Segunda de Tesalonicenses presenta una figura de oposición y engaño cuya manifestación está bajo el límite soberano de Dios. El pasaje llama a permanecer firmes en la verdad apostólica.", references: "2 Tesalonicenses 2:3-10"),
-      StudySection(title: "31. El anticristo y el discernimiento", content: "Las cartas de Juan advierten sobre el espíritu del anticristo y los falsos maestros. La Iglesia debe discernir por su confesión acerca de Jesucristo y su fidelidad al evangelio.", references: "1 Juan 2:18-23; 4:1-3"),
-      StudySection(title: "32. La esperanza no es temor constante", content: "La enseñanza sobre la venida de Cristo busca consolar, fortalecer y llamar a la fidelidad. No debe utilizarse para manipular a las personas mediante pánico o amenazas humanas.", references: "1 Tesalonicenses 4:18; 5:9-11"),
-      StudySection(title: "33. La sobriedad y la vigilancia", content: "Pablo exhorta a vivir despiertos y sobrios, revestidos de fe, amor y esperanza. La preparación cristiana es una forma de vida sostenida por la gracia.", references: "1 Tesalonicenses 5:1-8"),
-      StudySection(title: "34. La vida cotidiana mientras esperamos", content: "Esperar al Señor incluye trabajar responsablemente, hacer el bien y cumplir las tareas ordinarias. La expectativa futura no justifica abandonar las obligaciones presentes.", references: "1 Tesalonicenses 4:9-12; 2 Tesalonicenses 3:6-13"),
-      StudySection(title: "35. La santidad en comunidad", content: "La esperanza de la venida debe fortalecer el amor fraternal, la paz y la edificación mutua. La preparación no es individualismo, sino fidelidad compartida en la Iglesia.", references: "1 Tesalonicenses 5:11-15,23"),
-      StudySection(title: "36. La fidelidad doctrinal", content: "La Iglesia debe conservar la enseñanza recibida y no dejarse mover fácilmente por mensajes que atribuyan falsamente autoridad apostólica a sus afirmaciones.", references: "2 Tesalonicenses 2:1-2,15; 2 Timoteo 1:13-14"),
-      StudySection(title: "37. La venida y la justicia de Dios", content: "El regreso de Cristo manifiesta la justicia divina frente a la maldad y consuela a quienes sufren injustamente. La respuesta cristiana no es la venganza personal, sino confiar en el Juez justo.", references: "2 Tesalonicenses 1:5-10; Romanos 12:19"),
-      StudySection(title: "38. La manifestación del reino de Cristo", content: "La venida de Jesús está relacionada con la manifestación plena de su autoridad. Su reino no depende de la fuerza política ni de la ambición humana, sino del propósito de Dios.", references: "1 Corintios 15:24-28; Apocalipsis 11:15"),
-      StudySection(title: "39. La derrota definitiva de la muerte", content: "La esperanza futura incluye la derrota final de la muerte y de todo poder contrario al gobierno de Dios. Esta consumación se fundamenta en la victoria de Cristo resucitado.", references: "1 Corintios 15:25-26,54-57"),
-      StudySection(title: "40. La creación espera su liberación", content: "La esperanza bíblica no se limita al destino individual: la creación misma espera ser liberada de la corrupción. La venida de Cristo pertenece a la consumación del propósito redentor de Dios.", references: "Romanos 8:18-23; 2 Pedro 3:13"),
-      StudySection(title: "41. La nueva creación", content: "Pedro y Apocalipsis orientan la esperanza hacia cielos nuevos y tierra nueva donde habita la justicia. La expectativa futura llama a vivir hoy en santidad y fidelidad.", references: "2 Pedro 3:13; Apocalipsis 21:1-5"),
-      StudySection(title: "42. El juicio y la responsabilidad humana", content: "La venida del Señor está vinculada al juicio justo. Cada persona es responsable delante de Dios, y esta verdad llama al arrepentimiento, a la fe y a una vida íntegra.", references: "Mateo 25:31-46; 2 Corintios 5:10"),
-      StudySection(title: "43. La recompensa y la fidelidad", content: "El Nuevo Testamento habla de la recompensa del Señor para quienes le sirven. Esta esperanza no convierte las obras en precio de salvación, sino que reconoce la fidelidad de Dios hacia sus siervos.", references: "2 Timoteo 4:7-8; Apocalipsis 22:12"),
-      StudySection(title: "44. La oración por la venida del Señor", content: "La Iglesia expresa su esperanza pidiendo que el Señor venga. Esta oración manifiesta amor por Cristo y deseo de que el propósito de Dios llegue a su plenitud.", references: "Apocalipsis 22:20; 1 Corintios 16:22"),
-      StudySection(title: "45. El Espíritu y la esperanza de la Iglesia", content: "El Espíritu Santo fortalece a los creyentes y los orienta hacia Cristo. La esperanza de la venida se vive en dependencia del Espíritu, quien produce perseverancia y fidelidad.", references: "Romanos 8:23-25; Gálatas 5:5"),
-      StudySection(title: "46. La perspectiva trinitaria de la consumación", content: "El Padre ha establecido su propósito, el Hijo volverá con gloria y el Espíritu sostiene a la Iglesia en la esperanza. Las personas divinas no son tres salvadores ni tres planes separados, sino el único Dios obrando conforme a su voluntad.", references: "Mateo 24:36; Juan 14:16-18; Tito 2:13-14"),
-      StudySection(title: "47. La Iglesia anuncia la esperanza", content: "La comunidad cristiana proclama la muerte y resurrección de Cristo y espera su regreso. Su testimonio debe unir verdad, amor, servicio y perseverancia.", references: "1 Corintios 11:26; Mateo 28:18-20"),
-      StudySection(title: "48. Consolar sin fijar fechas", content: "La enseñanza profética debe comunicarse para edificación y consuelo. Los responsables deben evitar pronósticos, amenazas y calendarios que la Escritura no revela.", references: "1 Tesalonicenses 4:18; 5:11; Hechos 1:7"),
-      StudySection(title: "49. La preparación es fidelidad presente", content: "Estar preparados significa permanecer en Cristo, obedecer su Palabra, amar al prójimo y servir con constancia. No consiste en abandonar la vida diaria ni en buscar señales a cada momento.", references: "Mateo 24:45-46; Juan 15:4-10"),
-      StudySection(title: "50. La certeza de la promesa", content: "La esperanza descansa en la fidelidad de Jesucristo. Quien prometió volver es digno de confianza, por lo que la Iglesia puede esperar con paciencia, fe y firmeza.", references: "Hebreos 10:23,35-37; Apocalipsis 22:20"),
-    ],
-    conclusion: "La segunda venida de Jesucristo es una promesa segura que llama a la Iglesia a vivir con esperanza, vigilancia y fidelidad. El Señor volverá conforme a la voluntad del Padre, reunirá a los que le pertenecen, manifestará su justicia y llevará a plenitud el propósito redentor de Dios. La Escritura no revela una fecha que los seres humanos puedan calcular, por lo que toda predicción debe rechazarse. La espera cristiana tampoco es pasividad ni temor permanente: se expresa en santidad, amor, servicio, perseverancia y consuelo mutuo. La resurrección de los creyentes y la derrota final de la muerte muestran que la esperanza descansa en la victoria de Cristo. El Espíritu fortalece a la Iglesia mientras espera, y el Padre cumplirá fielmente su propósito por medio del Hijo. Por eso, la respuesta apropiada de la Iglesia es permanecer firme en la Palabra y vivir de tal manera que pueda decir con confianza: ven, Señor Jesús.",
-  ),
+  number: '77',
+  title: 'La segunda venida de Jesucristo: promesa, propósito, esperanza y preparación de la Iglesia',
+  subtitle: 'Cristo volverá para consumar su reino, resucitar a los muertos y juzgar con justicia; la Iglesia espera con fidelidad.',
+  introduction:
+      'La segunda venida de Jesucristo es la esperanza futura de la Iglesia y la consumación del propósito redentor de Dios. El Nuevo Testamento enseña que el mismo Jesús que murió y resucitó volverá conforme a la promesa del Padre. Su regreso traerá la resurrección, el juicio justo, la derrota definitiva del mal y la renovación de todas las cosas. La doctrina no fue dada para alimentar especulaciones, fijar fechas o producir temor sensacionalista, sino para consolar, llamar a la vigilancia y formar una vida santa. Este estudio examina la promesa, la naturaleza del regreso, su relación con la resurrección y el juicio, las advertencias contra el engaño y la responsabilidad de vivir preparados.',
+  sections: [
+    StudySection(
+      title: '1. La promesa de que Jesucristo volverá',
+      content:
+          'Jesús prometió a sus discípulos que volvería y que los recibiría para estar con Él. Después de la ascensión, los mensajeros celestiales declararon que el mismo Jesús que fue llevado al cielo regresaría. La esperanza cristiana no depende de una interpretación humana aislada, sino de la promesa del Señor y del testimonio apostólico. La segunda venida confirma que la historia no termina en el sufrimiento, la injusticia o la muerte. Cristo llevará a cumplimiento el propósito que inició mediante su encarnación, muerte y resurrección.',
+      references: 'Juan 14:1-3; Hechos 1:9-11; Hebreos 9:28',
+    ),
+    StudySection(
+      title: '2. El mismo Jesús regresará',
+      content:
+          'El Nuevo Testamento identifica al que volverá con el Jesús histórico que fue crucificado y resucitó. No se trata de una idea abstracta, una nueva revelación que reemplace al Hijo ni una simple metáfora del progreso moral de la humanidad. Hechos afirma que el mismo Jesús regresará, y las cartas apostólicas mantienen la identidad entre el Señor resucitado y quien aparecerá en gloria. Esta continuidad sostiene la esperanza: el Salvador que conoce a su pueblo y entregó su vida es quien consumará su obra.',
+      references: 'Hechos 1:9-11; 1 Tesalonicenses 4:16-17; Apocalipsis 1:7',
+    ),
+    StudySection(
+      title: '3. La venida será manifiesta y gloriosa',
+      content:
+          'Los textos bíblicos describen el regreso de Cristo como una manifestación real y decisiva. Jesús habla de su venida con poder y gloria, y el Nuevo Testamento enseña que su aparición será reconocida. El lenguaje apocalíptico utiliza imágenes para comunicar la majestad del acontecimiento, por lo que cada símbolo debe interpretarse según su género. La doctrina central es clara: Cristo no permanecerá oculto ni su señorío dependerá de la aceptación humana. Su regreso revelará públicamente la autoridad que ya le pertenece.',
+      references: 'Mateo 24:27-31; Mateo 25:31-32; Apocalipsis 1:7',
+    ),
+    StudySection(
+      title: '4. El tiempo de la venida no ha sido revelado',
+      content:
+          'Jesús enseñó que nadie conoce el día ni la hora, y llamó a sus discípulos a estar preparados. La ignorancia del calendario no es una falla que deba corregirse mediante cálculos secretos; forma parte del límite que el Señor estableció para la Iglesia. La historia cristiana ha conocido repetidas predicciones fallidas, que han causado confusión y daño. La respuesta bíblica es rechazar la fijación de fechas y vivir con fidelidad constante. La esperanza no depende de descifrar un cronograma, sino de confiar en la promesa de Cristo.',
+      references: 'Mateo 24:36, 42-44; Hechos 1:7; 1 Tesalonicenses 5:1-2',
+    ),
+    StudySection(
+      title: '5. Las señales y la necesidad de discernimiento',
+      content:
+          'Jesús habló de guerras, conflictos, falsos mesías, persecución y dificultades como realidades que sus discípulos debían enfrentar sin dejarse engañar. También advirtió que esos acontecimientos no autorizan a declarar que el fin ha llegado de inmediato. Las señales llaman a la vigilancia, pero no proporcionan un método infalible para calcular fechas. La Iglesia debe discernir los tiempos con sobriedad, permanecer fiel al evangelio y evitar que el miedo o la especulación desplacen la misión de hacer discípulos.',
+      references: 'Mateo 24:4-14; Marcos 13:5-13; Lucas 21:8-19',
+    ),
+    StudySection(
+      title: '6. La resurrección de los muertos',
+      content:
+          'La segunda venida está relacionada con la resurrección. Pablo enseña que los muertos en Cristo resucitarán y que los creyentes vivos serán reunidos con el Señor. Primera de Corintios 15 explica que el cuerpo será transformado y que la muerte perderá su dominio. La esperanza no consiste en que la persona permanezca para siempre en una condición incompleta, sino en la restauración que Dios realizará. La resurrección confirma la dignidad de la creación corporal y la victoria de Cristo sobre el último enemigo.',
+      references: '1 Tesalonicenses 4:13-18; 1 Corintios 15:20-28, 51-57; Juan 5:28-29',
+    ),
+    StudySection(
+      title: '7. El juicio justo de Jesucristo',
+      content:
+          'El Nuevo Testamento enseña que Cristo juzgará a vivos y muertos. El juicio manifestará la justicia de Dios y pondrá en evidencia las obras y motivaciones humanas. La salvación sigue siendo por gracia mediante la fe, pero la gracia no convierte la conducta en algo irrelevante. Las obras muestran la realidad de la fe y serán evaluadas por el Señor. La doctrina del juicio debe producir reverencia y responsabilidad, no especulación sobre el destino de personas concretas ni condenas pronunciadas sin autoridad.',
+      references: 'Mateo 25:31-46; Hechos 17:30-31; 2 Corintios 5:10; 2 Timoteo 4:1',
+    ),
+    StudySection(
+      title: '8. La derrota definitiva del mal',
+      content:
+          'La venida de Cristo llevará a término la victoria sobre los poderes que se oponen a Dios. Pablo enseña que Cristo destruirá todo dominio y autoridad contrarios y que el último enemigo en ser destruido será la muerte. Apocalipsis utiliza imágenes de juicio para mostrar que Satanás, la muerte y el mal no permanecerán eternamente. La esperanza cristiana no es una lucha equilibrada entre fuerzas equivalentes, porque Dios es soberano y el Cordero vencerá. Esta promesa fortalece a la Iglesia para perseverar sin rendirse ante la injusticia.',
+      references: '1 Corintios 15:24-28; 1 Corintios 15:54-57; Apocalipsis 20:10-14',
+    ),
+    StudySection(
+      title: '9. La consumación del reino de Dios',
+      content:
+          'Jesús anunció el reino y enseñó a sus discípulos a orar por su venida. La consumación mostrará plenamente el gobierno de Dios y pondrá fin a toda oposición. Las Escrituras describen un reino de justicia, paz y comunión con el Señor. Las distintas tradiciones cristianas han debatido el orden de algunos acontecimientos escatológicos, pero la confesión central permanece: Cristo reinará, juzgará con rectitud y llevará a cumplimiento el propósito del Padre. La Iglesia debe distinguir las afirmaciones explícitas de la Biblia de los esquemas interpretativos discutidos.',
+      references: 'Mateo 6:9-10; 1 Corintios 15:24-28; Apocalipsis 11:15',
+    ),
+    StudySection(
+      title: '10. La esperanza de la nueva creación',
+      content:
+          'La esperanza final no es solamente escapar del mundo presente, sino que Dios renueve su creación. Apocalipsis describe cielos nuevos y tierra nueva, donde Dios habitará con su pueblo y no habrá muerte, llanto ni dolor. Pedro llama a esperar esa promesa viviendo en santidad. La nueva creación no debe confundirse con una simple mejora política o tecnológica; es la obra de Dios que restaura y lleva a plenitud su propósito. La Iglesia espera esa realidad y procura anticipar sus valores mediante justicia, misericordia y fidelidad.',
+      references: '2 Pedro 3:10-13; Apocalipsis 21:1-5; Romanos 8:18-25',
+    ),
+    StudySection(
+      title: '11. La segunda venida y el consuelo de la Iglesia',
+      content:
+          'Pablo enseña la venida del Señor para consolar a los creyentes que sufrían por la muerte de sus hermanos. La esperanza escatológica no fue dada para alimentar curiosidad, sino para sostener a la comunidad ante la pérdida y la persecución. Cristo reunirá a los suyos y la muerte no tendrá la última palabra. Por eso, la Iglesia debe acompañar a quienes sufren con palabras verdaderas y compasión, sin imponer cronogramas ni utilizar la profecía para aumentar el miedo.',
+      references: '1 Tesalonicenses 4:13-18; 2 Tesalonicenses 1:5-10; Juan 14:1-3',
+    ),
+    StudySection(
+      title: '12. Vigilancia y preparación espiritual',
+      content:
+          'Jesús llama a velar porque sus discípulos no conocen el momento de su regreso. La vigilancia no consiste en abandonar las responsabilidades ordinarias ni vivir buscando señales en cada noticia. Significa permanecer fieles, orar, servir, amar y obedecer la Palabra. Las parábolas de Jesús presentan servidores responsables que cumplen su tarea mientras esperan al señor de la casa. La preparación cristiana es una forma de vida constante, no una reacción de último momento provocada por temor.',
+      references: 'Mateo 24:42-51; Mateo 25:1-13; Lucas 12:35-40',
+    ),
+    StudySection(
+      title: '13. La esperanza futura produce santidad presente',
+      content:
+          'Juan enseña que quien tiene esperanza en Cristo se purifica porque Él es puro. Pedro relaciona la esperanza de la gracia futura con una vida sobria y santa. La doctrina del regreso no debe utilizarse para justificar pasividad, fanatismo o desprecio por el mundo. Al contrario, impulsa a trabajar con fidelidad, practicar justicia y anunciar el evangelio. Esperar a Cristo significa vivir de manera coherente con el reino que Él traerá plenamente.',
+      references: '1 Juan 3:2-3; Tito 2:11-14; 2 Pedro 3:11-14',
+    ),
+    StudySection(
+      title: '14. Advertencias contra los falsos anuncios y la especulación',
+      content:
+          'Jesús advirtió que surgirían falsos cristos y falsos profetas que intentarían engañar. Pablo también corrigió enseñanzas que afirmaban que el día del Señor ya había llegado. La Iglesia debe rechazar predicciones que fijan fechas, mensajes que contradicen el evangelio y sistemas que dependen de interpretaciones sensacionalistas. El discernimiento requiere examinar las Escrituras, reconocer los límites del conocimiento y mantener la esperanza sin manipular a los creyentes. Ningún maestro tiene autoridad para corregir la declaración de Jesús de que el día y la hora no son conocidos.',
+      references: 'Mateo 24:23-27; 2 Tesalonicenses 2:1-3; 1 Juan 4:1-3',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación',
+      content:
+          'Jesucristo volverá para consumar su reino, resucitar a los muertos, juzgar con justicia y renovar la creación. La Iglesia no conoce la fecha de ese acontecimiento y no debe aceptar predicciones humanas. La esperanza del regreso consuela a quienes sufren, fortalece la perseverancia y llama a una vida santa. Mientras espera, la comunidad debe anunciar el evangelio, servir al prójimo y permanecer fiel a la enseñanza apostólica. La certeza no está en los cálculos humanos, sino en la promesa del Señor que murió, resucitó y volverá.',
+      references: 'Hechos 1:9-11; 1 Tesalonicenses 4:13-18; Apocalipsis 22:12, 20',
+    ),
+  ],
+  conclusion:
+      'La segunda venida de Jesucristo es la esperanza segura de la Iglesia. El mismo Señor que murió y resucitó volverá para reunir a su pueblo, resucitar a los muertos, juzgar con justicia, derrotar definitivamente el mal y renovar la creación. La Escritura no revela el día ni la hora, por lo que la Iglesia debe rechazar la fijación de fechas y los anuncios sensacionalistas. La esperanza del regreso llama al consuelo, la vigilancia, la santidad, el servicio y la fidelidad al evangelio hasta que Cristo venga.',
+),
 
-
-  Study(
+Study(
     number: '78',
     title: "La persecución de la Iglesia: sufrimiento, fidelidad y testimonio cristiano en medio de la oposición",
     subtitle: "Un estudio bíblico sobre la oposición contra los creyentes, la respuesta de la Iglesia y la fidelidad del Dios trino en medio del sufrimiento.",
