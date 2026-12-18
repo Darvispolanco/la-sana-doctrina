@@ -609,7 +609,7 @@ void main() {
     }
   });
 
-  test('las trece unidades pendientes del Estudio 80 tienen exégesis completa', () async {
+  test('las quince unidades pendientes del Estudio 80 tienen exégesis completa', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/study_080_addendum.json',
     );
@@ -629,6 +629,8 @@ void main() {
       '1 juan 4:17-18',
       'salmos 98:7-9',
       '1 pedro 4:5-7',
+      'hebreos 4:12-13',
+      'galatas 5:6',
     ]));
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
