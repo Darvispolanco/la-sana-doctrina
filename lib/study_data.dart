@@ -16384,67 +16384,108 @@ Study(
 ),
 
 Study(
-    number: '73',
-    title: "La mayordomía cristiana: responsabilidad delante de Dios en el uso del tiempo, las capacidades, los recursos y la creación",
-    subtitle: "Un estudio bíblico sobre la fidelidad del creyente en la administración del tiempo, las capacidades, los bienes, las relaciones y la creación que Dios ha confiado.",
-    introduction: "La mayordomía cristiana parte de una verdad fundamental: Dios es el Creador y dueño de todo, mientras que el ser humano recibe de él la vida y diversas responsabilidades. Por eso, administrar no consiste únicamente en manejar dinero, sino en vivir con fidelidad delante de Dios en el uso del tiempo, las capacidades, el cuerpo, el trabajo, los recursos materiales, las oportunidades, las relaciones y la creación. La Escritura enseña que los administradores deben ser hallados fieles y que cada persona dará cuenta de su vida delante del Señor. Este estudio examina los principios bíblicos de propiedad divina, responsabilidad, planificación, honestidad, generosidad, justicia, moderación y rendición de cuentas. También distingue la mayordomía de la búsqueda de prosperidad como señal de aprobación divina, y recuerda que las buenas obras no compran la salvación: son fruto de la gracia recibida. Desde la perspectiva trinitaria, el Padre es Creador, el Hijo es Señor y modelo de entrega, y el Espíritu Santo capacita para servir; así, toda la vida del creyente debe administrarse para la gloria de Dios.",
-    sections: [
-      StudySection(title: "1. Dios es dueño de todo", content: "Dios es Creador y dueño de cuanto existe. El ser humano no es propietario absoluto, sino criatura que recibe bienes y responsabilidades bajo el Señor.", references: "Sal 24:1; 1 Cr 29:11-14"),
-      StudySection(title: "2. El ser humano como administrador", content: "Desde la creación, Dios confió al ser humano responsabilidades sobre la tierra. Esto implica cuidado y servicio, no explotación egoísta.", references: "Gn 1:26-28; 2:15"),
-      StudySection(title: "3. La mayordomía nace de la creación", content: "La responsabilidad no comienza con la posesión de riquezas. Toda vida, capacidad y oportunidad procede de Dios y debe orientarse a sus propósitos.", references: "Gn 2:7; Hch 17:24-25"),
-      StudySection(title: "4. Fidelidad en lo encomendado", content: "La fidelidad se demuestra al cuidar lo confiado, aunque parezca pequeño o poco visible. Dios llama a administrar con integridad y constancia.", references: "Lc 16:10-12; 1 Co 4:2"),
-      StudySection(title: "5. Responsabilidad ante el Señor", content: "El administrador debe recordar que rendirá cuentas a Dios. Esta verdad invita a actuar con reverencia y responsabilidad moral.", references: "Ro 14:12; 2 Co 5:10"),
-      StudySection(title: "6. Gracia y bienes recibidos", content: "Las capacidades y oportunidades no son motivo de orgullo, porque dependen de la bondad de Dios. La gratitud conduce al servicio responsable.", references: "1 Co 4:7; Stg 1:17"),
-      StudySection(title: "7. El tiempo como encargo", content: "La vida tiene duración limitada. Administrar el tiempo significa ordenar prioridades conforme a la voluntad de Dios.", references: "Sal 90:12; Ef 5:15-16"),
-      StudySection(title: "8. Prioridades del reino", content: "Jesús enseñó a buscar primero el reino de Dios y su justicia. Las prioridades cristianas no deben quedar gobernadas por la ansiedad material.", references: "Mt 6:25-34"),
-      StudySection(title: "9. Diligencia y trabajo", content: "La diligencia permite cumplir responsabilidades y contribuir al bienestar propio y ajeno. El trabajo debe realizarse sin pereza ni engaño.", references: "Pr 6:6-11; Col 3:23-24"),
-      StudySection(title: "10. El trabajo como servicio", content: "El creyente puede realizar sus labores como servicio al Señor. La calidad del trabajo nace de una conciencia delante de Dios.", references: "Col 3:17,23; Ef 6:7"),
-      StudySection(title: "11. Honestidad económica", content: "La administración exige verdad en los acuerdos, medidas justas y rechazo del fraude. La ganancia por engaño contradice la justicia divina.", references: "Pr 11:1; Lv 19:35-36; Ef 4:28"),
-      StudySection(title: "12. Planificación prudente", content: "La prudencia considera recursos disponibles y responsabilidades, y evita compromisos temerarios. Planificar es actuar con sensatez.", references: "Pr 21:5; Lc 14:28-30"),
-      StudySection(title: "13. Dependencia al planificar", content: "Santiago advierte contra presumir del mañana. La planificación cristiana reconoce que la vida y los resultados están en manos de Dios.", references: "Stg 4:13-16; Pr 16:3"),
-      StudySection(title: "14. Uso de recursos materiales", content: "Los bienes deben utilizarse con gratitud, moderación y propósito. No deben convertirse en medida del valor personal.", references: "1 Ti 6:17-19; Mt 6:19-21"),
-      StudySection(title: "15. Posesión y avaricia", content: "La Biblia no identifica toda posesión con pecado, pero advierte contra el deseo desordenado de acumular. La avaricia compite con Dios.", references: "Lc 12:15; Col 3:5"),
-      StudySection(title: "16. No servir a las riquezas", content: "Jesús enseñó que nadie puede servir a dos señores. El dinero puede ser herramienta, pero nunca debe recibir la devoción debida a Dios.", references: "Mt 6:24; 1 Ti 6:9-10"),
-      StudySection(title: "17. Contentamiento", content: "El contentamiento permite vivir con gratitud sin hacer de la abundancia una condición para la paz. Pablo aprendió a depender de Dios en toda situación.", references: "Fil 4:11-13; Heb 13:5"),
-      StudySection(title: "18. Generosidad agradecida", content: "La generosidad responde a la gracia recibida y procura el bien del prójimo. Debe ser voluntaria y sincera, no un intento de comprar el favor divino.", references: "2 Co 9:6-8; Hch 20:35"),
-      StudySection(title: "19. Ayuda al necesitado", content: "La administración fiel considera las necesidades reales de otros. La fe se expresa mediante ayuda concreta, compasión y solidaridad.", references: "1 Jn 3:17-18; Stg 2:15-17"),
-      StudySection(title: "20. Justicia con el trabajador", content: "La Biblia condena retener injustamente el salario y aprovecharse de quien trabaja. La mayordomía exige tratar a colaboradores con justicia.", references: "Dt 24:14-15; Stg 5:4; Col 4:1"),
-      StudySection(title: "21. Cuidado de la familia", content: "Las responsabilidades familiares forman parte de la vida confiada por Dios. Proveer y cuidar debe hacerse con amor y equilibrio.", references: "1 Ti 5:8; Ef 6:4"),
-      StudySection(title: "22. Capacidades como encargos", content: "Las habilidades intelectuales, prácticas y creativas deben desarrollarse y ponerse al servicio del bien, no para manipular o perjudicar.", references: "Ex 31:1-6; 1 P 4:10"),
-      StudySection(title: "23. Formación y aprendizaje", content: "Desarrollar conocimientos puede ser una forma de administrar oportunidades recibidas. El conocimiento debe acompañarse de humildad y servicio.", references: "Pr 1:5; 18:15"),
-      StudySection(title: "24. Responsabilidad sobre el cuerpo", content: "El cuerpo no debe tratarse con desprecio ni considerarse propiedad sin propósito. La vida corporal debe honrar a Dios con decisiones prudentes.", references: "1 Co 6:19-20; Ro 12:1"),
-      StudySection(title: "25. Mayordomía de las palabras", content: "Las palabras pueden edificar o dañar. Administrar el habla exige verdad, prudencia y consideración por quienes escuchan.", references: "Ef 4:29; Col 4:6"),
-      StudySection(title: "26. Influencia y ejemplo", content: "Toda persona ejerce influencia en su entorno. Debe utilizarla para animar al bien, modelar integridad y evitar el abuso de autoridad.", references: "Mt 5:13-16; 1 Ti 4:12"),
-      StudySection(title: "27. Oportunidades para servir", content: "Las oportunidades no deben desperdiciarse por indiferencia ni buscarse por reconocimiento. El creyente debe hacer el bien cuando tenga ocasión.", references: "Gá 6:9-10; Tit 3:14"),
-      StudySection(title: "28. Responsabilidades en la Iglesia", content: "Quienes reciben tareas en la congregación deben cumplirlas con fidelidad, transparencia y espíritu de servicio. La obra pertenece al Señor.", references: "1 Co 4:1-2; 1 P 5:2-3"),
-      StudySection(title: "29. Transparencia en los fondos", content: "La administración de recursos comunitarios requiere procedimientos honestos y rendición de cuentas. La confianza se protege evitando prácticas ocultas.", references: "2 Co 8:20-21; Ro 12:17"),
-      StudySection(title: "30. Ofrenda voluntaria", content: "La contribución cristiana debe surgir de una decisión libre y alegre. La Escritura rechaza la presión manipuladora.", references: "2 Co 9:7; 1 Co 16:1-2"),
-      StudySection(title: "31. Las obras no compran salvación", content: "La generosidad no compra el perdón ni hace merecedor de salvación. Las buenas obras son respuesta de gratitud y fruto de la gracia.", references: "Ef 2:8-10; Tit 3:5-8"),
-      StudySection(title: "32. Mayordomía de la creación", content: "La humanidad recibió responsabilidad de cuidar la tierra. Su uso debe reconocer que la creación pertenece a Dios.", references: "Gn 2:15; Sal 24:1"),
-      StudySection(title: "33. Cuidado de los animales", content: "La responsabilidad sobre la creación incluye trato considerado hacia los animales. La compasión y el cuidado expresan justicia.", references: "Pr 12:10; Gn 1:26"),
-      StudySection(title: "34. Consumo moderado", content: "El consumo debe distinguir entre necesidad, comodidad y deseo desordenado. La moderación evita desperdicio y considera al prójimo.", references: "Pr 25:16; 1 Co 10:31"),
-      StudySection(title: "35. Evitar el desperdicio", content: "La abundancia no justifica desperdiciar. Jesús mandó recoger lo sobrante después de alimentar a la multitud, mostrando cuidado de los recursos.", references: "Jn 6:12-13; Pr 18:9"),
-      StudySection(title: "36. Deuda y prudencia", content: "La Escritura advierte del peligro de quedar sometido por obligaciones financieras. Endeudarse exige prudencia, honestidad y capacidad de cumplir.", references: "Pr 22:7; Ro 13:7-8"),
-      StudySection(title: "37. Generosidad sin ostentación", content: "Jesús enseñó que la ayuda no debe realizarse para recibir aplausos. La motivación correcta busca agradar al Padre y atender al necesitado.", references: "Mt 6:1-4"),
-      StudySection(title: "38. Abundancia y previsión", content: "La abundancia exige responsabilidad y previsión. La prosperidad no debe producir orgullo, sino administración prudente y atención a otros.", references: "Gn 41:33-36; 1 Ti 6:17-19"),
-      StudySection(title: "39. Fidelidad en escasez", content: "La escasez requiere decisiones cuidadosas y confianza en Dios. La comunidad debe acompañar a quienes atraviesan necesidad.", references: "Fil 4:12-13; 2 Co 8:1-4"),
-      StudySection(title: "40. Evitar comparación material", content: "Comparar la vida con la riqueza ajena puede alimentar envidia y descontento. La identidad del creyente no se define por su nivel económico.", references: "Sal 73:1-3,16-17; Gá 6:4"),
-      StudySection(title: "41. Riqueza y responsabilidad social", content: "Quienes poseen recursos deben hacer el bien y compartir. La riqueza debe administrarse con humildad y esperanza puesta en Dios.", references: "1 Ti 6:17-19; Stg 1:10-11"),
-      StudySection(title: "42. Rendición de cuentas", content: "Las parábolas de Jesús recuerdan que el administrador responde por lo recibido. Esto impulsa fidelidad y responsabilidad.", references: "Mt 25:14-30; Lc 12:42-48"),
-      StudySection(title: "43. No confundir prosperidad con aprobación", content: "La prosperidad no demuestra por sí sola mayor favor espiritual. La Biblia presenta fieles que atravesaron pruebas y advierte contra juzgar por apariencias.", references: "Job 1:1-3; Lc 16:19-31; 1 Ti 6:5"),
-      StudySection(title: "44. Humildad ante los logros", content: "Los logros deben recibirse con gratitud, reconociendo que capacidades y oportunidades dependen de Dios. El éxito no autoriza despreciar a otros.", references: "Dt 8:17-18; 1 Co 4:7"),
-      StudySection(title: "45. Mayordomía y justicia", content: "La administración fiel no se limita al beneficio privado; debe respetar la dignidad humana, evitar opresión y procurar relaciones justas.", references: "Mi 6:8; Pr 14:31"),
-      StudySection(title: "46. Uso responsable de tecnología", content: "Las herramientas tecnológicas y medios deben utilizarse con prudencia, verdad y propósito, sin desplazar responsabilidades ni facilitar daño.", references: "Ef 5:15-16; Fil 4:8"),
-      StudySection(title: "47. Equilibrio entre descanso y labor", content: "La responsabilidad no significa actividad ininterrumpida. El descanso reconoce los límites humanos y que la vida depende de Dios.", references: "Ex 20:8-11; Mr 6:31"),
-      StudySection(title: "48. La mayordomía bajo el Dios trino", content: "El Padre es Creador y dueño, el Hijo es Señor y modelo de entrega, y el Espíritu capacita para servir. La vida se administra bajo la autoridad trinitaria.", references: "1 Co 8:6; Col 1:16-17; 1 Co 12:4-6"),
-      StudySection(title: "49. Vivir para la gloria de Dios", content: "La finalidad no es acumular ni construir imagen personal, sino honrar a Dios en cada área de la vida.", references: "1 Co 10:31; Col 3:17"),
-      StudySection(title: "50. Transmitir responsabilidad a la siguiente generación", content: "La fidelidad incluye enseñar a los más jóvenes a reconocer a Dios como dueño de todo y a usar con sabiduría lo que reciben.", references: "Dt 6:6-7; Sal 78:4-7"),
-    ],
-    conclusion: "La mayordomía cristiana es una responsabilidad integral que abarca mucho más que el dinero. El tiempo, las capacidades, el cuerpo, el trabajo, los recursos, las relaciones y la creación pertenecen a Dios y deben administrarse con fidelidad. La Biblia llama a la diligencia, la honestidad, la generosidad, la justicia, la moderación y la transparencia, sin convertir la prosperidad material en medida de espiritualidad. El creyente no sirve para comprar la salvación, sino porque ha recibido la gracia de Dios y desea honrarlo con toda su vida. La certeza de que rendirá cuentas al Señor debe producir humildad y constancia, no temor servil ni orgullo. Bajo la obra del Padre, del Hijo y del Espíritu Santo, cada responsabilidad cotidiana puede convertirse en servicio fiel. La pregunta decisiva no es cuánto se ha acumulado, sino si aquello que Dios confió ha sido administrado para el bien del prójimo y para la gloria de su nombre."
-  ),
+  number: '73',
+  title: 'La mayordomía cristiana: responsabilidad delante de Dios en el uso del tiempo, las capacidades, los recursos y la creación',
+  subtitle: 'Todo pertenece al Señor; el creyente administra con fidelidad lo que ha recibido para servir y hacer el bien.',
+  introduction:
+      'La mayordomía cristiana enseña que la vida y todo lo que una persona administra proceden de Dios. El tiempo, las capacidades, los recursos materiales, las relaciones y la creación no son posesiones absolutas e independientes, sino responsabilidades recibidas del Creador. La Biblia llama a trabajar con diligencia, compartir con generosidad, actuar con justicia y cuidar aquello que ha sido confiado. La mayordomía no es una fórmula para obtener prosperidad ni una forma de comprar el favor divino; es una respuesta de gratitud a la gracia. Este estudio examina la propiedad de Dios, la responsabilidad humana, el uso del tiempo, el trabajo, los recursos, el servicio, la generosidad, el cuidado de la creación y la rendición de cuentas.',
+  sections: [
+    StudySection(
+      title: '1. Dios es el dueño de todo lo creado',
+      content:
+          'La mayordomía comienza reconociendo que Dios es el Creador y dueño de todas las cosas. La tierra y cuanto existe le pertenecen; el ser humano recibe la vida y los recursos como bienes confiados. Esta verdad confronta la idea de propiedad absoluta: podemos administrar bienes legítimamente, pero no somos dueños últimos de la existencia ni estamos libres de responsabilidad moral. Reconocer al Señor como dueño conduce a gratitud, humildad y obediencia. También impide utilizar los recursos como si su posesión concediera superioridad sobre otras personas.',
+      references: 'Salmos 24:1; Salmos 50:10-12; 1 Crónicas 29:11-14',
+    ),
+    StudySection(
+      title: '2. La humanidad recibe una responsabilidad sobre la creación',
+      content:
+          'Génesis presenta al ser humano creado a imagen de Dios y encargado de ejercer dominio sobre la tierra. Ese dominio no significa explotación destructiva ni licencia para tratar la creación con desprecio. La responsabilidad humana debe reflejar el carácter del Creador: cuidado, orden y uso sabio. La creación pertenece a Dios y el ser humano actúa como administrador. Por eso, la mayordomía incluye atender las consecuencias de nuestras decisiones sobre los recursos naturales, los animales y las generaciones futuras.',
+      references: 'Génesis 1:26-28; Génesis 2:15; Salmos 8:4-8',
+    ),
+    StudySection(
+      title: '3. La fidelidad en lo pequeño',
+      content:
+          'Jesús enseña que la fidelidad en responsabilidades pequeñas revela el carácter de quien administra. La parábola de los talentos presenta servidores que reciben recursos y deben responder por el uso que hacen de ellos. El punto no es que todos reciban la misma cantidad, sino que cada uno debe actuar con responsabilidad según lo que se le confió. La mayordomía rechaza la negligencia y la comparación orgullosa. El creyente debe administrar con integridad incluso cuando nadie observa y cuando la tarea parece poco importante.',
+      references: 'Lucas 16:10-12; Mateo 25:14-30; 1 Corintios 4:2',
+    ),
+    StudySection(
+      title: '4. El tiempo como recurso recibido de Dios',
+      content:
+          'La vida humana es limitada y los días no pueden recuperarse una vez transcurridos. La Escritura llama a contar los días para adquirir sabiduría y a caminar con diligencia, aprovechando bien el tiempo. Esto no significa llenar cada momento de actividad ni convertir el descanso en culpa. La buena administración del tiempo incluye adoración, trabajo, familia, servicio, descanso y atención a las necesidades del prójimo. El creyente debe evaluar sus prioridades y evitar que la distracción o la búsqueda de reconocimiento consuman aquello que podría emplear para hacer el bien.',
+      references: 'Salmos 90:12; Efesios 5:15-17; Colosenses 4:5',
+    ),
+    StudySection(
+      title: '5. Las capacidades y los dones deben ponerse al servicio',
+      content:
+          'Las habilidades, conocimientos y dones no deben utilizarse únicamente para la exaltación personal. Pedro enseña que cada creyente debe servir a los demás conforme al don recibido, como buen administrador de la multiforme gracia de Dios. Esto incluye capacidades intelectuales, manuales, artísticas, organizativas y espirituales. La responsabilidad consiste en desarrollarlas con diligencia y ponerlas al servicio del bien común. La Iglesia debe valorar diferentes formas de servicio y evitar medir el valor de las personas por la visibilidad o el prestigio de sus tareas.',
+      references: '1 Pedro 4:10-11; Romanos 12:4-8; 1 Corintios 12:4-7',
+    ),
+    StudySection(
+      title: '6. El trabajo como responsabilidad y servicio',
+      content:
+          'La Biblia presenta el trabajo como parte de la responsabilidad humana y no solamente como una consecuencia del pecado. Después de la caída, el trabajo experimenta dificultad y frustración, pero conserva su dignidad. El creyente debe trabajar con honestidad, diligencia y responsabilidad, sin convertir el empleo en un ídolo ni medir toda su identidad por el rendimiento. Pablo exhorta a trabajar de corazón como para el Señor. La mayordomía laboral incluye cumplir compromisos, evitar el fraude y tratar con justicia a quienes dependen de nuestro trabajo.',
+      references: 'Génesis 2:15; Colosenses 3:22-24; Efesios 4:28; 2 Tesalonicenses 3:10-12',
+    ),
+    StudySection(
+      title: '7. La administración responsable de los recursos económicos',
+      content:
+          'Los recursos materiales deben administrarse con prudencia, honestidad y contentamiento. Jesús advierte contra servir al dinero y Pablo enseña que el amor al dinero puede conducir a muchos males. La Escritura no declara malo todo recurso económico; denuncia la avaricia, la injusticia y la confianza puesta en las riquezas. Una administración responsable considera necesidades reales, obligaciones, ahorro prudente, generosidad y ayuda al prójimo. La riqueza no es prueba automática de aprobación divina ni la pobreza una señal de falta de fe.',
+      references: 'Mateo 6:19-24; 1 Timoteo 6:6-10, 17-19; Proverbios 21:5',
+    ),
+    StudySection(
+      title: '8. La generosidad y el cuidado del necesitado',
+      content:
+          'La generosidad cristiana responde a la gracia recibida y busca aliviar necesidades reales. Pablo enseña que cada uno debe dar conforme a lo que haya decidido en su corazón, no por tristeza ni por obligación manipuladora. La ayuda debe ser sincera, responsable y respetuosa de la dignidad de quien la recibe. La Iglesia está llamada a cuidar a los pobres, las viudas, los huérfanos y quienes atraviesan necesidad. Dar no compra bendiciones ni obliga a Dios; expresa gratitud y amor al prójimo.',
+      references: '2 Corintios 8:1-15; 2 Corintios 9:6-8; Santiago 1:27; 1 Juan 3:17-18',
+    ),
+    StudySection(
+      title: '9. La mayordomía de la creación y los recursos naturales',
+      content:
+          'El encargo de cultivar y guardar el jardín muestra que la humanidad debe cuidar la creación. El uso de recursos debe considerar la sostenibilidad, el daño evitable y la responsabilidad hacia otras personas. La Biblia no convierte la naturaleza en objeto de adoración, pero tampoco permite tratarla como algo sin valor. El mundo pertenece al Señor y manifiesta su sabiduría. Cuidar el entorno es una forma de responsabilidad ante el Creador, siempre subordinada a la adoración que solo Él merece.',
+      references: 'Génesis 2:15; Salmos 24:1; Salmos 104:10-24; Apocalipsis 11:18',
+    ),
+    StudySection(
+      title: '10. La mayordomía de las relaciones y la familia',
+      content:
+          'Las relaciones personales también son responsabilidades recibidas. El creyente debe administrar sus palabras, compromisos y vínculos con amor, verdad y fidelidad. La familia requiere tiempo, cuidado y enseñanza; la amistad exige lealtad y respeto; la comunidad demanda servicio y consideración. No es coherente administrar cuidadosamente bienes materiales mientras se descuidan las personas. La mayordomía incluye escuchar, cumplir promesas, corregir con mansedumbre y proteger a quienes dependen de nosotros.',
+      references: 'Deuteronomio 6:6-7; Efesios 5:21-33; Efesios 6:1-4; Colosenses 3:12-21',
+    ),
+    StudySection(
+      title: '11. La mayordomía dentro de la Iglesia',
+      content:
+          'Los recursos, dones y responsabilidades de la congregación deben administrarse con transparencia y fidelidad. Los dirigentes no son propietarios de los bienes ni pueden utilizarlos para beneficio personal. Pablo insiste en que los administradores sean hallados fieles, y el Nuevo Testamento presenta el servicio como una tarea compartida. La Iglesia debe rendir cuentas, proteger a los vulnerables y evitar toda manipulación financiera o espiritual. La buena administración facilita la misión y fortalece la confianza comunitaria.',
+      references: '1 Corintios 4:1-2; Hechos 4:32-35; 2 Corintios 8:20-21; 1 Pedro 5:2-3',
+    ),
+    StudySection(
+      title: '12. El contentamiento frente a la comparación y la avaricia',
+      content:
+          'La mayordomía bíblica no se mide por la cantidad de bienes acumulados. Pablo aprendió a vivir con contentamiento en distintas circunstancias y advierte que la piedad no debe convertirse en una fuente de ganancia. Compararse constantemente con otros puede alimentar envidia, ansiedad y decisiones imprudentes. El creyente debe trabajar y planificar, pero sin permitir que el deseo de tener más gobierne su corazón. El contentamiento reconoce la provisión de Dios y libera recursos para compartir y servir.',
+      references: 'Filipenses 4:11-13; Hebreos 13:5; 1 Timoteo 6:6-8',
+    ),
+    StudySection(
+      title: '13. La mayordomía y la justicia',
+      content:
+          'Administrar fielmente también significa rechazar prácticas económicas injustas. La Biblia condena el fraude, el salario retenido, la explotación y el uso de poder para perjudicar al débil. Una persona puede cumplir formalmente con sus obligaciones religiosas y, sin embargo, administrar de manera injusta sus recursos o tratar mal a sus trabajadores. La mayordomía cristiana exige honestidad en los negocios, pago justo, cuidado de quienes dependen de nosotros y generosidad hacia el necesitado. La justicia es parte del carácter que debe reflejar el administrador de Dios.',
+      references: 'Levítico 19:13; Proverbios 11:1; Amós 8:4-6; Santiago 5:1-6',
+    ),
+    StudySection(
+      title: '14. Rendición de cuentas delante de Dios',
+      content:
+          'Jesús enseña que los administradores deben responder por lo que recibieron. La rendición de cuentas no debe producir pánico ni una búsqueda de perfección por mérito propio; recuerda que la vida pertenece al Señor y que nuestras decisiones tienen importancia moral. El creyente administra bajo la gracia, pero esa gracia no elimina la responsabilidad. La fidelidad se demuestra mediante decisiones concretas, integridad y servicio. Dios juzga con justicia y conoce tanto las acciones visibles como las motivaciones del corazón.',
+      references: 'Mateo 25:14-30; Romanos 14:10-12; 2 Corintios 5:10',
+    ),
+    StudySection(
+      title: '15. Síntesis: vivir como administradores fieles',
+      content:
+          'La mayordomía cristiana abarca toda la vida: tiempo, capacidades, trabajo, dinero, relaciones y creación. Todo procede de Dios y debe administrarse conforme a su Palabra. La fidelidad no consiste en acumular, competir o buscar reconocimiento, sino en servir con gratitud, justicia y generosidad. El creyente debe planificar responsablemente, cuidar a los vulnerables y poner sus dones al servicio del cuerpo de Cristo. La esperanza está en el Señor, no en los recursos que se poseen. La buena mayordomía es una respuesta práctica a la gracia recibida.',
+      references: 'Lucas 12:42-48; 1 Corintios 4:1-2; 1 Pedro 4:10-11; Colosenses 3:23-24',
+    ),
+  ],
+  conclusion:
+      'La mayordomía cristiana reconoce que Dios es dueño de todo y que las personas administran por un tiempo los bienes, capacidades y responsabilidades recibidos. La fidelidad se expresa en el uso del tiempo, el trabajo honesto, la generosidad, el cuidado de la creación, la justicia y el servicio a la Iglesia y al prójimo. Los recursos no compran el favor de Dios ni determinan el valor de una persona. Quien ha recibido gracia está llamado a administrar con humildad y rendir cuentas al Señor, buscando que toda su vida honre al Creador.',
+),
 
-
-  Study(
+Study(
     number: '74',
     title: "El diseño bíblico de la familia: matrimonio, paternidad, crianza y relaciones bajo el señorío de Dios",
     subtitle: "Un estudio bíblico sobre el matrimonio, la paternidad, la crianza, el cuidado mutuo y la vida familiar bajo la autoridad de Dios.",
