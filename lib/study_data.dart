@@ -17812,47 +17812,108 @@ Study(
 ),
 
 Study(
-    number: '87',
-    title: "La regeneración espiritual: el nuevo nacimiento y la obra vivificadora del Espíritu Santo",
-    subtitle: 'La vida nueva que Dios concede por su gracia mediante Jesucristo y por la obra del Espíritu Santo.',
-    introduction: "La regeneración espiritual es la obra de Dios por la que una persona recibe vida nueva. Jesús enseñó que es necesario nacer de nuevo para ver el reino de Dios. Esta necesidad no se resuelve con religión externa, tradición familiar, conocimiento intelectual ni esfuerzo moral: el ser humano necesita que Dios renueve su interior.\\n\\nEste estudio distingue la regeneración de otros aspectos de la salvación ya tratados en el catálogo. La justificación habla del veredicto de Dios; la adopción, de la nueva condición filial; la conversión, de la respuesta de arrepentimiento y fe; la santificación, del crecimiento en santidad. La regeneración se concentra en el nuevo nacimiento y la vida espiritual que Dios concede. Desde la doctrina trinitaria, examinaremos la obra unida del Padre, del Hijo y del Espíritu Santo, sin confundir sus personas ni dividir la única esencia divina.",
-    sections: [
-      StudySection(title: "1. El significado bíblico de la regeneración", content: "Regenerar significa dar nueva vida. En el lenguaje de Jesús, esta realidad se expresa como nacer de nuevo o nacer de arriba: una obra de Dios por la que la persona recibe vida espiritual y entra en una nueva relación con Él.", references: "Jn 3:3-8; Tit 3:5"),
-      StudySection(title: "2. La necesidad del nuevo nacimiento", content: "Jesús enseñó que nadie puede ver el reino de Dios sin nacer de nuevo. La necesidad no se limita a corregir hábitos externos; el ser humano necesita una renovación profunda que no puede producir por sus propias fuerzas.", references: "Jn 3:3; Ef 2:1-5"),
-      StudySection(title: "3. La condición humana sin la gracia", content: "La Escritura describe al ser humano afectado por el pecado y necesitado de vida procedente de Dios. Esta condición explica por qué la regeneración es una obra divina y no un logro moral o religioso.", references: "Ef 2:1-3; Ro 3:9-18"),
-      StudySection(title: "4. El nuevo nacimiento procede de Dios", content: "Los hijos de Dios no nacen espiritualmente por voluntad humana, ascendencia, tradición ni capacidad personal. La vida nueva tiene su origen en la misericordia y el poder de Dios.", references: "Jn 1:12-13; Stg 1:18"),
-      StudySection(title: "5. La obra del Espíritu Santo", content: "Jesús relaciona el nuevo nacimiento con el Espíritu. La regeneración no es una simple emoción ni una reforma superficial: es una obra del Espíritu que da vida y produce una nueva disposición hacia Dios.", references: "Jn 3:5-8; Tit 3:5-6"),
-      StudySection(title: "6. Agua y Espíritu en Juan 3", content: "La referencia al agua y al Espíritu recuerda la promesa profética de limpieza y renovación interior. Jesús llama a Nicodemo a comprender que la entrada al reino requiere la transformación prometida por Dios, no solo conocimiento religioso.", references: "Jn 3:5; Ez 36:25-27"),
-      StudySection(title: "7. La promesa de un corazón nuevo", content: "Por medio de los profetas, Dios prometió limpiar a su pueblo, quitar el corazón de piedra y dar un corazón nuevo. La regeneración se comprende dentro de esta promesa de restauración interior.", references: "Ez 11:19-20; Ez 36:26-27"),
-      StudySection(title: "8. La acción vivificadora del Padre", content: "La Escritura presenta al Padre como fuente de misericordia y autor del propósito salvador. Él da vida conforme a su voluntad y hace nacer a sus hijos por su Palabra de verdad.", references: "Ef 2:4-5; Stg 1:17-18"),
-      StudySection(title: "9. La vida nueva por medio del Hijo", content: "Jesucristo es la vida y quien cree en Él recibe vida eterna. La regeneración no puede separarse de la persona y obra del Hijo, porque la vida que Dios concede está unida a Cristo.", references: "Jn 1:4; Jn 5:21; 1 Jn 5:11-12"),
-      StudySection(title: "10. La regeneración y la Trinidad", content: "El Padre concede vida conforme a su misericordia, el Hijo es la vida manifestada y el fundamento de la salvación, y el Espíritu Santo realiza la renovación interior. Las tres personas obran en perfecta unidad divina, sin confundirse entre sí.", references: "Jn 3:5-8; Jn 5:21; Tit 3:4-6; 1 P 1:3"),
-      StudySection(title: "11. Nacer de nuevo no es reencarnación", content: "La expresión bíblica del nuevo nacimiento no enseña que el alma regrese a otro cuerpo ni que una persona tenga varias vidas terrenales. Describe una transformación espiritual que ocurre por la gracia de Dios.", references: "Jn 3:3-8; Heb 9:27"),
-      StudySection(title: "12. No es una segunda naturaleza divina", content: "La regeneración no convierte al creyente en Dios ni lo hace partícipe de la esencia divina. La persona sigue siendo criatura, pero recibe vida espiritual y participa de las promesas de Dios por gracia.", references: "2 P 1:3-4; 1 Co 8:6"),
-      StudySection(title: "13. La relación entre regeneración y conversión", content: "La regeneración es la obra vivificadora de Dios; la conversión describe la respuesta humana de arrepentimiento y fe. Son realidades estrechamente relacionadas, pero no significan exactamente lo mismo.", references: "Hch 3:19; Jn 3:3-8; Ef 2:8-10"),
-      StudySection(title: "14. La fe y la vida nueva", content: "La fe recibe a Jesucristo y confía en Él. La regeneración no debe presentarse como mérito humano, sino como gracia divina que produce una respuesta real de confianza en el Salvador.", references: "Jn 1:12-13; Ef 2:8-9"),
-      StudySection(title: "15. El arrepentimiento y el nuevo nacimiento", content: "La vida nueva no hace innecesario el arrepentimiento. Quien vuelve a Dios reconoce el pecado, abandona su camino y busca vivir bajo el señorío de Jesucristo.", references: "Hch 2:37-38; Hch 3:19"),
-      StudySection(title: "16. La Palabra como instrumento de vida", content: "Dios hace nacer por la palabra de verdad y la semilla incorruptible de su Palabra. El mensaje del evangelio anuncia a Cristo y es usado por Dios para llamar a las personas a la fe.", references: "Stg 1:18; 1 P 1:23-25"),
-      StudySection(title: "17. La regeneración y la justificación", content: "La justificación se refiere al veredicto de Dios que declara justo al que cree en Cristo; la regeneración se refiere a la nueva vida interior. No deben confundirse, aunque ambas pertenecen a la obra salvadora de Dios.", references: "Ro 3:24-26; Tit 3:5-7"),
-      StudySection(title: "18. La regeneración y la adopción", content: "La nueva vida se relaciona con la entrada en la familia de Dios, pero la regeneración y la adopción destacan aspectos distintos: vida espiritual concedida y nueva condición filial recibida por gracia.", references: "Jn 1:12-13; Ro 8:15-16"),
-      StudySection(title: "19. Una nueva creación", content: "En Cristo, el creyente es hecho nueva creación. Esta expresión señala que la gracia de Dios inaugura una existencia renovada, orientada hacia la reconciliación y las buenas obras.", references: "2 Co 5:17-18; Ef 2:10"),
-      StudySection(title: "20. La transformación de los deseos", content: "El nuevo nacimiento cambia la orientación del corazón. El creyente comienza a amar lo que agrada a Dios y a rechazar el pecado, aunque todavía necesita crecer y luchar contra sus inclinaciones pecaminosas.", references: "Ez 36:26-27; Gá 5:16-17"),
-      StudySection(title: "21. La regeneración no significa perfección inmediata", content: "La vida nueva no implica que el creyente alcance de inmediato una conducta impecable. La Escritura llama a crecer, confesar los pecados y caminar diariamente en obediencia por la gracia de Dios.", references: "1 Jn 1:8-9; Fil 3:12-14"),
-      StudySection(title: "22. El fruto visible de la vida nueva", content: "La regeneración se manifiesta progresivamente en amor, justicia, obediencia y una relación diferente con el pecado. Las obras no compran la vida nueva; evidencian la transformación que Dios produce.", references: "1 Jn 2:29; 1 Jn 3:9-10; Gá 5:22-23"),
-      StudySection(title: "23. Amor a los hermanos", content: "El amor fraternal es una señal importante de la vida procedente de Dios. No se limita a palabras, sino que se expresa en servicio, compasión, perdón y cuidado sincero.", references: "1 Jn 4:7-12; 1 Jn 3:14-18"),
-      StudySection(title: "24. La victoria sobre el dominio del pecado", content: "El creyente ya no debe vivir sometido al pecado como señor. La gracia lo llama a considerarse unido a Cristo y a presentar su vida al servicio de la justicia.", references: "Ro 6:4-14; Ro 8:1-4"),
-      StudySection(title: "25. La obra continua de santificación", content: "La regeneración inaugura la vida nueva; la santificación describe el crecimiento en semejanza a Cristo. El Espíritu continúa formando al creyente mediante la Palabra, la comunión y la obediencia.", references: "2 Co 3:18; 1 Ts 4:3; 1 P 1:2"),
-      StudySection(title: "26. La seguridad y la evidencia de la vida nueva", content: "La confianza cristiana descansa en las promesas de Dios y en la obra de Cristo. El fruto espiritual ofrece evidencia para examinar la vida, pero no debe convertirse en una búsqueda obsesiva de perfección ni en motivo de orgullo.", references: "Jn 10:27-29; 1 Jn 5:11-13; 2 P 1:5-10"),
-      StudySection(title: "27. La regeneración y la perseverancia", content: "Quien ha recibido vida de Dios es llamado a permanecer en Cristo y continuar en la fe. La perseverancia no es autosuficiencia, sino dependencia de la gracia y fidelidad de Dios.", references: "Col 1:21-23; Fil 1:6; 1 P 1:5"),
-      StudySection(title: "28. La diferencia entre emoción y regeneración", content: "Una experiencia intensa, una decisión pública o una emoción religiosa no demuestran por sí solas el nuevo nacimiento. La evaluación debe considerar la confianza en Cristo y el fruto de una vida transformada conforme a la Escritura.", references: "Mt 7:21-23; Jn 3:3; 1 Jn 2:3-6"),
-      StudySection(title: "29. La regeneración y la vida de la Iglesia", content: "Quienes han recibido vida en Cristo son incorporados a un pueblo que aprende, sirve y se edifica mutuamente. La comunidad cristiana debe acompañar el crecimiento sin sustituir la obra que solo Dios puede realizar en el corazón.", references: "Hch 2:41-47; 1 Co 12:12-13"),
-      StudySection(title: "30. El testimonio del nuevo nacimiento", content: "La vida regenerada debe dar testimonio de la gracia de Dios mediante palabras y conducta. El creyente anuncia a Cristo sin atribuirse el poder de producir la regeneración en otros.", references: "Mt 5:14-16; 1 P 2:9-12"),
-      StudySection(title: "31. La esperanza de la vida eterna", content: "La regeneración está vinculada con la esperanza que Dios concede por medio de Jesucristo. La vida nueva comienza ahora y mira hacia la herencia eterna que será plenamente manifestada.", references: "Tit 3:5-7; 1 P 1:3-5"),
-      StudySection(title: "32. Vivir conforme a la nueva vida", content: "La respuesta apropiada es caminar en novedad de vida: confiar en Cristo, depender del Espíritu, amar a los hermanos, obedecer la Palabra y dar gloria al Padre. La regeneración es gracia que transforma la existencia entera.", references: "Ro 6:4; Gá 5:25; Col 3:1-17")
-    ],
-    conclusion: "La regeneración es la obra misericordiosa de Dios que concede vida espiritual al ser humano. No es reencarnación, reforma superficial ni logro humano. El nuevo nacimiento procede de Dios, está inseparablemente relacionado con Jesucristo y es realizado por el Espíritu Santo. Sus efectos se manifiestan en una nueva orientación del corazón, fe en Cristo, amor a los hermanos, rechazo del pecado y crecimiento en santidad.\\n\\nLa regeneración debe distinguirse de la justificación, la adopción, la conversión y la santificación, aunque todas estas verdades pertenecen a la salvación. En la obra del único Dios trino, el Padre concede vida conforme a su misericordia, el Hijo es nuestra vida y salvación, y el Espíritu renueva el interior. Por tanto, toda gloria pertenece a Dios, y quien ha recibido vida nueva es llamado a caminar en obediencia, esperanza y amor."
-  ),
-  Study(
+  number: '87',
+  title: 'La regeneración espiritual: el nuevo nacimiento y la obra vivificadora del Espíritu Santo',
+  subtitle: 'Dios concede vida nueva por medio de Cristo y por la obra del Espíritu, formando una nueva disposición hacia la verdad y la santidad.',
+  introduction:
+      'La regeneración espiritual es la obra de Dios por la que una persona recibe vida nueva y es renovada interiormente. Jesús la describe como nacer de nuevo o nacer de arriba, y relaciona esta realidad con la entrada al reino de Dios. La regeneración no es una reforma superficial, una emoción pasajera, una herencia religiosa ni un logro moral. Procede de la misericordia del Padre, está unida a la vida que se encuentra en el Hijo y es realizada por el Espíritu Santo. La Escritura también la relaciona con la limpieza prometida en el nuevo pacto y con la Palabra de verdad. Este estudio examina la necesidad del nuevo nacimiento, su fundamento trinitario, su relación con la fe y el arrepentimiento, sus frutos y la seguridad que produce en la vida del creyente.',
+  sections: [
+    StudySection(
+      title: '1. El significado bíblico de la regeneración',
+      content:
+          'Regenerar significa dar nueva vida. En el lenguaje de Jesús, esta realidad se expresa como nacer de nuevo o nacer de arriba: una obra de Dios por la que la persona recibe vida espiritual y entra en una nueva relación con Él. No se trata de repetir físicamente el nacimiento ni de adoptar solamente una conducta religiosa. La regeneración cambia la condición interior y da una nueva orientación hacia Dios. El lenguaje bíblico debe interpretarse en su contexto y no convertirse en una fórmula emocional sin contenido doctrinal.',
+      references: 'Juan 3:3-8; Tito 3:5; 1 Pedro 1:3',
+    ),
+    StudySection(
+      title: '2. La necesidad del nuevo nacimiento',
+      content:
+          'Jesús enseñó a Nicodemo que nadie puede ver el reino de Dios sin nacer de nuevo. La necesidad no se limita a corregir hábitos externos; el ser humano necesita una renovación profunda que no puede producir por sus propios recursos. La educación, la tradición religiosa y la disciplina moral pueden influir en la conducta, pero no sustituyen la obra vivificadora de Dios. La regeneración responde al problema radical del pecado y permite que la persona entre en la vida del reino por gracia.',
+      references: 'Juan 3:1-8; Efesios 2:1-5; Romanos 3:9-18',
+    ),
+    StudySection(
+      title: '3. La condición humana sin la gracia',
+      content:
+          'La Escritura describe al ser humano afectado por el pecado y necesitado de vida procedente de Dios. Efesios afirma que las personas estaban muertas en delitos y pecados, siguiendo patrones contrarios a la voluntad divina. Esta descripción no niega que los seres humanos puedan realizar actos de bondad civil, sino que señala su incapacidad para reconciliarse con Dios por sus propios méritos. La regeneración es necesaria porque el problema no es solamente externo: el corazón necesita ser renovado por la gracia.',
+      references: 'Efesios 2:1-3; Romanos 3:9-18; Jeremías 17:9',
+    ),
+    StudySection(
+      title: '4. El nuevo nacimiento procede de Dios',
+      content:
+          'Juan enseña que los hijos de Dios no nacen espiritualmente por voluntad humana, ascendencia, tradición ni capacidad personal, sino de Dios. Santiago también afirma que el Señor nos hizo nacer por la palabra de verdad. La regeneración tiene su origen en la misericordia y el poder divinos. Esta verdad excluye la jactancia y evita que una persona atribuya su nueva vida a una decisión autónoma que la haga superior a otros. La respuesta correcta es gratitud, humildad y dependencia del Señor.',
+      references: 'Juan 1:12-13; Santiago 1:17-18; 1 Pedro 1:23',
+    ),
+    StudySection(
+      title: '5. La obra del Espíritu Santo',
+      content:
+          'Jesús relaciona el nuevo nacimiento con el Espíritu y utiliza la imagen del viento para mostrar que su obra es real aunque no pueda controlarse. Tito enseña que Dios salva mediante el lavamiento de la regeneración y la renovación del Espíritu Santo. La regeneración no es una simple emoción ni una reforma superficial: es una obra divina que da vida y produce una nueva disposición hacia Dios. El Espíritu no es una fuerza impersonal, sino la persona divina que aplica la salvación y transforma al creyente.',
+      references: 'Juan 3:5-8; Tito 3:4-6; Ezequiel 36:26-27',
+    ),
+    StudySection(
+      title: '6. Agua y Espíritu en Juan 3',
+      content:
+          'La referencia al agua y al Espíritu recuerda la promesa profética de limpieza y renovación interior. Ezequiel anuncia que Dios limpiaría a su pueblo, quitaría el corazón de piedra y pondría un corazón nuevo y un espíritu nuevo. Jesús llama a Nicodemo a comprender que la entrada al reino requiere la transformación prometida por Dios. El pasaje no debe separarse de su trasfondo profético ni utilizarse para construir una explicación que ignore el énfasis en la obra soberana del Espíritu.',
+      references: 'Juan 3:5; Ezequiel 36:25-27; Ezequiel 11:19-20',
+    ),
+    StudySection(
+      title: '7. La promesa de un corazón nuevo',
+      content:
+          'Por medio de los profetas, Dios prometió limpiar a su pueblo, quitar el corazón de piedra y dar un corazón nuevo. La regeneración se comprende dentro de esta promesa de restauración interior. El corazón en el lenguaje bíblico representa el centro de la voluntad, el pensamiento y los deseos. La obra de Dios no se limita a modificar acciones externas; transforma la disposición para amar y obedecer al Señor. La promesa del nuevo pacto muestra que la renovación es iniciativa divina y no un logro humano.',
+      references: 'Ezequiel 11:19-20; Ezequiel 36:26-27; Jeremías 31:31-34',
+    ),
+    StudySection(
+      title: '8. La acción vivificadora del Padre',
+      content:
+          'La Escritura presenta al Padre como fuente de misericordia y autor del propósito salvador. Efesios declara que Dios, siendo rico en misericordia, dio vida a quienes estaban muertos en sus pecados. La regeneración procede de su voluntad bondadosa y no de una deuda que el ser humano pueda exigir. El Padre llama y adopta a su pueblo por medio del Hijo y concede el Espíritu. La obra de salvación es una expresión de su gracia y conduce a la alabanza de su gloria.',
+      references: 'Efesios 2:4-5; Santiago 1:17-18; Efesios 1:3-6',
+    ),
+    StudySection(
+      title: '9. La vida nueva por medio del Hijo',
+      content:
+          'Jesucristo es la vida y quien cree en Él recibe vida eterna. La regeneración no puede separarse de la persona y obra del Hijo, porque la vida que Dios concede está unida a Cristo. El Evangelio de Juan presenta al Verbo como fuente de vida y al Hijo como quien da vida a los que quiere. La nueva vida no se obtiene mediante una técnica espiritual, sino por la unión con el Salvador que murió y resucitó. La fe mira a Cristo y recibe de Él la vida que no puede producir por sí misma.',
+      references: 'Juan 1:4; Juan 5:21-26; 1 Juan 5:11-12',
+    ),
+    StudySection(
+      title: '10. La regeneración y la Trinidad',
+      content:
+          'La regeneración es una obra del único Dios y se comprende dentro de la revelación trinitaria. El Padre concede vida conforme a su misericordia, el Hijo es la vida manifestada y el fundamento de la salvación, y el Espíritu Santo realiza la renovación interior. No son tres dioses ni tres acciones independientes; las tres personas distintas obran en perfecta unidad divina. Esta doctrina protege la confesión de un solo Dios y reconoce la obra personal del Padre, del Hijo y del Espíritu en la salvación.',
+      references: 'Juan 3:5-8; Juan 5:21; Tito 3:4-6; 1 Pedro 1:2-3',
+    ),
+    StudySection(
+      title: '11. El nuevo nacimiento no es reencarnación ni reforma superficial',
+      content:
+          'La expresión bíblica del nuevo nacimiento no enseña que el alma regrese a otro cuerpo ni que una persona tenga varias vidas terrenales. Describe una transformación espiritual que ocurre por la gracia de Dios. Tampoco significa adoptar solamente hábitos externos o pertenecer a una tradición religiosa. La regeneración cambia la relación con Dios y produce una nueva orientación moral. La esperanza cristiana se centra en la resurrección y la vida eterna en Cristo, no en ciclos de reencarnación.',
+      references: 'Juan 3:3-8; Hebreos 9:27; 1 Corintios 15:42-49',
+    ),
+    StudySection(
+      title: '12. La regeneración no convierte a la criatura en Dios',
+      content:
+          'La regeneración no convierte al creyente en Dios ni lo hace partícipe de la esencia divina. La persona sigue siendo criatura, pero recibe vida espiritual y participa de las promesas de Dios por gracia. La expresión bíblica de participar de la naturaleza divina debe entenderse en relación con las promesas y la transformación moral, no como una fusión de esencia. La distinción entre Creador y criatura permanece. La nueva vida conduce a reflejar el carácter de Cristo, no a reclamar atributos que pertenecen exclusivamente al Señor.',
+      references: '2 Pedro 1:3-4; 1 Corintios 8:6; Romanos 8:14-17',
+    ),
+    StudySection(
+      title: '13. La relación entre regeneración, fe y arrepentimiento',
+      content:
+          'La Biblia llama a arrepentirse y creer en Jesucristo, y enseña que la nueva vida procede de la gracia. Las tradiciones cristianas han discutido el orden lógico entre regeneración y fe, pero coinciden en que la salvación no se obtiene por mérito humano y que la respuesta al evangelio es necesaria. El estudio debe evitar presentar una secuencia técnica como si cada detalle estuviera explicado en un solo versículo. Lo central es que Dios da vida, el evangelio es anunciado y la persona es llamada a confiar en Cristo y volverse a Dios.',
+      references: 'Marcos 1:14-15; Juan 1:12-13; Efesios 2:8-10; Hechos 20:20-21',
+    ),
+    StudySection(
+      title: '14. Los frutos que acompañan a la vida nueva',
+      content:
+          'La regeneración produce una nueva dirección de vida. El creyente comienza a amar la verdad, rechazar el pecado, practicar justicia y amar a los hermanos. Estos frutos no significan perfección inmediata, pero sí una transformación real que se manifiesta progresivamente. Juan relaciona el nuevo nacimiento con la práctica de la justicia y el amor, mientras Pablo describe el fruto del Espíritu. La ausencia absoluta de transformación debe llevar a examinar la autenticidad de la profesión de fe, siempre con humildad y sin usurpar el juicio final de Dios.',
+      references: '1 Juan 2:29; 1 Juan 3:9-18; Gálatas 5:22-25; 2 Corintios 5:17',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación',
+      content:
+          'La regeneración es la obra por la que Dios concede vida nueva al pecador y lo introduce en una relación transformada con Él. Procede de la misericordia del Padre, está unida a la vida del Hijo y es realizada por el Espíritu Santo. No es reencarnación, reforma superficial ni participación en la esencia divina. La nueva vida se recibe por gracia y se manifiesta en fe, arrepentimiento, amor, santidad y obediencia progresiva. La Iglesia debe anunciar el nuevo nacimiento con claridad y acompañar a quienes comienzan a seguir a Cristo.',
+      references: 'Juan 3:3-8; Tito 3:4-7; Efesios 2:1-10; 1 Pedro 1:3, 23',
+    ),
+  ],
+  conclusion:
+      'La regeneración espiritual es la obra vivificadora de Dios por la que el ser humano recibe vida nueva. El Padre concede misericordia, el Hijo es la fuente y el fundamento de la vida, y el Espíritu Santo realiza la renovación interior. El nuevo nacimiento no es una reforma superficial, reencarnación ni transformación de la criatura en divinidad. La gracia produce una nueva disposición que se manifiesta en fe, arrepentimiento, amor y obediencia. La Iglesia debe proclamar esta necesidad y dirigir a todos hacia Jesucristo, quien da vida eterna.',
+),
+
+Study(
     number: '88',
     title: "La unión con Cristo: fundamento de la identidad y de los beneficios de la salvación",
     subtitle: "La relación salvadora con Jesucristo: pertenencia, vida nueva y participación por gracia en sus beneficios.",
