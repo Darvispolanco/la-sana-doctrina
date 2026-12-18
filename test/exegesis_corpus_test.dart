@@ -2202,4 +2202,28 @@ void main() {
       expect(section.references.trim(), isNotEmpty);
     }
   });
+
+  test('el addendum del Estudio 101 contiene fichas sapienciales completas', () async {
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_101_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    expect(commentaries.keys, containsAll([
+      'salmos 37:1-40',
+      'job 29:1-31:40',
+      'job 32:1-37:24',
+    ]));
+    for (final entry in commentaries.entries) {
+      final commentary = entry.value as Map<String, dynamic>;
+      expect(commentary['sections'], hasLength(9));
+      expect(commentary['bibliography'], isNotEmpty);
+      for (final section in commentary['sections'] as List<dynamic>) {
+        expect(section, hasLength(2));
+        expect(section[0].toString().trim(), isNotEmpty);
+        expect(section[1].toString().trim().length, greaterThan(120));
+      }
+    }
+  });
+
 }

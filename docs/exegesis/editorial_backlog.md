@@ -330,3 +330,17 @@ No se modificaron Estudios, Defensa, Evaluaciones ni Diccionario. No se fusionó
 - Se añadieron pruebas para las seis fichas y para resolver las referencias del Estudio 68 contra el corpus fusionado.
 - Se ajustó el workflow para ejecutar análisis y pruebas en cada push de esta rama sin disparar automáticamente un parche Shorebird.
 - Estado: **contenido incorporado; pendiente resultado de CI**. No se declara publicado ningún parche ni APK/AAB.
+
+
+---
+
+# Continuidad — Estudio 101, literatura sapiencial (18 de diciembre de 2026)
+
+- HEAD auditado antes del cambio: `b6718c54f694ac7744661911b2825945d3864339`; rama `fix/comentarios-exegesis-contextual`, PR #133 abierta.
+- Se inspeccionó el Estudio 101 («La literatura sapiencial: sabiduría, temor de Dios y vida cotidiana») en `lib/study_data.dart`. No se modificó el archivo fuente.
+- La revisión de los scopes existentes confirmó cobertura de Salmos 1, Job 1–3, Job 28 y partes de Job 38–42, además de varios pasajes de Proverbios y Eclesiastés. No se puede considerar cubierto el rango completo Job 4–27: las fichas existentes son fragmentarias y no cubren la secuencia entera. Ese rango exige segmentación por discursos y respuestas; no se debe crear una ficha artificial que abarque todo el diálogo.
+- Se preparó `assets/exegesis/study_101_addendum.json` con tres unidades delimitadas: Salmos 37:1-40 (salmo sapiencial completo), Job 29:1–31:40 (defensa final de Job) y Job 32:1–37:24 (discursos de Eliú). Cada ficha contiene exactamente los nueve apartados canónicos, referencias relacionadas y bibliografía verificable.
+- Bibliografía contrastada: Clines, *Job 21–37* (WBC 18A, 2006; registro editorial y bibliotecario); Newsom, *The Book of Job: A Contest of Moral Imaginations* (Oxford University Press, 2003); Craigie, *Psalms 1–50* (WBC 19, 1983); Goldingay, *Psalms, Volume 1: Psalms 1–41* (Baker Academic, 2006).
+- Se integró el addendum en la lista de recursos permitidos y fallback de `ContentUpdateService`, en el publicador de contenido y en el auditor de cobertura. Se añadió una prueba estructural de las tres fichas.
+- Estado editorial del Estudio 101: **PENDIENTE**. Los tres pasajes añadidos no resuelven el rango Job 4–27 ni certifican la cobertura de todas las referencias del estudio. Próximo paso: reconstruir el inventario de Job 4–27 desde el auditor, dividirlo por intervenciones y verificar cada unidad contra RV1909 antes de redactar el siguiente lote.
+- No se modificaron los archivos fuente de Estudios ni Defensa. No se publica ni se declara publicado un parche Shorebird o APK/AAB en este registro.
