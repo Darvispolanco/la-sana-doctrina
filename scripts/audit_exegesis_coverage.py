@@ -103,6 +103,14 @@ def parse_reference(reference: str,
         return None
 
     book = match.group(1)
+    # Las claves del inventario bíblico usan nombres canónicos (p. ej. «salmos»),
+    # mientras que comentarios heredados pueden usar alias («salmo»). Normalizamos
+    # ambos al mismo identificador antes de validar la referencia.
+    canonical_aliases = {
+        bible_refs.norm(alias): bible_refs.norm(canonical)
+        for alias, canonical in bible_refs.ALIASES.items()
+    }
+    book = canonical_aliases.get(book, book)
     if book not in chapters_by_book:
         return None
     chapters = chapters_by_book[book]
