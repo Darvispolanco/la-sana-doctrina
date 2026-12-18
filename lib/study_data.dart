@@ -16486,67 +16486,108 @@ Study(
 ),
 
 Study(
-    number: '74',
-    title: "El diseño bíblico de la familia: matrimonio, paternidad, crianza y relaciones bajo el señorío de Dios",
-    subtitle: "Un estudio bíblico sobre el matrimonio, la paternidad, la crianza, el cuidado mutuo y la vida familiar bajo la autoridad de Dios.",
-    introduction: "La familia ocupa un lugar importante en la enseñanza bíblica, desde el relato de la creación hasta las instrucciones apostólicas para la vida cotidiana. La Escritura presenta la dignidad del hombre y de la mujer, el matrimonio como pacto, la responsabilidad de los padres, la formación de los hijos y el cuidado de los familiares vulnerables. También reconoce que los hogares atraviesan conflictos, pérdidas y circunstancias difíciles, por lo que sus relaciones necesitan verdad, paciencia, justicia y gracia. Este estudio examina esos principios sin confundir la familia humana con la familia espiritual de Dios ni convertir una estructura social en medida del valor de las personas. Desde una perspectiva trinitaria, el Padre es fuente de toda familia creada, Jesucristo enseña el amor sacrificial y el Espíritu Santo produce el fruto necesario para una convivencia santa. El propósito es comprender cómo honrar a Dios en las relaciones familiares concretas.",
-    sections: [
-      StudySection(title: "1. La familia en el propósito creador", content: "La familia forma parte del orden de la creación y constituye un ámbito de compañía, responsabilidad y cuidado. Su comprensión debe partir de lo que Dios revela, no únicamente de las costumbres de cada época.", references: "Génesis 1:27-28; 2:18-24"),
-      StudySection(title: "2. El hombre y la mujer como imagen de Dios", content: "Varón y mujer poseen igual dignidad porque ambos fueron creados a imagen de Dios. Las diferencias personales no autorizan desprecio, abuso ni desigualdad de valor.", references: "Génesis 1:26-27; Santiago 3:9"),
-      StudySection(title: "3. La dignidad compartida", content: "La dignidad humana no depende del estado civil, la capacidad económica ni la posibilidad de tener hijos. Cada persona debe ser tratada con honra y justicia dentro de la familia.", references: "Génesis 1:27; Gálatas 3:28"),
-      StudySection(title: "4. La compañía y la ayuda mutua", content: "La expresión de que no es bueno que el hombre esté solo presenta la compañía como parte del propósito creador. La relación familiar debe cultivar apoyo, responsabilidad y cuidado mutuo.", references: "Génesis 2:18"),
-      StudySection(title: "5. El matrimonio como pacto", content: "La unión matrimonial se presenta como un compromiso de fidelidad y vida compartida. No debe reducirse a un acuerdo pasajero basado solamente en emociones o conveniencias.", references: "Génesis 2:24; Malaquías 2:14"),
-      StudySection(title: "6. Dejar y unirse", content: "Génesis 2:24 describe el establecimiento de una nueva unidad familiar. Formar un hogar implica asumir responsabilidades propias y establecer límites sanos con las familias de origen.", references: "Génesis 2:24; Mateo 19:4-6"),
-      StudySection(title: "7. Una sola carne", content: "La expresión una sola carne señala una unión profunda que comprende compromiso, intimidad y proyecto de vida. Jesús reafirma la seriedad de esta unión delante de Dios.", references: "Génesis 2:24; Mateo 19:5-6"),
-      StudySection(title: "8. Fidelidad matrimonial", content: "La fidelidad protege la confianza y honra el pacto matrimonial. La Escritura llama a guardar el matrimonio y rechazar la infidelidad que hiere a las personas y destruye la confianza.", references: "Éxodo 20:14; Hebreos 13:4"),
-      StudySection(title: "9. El amor dentro del matrimonio", content: "El amor matrimonial debe expresarse en entrega, consideración y servicio, no en egoísmo o dominio. El modelo de Cristo orienta una conducta que busca el bien del otro.", references: "Efesios 5:25-29; Colosenses 3:19"),
-      StudySection(title: "10. Respeto y consideración mutua", content: "La vida matrimonial requiere respeto recíproco y disposición a escuchar. Ningún texto bíblico debe utilizarse para justificar humillación, amenazas o violencia.", references: "Efesios 5:21; 1 Pedro 3:7"),
-      StudySection(title: "11. Responsabilidad del esposo", content: "El llamado al esposo es amar de manera sacrificial, cuidar y tratar a su esposa con honra. La autoridad nunca debe convertirse en abuso ni anular la dignidad de ella.", references: "Efesios 5:25-29; Colosenses 3:19"),
-      StudySection(title: "12. Responsabilidad de la esposa", content: "La enseñanza apostólica llama a la esposa a actuar con respeto y fidelidad dentro del matrimonio. Este llamado debe leerse junto al mandato general de sumisión mutua y al amor sacrificial del esposo.", references: "Efesios 5:21-24,33; Colosenses 3:18"),
-      StudySection(title: "13. La relación matrimonial y Cristo", content: "Pablo utiliza el matrimonio para ilustrar el amor de Cristo por la Iglesia. La comparación exige que el trato matrimonial refleje cuidado, entrega y fidelidad, nunca manipulación.", references: "Efesios 5:25-32"),
-      StudySection(title: "14. El matrimonio y la santidad", content: "La intimidad matrimonial debe vivirse con fidelidad, respeto y pureza. La enseñanza bíblica presenta el cuerpo y la sexualidad como asuntos que deben honrar a Dios y proteger al cónyuge.", references: "Hebreos 13:4; 1 Corintios 7:3-5"),
-      StudySection(title: "15. La comunicación en el hogar", content: "Hablar con verdad, escuchar con paciencia y evitar palabras destructivas fortalece las relaciones familiares. La comunicación cristiana debe edificar y buscar la reconciliación.", references: "Efesios 4:25,29; Santiago 1:19"),
-      StudySection(title: "16. Resolver conflictos con humildad", content: "Los desacuerdos deben tratarse sin insultos ni violencia. La humildad permite reconocer errores, pedir perdón y buscar soluciones que respeten a todos los integrantes del hogar.", references: "Efesios 4:26-32; Colosenses 3:12-13"),
-      StudySection(title: "17. El perdón en la familia", content: "El perdón cristiano se fundamenta en la misericordia recibida de Dios. No significa negar el daño ni impedir que se establezcan límites y se busque protección ante conductas abusivas.", references: "Efesios 4:32; Colosenses 3:13"),
-      StudySection(title: "18. La soltería también tiene dignidad", content: "La Biblia no presenta el matrimonio como requisito para tener valor o servir a Dios. Pablo reconoce la soltería como una condición desde la cual también puede vivirse con fidelidad al Señor.", references: "1 Corintios 7:7-8,32-35"),
-      StudySection(title: "19. El matrimonio no es salvación", content: "Estar casado no hace justo a nadie ni reemplaza la fe en Jesucristo. La salvación es por gracia y cada persona responde delante de Dios por su propia vida.", references: "Efesios 2:8-9; Romanos 14:12"),
-      StudySection(title: "20. La decisión de casarse con sabiduría", content: "Las decisiones matrimoniales deben considerar la fe, el carácter, la responsabilidad y la compatibilidad de convicciones. La atracción por sí sola no basta para sostener un pacto.", references: "1 Corintios 7:39; Proverbios 19:2"),
-      StudySection(title: "21. Los hijos como responsabilidad confiada", content: "Los hijos son personas con dignidad y no posesiones de sus padres. La crianza es una responsabilidad de cuidado, enseñanza y protección delante de Dios.", references: "Salmo 127:3-5; Marcos 10:13-16"),
-      StudySection(title: "22. La responsabilidad de los padres", content: "Los padres están llamados a cuidar y formar a sus hijos con paciencia y constancia. La responsabilidad incluye atender necesidades materiales, emocionales, educativas y espirituales.", references: "Deuteronomio 6:6-7; Efesios 6:4"),
-      StudySection(title: "23. Enseñar la Palabra en la vida cotidiana", content: "La formación espiritual no se limita a una reunión religiosa. Deuteronomio presenta la enseñanza de la Palabra integrada en las conversaciones y actividades diarias del hogar.", references: "Deuteronomio 6:6-9"),
-      StudySection(title: "24. Instrucción con amor y paciencia", content: "La corrección debe procurar formación y madurez, no descargar ira. Los padres deben evitar provocar desaliento y deben instruir con paciencia y buen ejemplo.", references: "Efesios 6:4; Colosenses 3:21"),
-      StudySection(title: "25. La disciplina sin violencia", content: "La disciplina bíblica busca enseñar responsabilidad y dominio propio. No autoriza maltrato, humillación ni daño; la corrección debe ser proporcionada, segura y respetuosa.", references: "Hebreos 12:10-11; Efesios 6:4"),
-      StudySection(title: "26. El ejemplo de los padres", content: "Los hijos aprenden no solo por instrucciones, sino también al observar la conducta de los adultos. La coherencia entre palabras y acciones fortalece la enseñanza del hogar.", references: "Deuteronomio 6:6-7; Filipenses 4:9"),
-      StudySection(title: "27. Escuchar a los hijos", content: "La crianza requiere escuchar y comprender, no solamente ordenar. La disposición a oír permite conocer necesidades, orientar con sabiduría y construir confianza.", references: "Santiago 1:19; Proverbios 18:13"),
-      StudySection(title: "28. Proteger la dignidad y seguridad de los niños", content: "Los niños deben ser protegidos de abuso, explotación, negligencia y cualquier forma de violencia. Jesús mostró una actitud de acogida y cuidado hacia ellos.", references: "Mateo 18:5-6; 19:14"),
-      StudySection(title: "29. La responsabilidad de los hijos", content: "La Escritura llama a los hijos a honrar y obedecer a sus padres en el Señor. Esta enseñanza no obliga a obedecer instrucciones que impliquen pecado o peligro.", references: "Efesios 6:1-3; Colosenses 3:20"),
-      StudySection(title: "30. Honrar a los padres durante la vida", content: "Honrar a los padres incluye respeto, gratitud y consideración. En la adultez también puede expresarse mediante el cuidado responsable, sin permitir que se perpetúe el abuso.", references: "Éxodo 20:12; Marcos 7:9-13"),
-      StudySection(title: "31. El cuidado de familiares vulnerables", content: "La fe debe expresarse en el cuidado de familiares que necesitan apoyo. La responsabilidad familiar no debe convertirse en abandono de personas vulnerables.", references: "1 Timoteo 5:4,8; Santiago 1:27"),
-      StudySection(title: "32. La familia y el trabajo", content: "El trabajo y las responsabilidades del hogar deben organizarse con justicia y consideración. Ninguna búsqueda de éxito debe justificar el abandono del cuidado familiar.", references: "Colosenses 3:23; 1 Timoteo 5:8"),
-      StudySection(title: "33. La administración de los recursos del hogar", content: "La familia necesita administrar sus recursos con honestidad, previsión y generosidad. Las decisiones económicas deben evitar la codicia y proteger las necesidades esenciales.", references: "Proverbios 21:5; 1 Timoteo 6:17-19"),
-      StudySection(title: "34. La hospitalidad familiar", content: "El hogar puede convertirse en un espacio de acogida, servicio y generosidad. La hospitalidad cristiana no depende de la riqueza, sino de una disposición sincera para compartir.", references: "Romanos 12:13; Hebreos 13:2"),
-      StudySection(title: "35. La oración y la vida espiritual del hogar", content: "La familia puede cultivar la oración y la lectura bíblica como prácticas de comunión con Dios. Estas actividades deben realizarse con sinceridad y no como una apariencia religiosa.", references: "Deuteronomio 6:6-7; Colosenses 4:2"),
-      StudySection(title: "36. La fe no se impone mediante coerción", content: "Los padres pueden enseñar y dar ejemplo, pero cada persona debe responder a Dios con convicción. La manipulación y el temor no producen una fe auténtica.", references: "Josué 24:15; Romanos 14:12"),
-      StudySection(title: "37. La familia frente a las diferencias", content: "Las diferencias de personalidad y opinión deben tratarse con paciencia y verdad. La unidad familiar no exige que todos piensen igual en asuntos secundarios.", references: "Romanos 12:16-18; Efesios 4:2-3"),
-      StudySection(title: "38. El trato digno a los adultos mayores", content: "La vejez merece honra y consideración. La familia y la comunidad deben evitar el abandono y reconocer la experiencia y dignidad de las personas mayores.", references: "Levítico 19:32; 1 Timoteo 5:1-2"),
-      StudySection(title: "39. La familia extendida y los límites sanos", content: "La relación con abuelos, tíos y otros parientes puede ser una fuente de apoyo, pero debe respetar las responsabilidades del nuevo hogar y los límites necesarios para la paz.", references: "Génesis 2:24; Romanos 12:18"),
-      StudySection(title: "40. La familia en tiempos de dificultad", content: "Las enfermedades, pérdidas y crisis requieren compasión y apoyo. La familia no siempre puede resolver cada problema, pero puede acompañar y buscar ayuda sabia.", references: "Gálatas 6:2; Romanos 12:15"),
-      StudySection(title: "41. El cuidado ante el conflicto y la violencia", content: "La violencia nunca debe justificarse como disciplina o autoridad. Quien está en peligro necesita protección y apoyo responsable; la reconciliación no exige permanecer en una situación dañina.", references: "Salmo 82:3-4; Proverbios 22:3"),
-      StudySection(title: "42. La familia y la comunidad de fe", content: "La congregación puede apoyar a hogares y personas en distintas circunstancias, sin sustituir sus responsabilidades ni imponer una única estructura familiar como medida de dignidad.", references: "Gálatas 6:10; Romanos 12:13"),
-      StudySection(title: "43. El testimonio del hogar", content: "La conducta familiar puede mostrar el efecto del evangelio mediante amor, justicia, servicio y dominio propio. El testimonio cristiano comienza también en las relaciones cotidianas.", references: "Mateo 5:16; Colosenses 3:12-17"),
-      StudySection(title: "44. La crianza en un mundo cambiante", content: "Los padres deben formar criterio bíblico y enseñar a evaluar ideas, hábitos y contenidos con sabiduría. La formación requiere diálogo, acompañamiento y ejemplo coherente.", references: "Proverbios 4:1-7; Filipenses 4:8"),
-      StudySection(title: "45. La responsabilidad compartida en el hogar", content: "Las tareas y responsabilidades domésticas deben distribuirse con justicia y consideración por las capacidades y circunstancias de cada integrante. El servicio mutuo fortalece la convivencia.", references: "Gálatas 5:13; Filipenses 2:3-4"),
-      StudySection(title: "46. El valor de la vida familiar cotidiana", content: "Los actos ordinarios de cuidado, trabajo, escucha y servicio tienen valor delante de Dios. La fidelidad familiar se expresa en decisiones diarias, no solo en momentos extraordinarios.", references: "Colosenses 3:17,23; 1 Corintios 10:31"),
-      StudySection(title: "47. La familia y la esperanza cristiana", content: "La esperanza de la familia no depende de una vida libre de problemas, sino de la fidelidad de Dios. La fe ayuda a perseverar, acompañarse y buscar consuelo en Cristo.", references: "Romanos 15:4,13; 1 Tesalonicenses 4:13-18"),
-      StudySection(title: "48. El Dios trino y el fundamento del hogar", content: "El Padre es fuente de toda familia creada, el Hijo enseña el amor sacrificial y el Espíritu produce fruto para una convivencia santa. Esta relación no convierte a la familia humana en una réplica de la Trinidad, sino que orienta su vida hacia Dios.", references: "Efesios 3:14-15; Juan 15:9-12; Gálatas 5:22-23"),
-      StudySection(title: "49. La familia como ámbito de servicio a Dios", content: "El hogar puede ser un lugar donde se practica la fe mediante hospitalidad, enseñanza, justicia, generosidad y servicio. Cada integrante puede honrar a Dios desde sus responsabilidades.", references: "Josué 24:15; Colosenses 3:17"),
-      StudySection(title: "50. La gracia de Dios para familias imperfectas", content: "Ninguna familia humana es perfecta. El evangelio ofrece perdón, dirección y esperanza para reconocer errores, buscar ayuda, reparar relaciones cuando sea posible y crecer en obediencia a Dios.", references: "Romanos 3:23-24; 1 Juan 1:9; 2 Corintios 12:9"),
-    ],
-    conclusion: "La enseñanza bíblica sobre la familia comienza con la dignidad de cada persona creada a imagen de Dios y continúa con responsabilidades de amor, fidelidad, cuidado y servicio. El matrimonio es un pacto que requiere compromiso y respeto; la crianza exige paciencia, instrucción y protección; los hijos son llamados a honrar a sus padres; y todos los integrantes del hogar deben procurar relaciones marcadas por la verdad y la misericordia. Ningún pasaje bíblico debe utilizarse para justificar abuso, violencia o humillación. La familia humana no es perfecta ni reemplaza la salvación en Cristo, pero puede convertirse en un ámbito donde se manifiesten la gracia y la obediencia a Dios. El Padre, el Hijo y el Espíritu Santo orientan al creyente a vivir con amor, justicia y santidad, para que aun en las tareas cotidianas el hogar honre al Señor.",
-  ),
+  number: '74',
+  title: 'El diseño bíblico de la familia: matrimonio, paternidad, crianza y relaciones bajo el señorío de Dios',
+  subtitle: 'La familia es un ámbito de pacto, cuidado y formación que debe reflejar el amor, la justicia y la fidelidad de Dios.',
+  introduction:
+      'La Biblia presenta la familia como parte de la vida humana creada por Dios y como un espacio de responsabilidad, cuidado, formación y servicio. El matrimonio, la crianza, el respeto entre generaciones y la atención a los vulnerables deben comprenderse bajo el señorío de Cristo. La Escritura honra el pacto matrimonial y llama a los cónyuges a la fidelidad y al amor sacrificial; también exhorta a padres e hijos a tratarse con responsabilidad y respeto. La familia no es una institución que deba idolatrarse ni un espacio donde la autoridad justifique abuso. La Iglesia debe acompañar a hogares diversos, cuidar a quienes están solos y proteger a los vulnerables. Este estudio examina el diseño bíblico de la familia, sus responsabilidades y sus límites a la luz del evangelio.',
+  sections: [
+    StudySection(
+      title: '1. La familia dentro del propósito creador de Dios',
+      content:
+          'Génesis presenta al ser humano creado a imagen de Dios y describe la formación de relaciones familiares como parte de la vida humana. La familia es un ámbito donde se reciben y ejercen responsabilidades, se transmite la fe y se aprende a amar al prójimo. Sin embargo, no debe considerarse una fuente de salvación ni una institución perfecta por sí misma. La familia humana está afectada por el pecado y necesita la gracia de Dios. Su diseño debe evaluarse conforme a la Escritura y manifestar dignidad, fidelidad y cuidado mutuo.',
+      references: 'Génesis 1:26-28; Génesis 2:18-24; Salmos 127:1-5',
+    ),
+    StudySection(
+      title: '2. El matrimonio como pacto de fidelidad',
+      content:
+          'La Biblia presenta el matrimonio como una unión de pacto en la que un hombre y una mujer se comprometen en fidelidad. Génesis describe la unión de una sola carne, y Jesús reafirma que el matrimonio no debe tratarse con ligereza. La fidelidad matrimonial implica compromiso, honestidad, cuidado y perseverancia. No debe reducirse a un contrato utilitario ni a una ceremonia externa. La relación requiere responsabilidad continua y no puede utilizarse para justificar control, humillación o violencia. El pacto llama a ambos cónyuges a buscar el bien del otro.',
+      references: 'Génesis 2:24; Mateo 19:3-6; Malaquías 2:14-16',
+    ),
+    StudySection(
+      title: '3. La unidad de una sola carne',
+      content:
+          'La expresión «una sola carne» comunica una unión profunda que afecta la vida física, afectiva, espiritual y social de los cónyuges. No significa que pierdan su individualidad ni que uno deje de tener dignidad y responsabilidad personal. La unidad requiere lealtad, comunicación, cuidado y decisiones que consideren el bien común. El matrimonio debe proteger la confianza y rechazar la infidelidad. La enseñanza bíblica presenta esta unión como una realidad seria, por lo que no debe trivializarse ni utilizarse para imponer silencio ante situaciones de daño.',
+      references: 'Génesis 2:24; Mateo 19:4-6; 1 Corintios 7:3-5',
+    ),
+    StudySection(
+      title: '4. El amor sacrificial en el matrimonio',
+      content:
+          'Efesios exhorta a los esposos a amar a sus esposas como Cristo amó a la Iglesia y se entregó por ella. El modelo de Cristo es de entrega, servicio y búsqueda del bien del otro, no de dominio egoísta. El amor matrimonial no se limita a sentimientos cambiantes; se expresa en fidelidad, paciencia, cuidado y responsabilidad. La autoridad nunca debe utilizarse para justificar violencia o coerción. El llamado bíblico confronta el egoísmo y exige que los cónyuges se traten con dignidad, reconociendo que ambos son responsables delante del Señor.',
+      references: 'Efesios 5:21-33; Colosenses 3:19; 1 Pedro 3:7',
+    ),
+    StudySection(
+      title: '5. El respeto y la responsabilidad mutua',
+      content:
+          'La enseñanza apostólica sobre la vida familiar comienza con la reverencia a Cristo y llama a los creyentes a considerar a los demás. La sumisión cristiana no es licencia para que una persona abuse de otra ni para que se ignore la conciencia delante de Dios. Las relaciones deben caracterizarse por respeto, servicio y responsabilidad. Los esposos comparten la dignidad de ser creados por Dios y son coherederos de la gracia de la vida. El matrimonio debe ser un espacio de cuidado, no de intimidación o control.',
+      references: 'Efesios 5:21; 1 Pedro 3:1-7; Gálatas 3:28',
+    ),
+    StudySection(
+      title: '6. La crianza como responsabilidad de los padres',
+      content:
+          'La Escritura llama a los padres a enseñar diligentemente la Palabra y a formar a sus hijos en el conocimiento del Señor. Esta responsabilidad se ejerce mediante instrucción, ejemplo, conversación, oración y acompañamiento. No consiste en imponer una apariencia religiosa ni en exigir conductas sin explicar la verdad. Los padres deben reconocer que sus hijos tienen dignidad propia delante de Dios y que la formación requiere paciencia. La educación cristiana no se limita a un momento de culto familiar; debe reflejarse en decisiones y relaciones cotidianas.',
+      references: 'Deuteronomio 6:4-9; Salmos 78:1-8; Efesios 6:4',
+    ),
+    StudySection(
+      title: '7. La disciplina debe formar y no provocar daño',
+      content:
+          'La disciplina bíblica busca enseñar responsabilidad, corregir el error y formar sabiduría. Efesios advierte a los padres que no provoquen a ira a sus hijos, sino que los críen en disciplina e instrucción del Señor. Esta exhortación excluye el abuso, la humillación y el trato cruel. La corrección debe ser proporcionada, comprensible y orientada al bien del menor. La autoridad parental es una responsabilidad recibida de Dios y no un derecho ilimitado. La Iglesia debe proteger a los niños y nunca encubrir violencia bajo lenguaje religioso.',
+      references: 'Efesios 6:1-4; Colosenses 3:20-21; Hebreos 12:5-11',
+    ),
+    StudySection(
+      title: '8. Los hijos y el respeto hacia sus padres',
+      content:
+          'El mandamiento de honrar al padre y a la madre enseña que las relaciones entre generaciones deben estar marcadas por respeto y responsabilidad. Honrar no significa obedecer una orden que exige pecar ni aceptar abuso. Los hijos deben aprender a escuchar, agradecer y tratar con dignidad a sus padres, mientras los padres deben ejercer autoridad con justicia. En la vida adulta, honrar también puede incluir cuidar a los padres cuando envejecen o atraviesan necesidad. La responsabilidad familiar debe ejercerse con sabiduría y sin justificar el maltrato.',
+      references: 'Éxodo 20:12; Efesios 6:1-3; Marcos 7:9-13',
+    ),
+    StudySection(
+      title: '9. El cuidado de los vulnerables dentro de la familia',
+      content:
+          'La Biblia exige atención a quienes pueden quedar desprotegidos, incluidos niños, viudas, ancianos y personas enfermas. Pablo enseña que la familia debe asumir responsabilidades de cuidado y que la Iglesia debe atender a quienes realmente están desamparados. Esta enseñanza no debe utilizarse para cargar injustamente a una sola persona ni para ignorar situaciones de abuso o incapacidad. El cuidado debe organizarse con justicia, generosidad y apoyo comunitario. La fe verdadera se manifiesta en acciones concretas hacia quienes necesitan protección.',
+      references: '1 Timoteo 5:3-8; Santiago 1:27; Marcos 7:9-13',
+    ),
+    StudySection(
+      title: '10. La familia extensa y las responsabilidades entre generaciones',
+      content:
+          'Las relaciones familiares pueden incluir abuelos, nietos, hermanos y otros parientes que requieren apoyo y acompañamiento. La Escritura valora la transmisión de la fe entre generaciones y presenta ejemplos de cuidado familiar. Estas responsabilidades deben ejercerse con prudencia, sin convertir los vínculos de parentesco en mecanismos de manipulación. La solidaridad familiar es una expresión de amor al prójimo, pero también debe reconocer límites, recursos y necesidades reales. La Iglesia puede ayudar a las familias a organizar el cuidado y a sostener a quienes están en dificultad.',
+      references: 'Rut 1:16-17; 2 Timoteo 1:5; 2 Timoteo 3:14-15',
+    ),
+    StudySection(
+      title: '11. La soltería y la dignidad de quienes no se casan',
+      content:
+          'La Biblia no presenta el matrimonio como condición para tener una vida cristiana plena. Jesús vivió sin casarse y Pablo explica que la soltería puede ofrecer oportunidades particulares de servicio. La Iglesia debe honrar a quienes están solteros y no tratarlos como creyentes incompletos. La dignidad humana procede de ser creados por Dios y, para el creyente, de pertenecer a Cristo. La comunidad cristiana también está llamada a convertirse en familia espiritual, ofreciendo amistad, apoyo y cuidado sin imponer presiones indebidas.',
+      references: 'Mateo 19:10-12; 1 Corintios 7:7-9, 25-35; Marcos 3:31-35',
+    ),
+    StudySection(
+      title: '12. La familia espiritual de la Iglesia',
+      content:
+          'Jesús identifica como su familia a quienes hacen la voluntad de Dios, y el Nuevo Testamento llama hermanos y hermanas a los creyentes. La Iglesia debe ofrecer comunión y cuidado a quienes han perdido vínculos familiares, viven solos o atraviesan situaciones difíciles. La familia espiritual no reemplaza automáticamente toda responsabilidad doméstica, pero amplía la red de apoyo y servicio. La comunidad cristiana debe evitar el aislamiento, acompañar a los vulnerables y practicar hospitalidad. La pertenencia a Cristo crea responsabilidades que superan los lazos de sangre.',
+      references: 'Marcos 3:31-35; Romanos 12:9-13; Gálatas 6:10',
+    ),
+    StudySection(
+      title: '13. El perdón y la reconciliación en las relaciones familiares',
+      content:
+          'Las relaciones familiares también están afectadas por el pecado, los conflictos y las heridas. El evangelio llama a perdonar como Dios perdonó en Cristo y a buscar la reconciliación cuando sea posible. El perdón no significa negar el daño, eliminar límites prudentes ni impedir que se busque protección o justicia. La restauración requiere verdad, arrepentimiento y cambios responsables. Las familias cristianas deben aprender a hablar con honestidad, reconocer errores y procurar la paz sin encubrir la violencia ni obligar a una reconciliación superficial.',
+      references: 'Efesios 4:25-32; Colosenses 3:12-15; Mateo 18:15-17',
+    ),
+    StudySection(
+      title: '14. La familia como espacio de testimonio y servicio',
+      content:
+          'La vida familiar puede mostrar el carácter de Cristo mediante fidelidad, hospitalidad, justicia y amor. La enseñanza bíblica no llama a construir una imagen pública perfecta, sino a vivir con coherencia delante de Dios. Los hogares pueden servir al prójimo, recibir a otros, compartir recursos y transmitir la fe mediante palabras y ejemplo. La familia no debe convertirse en un refugio egoísta que ignore las necesidades de la comunidad. La misión cristiana incluye relaciones domésticas sanas y una disposición abierta al servicio.',
+      references: 'Josué 24:14-15; Mateo 5:14-16; 1 Pedro 4:8-10',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación',
+      content:
+          'El diseño bíblico de la familia se fundamenta en la creación y debe vivirse bajo el señorío de Cristo. El matrimonio llama a la fidelidad y al amor sacrificial; la crianza exige enseñanza y cuidado sin abuso; los hijos deben honrar a sus padres con discernimiento; y la comunidad debe proteger a quienes están vulnerables. La soltería no disminuye la dignidad y la Iglesia es una familia espiritual que acompaña. La gracia llama a practicar perdón, verdad y reconciliación responsable. La familia honra a Dios cuando refleja su amor, justicia y fidelidad.',
+      references: 'Efesios 5:21-33; Efesios 6:1-4; 1 Timoteo 5:3-8; Colosenses 3:12-21',
+    ),
+  ],
+  conclusion:
+      'La familia es un ámbito de pacto, cuidado y formación que debe vivirse bajo el señorío de Dios. La Escritura llama a la fidelidad matrimonial, al amor sacrificial, a la crianza responsable, al respeto entre generaciones y a la protección de los vulnerables. La autoridad nunca justifica abuso, y el perdón no exige ocultar el daño ni renunciar a la protección. La soltería conserva plena dignidad y la Iglesia está llamada a ser familia espiritual. Cuando las relaciones se ordenan conforme al evangelio, la familia se convierte en un espacio de servicio, testimonio y formación en el carácter de Cristo.',
+),
 
-
-  Study(
+Study(
     number: '75',
     title: "El estado intermedio: la condición del ser humano entre la muerte y la resurrección final",
     subtitle: "Un estudio bíblico y trinitario sobre la condición humana entre la muerte física y la resurrección final, con atención a los textos, sus contextos y los límites de la revelación.",
