@@ -255,6 +255,8 @@ void main() {
       'assets/exegesis/study_069_addendum.json',
       'assets/exegesis/study_070_addendum.json',
       'assets/exegesis/study_072_addendum.json',
+      'assets/exegesis/study_073_addendum.json',
+      'assets/exegesis/study_074_addendum.json',
     ]) {
       final segmentSource = await rootBundle.loadString(asset);
       final segment = jsonDecode(segmentSource) as Map<String, dynamic>;
