@@ -17200,66 +17200,108 @@ Study(
 ),
 
 Study(
-    number: '81',
-    title: "La nueva creación y el estado eterno: cielos nuevos, tierra nueva y la morada de Dios con su pueblo",
-    subtitle: "Un estudio bíblico sobre la renovación de todas las cosas, la nueva Jerusalén y la comunión eterna de los redimidos con Dios.",
-    introduction: "La esperanza bíblica alcanza su expresión culminante en la promesa de cielos nuevos y tierra nueva, donde mora la justicia y Dios habita con su pueblo. Aunque el estudio anterior examinó el juicio final y mencionó la renovación de todas las cosas, aquí la atención se concentra en el estado eterno y en la descripción bíblica de la nueva creación. Las Escrituras anuncian el fin de la muerte, el dolor y la maldición; la presencia permanente de Dios; la nueva Jerusalén; el río y el árbol de la vida; y el reinado de Dios y del Cordero. Estas imágenes deben estudiarse respetando el lenguaje profético y sin afirmar detalles que la Biblia no revela. La nueva creación no es una utopía construida por la humanidad ni una excusa para despreciar el mundo presente. Es la promesa de Dios de llevar su propósito creador y redentor a plenitud. Desde la perspectiva trinitaria, el Padre cumple su propósito, el Hijo aparece como el Cordero y centro de la ciudad, y el Espíritu sostiene la esperanza e invita a recibir gratuitamente el agua de vida. Esta esperanza fortalece la santidad, la perseverancia y la responsabilidad cristiana en el presente.",
-    sections: [
-      StudySection(title: "1. La promesa de una creación renovada", content: "La esperanza bíblica no termina con la eliminación del mal: Dios promete cielos nuevos y tierra nueva donde habite la justicia. Esta promesa orienta la mirada hacia la consumación de su propósito creador.", references: "Isaías 65:17; 2 Pedro 3:13; Apocalipsis 21:1"),
-      StudySection(title: "2. La continuidad y transformación de la creación", content: "La nueva creación no debe imaginarse simplemente como el abandono de todo lo creado. La Escritura anuncia una renovación radical bajo el gobierno de Dios, aunque no explica todos los mecanismos de esa transformación.", references: "Romanos 8:19-23; 2 Pedro 3:10-13; Apocalipsis 21:5"),
-      StudySection(title: "3. Cielos nuevos y tierra nueva", content: "La expresión bíblica señala el orden renovado que Dios establecerá. La creación será liberada de la corrupción y quedará plenamente sometida a la justicia divina.", references: "Isaías 66:22; 2 Pedro 3:13; Apocalipsis 21:1"),
-      StudySection(title: "4. La morada de Dios con su pueblo", content: "La culminación de la esperanza es la comunión plena de Dios con los redimidos. La presencia divina ya no será experimentada bajo las limitaciones y aflicciones de la historia presente.", references: "Apocalipsis 21:3; Ezequiel 37:26-27; Zacarías 2:10-11"),
-      StudySection(title: "5. La nueva Jerusalén", content: "Apocalipsis presenta la nueva Jerusalén como imagen de la comunidad redimida y de la presencia de Dios. La ciudad desciende de Dios; su seguridad y gloria proceden de Él, no del poder humano.", references: "Apocalipsis 21:2,9-14; Hebreos 11:10,16; 12:22"),
-      StudySection(title: "6. La santidad de la ciudad", content: "La nueva Jerusalén es descrita como santa. La imagen comunica que la comunidad final estará completamente apartada para Dios y libre de la corrupción moral que caracteriza al pecado.", references: "Apocalipsis 21:2,10,27; Isaías 52:1; Zacarías 14:20-21"),
-      StudySection(title: "7. La gloria de Dios como luz", content: "La ciudad no depende de las fuentes habituales de iluminación porque la gloria de Dios la alumbra y el Cordero es su lumbrera. El lenguaje expresa la presencia y el gobierno glorioso de Dios.", references: "Apocalipsis 21:23; 22:5; Isaías 60:19-20"),
-      StudySection(title: "8. El Cordero y la luz de la ciudad", content: "Jesucristo, el Cordero, ocupa un lugar central en la visión de la ciudad. La gloria de Dios y la obra del Hijo no compiten: la revelación presenta al Cordero como luz de la comunidad redimida.", references: "Apocalipsis 21:22-23; Juan 1:4-9; Juan 8:12"),
-      StudySection(title: "9. La ausencia del templo como edificio", content: "Juan declara que no vio templo en la ciudad, porque el Señor Dios Todopoderoso y el Cordero son su templo. La comunión con Dios será directa y plena, sin las estructuras provisionales del antiguo culto.", references: "Apocalipsis 21:22; Juan 4:21-24; Hebreos 9:11-12"),
-      StudySection(title: "10. La presencia permanente de Dios", content: "La promesa de que Dios habitará con su pueblo anuncia una comunión estable y definitiva. Ya no habrá separación causada por el pecado ni distancia relacional como la que marca la historia presente.", references: "Apocalipsis 21:3; Levítico 26:11-12; 2 Corintios 6:16"),
-      StudySection(title: "11. El fin de la muerte", content: "En la nueva creación la muerte ya no existirá. La promesa responde al enemigo que ha marcado la experiencia humana desde la caída y anuncia la plenitud de la victoria de Dios.", references: "Apocalipsis 21:4; 1 Corintios 15:26,54-57; Isaías 25:8"),
-      StudySection(title: "12. El fin del duelo y del dolor", content: "Dios enjugará toda lágrima y terminarán el luto, el clamor y el dolor. La esperanza futura no minimiza el sufrimiento actual; asegura que no será eterno ni tendrá la última palabra.", references: "Apocalipsis 21:4; Isaías 35:10; 65:19"),
-      StudySection(title: "13. La desaparición de las cosas primeras", content: "La expresión sobre las cosas primeras señala el cierre del orden marcado por pecado, muerte y sufrimiento. Dios hace nuevas todas las cosas y lleva su propósito a plenitud.", references: "Apocalipsis 21:4-5; 2 Corintios 5:17; Isaías 43:18-19"),
-      StudySection(title: "14. La promesa: he aquí, yo hago nuevas todas las cosas", content: "La renovación procede de la iniciativa soberana de Dios. No es el resultado del progreso humano ni de una utopía construida por la sociedad, sino del acto creador del Señor.", references: "Apocalipsis 21:5; Isaías 42:9; 2 Pedro 3:13"),
-      StudySection(title: "15. La fidelidad de Dios a sus promesas", content: "La esperanza de la nueva creación descansa en la fidelidad del Dios que promete. Sus palabras son verdaderas y dignas de confianza, incluso cuando su cumplimiento completo todavía se espera.", references: "Apocalipsis 21:5-6; Números 23:19; Tito 1:2"),
-      StudySection(title: "16. El agua de vida", content: "La invitación a recibir gratuitamente del agua de la vida representa la satisfacción y vida que Dios concede. La plenitud futura es don de gracia, no recompensa comprada por méritos humanos.", references: "Apocalipsis 21:6; 22:17; Juan 4:10-14"),
-      StudySection(title: "17. La herencia de los vencedores", content: "Dios promete herencia a quienes vencen y perseveran en fidelidad. La victoria cristiana no es autosuficiencia, sino permanecer en Cristo confiando en la gracia de Dios.", references: "Apocalipsis 21:7; Romanos 8:16-17; 1 Juan 5:4-5"),
-      StudySection(title: "18. La identidad de los hijos de Dios", content: "La promesa de que Dios será Dios de su pueblo y ellos serán sus hijos expresa la consumación de la relación filial. La adopción recibida ahora alcanzará su manifestación plena.", references: "Apocalipsis 21:7; Romanos 8:15-17,23; 1 Juan 3:1-2"),
-      StudySection(title: "19. La exclusión de la maldad persistente", content: "Apocalipsis afirma que nada inmundo entrará en la ciudad. La nueva creación no será una continuación de la rebelión, sino el ámbito de la justicia y santidad de Dios.", references: "Apocalipsis 21:8,27; 1 Corintios 6:9-11; Gálatas 5:19-21"),
-      StudySection(title: "20. La pureza de la comunidad redimida", content: "La comunidad final estará libre de engaño, idolatría y maldad. Esta promesa llama desde ahora a vivir en verdad y a rechazar prácticas incompatibles con el reino de Dios.", references: "Apocalipsis 21:27; Efesios 5:5-11; 1 Juan 3:2-3"),
-      StudySection(title: "21. La visión del río de agua de vida", content: "El río que sale del trono de Dios y del Cordero representa la vida que procede del gobierno divino. La imagen retoma promesas proféticas de restauración y abundancia.", references: "Apocalipsis 22:1; Ezequiel 47:1-12; Zacarías 14:8"),
-      StudySection(title: "22. El árbol de la vida", content: "El árbol de la vida aparece nuevamente en la visión final. Lo que se perdió por la entrada del pecado es presentado ahora en un escenario de vida y comunión bajo la gracia de Dios.", references: "Génesis 2:9; 3:22-24; Apocalipsis 22:2,14"),
-      StudySection(title: "23. La sanidad de las naciones", content: "Las hojas del árbol se relacionan con la sanidad de las naciones. La imagen anuncia restauración completa y excluye la hostilidad y la maldición que han dividido a los pueblos.", references: "Apocalipsis 22:2; Isaías 2:2-4; 60:1-5"),
-      StudySection(title: "24. La ausencia de maldición", content: "La maldición ya no estará presente. La creación y la vida humana serán liberadas de las consecuencias del pecado, conforme al propósito restaurador de Dios.", references: "Apocalipsis 22:3; Génesis 3:14-19; Romanos 8:20-21"),
-      StudySection(title: "25. El trono de Dios y del Cordero", content: "El trono expresa el gobierno soberano de Dios y del Cordero. La visión mantiene la distinción personal entre Dios y el Cordero y presenta su reinado unido e incontestable.", references: "Apocalipsis 22:1,3; 5:6-13; 7:10"),
-      StudySection(title: "26. El servicio y la adoración eterna", content: "Los siervos de Dios le servirán y su servicio estará libre de frustración, corrupción y pecado. La eternidad no se presenta como inactividad vacía, sino como comunión y servicio gozoso.", references: "Apocalipsis 22:3; 7:15; 1 Corintios 13:12"),
-      StudySection(title: "27. El rostro de Dios", content: "La promesa de ver el rostro de Dios expresa la intimidad y comunión que alcanzará su plenitud. La visión debe entenderse a la luz de la santidad divina y de la obra redentora.", references: "Apocalipsis 22:4; Mateo 5:8; 1 Juan 3:2"),
-      StudySection(title: "28. El nombre de Dios en sus siervos", content: "El nombre en la frente simboliza pertenencia, identidad y lealtad al Señor. Los redimidos estarán plenamente identificados como pueblo suyo.", references: "Apocalipsis 22:4; 3:12; 14:1"),
-      StudySection(title: "29. El reinado de los redimidos", content: "La Escritura afirma que los siervos de Dios reinarán por los siglos. Esta participación no convierte a los redimidos en divinidades; es una responsabilidad concedida bajo la autoridad del Señor.", references: "Apocalipsis 22:5; Daniel 7:18,27; 2 Timoteo 2:12"),
-      StudySection(title: "30. La nueva creación y el propósito original", content: "La esperanza final guarda relación con el propósito de Dios al crear al ser humano y darle responsabilidad sobre la tierra. La restauración supera la ruina del pecado y manifiesta el buen propósito del Creador.", references: "Génesis 1:26-28; Salmos 8:4-8; Apocalipsis 22:3-5"),
-      StudySection(title: "31. La creación liberada de corrupción", content: "Pablo describe a la creación esperando ser liberada de la esclavitud de corrupción. La esperanza futura incluye el mundo creado y no solamente la experiencia interior de los creyentes.", references: "Romanos 8:19-23; Isaías 11:6-9; 2 Pedro 3:13"),
-      StudySection(title: "32. La redención del cuerpo y la esperanza futura", content: "La esperanza cristiana incluye la redención del cuerpo. La nueva creación no debe reducirse a una existencia incorpórea; Dios lleva a plenitud su obra redentora sobre la persona completa.", references: "Romanos 8:23; Filipenses 3:20-21; 1 Corintios 15:42-49"),
-      StudySection(title: "33. La justicia como característica del mundo venidero", content: "Pedro anuncia cielos nuevos y tierra nueva en los cuales mora la justicia. La nueva realidad estará completamente de acuerdo con el carácter santo de Dios.", references: "2 Pedro 3:13; Isaías 32:16-18; Apocalipsis 21:27"),
-      StudySection(title: "34. La paz y la reconciliación de la creación", content: "Los profetas describen una realidad de paz bajo el gobierno de Dios. Estas imágenes anuncian el fin de la violencia y la armonía de la creación restaurada.", references: "Isaías 11:6-9; 65:25; Colosenses 1:19-20"),
-      StudySection(title: "35. La comunión de pueblos y naciones", content: "La visión incluye naciones que caminan a la luz de la gloria de Dios y llevan su honor a la ciudad. La diversidad de pueblos no desaparece, sino que queda bajo el señorío justo del Señor.", references: "Apocalipsis 21:24-26; Isaías 60:3-11; Daniel 7:14"),
-      StudySection(title: "36. La gloria de las naciones sometida a Dios", content: "La gloria y los recursos de las naciones son presentados bajo la autoridad de Dios. Ninguna cultura ni poder humano será objeto de adoración; todo honor legítimo se ordenará hacia el Señor.", references: "Apocalipsis 21:24-26; Salmos 86:9; Isaías 60:5-7"),
-      StudySection(title: "37. La ausencia de noche y la seguridad eterna", content: "La ausencia de noche en la ciudad comunica luz y seguridad permanentes. No habrá amenaza, ocultamiento ni temor que interrumpa la comunión con Dios.", references: "Apocalipsis 21:25; 22:5; Zacarías 14:7"),
-      StudySection(title: "38. La nueva creación como cumplimiento profético", content: "Las promesas de restauración anunciadas por los profetas encuentran su horizonte en la nueva creación. La lectura cristiana reconoce su cumplimiento en el propósito de Dios revelado en Cristo.", references: "Isaías 65:17-25; 66:22-23; 2 Pedro 3:13"),
-      StudySection(title: "39. La esperanza futura y la vida presente", content: "Esperar la nueva creación no conduce a despreciar el mundo actual. Motiva a cuidar la creación, practicar justicia y vivir de manera coherente con el futuro prometido.", references: "2 Pedro 3:11-14; Romanos 8:24-25; Colosenses 3:1-4"),
-      StudySection(title: "40. La perseverancia en medio del sufrimiento", content: "La promesa de un mundo sin dolor fortalece a quienes sufren en el presente. La esperanza cristiana permite perseverar sin llamar bueno al sufrimiento ni considerarlo definitivo.", references: "Romanos 8:18; 2 Corintios 4:16-18; Apocalipsis 21:4"),
-      StudySection(title: "41. La nueva creación y la santidad de la Iglesia", content: "Quien espera estar con Dios en santidad debe buscar la santidad ahora. La esperanza futura purifica las motivaciones y orienta las decisiones cotidianas.", references: "1 Juan 3:2-3; 2 Pedro 3:14; Hebreos 12:14"),
-      StudySection(title: "42. La responsabilidad ecológica a la luz de la esperanza", content: "La promesa de renovación no justifica destruir ni despreciar la creación. El ser humano sigue llamado a ejercer una mayordomía responsable mientras espera la restauración que solo Dios consumará.", references: "Génesis 2:15; Salmos 24:1; Romanos 8:19-22"),
-      StudySection(title: "43. La esperanza no es una utopía humana", content: "La nueva creación no será construida por la capacidad política, tecnológica o moral de la humanidad. Es una promesa divina que orienta el trabajo presente sin confundirlo con la consumación del reino.", references: "Hebreos 11:10,16; 2 Pedro 3:13; Apocalipsis 21:1-5"),
-      StudySection(title: "44. La Trinidad y la consumación de la nueva creación", content: "La esperanza final se comprende dentro de la obra del único Dios: el Padre lleva a cumplimiento su propósito, el Hijo es el Cordero y centro de la ciudad, y el Espíritu aparece en la invitación a recibir el agua de vida. Las personas divinas no se confunden ni se dividen en la obra de salvación.", references: "Apocalipsis 21:22-23; 22:1,17; Efesios 1:9-14"),
-      StudySection(title: "45. El Espíritu y la esperanza de la herencia", content: "El Espíritu Santo es las arras de la herencia del creyente. Su presencia actual confirma que la salvación será llevada a su plenitud y sostiene la esperanza mientras aguardamos la redención completa.", references: "Efesios 1:13-14; Romanos 8:23; 2 Corintios 1:21-22"),
-      StudySection(title: "46. El Cordero como centro de la adoración eterna", content: "La nueva Jerusalén está vinculada inseparablemente con Dios y el Cordero. La adoración final reconoce la obra redentora de Jesucristo y la dignidad que le corresponde.", references: "Apocalipsis 5:9-14; 7:9-12; 21:22-23"),
-      StudySection(title: "47. La certeza de las palabras proféticas", content: "La visión concluye afirmando la fidelidad de las palabras reveladas. La Iglesia debe recibirlas con reverencia, sin añadir especulaciones ni convertir símbolos proféticos en afirmaciones que el texto no hace.", references: "Apocalipsis 22:6-7,18-19; 2 Pedro 1:19-21"),
-      StudySection(title: "48. La invitación del Espíritu y la Iglesia", content: "El Espíritu y la esposa dicen: Ven. La Iglesia, sostenida por el Espíritu, mantiene viva la esperanza del cumplimiento de la promesa y anuncia la invitación de Dios a recibir gratuitamente la vida.", references: "Apocalipsis 22:17; Romanos 8:26-27; 1 Corintios 1:7"),
-      StudySection(title: "49. La esperanza que impulsa fidelidad hasta el fin", content: "La expectativa de la nueva creación llama a permanecer firmes, servir al Señor y no abandonar la fe. La promesa de Dios da sentido a la perseverancia y al trabajo cristiano.", references: "1 Corintios 15:58; Hebreos 10:23; Apocalipsis 22:12"),
-      StudySection(title: "50. La plenitud de la comunión con Dios", content: "La meta de la esperanza no es solamente un lugar sin sufrimiento, sino la comunión plena con Dios. Su pueblo verá su rostro, le servirá y participará de la vida que procede de Él.", references: "Apocalipsis 21:3-4; 22:3-5; 1 Tesalonicenses 4:17"),
-    ],
-    conclusion: "La nueva creación es la consumación de la esperanza bíblica: Dios hará nuevas todas las cosas, habitará con su pueblo y eliminará definitivamente la muerte, el duelo, el clamor y el dolor. La nueva Jerusalén representa la comunidad santa que vive en la presencia de Dios y del Cordero. El río y el árbol de la vida anuncian la abundancia que procede del Señor; la ausencia de maldición proclama que el pecado y sus consecuencias no dominarán el orden eterno. La promesa incluye la creación liberada de corrupción y la redención plena de los hijos de Dios. No conocemos todos los detalles de esa realidad, por lo que debemos evitar especulaciones y permanecer fieles a lo revelado. Esta esperanza no nos lleva a abandonar nuestras responsabilidades presentes, sino a vivir con santidad, justicia, misericordia y cuidado de la creación. El Padre llevará a cumplimiento su propósito, Jesucristo será reconocido como el Cordero digno y el Espíritu sostendrá a la Iglesia en la esperanza. La meta final no es solamente vivir sin sufrimiento, sino disfrutar para siempre de la comunión plena con el Dios trino.",
-  ),
+  number: '81',
+  title: 'La nueva creación y el estado eterno: cielos nuevos, tierra nueva y la morada de Dios con su pueblo',
+  subtitle: 'La esperanza final es la renovación de la creación y la comunión plena con Dios por medio del Cordero.',
+  introduction:
+      'La esperanza cristiana culmina en la nueva creación, cuando Dios llevará a plenitud su propósito y habitará con su pueblo. La Escritura habla de cielos nuevos y tierra nueva, de la derrota de la muerte y de la desaparición del dolor y la maldición. Esta esperanza no consiste en escapar para siempre de la existencia corporal ni en convertirse en parte de la esencia divina; anuncia la restauración de la creación y la vida eterna bajo el reinado de Dios. Apocalipsis utiliza imágenes de ciudad, río, árbol de vida y luz para comunicar la plenitud de la presencia divina. Este estudio examina la promesa profética, la renovación, la resurrección, la comunión con Dios, la justicia final y la aplicación pastoral de la esperanza futura.',
+  sections: [
+    StudySection(
+      title: '1. La promesa bíblica de cielos nuevos y tierra nueva',
+      content:
+          'La Escritura anuncia que Dios hará nuevas todas las cosas y que la historia culminará en una creación restaurada. Isaías presenta la promesa de cielos nuevos y tierra nueva, y Pedro la retoma al llamar a esperar un mundo donde habite la justicia. Esta esperanza no es una fantasía humana ni una simple metáfora del progreso social. Es la promesa de Dios de llevar su obra a cumplimiento y eliminar definitivamente aquello que destruye su creación. La Iglesia vive en el presente sostenida por esa promesa.',
+      references: 'Isaías 65:17-25; Isaías 66:22; 2 Pedro 3:13',
+    ),
+    StudySection(
+      title: '2. La nueva creación como renovación de la obra de Dios',
+      content:
+          'La Biblia relaciona el futuro con la renovación de la creación, aunque el modo exacto en que se relacionan continuidad y transformación ha sido objeto de reflexión teológica. Lo central es que Dios no abandona su propósito creador: vence la corrupción y establece una realidad plenamente conforme a su justicia. La esperanza no debe reducirse a la destrucción sin propósito del mundo material ni confundirse con una simple mejora de las estructuras actuales. El Señor hará nuevas todas las cosas y su obra será completa.',
+      references: 'Romanos 8:18-25; 2 Pedro 3:10-13; Apocalipsis 21:1-5',
+    ),
+    StudySection(
+      title: '3. Dios habitará con su pueblo',
+      content:
+          'Apocalipsis presenta la nueva creación como el lugar donde Dios habita con los seres humanos. La comunión que el pecado había quebrantado llegará a su plenitud: Dios será su Dios y ellos serán su pueblo. Esta promesa retoma el lenguaje del pacto y muestra que la meta de la salvación no es solamente escapar del juicio, sino vivir en la presencia del Señor. La comunión futura será un don de gracia y no una fusión de las criaturas con la esencia divina.',
+      references: 'Apocalipsis 21:3; Ezequiel 37:26-28; 2 Corintios 6:16-18',
+    ),
+    StudySection(
+      title: '4. La muerte, el dolor y el llanto serán quitados',
+      content:
+          'La promesa de la nueva creación incluye el fin de la muerte, el llanto, el clamor y el dolor. Apocalipsis no minimiza el sufrimiento presente; anuncia que Dios mismo enjugará las lágrimas y que las realidades que hieren a la humanidad no permanecerán para siempre. Esta esperanza consuela a quienes atraviesan duelo, enfermedad o injusticia. No debe utilizarse para exigir que las personas oculten su dolor en el presente. La promesa futura permite lamentar con esperanza y confiar en que Dios restaurará plenamente a su pueblo.',
+      references: 'Apocalipsis 21:4; Isaías 25:7-9; 1 Corintios 15:54-57',
+    ),
+    StudySection(
+      title: '5. La justicia habitará en la nueva creación',
+      content:
+          'Pedro describe la esperanza futura como un mundo en el que habita la justicia. La nueva creación no será simplemente un lugar sin dificultades externas; estará plenamente ordenada conforme al carácter santo de Dios. La mentira, la explotación y la violencia no tendrán lugar en el reino consumado. Esta promesa debe influir en la conducta presente: quienes esperan la justicia futura están llamados a practicar la verdad, la misericordia y la rectitud desde ahora. La esperanza no produce indiferencia frente al mal, sino fidelidad mientras se espera la intervención definitiva del Señor.',
+      references: '2 Pedro 3:13-14; Isaías 32:16-18; Apocalipsis 21:27',
+    ),
+    StudySection(
+      title: '6. La nueva Jerusalén y la comunión del pueblo redimido',
+      content:
+          'Apocalipsis describe la nueva Jerusalén como una ciudad que desciende del cielo y está preparada como una esposa para su marido. La imagen comunica la belleza, seguridad y comunión del pueblo redimido en la presencia de Dios. Los detalles arquitectónicos de la visión deben leerse dentro del género apocalíptico y de su función simbólica. El propósito no es satisfacer curiosidad sobre medidas o materiales, sino mostrar que la salvación culmina en una comunidad santa, reunida y plenamente segura bajo el gobierno del Cordero.',
+      references: 'Apocalipsis 21:2, 9-27; Hebreos 12:22-24; Gálatas 4:26',
+    ),
+    StudySection(
+      title: '7. La presencia de Dios y del Cordero como luz',
+      content:
+          'Apocalipsis afirma que la ciudad no necesita sol ni luna como fuente de luz, porque la gloria de Dios la ilumina y el Cordero es su lumbrera. La imagen expresa que la presencia divina será la fuente de vida, seguridad y conocimiento. No debe convertirse en una explicación física especulativa sobre el funcionamiento del universo futuro. Su mensaje teológico es que nada podrá oscurecer la comunión con Dios y que Cristo permanecerá en el centro de la adoración y del reino.',
+      references: 'Apocalipsis 21:22-25; Apocalipsis 22:5; Isaías 60:19-20',
+    ),
+    StudySection(
+      title: '8. El río de agua de vida y el árbol de la vida',
+      content:
+          'La visión final de Apocalipsis presenta un río de agua de vida que procede del trono de Dios y del Cordero, junto con el árbol de la vida cuyas hojas sirven para la sanidad de las naciones. Las imágenes retoman el jardín de Génesis y anuncian la restauración de la vida bajo la presencia divina. No deben interpretarse como una invitación a buscar poderes mágicos en objetos o elementos naturales. Comunican que la vida eterna procede de Dios y que la maldición ya no dominará a la creación.',
+      references: 'Génesis 2:8-10; Génesis 3:22-24; Apocalipsis 22:1-3',
+    ),
+    StudySection(
+      title: '9. La maldición será quitada',
+      content:
+          'Apocalipsis declara que ya no habrá maldición. La promesa responde al relato de Génesis, donde el pecado afecta la relación humana con Dios, la vida y la creación. La nueva creación no será una repetición de la historia caída; el Señor habrá eliminado definitivamente el dominio del pecado y sus consecuencias. Esta esperanza no significa que la vida presente carezca de valor. Al contrario, llama a cuidar la creación, practicar justicia y vivir conforme al propósito del Creador mientras se espera la restauración final.',
+      references: 'Génesis 3:14-19; Apocalipsis 22:3-5; Romanos 8:19-23',
+    ),
+    StudySection(
+      title: '10. La resurrección corporal y la vida eterna',
+      content:
+          'La esperanza futura incluye la resurrección del cuerpo. Pablo enseña que lo corruptible será revestido de incorruptibilidad y que los creyentes serán transformados conforme a la victoria de Cristo. La vida eterna no consiste en abandonar para siempre la humanidad creada, sino en recibir una existencia renovada por el poder de Dios. La resurrección honra la creación corporal y confirma que la salvación alcanza a la persona entera. La Iglesia debe mantener esta esperanza junto a la comunión con Cristo después de la muerte.',
+      references: '1 Corintios 15:42-54; Filipenses 3:20-21; Romanos 8:23',
+    ),
+    StudySection(
+      title: '11. Las naciones y la sanidad de la creación',
+      content:
+          'Apocalipsis describe a las naciones caminando a la luz de la ciudad y presenta el árbol de la vida como señal de sanidad. La visión comunica que la obra redentora de Dios alcanza una dimensión comunitaria y universal, reuniendo a personas de distintos pueblos en la adoración del Cordero. No significa que toda diferencia cultural desaparezca ni que las naciones se conviertan en una sola identidad política. La unidad futura está fundada en la presencia de Dios y en la reconciliación que Cristo ha realizado.',
+      references: 'Apocalipsis 21:24-26; Apocalipsis 22:2; Apocalipsis 7:9-10',
+    ),
+    StudySection(
+      title: '12. La santidad y el acceso a la nueva creación',
+      content:
+          'Apocalipsis afirma que nada inmundo entrará en la ciudad, sino quienes están inscritos en el libro de la vida del Cordero. La santidad futura no se alcanza por méritos humanos, sino por la obra redentora de Cristo que limpia y transforma a su pueblo. La advertencia confronta la idea de que la gracia permite vivir sin arrepentimiento. Quienes esperan la nueva creación están llamados a abandonar el pecado y a caminar en la luz, confiando en la misericordia de Dios y en la obra suficiente del Salvador.',
+      references: 'Apocalipsis 21:27; Apocalipsis 22:14-15; Efesios 5:25-27',
+    ),
+    StudySection(
+      title: '13. La nueva creación y el reinado de Dios',
+      content:
+          'La visión final presenta el trono de Dios y del Cordero como centro del reino. Los siervos le servirán, verán su rostro y reinarán por los siglos. Esta promesa no significa que los redimidos se conviertan en dioses ni que compartan la esencia divina. Expresa la dignidad y comunión que Dios concede a su pueblo por gracia. El gobierno final será justo y estable, y la adoración estará libre de idolatría, corrupción y oposición.',
+      references: 'Apocalipsis 22:3-5; Daniel 7:13-14, 27; 2 Timoteo 2:11-12',
+    ),
+    StudySection(
+      title: '14. La esperanza futura consuela en el sufrimiento presente',
+      content:
+          'La promesa de la nueva creación fortalece a quienes viven en un mundo marcado por la enfermedad, la pérdida y la injusticia. Pablo enseña que los sufrimientos presentes no se comparan con la gloria venidera, y que la creación espera su liberación. Esta esperanza no exige negar el dolor ni permanecer pasivos ante el mal. La Iglesia acompaña, sirve y busca justicia mientras espera la restauración completa. La certeza futura permite perseverar sin colocar la esperanza última en soluciones humanas limitadas.',
+      references: 'Romanos 8:18-25; 2 Corintios 4:16-18; Apocalipsis 21:4',
+    ),
+    StudySection(
+      title: '15. Síntesis doctrinal y aplicación',
+      content:
+          'La nueva creación es la consumación del propósito de Dios: una realidad renovada donde el Señor habita con su pueblo, la muerte y el dolor han sido quitados y la justicia permanece. La esperanza incluye la resurrección corporal y la comunión eterna con Dios por medio del Cordero. No se trata de escapar de la creación ni de convertirse en divinidad, sino de recibir la restauración prometida. Esta esperanza llama a vivir en santidad, cuidar la creación, consolar al que sufre y perseverar en la fidelidad a Cristo.',
+      references: '2 Pedro 3:13; Apocalipsis 21:1-5; Apocalipsis 22:1-5; 1 Corintios 15:20-28',
+    ),
+  ],
+  conclusion:
+      'La nueva creación y el estado eterno constituyen la esperanza final del pueblo de Dios. El Señor renovará su obra, habitará con los redimidos y quitará la muerte, el dolor y la maldición. La vida futura incluye resurrección corporal, justicia plena y comunión con Dios por medio del Cordero. Las imágenes de Apocalipsis comunican la plenitud de esa promesa y deben interpretarse conforme a su género. Esta esperanza no desprecia la creación ni el sufrimiento presente; impulsa a vivir en santidad, servir al prójimo y confiar en que Dios hará nuevas todas las cosas.',
+),
 
-  Study(
+Study(
     number: '82',
     title: "La ley de Dios: propósito, cumplimiento en Cristo y vida bajo la gracia",
     subtitle: "Un análisis bíblico de la ley mosaica, su propósito, su cumplimiento en Jesucristo y la obediencia cristiana bajo la gracia.",
