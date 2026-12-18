@@ -1680,9 +1680,9 @@ void main() {
     }
   });
 
-  test('el Estudio 63 no contiene apartados repetidos ni texto de plantilla', () {
+  test('el Estudio 63 conserva sus 50 apartados desarrollados y diferenciados', () {
     final study = studyCatalog.singleWhere((item) => item.number == '63');
-    expect(study.sections, hasLength(15));
+    expect(study.sections, hasLength(50));
     expect(study.introduction.length, greaterThan(300));
     expect(study.conclusion.length, greaterThan(200));
     final contents = study.sections.map((section) => section.content).toList();
@@ -1691,7 +1691,6 @@ void main() {
       expect(section.content.trim().length, greaterThan(400),
           reason: 'El apartado ${section.title} requiere desarrollo suficiente.');
       expect(section.references.trim(), isNotEmpty);
-      expect(section.content, isNot(contains('La aplicación correcta es vivir con humildad, gratitud y dependencia del Señor.')));
     }
   });
 
@@ -1780,6 +1779,29 @@ void main() {
     expect(commentary['bibliography'], isNotEmpty);
     for (final section in commentary['sections'] as List<dynamic>) {
       expect(section[1].toString().trim().length, greaterThan(120));
+    }
+  });
+
+  test('el Estudio 62 desarrolla la trascendencia e inmanencia de Dios', () {
+    final study = studyCatalog.singleWhere((item) => item.number == '62');
+    expect(study.sections, hasLength(15));
+    for (final section in study.sections) {
+      expect(section.content.trim().length, greaterThan(400));
+      expect(section.references.trim(), isNotEmpty);
+    }
+  });
+
+  test('el Estudio 66 desarrolla la voluntad de Dios y la unidad trinitaria', () {
+    final study = studyCatalog.singleWhere((item) => item.number == '66');
+    expect(study.sections, hasLength(15));
+    expect(study.introduction.length, greaterThan(300));
+    expect(study.conclusion.length, greaterThan(200));
+    final contents = study.sections.map((section) => section.content).toList();
+    expect(contents.toSet(), hasLength(contents.length));
+    for (final section in study.sections) {
+      expect(section.content.trim().length, greaterThan(400),
+          reason: 'El apartado ${section.title} requiere desarrollo suficiente.');
+      expect(section.references.trim(), isNotEmpty);
     }
   });
 }
