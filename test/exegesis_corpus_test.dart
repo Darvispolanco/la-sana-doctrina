@@ -741,7 +741,7 @@ void main() {
     }
   });
 
-  test('las once unidades pendientes del Estudio 82 tienen exégesis completa', () async {
+  test('las catorce unidades pendientes del Estudio 82 tienen exégesis completa', () async {
     final source = await rootBundle.loadString(
       'assets/exegesis/study_082_addendum.json',
     );
@@ -759,6 +759,9 @@ void main() {
       'salmos 119:97-105',
       'filipenses 2:8',
       'romanos 7:4-6',
+      'levitico 11:1-15:33',
+      'miqueas 6:6-8',
+      'galatas 5:1-6',
     ]));
     for (final entry in commentaries.entries) {
       final commentary = entry.value as Map<String, dynamic>;
