@@ -16282,67 +16282,108 @@ Study(
 ),
 
 Study(
-    number: '72',
-    title: "Los dones espirituales en la Iglesia: diversidad, propósito, discernimiento y edificación bajo la obra del Espíritu Santo",
-    subtitle: "Un estudio bíblico sobre el origen, la diversidad, el propósito y el ejercicio responsable de los dones espirituales para la edificación de la Iglesia y la gloria del Dios trino.",
-    introduction: "La Escritura enseña que el Espíritu Santo concede dones a los creyentes para el bien común y la edificación del cuerpo de Cristo. Estas capacidades no son motivo de orgullo ni instrumentos de competencia, sino expresiones de la gracia de Dios que deben ejercerse con amor, humildad, orden y fidelidad a la Palabra. El Nuevo Testamento presenta distintas listas y funciones: algunas relacionadas con el servicio, la enseñanza y la misericordia; otras con manifestaciones como profecía, lenguas, interpretación, fe y sanidades; y también ministerios destinados a preparar a los santos para la obra. Este estudio examina esos pasajes en su contexto, distingue los dones del fruto del Espíritu y establece criterios bíblicos para discernir su ejercicio. La perspectiva trinitaria reconoce que el Espíritu distribuye, el Señor Jesucristo gobierna y edifica a su Iglesia, y Dios obra en todos; por tanto, el propósito final es que el Padre sea glorificado por medio de Jesucristo en el poder del Espíritu Santo.",
-    sections: [
-      StudySection(title: "1. Origen en el Espíritu", content: "Los dones son manifestaciones concedidas por el Espíritu Santo; proceden de la gracia divina, no de la autosuficiencia humana.", references: "1 Co 12:4-11; Heb 2:4"),
-      StudySection(title: "2. Unidad trinitaria", content: "Pablo relaciona dones, ministerios y operaciones con el Espíritu, el Señor y Dios. La diversidad de servicios refleja la obra armoniosa del Dios trino.", references: "1 Co 12:4-6"),
-      StudySection(title: "3. Bien común", content: "Los dones no se conceden para prestigio personal, sino para provecho y fortalecimiento de la comunidad de fe.", references: "1 Co 12:7; Ef 4:12"),
-      StudySection(title: "4. Gracia, no mérito", content: "Recibir una capacidad para servir no significa superioridad moral. La respuesta apropiada es gratitud, humildad y responsabilidad.", references: "Ro 12:6; 1 P 4:10"),
-      StudySection(title: "5. Distribución soberana", content: "El Espíritu reparte a cada uno en particular como quiere. Ninguna experiencia individual puede convertirse en medida universal.", references: "1 Co 12:11"),
-      StudySection(title: "6. Un cuerpo, muchos miembros", content: "La Iglesia es un cuerpo con funciones distintas. La diversidad no justifica divisiones, pues todos dependen de Cristo y se necesitan.", references: "1 Co 12:12-20; Ro 12:4-5"),
-      StudySection(title: "7. Ningún miembro innecesario", content: "La imagen del cuerpo corrige el orgullo y el sentimiento de inutilidad. Los miembros menos visibles también tienen valor y función.", references: "1 Co 12:21-24"),
-      StudySection(title: "8. Cuidado mutuo", content: "Dios dispuso los miembros para que exista cuidado mutuo. Los dones deben favorecer compasión, cooperación y responsabilidad compartida.", references: "1 Co 12:24-26"),
-      StudySection(title: "9. Cristo gobierna la Iglesia", content: "Los dones no desplazan la autoridad de Jesucristo. Toda capacidad debe ejercerse conforme a su Palabra y bajo su señorío.", references: "Ef 1:22-23; Col 1:18"),
-      StudySection(title: "10. El amor es indispensable", content: "Sin amor, incluso las manifestaciones más llamativas pierden su valor como servicio. El amor debe gobernar el ejercicio de los dones.", references: "1 Co 13:1-3"),
-      StudySection(title: "11. Carácter y servicio", content: "La capacidad no reemplaza el crecimiento en paciencia, bondad, dominio propio y humildad. El servicio debe reflejar a Cristo.", references: "Gá 5:22-23; 1 Co 13:4-7"),
-      StudySection(title: "12. Dones y fruto", content: "Los dones son capacidades para servir; el fruto describe el carácter que el Espíritu produce. La Iglesia necesita servicio y madurez.", references: "Gá 5:22-25; 1 Co 12:4-7"),
-      StudySection(title: "13. Dones en Romanos 12", content: "Pablo menciona profecía, servicio, enseñanza, exhortación, generosidad, dirección y misericordia. La edificación incluye tareas diversas.", references: "Ro 12:6-8"),
-      StudySection(title: "14. Enseñanza", content: "Quien enseña debe comunicar fielmente la verdad bíblica y ayudar a comprenderla, sin sustituir la Escritura por opiniones personales.", references: "Ro 12:7; 2 Ti 2:15"),
-      StudySection(title: "15. Exhortación", content: "Exhortar es llamar a perseverar, corregir el rumbo y aplicar la verdad con esperanza, paciencia y consideración.", references: "Ro 12:8; 1 Ts 5:14"),
-      StudySection(title: "16. Generosidad", content: "Compartir recursos con sencillez es servicio. La contribución cristiana busca atender necesidades, no obtener reconocimiento.", references: "Ro 12:8; 2 Co 9:6-8"),
-      StudySection(title: "17. Liderazgo diligente", content: "Quien dirige debe servir con integridad y constancia. La autoridad no es dominio personal, sino responsabilidad bajo Cristo.", references: "Ro 12:8; 1 P 5:2-3"),
-      StudySection(title: "18. Misericordia", content: "El servicio compasivo evita la frialdad y la superioridad; acompaña y ayuda con disposición sincera.", references: "Ro 12:8; Lc 6:36"),
-      StudySection(title: "19. Palabra de sabiduría", content: "La palabra de sabiduría debe permanecer sometida a la verdad de Dios y orientarse a la edificación de la Iglesia.", references: "1 Co 12:8; Stg 1:5"),
-      StudySection(title: "20. Palabra de conocimiento", content: "La mención de palabra de conocimiento exige prudencia: afirmaciones humanas no adquieren autoridad equivalente a la Escritura.", references: "1 Co 12:8; 1 Ts 5:20-21"),
-      StudySection(title: "21. Fe para el servicio", content: "La fe aparece entre las manifestaciones del Espíritu como confianza concedida para servir, sin negar que todo creyente vive por fe.", references: "1 Co 12:9; Ro 1:17"),
-      StudySection(title: "22. Dones de sanidades", content: "La oración por los enfermos debe depender de la misericordia divina, evitar promesas irresponsables y tratar a cada persona con dignidad.", references: "1 Co 12:9,28; Stg 5:14-16"),
-      StudySection(title: "23. Hacer milagros", content: "Las obras poderosas señalan la autoridad de Dios y sirven a sus propósitos; no deben convertirse en espectáculo ni exaltación humana.", references: "1 Co 12:10; Hch 14:3"),
-      StudySection(title: "24. Profecía que edifica", content: "Pablo relaciona la profecía con edificación, exhortación y consolación. Su ejercicio debe fortalecer a la Iglesia y someterse al discernimiento.", references: "1 Co 14:3-5"),
-      StudySection(title: "25. Discernimiento de espíritus", content: "La Iglesia debe evaluar enseñanzas y manifestaciones, sin aceptar todo lo que se presenta como espiritual ni juzgar solo por apariencias.", references: "1 Co 12:10; 1 Jn 4:1"),
-      StudySection(title: "26. Diversas lenguas", content: "Primera de Corintios menciona diversas clases de lenguas. El pasaje debe leerse en contexto, sin producir confusión o competencia.", references: "1 Co 12:10; 14:2,9"),
-      StudySection(title: "27. Interpretación de lenguas", content: "La interpretación permite que la congregación comprenda y sea edificada. Sin interpretación, Pablo manda guardar silencio en la asamblea.", references: "1 Co 12:10; 14:5,27-28"),
-      StudySection(title: "28. Ministerios de Efesios 4", content: "Efesios menciona apóstoles, profetas, evangelistas, pastores y maestros para preparar a los santos y edificar el cuerpo.", references: "Ef 4:11-13"),
-      StudySection(title: "29. Cuidado pastoral", content: "El cuidado pastoral alimenta, protege y acompaña conforme a la Palabra. La Iglesia pertenece a Dios, no a sus dirigentes.", references: "Hch 20:28; 1 P 5:2-4"),
-      StudySection(title: "30. Evangelismo", content: "La labor evangelística comunica las buenas nuevas de Jesucristo y llama a responder al evangelio con fidelidad y claridad.", references: "Ef 4:11; Mt 28:19-20"),
-      StudySection(title: "31. Preparar a los santos", content: "Los ministerios deben equipar a los creyentes para participar responsablemente en la obra, no concentrar toda actividad en pocas personas.", references: "Ef 4:12; 1 P 4:10"),
-      StudySection(title: "32. Madurez doctrinal", content: "La edificación busca madurez y estabilidad frente a enseñanzas engañosas. Los dones deben contribuir a la semejanza a Cristo.", references: "Ef 4:13-15"),
-      StudySection(title: "33. Servir conforme a lo recibido", content: "Cada uno debe ministrar a otros conforme al don recibido. La diversidad es responsabilidad práctica, no competencia por posiciones.", references: "1 P 4:10"),
-      StudySection(title: "34. Hablar y servir para Dios", content: "Pedro enseña a hablar conforme a las palabras de Dios y servir con la fuerza que Dios da, para que él sea glorificado por Jesucristo.", references: "1 P 4:11"),
-      StudySection(title: "35. La reunión debe edificar", content: "Todo debe hacerse para edificación. La reunión no debe girar alrededor de la exhibición individual, sino del fortalecimiento de todos.", references: "1 Co 14:12,26"),
-      StudySection(title: "36. Orden en el ejercicio", content: "La libertad espiritual no significa desorden. Las intervenciones deben ser comprensibles, limitadas y evaluadas, reflejando reverencia y paz.", references: "1 Co 14:27-33,40"),
-      StudySection(title: "37. Evaluar las profecías", content: "Pablo manda que los demás juzguen lo dicho. Ninguna declaración humana queda fuera de examen por atribuirse origen espiritual.", references: "1 Co 14:29; 1 Ts 5:20-21"),
-      StudySection(title: "38. No apagar ni aceptar sin examen", content: "La Iglesia no debe despreciar toda manifestación ni aceptar cualquier afirmación. Debe examinarlo todo y retener lo bueno.", references: "1 Ts 5:19-22"),
-      StudySection(title: "39. La Escritura como norma", content: "Toda enseñanza y práctica debe evaluarse por la revelación bíblica. Una experiencia no puede contradecir ni reemplazar la Palabra.", references: "Is 8:20; 2 Ti 3:16-17; Hch 17:11"),
-      StudySection(title: "40. Los dones no garantizan madurez", content: "Las manifestaciones no eliminan la necesidad de corregir divisiones, orgullo y conducta carnal. Los dones deben acompañarse de amor.", references: "1 Co 1:7; 3:1-3; 13:1-3"),
-      StudySection(title: "41. Evitar comparación y celos", content: "Comparar capacidades produce rivalidad. La enseñanza del cuerpo invita a reconocer la diversidad y honrar el servicio ajeno.", references: "1 Co 12:14-25; Gá 5:26"),
-      StudySection(title: "42. Humildad al servir", content: "Nadie debe pensar de sí mismo más de lo que corresponde. El servicio exige sobriedad, dependencia de la gracia y cooperación.", references: "Ro 12:3-6; Fil 2:3-4"),
-      StudySection(title: "43. Responsabilidad con lo recibido", content: "La parábola de los talentos enseña responsabilidad ante lo confiado. Las capacidades deben ponerse al servicio de Dios.", references: "Mt 25:14-30; 1 P 4:10"),
-      StudySection(title: "44. Carácter de quienes sirven", content: "El servicio público requiere integridad y dominio propio. Los requisitos para responsables muestran que el carácter no puede ser desplazado por la capacidad.", references: "1 Ti 3:1-13; Tit 1:5-9"),
-      StudySection(title: "45. Libertad y cuidado del débil", content: "El ejercicio de cualquier capacidad debe considerar la conciencia y el bienestar de los demás. La libertad se expresa mediante el amor.", references: "Ro 14:13-19; 1 Co 8:9-13"),
-      StudySection(title: "46. No hay superioridad por el don", content: "Las funciones diversas no permiten clasificar el valor de los creyentes según su visibilidad. Todos pertenecen a Cristo.", references: "1 Co 12:22-27; Ro 12:4-5"),
-      StudySection(title: "47. Oración y dependencia", content: "La Iglesia debe buscar a Dios en oración y depender del Espíritu. La oración expresa confianza y comunión, no una técnica para controlar dones.", references: "Lc 11:13; Hch 4:29-31; Ef 6:18"),
-      StudySection(title: "48. El Espíritu glorifica al Hijo", content: "El Espíritu no compite con Jesucristo ni lo desplaza. Jesús enseñó que el Espíritu daría testimonio de él y lo glorificaría.", references: "Jn 15:26; 16:13-14"),
-      StudySection(title: "49. El Padre equipa a su pueblo", content: "La Escritura atribuye a Dios la disposición de los miembros y la operación de los servicios. Su provisión llama a gratitud y cooperación.", references: "1 Co 12:18,28; Heb 13:20-21"),
-      StudySection(title: "50. Cooperación en la misión", content: "La proclamación, el discipulado, la enseñanza y el cuidado mutuo requieren participación de toda la comunidad bajo Cristo.", references: "Mt 28:19-20; Ef 4:15-16"),
-    ],
-    conclusion: "Los dones espirituales son provisiones de la gracia de Dios para el servicio y la edificación de la Iglesia. Su diversidad no rompe la unidad del cuerpo, porque todos proceden de la obra soberana del Espíritu y se ejercen bajo el señorío de Jesucristo. La Biblia no permite convertirlos en motivo de superioridad, espectáculo o confusión; los sitúa bajo el amor, el orden, el discernimiento y la autoridad de la Palabra. Cada creyente debe servir con humildad conforme a lo recibido, procurando el bien de los demás y el crecimiento de toda la comunidad. En la obra del Dios trino, el Espíritu capacita, Cristo dirige y edifica a su Iglesia, y el Padre recibe la gloria. Por ello, la pregunta central no debe ser quién parece tener el don más destacado, sino cómo puede cada uno servir fielmente para que la Iglesia crezca en verdad, amor y madurez."
-  ),
+  number: '72',
+  title: 'Los dones espirituales en la Iglesia: diversidad, propósito, discernimiento y edificación bajo la obra del Espíritu Santo',
+  subtitle: 'El Espíritu distribuye dones diversos para edificar el único cuerpo de Cristo y glorificar a Dios.',
+  introduction:
+      'Los dones espirituales son capacidades y servicios que el Espíritu Santo concede por gracia para la edificación de la Iglesia y el cumplimiento de su misión. No son títulos de superioridad, señales para controlar a otros ni recursos para construir fama personal. El Nuevo Testamento presenta diversidad de dones y funciones dentro de un solo cuerpo, y coloca el amor, la verdad y el orden como principios que regulan su ejercicio. Los dones deben evaluarse según la enseñanza apostólica, la confesión de Cristo y el fruto que producen en la comunidad. Este estudio examina su origen, diversidad, propósito, relación con el amor, discernimiento y práctica congregacional, manteniendo al Espíritu Santo como Señor soberano que capacita a su pueblo.',
+  sections: [
+    StudySection(
+      title: '1. El significado de los dones espirituales',
+      content:
+          'Los dones espirituales son manifestaciones de la gracia de Dios concedidas para servir. El Nuevo Testamento utiliza distintos términos para describir capacidades, servicios y operaciones que el Señor produce en su pueblo. No deben confundirse con talentos naturales, aunque Dios también puede utilizar habilidades personales en el servicio cristiano. Un don no convierte a quien lo recibe en una persona más valiosa ni le concede autoridad ilimitada. Su propósito es que la Iglesia sea edificada y que Cristo sea honrado por medio del servicio humilde de sus miembros.',
+      references: 'Romanos 12:4-8; 1 Corintios 12:4-7; 1 Pedro 4:10-11',
+    ),
+    StudySection(
+      title: '2. El Espíritu Santo es quien distribuye los dones',
+      content:
+          'Pablo enseña que el mismo Espíritu reparte los dones a cada uno en particular como Él quiere. La distribución no está bajo el control de dirigentes humanos ni puede comprarse mediante ofrendas o prácticas religiosas. El Espíritu es una persona divina que actúa con voluntad y sabiduría. Por eso, los creyentes reciben sus capacidades con gratitud y no con orgullo. La Iglesia debe reconocer los dones con discernimiento, sin convertir una experiencia particular en requisito universal para todos los cristianos.',
+      references: '1 Corintios 12:7-11; Hechos 13:2; Hebreos 2:3-4',
+    ),
+    StudySection(
+      title: '3. Un solo cuerpo con diversidad de miembros',
+      content:
+          'La imagen del cuerpo enseña que la Iglesia posee unidad y diversidad. No todos los miembros cumplen la misma función, y ninguno debe considerarse innecesario. La diversidad de dones no fragmenta la Iglesia, sino que permite que sus miembros se sirvan mutuamente. Quien enseña necesita a quien sirve, y quien dirige necesita a quienes ejercen misericordia y cuidado. La comparación también confronta la envidia y la autosuficiencia: cada creyente debe reconocer su lugar y valorar la contribución de los demás.',
+      references: '1 Corintios 12:12-27; Romanos 12:4-5; Efesios 4:15-16',
+    ),
+    StudySection(
+      title: '4. El propósito principal es la edificación de la Iglesia',
+      content:
+          'Los dones no se conceden para entretenimiento religioso ni para exhibir espiritualidad individual. Pablo repite que su uso debe producir edificación, exhortación y consuelo. Una manifestación que confunde, humilla o divide a la congregación contradice el propósito que el apóstol establece. La edificación incluye enseñar la verdad, fortalecer la fe, acompañar al débil y capacitar a la comunidad para servir. El criterio no es la espectacularidad de una experiencia, sino su fidelidad a Cristo y el bien espiritual que produce en el cuerpo.',
+      references: '1 Corintios 12:7; 1 Corintios 14:3-5, 12, 26; Efesios 4:11-13',
+    ),
+    StudySection(
+      title: '5. El amor gobierna el ejercicio de los dones',
+      content:
+          'Primera de Corintios 13 aparece en medio de la enseñanza sobre los dones porque el amor es indispensable para su ejercicio correcto. Una persona puede hablar, enseñar o realizar acciones extraordinarias y, sin embargo, actuar sin amor. El don no compensa la falta de carácter ni convierte el orgullo en servicio. El amor busca el bien del otro, tiene paciencia, rechaza la jactancia y se alegra con la verdad. Por eso, la madurez de la Iglesia no se mide solamente por la presencia de dones, sino por el amor que acompaña su uso.',
+      references: '1 Corintios 13:1-13; Juan 13:34-35; Gálatas 5:13-14',
+    ),
+    StudySection(
+      title: '6. Dones de servicio, enseñanza y cuidado',
+      content:
+          'Romanos 12 menciona servicios como profecía, ministerio, enseñanza, exhortación, generosidad, dirección y misericordia. La lista muestra que la obra del Espíritu no se limita a manifestaciones extraordinarias. Enseñar con fidelidad, organizar el servicio, compartir recursos y cuidar al que sufre son expresiones importantes de la gracia. Cada tarea debe realizarse conforme a la medida de fe y con responsabilidad. La Iglesia necesita valorar los servicios visibles y los que se realizan sin reconocimiento público, porque todos pueden contribuir a la edificación.',
+      references: 'Romanos 12:6-8; 1 Pedro 4:10-11; Efesios 4:11-12',
+    ),
+    StudySection(
+      title: '7. Dones de palabra y conocimiento',
+      content:
+          'Primera de Corintios menciona palabra de sabiduría, palabra de conocimiento, profecía y enseñanza dentro de la diversidad de operaciones del Espíritu. Estos dones deben servir a la comprensión de la verdad y a la edificación, no a crear dependencia de una persona que afirma poseer información incuestionable. Toda enseñanza debe examinarse conforme a la revelación bíblica. La sabiduría cristiana conduce a Cristo, promueve justicia y produce humildad. El conocimiento que se utiliza para dominar o avergonzar a otros contradice el amor que debe gobernar los dones.',
+      references: '1 Corintios 12:8-10; 1 Corintios 13:2; Santiago 3:13-18',
+    ),
+    StudySection(
+      title: '8. Fe, sanidades y obras poderosas',
+      content:
+          'Pablo menciona dones de fe, sanidades y operaciones de milagros. Estos textos reconocen que Dios puede actuar poderosamente y que la Iglesia puede depender de Él en situaciones que superan los recursos humanos. Sin embargo, los dones no deben convertirse en espectáculo, promesa comercial ni criterio para juzgar la espiritualidad de quienes atraviesan enfermedad. La Escritura enseña a orar por los enfermos y confiar en el Señor, sin garantizar que toda petición recibirá la respuesta esperada. El poder pertenece a Dios y debe conducir a la gratitud y a la compasión.',
+      references: '1 Corintios 12:9-10, 28-30; Santiago 5:13-16; Hechos 3:1-10',
+    ),
+    StudySection(
+      title: '9. Profecía y discernimiento',
+      content:
+          'El Nuevo Testamento llama a examinar las profecías y retener lo bueno. Una afirmación no se vuelve palabra infalible de Dios simplemente porque alguien la introduzca con esa fórmula. Debe evaluarse a la luz de la Escritura, la confesión verdadera de Jesucristo y el orden establecido para la congregación. La profecía bíblica no puede contradecir el evangelio ni añadir doctrinas que desplacen la autoridad apostólica. El discernimiento protege a la Iglesia del engaño y permite recibir con responsabilidad aquello que edifica conforme a la verdad.',
+      references: '1 Corintios 14:29-33; 1 Tesalonicenses 5:19-22; 1 Juan 4:1-3',
+    ),
+    StudySection(
+      title: '10. Lenguas e interpretación en la congregación',
+      content:
+          'Primera de Corintios 12–14 aborda el uso de lenguas y su interpretación dentro de la reunión. Pablo no desprecia el don, pero insiste en que la congregación debe ser edificada y que el mensaje público necesita ser comprensible. Si no hay interpretación, el ejercicio debe guardar el orden que el apóstol establece. El texto no permite utilizar las lenguas para medir la superioridad espiritual de una persona ni para imponer una experiencia uniforme a todos. La libertad del Espíritu no contradice el orden ni la edificación comunitaria.',
+      references: '1 Corintios 12:10, 28-30; 1 Corintios 14:5-19, 27-28',
+    ),
+    StudySection(
+      title: '11. El orden y la paz en el ejercicio de los dones',
+      content:
+          'Pablo enseña que Dios no es Dios de confusión, sino de paz, y concluye que todo debe hacerse decentemente y con orden. El orden no apaga al Espíritu; protege a la comunidad y permite que la enseñanza sea comprendida. La participación debe respetar los límites apostólicos y considerar a los demás. La espontaneidad no justifica interrupciones constantes, descontrol ni afirmaciones que nadie puede examinar. La reunión cristiana debe reflejar reverencia, claridad y amor, de manera que los dones sirvan a la adoración y a la edificación.',
+      references: '1 Corintios 14:26-40; Colosenses 2:5; Efesios 4:1-3',
+    ),
+    StudySection(
+      title: '12. Ningún don concede superioridad espiritual',
+      content:
+          'Pablo pregunta si todos son apóstoles, profetas, maestros o si todos tienen los mismos dones. La respuesta esperada es negativa: Dios distribuye funciones diferentes. Esto impide convertir una capacidad particular en condición de salvación o medida absoluta de madurez. La madurez se reconoce también por el fruto del Espíritu, la fidelidad doctrinal, el amor y la perseverancia. La Iglesia debe rechazar comparaciones orgullosas y acompañar a cada creyente para que sirva según la gracia recibida.',
+      references: '1 Corintios 12:27-31; Gálatas 5:22-23; Efesios 4:13-16',
+    ),
+    StudySection(
+      title: '13. Los dones y el fruto del Espíritu',
+      content:
+          'Los dones capacitan para tareas de servicio, mientras que el fruto del Espíritu describe el carácter que debe crecer en la vida del creyente. No son realidades opuestas ni intercambiables. Una persona puede ejercer una capacidad y necesitar todavía madurar en paciencia, dominio propio o amor. La Iglesia no debe valorar la actividad pública por encima de la transformación moral. El ejercicio de los dones debe acompañarse de una vida que manifieste el carácter de Cristo y que someta las capacidades al servicio de los demás.',
+      references: 'Gálatas 5:16-25; 1 Corintios 13:1-7; Colosenses 3:12-17',
+    ),
+    StudySection(
+      title: '14. Errores y abusos que deben evitarse',
+      content:
+          'Entre los abusos se encuentran comercializar los dones, manipular a las personas mediante supuestas revelaciones, buscar prestigio, despreciar a quienes no manifiestan una experiencia concreta y tolerar desorden en la congregación. También es un error negar que el Espíritu concede capacidades para servir o reducir todos los dones a una sola función. La corrección bíblica exige examinar las afirmaciones, proteger a la comunidad y conservar el evangelio como norma. Ninguna experiencia puede ocupar el lugar de Cristo ni contradecir la Escritura.',
+      references: 'Mateo 7:15-23; 1 Corintios 14:37-40; 2 Pedro 2:1-3',
+    ),
+    StudySection(
+      title: '15. Síntesis y aplicación para la Iglesia',
+      content:
+          'Los dones espirituales son regalos de gracia que el Espíritu distribuye para edificar el cuerpo de Cristo. Su diversidad debe producir servicio mutuo, no competencia; su ejercicio debe estar gobernado por el amor, la verdad y el orden. La Iglesia debe enseñar a reconocerlos, probar las manifestaciones, cuidar a los vulnerables y dar oportunidad para que todos sirvan conforme a la gracia recibida. El objetivo final no es exaltar a quienes poseen capacidades visibles, sino glorificar a Dios y formar una comunidad madura que refleje el carácter de Jesucristo.',
+      references: '1 Corintios 12:4-7; 1 Corintios 14:12, 26; Efesios 4:11-16',
+    ),
+  ],
+  conclusion:
+      'Los dones espirituales proceden del Espíritu Santo y son distribuidos por gracia para el bien común. La Iglesia es un solo cuerpo con diversidad de miembros y funciones; por eso, ningún don concede superioridad ni debe ejercerse para buscar fama. El amor, la verdad, el discernimiento y el orden regulan su práctica. Las manifestaciones deben evaluarse conforme a la enseñanza apostólica y a la edificación de la comunidad. El propósito es que Cristo sea glorificado, que los creyentes maduren y que la Iglesia cumpla su misión con fidelidad al Dios trino.',
+),
 
-
-  Study(
+Study(
     number: '73',
     title: "La mayordomía cristiana: responsabilidad delante de Dios en el uso del tiempo, las capacidades, los recursos y la creación",
     subtitle: "Un estudio bíblico sobre la fidelidad del creyente en la administración del tiempo, las capacidades, los bienes, las relaciones y la creación que Dios ha confiado.",
