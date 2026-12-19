@@ -9,6 +9,14 @@ void main() {
     );
     expect(ContentUpdateService.isAllowedContentPath('estudios/001.json'), isTrue);
     expect(
+      ContentUpdateService.isAllowedContentPath('exegesis/study_104_addendum.json'),
+      isTrue,
+    );
+    expect(
+      ContentUpdateService.fallbackAssetPath('exegesis/study_104_addendum.json'),
+      'assets/exegesis/study_104_addendum.json',
+    );
+    expect(
       ContentUpdateService.isAllowedContentPath('evaluaciones/la_trinidad.json'),
       isTrue,
     );

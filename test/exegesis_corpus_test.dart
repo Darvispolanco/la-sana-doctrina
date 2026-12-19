@@ -2229,4 +2229,35 @@ void main() {
     }
   });
 
+
+  test('Eclesiastés 6:1-12 tiene comentario completo y se resuelve desde el corpus', () async {
+    final baseSource = await rootBundle.loadString(
+      'assets/exegesis/passage_commentaries.json',
+    );
+    final base = jsonDecode(baseSource) as Map<String, dynamic>;
+    final merged = base['commentaries'] as Map<String, dynamic>;
+    expect(merged.containsKey('eclesiastes 6:1-12'), isFalse);
+    final source = await rootBundle.loadString(
+      'assets/exegesis/study_104_addendum.json',
+    );
+    final addendum = jsonDecode(source) as Map<String, dynamic>;
+    final commentaries = addendum['commentaries'] as Map<String, dynamic>;
+    final direct = commentaries['eclesiastes 6:1-12'];
+    expect(direct, isA<Map<String, dynamic>>());
+    merged.addAll(commentaries);
+    expect(
+      findCuratedCommentaryForReference(merged, 'eclesiastes 6:7'),
+      same(direct),
+    );
+    final commentary = direct as Map<String, dynamic>;
+    expect(commentary['sections'], hasLength(9));
+    expect(commentary['biblicalReferences'], isNotEmpty);
+    expect(commentary['bibliography'], hasLength(3));
+    for (final section in commentary['sections'] as List<dynamic>) {
+      expect(section, hasLength(2));
+      expect(section[0].toString().trim(), isNotEmpty);
+      expect(section[1].toString().trim().length, greaterThan(120));
+    }
+  });
+
 }

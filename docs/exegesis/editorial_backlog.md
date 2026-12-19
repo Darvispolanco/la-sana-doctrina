@@ -1,3 +1,14 @@
+# Actualización de progreso — 19 de diciembre de 2026
+
+- Siguiente unidad auditada en el orden del catálogo: **Estudio 104 — Eclesiastés**.
+- Hueco exegético confirmado: **Eclesiastés 6:1-12**. El pasaje aparecía como referencia relacionada en el comentario de Eclesiastés 5:10-20, pero no tenía ficha de alcance propio.
+- Se añadió una ficha de nueve apartados en `assets/exegesis/study_104_addendum.json`, integrada en el resolvedor y en el fallback offline; el JSON maestro se conserva segmentado para evitar reescribir varios megabytes.
+- Se añadieron pruebas de resolución y allowlist. Auditoría detallada: `docs/exegesis/estudio_104_auditoria.md`.
+- No se modificaron fuentes de Estudios ni Defensa.
+- Estado: **EN REVISIÓN**. No se declara terminado hasta verificar CI y publicación Shorebird. No se publica APK/AAB ni se fusiona el PR.
+
+---
+
 # Registro de ejecución — 15 de diciembre de 2026 (workflow #1099)
 
 - HEAD revisado: `46b2d9de4cd6bc04dbdd7ec5bd02547fe5af9614`.
