@@ -26,7 +26,7 @@ Se creó `assets/exegesis/study_104_addendum.json` con una ficha de nueve aparta
 
 Los datos editoriales se contrastaron con los catálogos de Baker Academic, Yale University Press y Bloomsbury/T&T Clark. La interpretación distingue los movimientos de 6:1-6, 6:7-9 y 6:10-12, y evita convertir la retórica sapiencial sobre descendencia y longevidad en juicios sobre personas que atraviesan pérdidas.
 
-La ficha se conserva como addendum segmentado y se integra al resolver el corpus en `lib/main.dart`. Es la arquitectura ya utilizada para evitar reescribir el JSON maestro de varios megabytes. Se registró además la ruta en la allowlist y en el fallback offline de `ContentUpdateService`.
+La ficha se conserva como addendum segmentado y se integra al resolver el corpus en `lib/main.dart`. Es la arquitectura ya utilizada para evitar reescribir el JSON maestro de varios megabytes. Se registró además la ruta en la allowlist y en el fallback offline de `ContentUpdateService`, y en `scripts/publish_content.py` para incluir el addendum en el catálogo remoto.
 
 ## 4. Validación preparada
 
