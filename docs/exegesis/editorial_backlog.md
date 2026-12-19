@@ -5,7 +5,8 @@
 - Se añadió una ficha de nueve apartados en `assets/exegesis/study_104_addendum.json`, integrada en el resolvedor y en el fallback offline; el JSON maestro se conserva segmentado para evitar reescribir varios megabytes.
 - Se añadieron pruebas de resolución y allowlist; `scripts/publish_content.py` incorpora el addendum al catálogo remoto y `scripts/audit_exegesis_coverage.py` lo suma al inventario global. Auditoría detallada: `docs/exegesis/estudio_104_auditoria.md`.
 - No se modificaron fuentes de Estudios ni Defensa.
-- Estado: **EN REVISIÓN**. No se declara terminado hasta verificar CI y publicación Shorebird. No se publica APK/AAB ni se fusiona el PR.
+- CI #1630: **correcto**; 108 pruebas pasaron, análisis Flutter correcto, auditoría bíblica y catálogo de contenido correctos. Cobertura global: 4.836 intervalos únicos, 14.152 versículos atómicos, 1.302 comentarios; 4.562 intervalos cubiertos y 274 pendientes en el conjunto completo.
+- Estado: **EN REVISIÓN**. Las referencias del Estudio 104 quedaron cubiertas en el inventario; no se declara terminado hasta verificar publicación Shorebird. No se publica APK/AAB ni se fusiona el PR.
 
 ---
 

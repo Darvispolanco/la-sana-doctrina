@@ -28,14 +28,15 @@ Los datos editoriales se contrastaron con los catálogos de Baker Academic, Yale
 
 La ficha se conserva como addendum segmentado y se integra al resolver el corpus en `lib/main.dart`. Es la arquitectura ya utilizada para evitar reescribir el JSON maestro de varios megabytes. Se registró además la ruta en la allowlist y en el fallback offline de `ContentUpdateService`, en `scripts/publish_content.py` para incluir el addendum en el catálogo remoto y en `scripts/audit_exegesis_coverage.py` para que la cobertura global lo contabilice.
 
-## 4. Validación preparada
+## 4. Validación y resultados
 
-- JSON: se construyó y validó el objeto antes de generar el archivo.
-- Clave duplicada: la ficha no existía en el corpus maestro ni en los addenda inspeccionados.
-- Esquema editorial: nueve pares título/contenido, cada contenido superior a 120 caracteres, referencias y tres fuentes bibliográficas.
-- Resolución: prueba de integración para Eclesiastés 6:7, clave directa, merge del addendum y fallback de contenido.
-- CI y auditoría global: pendientes de la ejecución posterior al commit.
+- JSON y esquema: nueve apartados, cada contenido superior a 120 caracteres, referencias y tres fuentes bibliográficas; clave única sin duplicado.
+- Resolución: prueba de integración para la clave directa y Eclesiastés 6:7; prueba de allowlist y fallback offline.
+- Auditoría de referencias: se verificaron las referencias de las diez secciones. Los 39 intervalos de Eclesiastés del inventario global aparecen cubiertos; también aparecen cubiertos los cruces del Estudio 104 con Salmo 90, Isaías 40, Juan 11, 1 Corintios 8 y 15, Génesis 1, Juan 1, Proverbios 1 y 9, Mateo 6 y Colosenses 3.
+- CI #1630: **success**. `flutter analyze` terminó correctamente; **108 pruebas pasaron**; auditoría estricta de calidad, referencias bíblicas y catálogo de contenido correcta.
+- Inventario global tras integrar el addendum: 4.836 intervalos bíblicos únicos, 14.152 versículos atómicos, 1.302 comentarios curados, 4.562 intervalos cubiertos y 274 pendientes en toda la colección. Los 274 pendientes no se atribuyen al Estudio 104.
+- La ejecución #1630 no publicó parche: el paso Shorebird fue omitido deliberadamente porque el commit no llevaba la marca de publicación.
 
 ## 5. Estado
 
-**Estudio 104: EN REVISIÓN; no se marca terminado.** La publicación de un parche compatible deberá confirmarse con evidencia de Shorebird antes de cambiar el estado a terminado. No se solicita merge ni publicación de APK/AAB.
+**Estudio 104: EN REVISIÓN hasta confirmar la publicación.** El cambio es Dart + asset JSON y no incorpora cambios nativos; se solicitará un parche sobre la versión base 0.1.4+1078. No se solicita merge ni publicación de APK/AAB.
