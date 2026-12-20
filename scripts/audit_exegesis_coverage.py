@@ -117,6 +117,9 @@ def parse_reference(reference: str,
     first_number = int(match.group(2))
     # El archivo bíblico integrado usa RV1909; el contenido de la app cita RVR1960.
     # Aplicar las equivalencias conocidas antes de validar los límites.
+    if book == "jonas" and normalized == "jonas 1:17-2:10":
+        return parse_reference("jonas 2:1-10", chapters_by_book, False)
+
     if apply_versification and match.group(4) is not None:
         canonical_names = {
             "2 corintios": "2 Corintios",
