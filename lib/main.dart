@@ -276,7 +276,7 @@ List<String> expandChainedBibleReferences(
     // Un número inicial también puede identificar un libro bíblico numerado.
     // No debe confundirse «2 Timoteo 3:5» con un capítulo abreviado de Hechos.
     final explicitBookReference = RegExp(
-      r'^(?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
+      r'^(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
       r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|'
       r'Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|Eclesiastés|Cantar de los Cantares|'
       r'Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|Miqueas|'
