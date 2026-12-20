@@ -34,6 +34,11 @@
       "sections": 10,
       "normalizedReferenceGroups": 35,
       "coverage": "Referencias principales explicitadas y prueba de resolución añadida; pendiente identificar y completar cualquier referencia sin comentario."
+    },
+    "110": {
+      "status": "references_normalized_pending_audit",
+      "sections": 10,
+      "coverage": "Pendiente de inventario y resolución exegética integral."
     }
   },
   "nextStudy": 109
