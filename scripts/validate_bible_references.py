@@ -123,7 +123,7 @@ def validate_location(book_name: str, location: str,
     cross = re.fullmatch(r"\s*(\d+)\s*-\s*(\d+)\s*:\s*(\d+)\s*", detail)
     if cross:
         first_verse, last_chapter, last_verse = map(int, cross.groups())
-        if last_chapter < chapter or last_chapter - chapter > 10:
+        if last_chapter < chapter or last_chapter > max(chapters):
             raise ValueError("rango entre capítulos no válido")
         if last_chapter == chapter:
             check_verses(chapters, chapter, first_verse, last_verse)
