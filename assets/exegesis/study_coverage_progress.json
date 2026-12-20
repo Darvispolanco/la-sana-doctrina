@@ -25,15 +25,17 @@
       "unresolved": 0
     },
     "108": {
-      "status": "pending_audit_after_ci_corrections",
-      "newCommentaries": 11,
-      "coverage": "11 ámbitos añadidos; la primera auditoría integral detectó ámbitos heredados inválidos, corregidos en este ciclo. Pendiente confirmar auditoría y pruebas."
+      "status": "pending_ci_after_scope_repair",
+      "newCommentaries": 12,
+      "coverage": "Se incorporó Salmos 1:1-6 al corpus de reparaciones para resolver el único fallo de test detectado en CI anterior. Pendiente confirmar la ejecución integral."
     },
     "109": {
-      "status": "pending_ci_reference_validation",
+      "status": "pending_ci_and_patch",
       "sections": 10,
       "normalizedReferenceGroups": 35,
-      "coverage": "Referencias principales explicitadas y prueba de resolución añadida; pendiente identificar y completar cualquier referencia sin comentario."
+      "covered": 35,
+      "unresolved": 0,
+      "coverage": "Las 35 referencias principales enumeradas en test/study_109_exegesis_test.dart resuelven comentarios curados en el corpus integrado. La prueba específica del Estudio 109 pasó en CI anterior; queda pendiente confirmar la ejecución integral posterior a la reparación del Estudio 108 y la publicación Shorebird."
     },
     "110": {
       "status": "references_normalized_pending_audit",
@@ -41,5 +43,6 @@
       "coverage": "Pendiente de inventario y resolución exegética integral."
     }
   },
-  "nextStudy": 109
+  "nextStudy": 109,
+  "lastBlocker": "CI run 50576105668 failed only at test/study_108_exegesis_test.dart because Salmos 1:1-6 had no matching curated scope; repair committed as b1e6619845aa517980706476703622bbc6f1bc97."
 }
