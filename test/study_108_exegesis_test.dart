@@ -10,8 +10,11 @@ void main() {
     final repairs = jsonDecode(await rootBundle.loadString('assets/exegesis/corpus_quality_repairs.json')) as Map<String, dynamic>;
     final comments = Map<String, dynamic>.from(base['commentaries'] as Map)
       ..addAll(Map<String, dynamic>.from(repairs['commentaries'] as Map));
+    String normalize(String value) => value.toLowerCase().replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i').replaceAll('ó', 'o').replaceAll('ú', 'u');
     final required = <String>[
-      'salmos 1:1-6; salmos 23:1-6; salmos 42:1-11',
+      'salmos 1:1-6',
+      'salmos 23:1-6',
+      'salmos 42:1-11',
       'genesis 12:1-22:24',
       '2 samuel 12:1-25',
       'levitico 19:19-37',
@@ -23,7 +26,7 @@ void main() {
     ];
     for (final key in required) {
       final entry = comments.values.cast<Map<String, dynamic>>().singleWhere(
-        (item) => (item['scope'] as String? ?? '').toLowerCase() == key,
+        (item) => normalize(item['scope'] as String? ?? '') == key,
         orElse: () => <String, dynamic>{},
       );
       expect(entry, isNotEmpty, reason: 'Debe existir comentario para $key.');
