@@ -25,9 +25,15 @@
       "unresolved": 0
     },
     "108": {
-      "status": "content_added_pending_ci_inventory",
+      "status": "pending_audit_after_ci_corrections",
       "newCommentaries": 11,
-      "coverage": "Nueve ámbitos principales más comentarios independientes para Salmos 1, 23 y 42; pruebas automatizadas añadidas y auditoría integral pendiente de CI."
+      "coverage": "11 ámbitos añadidos; la primera auditoría integral detectó ámbitos heredados inválidos, corregidos en este ciclo. Pendiente confirmar auditoría y pruebas."
+    },
+    "109": {
+      "status": "pending_ci_reference_validation",
+      "sections": 10,
+      "normalizedReferenceGroups": 35,
+      "coverage": "Referencias principales explicitadas y prueba de resolución añadida; pendiente identificar y completar cualquier referencia sin comentario."
     }
   },
   "nextStudy": 109
