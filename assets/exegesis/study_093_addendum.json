@@ -1,63 +1,6 @@
 {
   "schemaVersion": 1,
   "commentaries": {
-    "salmos 89:3-4,19-37": {
-      "title": "La promesa davídica y la tensión entre el pacto y la crisis del reino",
-      "scope": "Salmos 89:3-4,19-37",
-      "testament": "Antiguo Testamento",
-      "genre": "Salmo real que celebra el pacto y lamenta su aparente contradicción histórica",
-      "sections": [
-        [
-          "Marco literario e histórico",
-          "Salmos 89 es un poema que celebra la fidelidad de Jehová y recuerda el pacto establecido con David. El salmo comienza alabando el amor y la fidelidad divinos, desarrolla la promesa de un trono duradero y después expresa desconcierto ante la humillación del rey y la aparente ruptura de la promesa. Los versículos 3-4 y 19-37 contienen el núcleo de la afirmación davídica. El salmo no oculta la tensión entre la promesa y la crisis histórica, sino que la lleva delante de Dios."
-        ],
-        [
-          "Contexto inmediato",
-          "Los versículos 1-2 proclaman el amor y la fidelidad de Jehová. Los versículos 3-4 recuerdan el pacto con David y la promesa de establecer su descendencia. Los versículos 19-37 describen la elección del rey, la relación filial con Dios y la permanencia del pacto aun frente a la disciplina. A partir del versículo 38 el salmista lamenta que el rey haya sido rechazado y humillado. El contraste entre promesa y crisis es esencial para comprender el poema."
-        ],
-        [
-          "Exposición del pasaje",
-          "Dios declara haber escogido a David y prometido establecer su descendencia y trono. La relación del rey con Dios se expresa mediante lenguaje de paternidad y filiación. El pacto es firme, aunque la desobediencia del descendiente puede recibir disciplina. El texto afirma que la infidelidad humana no anula la fidelidad fundamental de Dios, pero tampoco elimina las consecuencias históricas del pecado. La lamentación posterior muestra que la comunidad no comprende fácilmente cómo se armoniza la promesa con la caída del reino."
-        ],
-        [
-          "Términos y expresiones clave",
-          "«Pacto» expresa el compromiso establecido por Dios. «Descendencia» y «trono» apuntan a la continuidad de la casa de David. «Primogénito» expresa preeminencia real en el lenguaje del pacto. «Fidelidad» y «misericordia» describen la constancia del Señor. «Para siempre» señala la permanencia de la promesa, que el canon desarrolla en relación con el Mesías."
-        ],
-        [
-          "Relación canónica",
-          "2 Samuel 7:8-16 presenta el pacto davídico. 1 Crónicas 17:7-14 lo reafirma. Isaías 9:6-7 y 11:1-10 anuncian un rey davídico justo. Jeremías 23:5-6 habla del Renuevo justo. Lucas 1:32-33 aplica la esperanza del trono de David a Jesús. Hechos 2:29-36 relaciona la promesa con la resurrección y exaltación de Cristo."
-        ],
-        [
-          "Cautelas interpretativas",
-          "El salmo no debe leerse como si cada rey davídico fuera impecable ni como si la promesa eliminara la disciplina por la desobediencia. Tampoco se debe ignorar la lamentación de los versículos finales. La esperanza mesiánica surge de la fidelidad de Dios en medio de una historia marcada por juicio y pérdida."
-        ],
-        [
-          "Síntesis exegética",
-          "Salmos 89:3-4,19-37 celebra el pacto de Dios con David y afirma la permanencia de su promesa, aun cuando los descendientes del rey puedan ser disciplinados. El salmo mantiene viva la esperanza mientras reconoce la crisis histórica del reino."
-        ],
-        [
-          "Aplicación contextual",
-          "La iglesia debe confiar en la fidelidad de Dios sin negar la realidad del sufrimiento ni las consecuencias del pecado. Las promesas bíblicas se interpretan en su desarrollo canónico y encuentran su cumplimiento mesiánico en Cristo, no en la exaltación de líderes humanos."
-        ],
-        [
-          "Conclusión",
-          "El pacto davídico sostiene la esperanza porque descansa en la fidelidad del Señor. La crisis del reino no silencia la promesa, sino que dirige la mirada hacia el Rey definitivo que Dios ha prometido."
-        ]
-      ],
-      "biblicalReferences": [
-        "2 Samuel 7:8-16",
-        "1 Crónicas 17:7-14",
-        "Salmos 89:1-52",
-        "Isaías 9:6-7",
-        "Jeremías 23:5-6",
-        "Lucas 1:32-33",
-        "Hechos 2:29-36"
-      ],
-      "bibliography": [
-        "Goldingay, J. (2007). Psalms, Volume 2: Psalms 42–89. Baker Academic.",
-        "Mays, J. L. (1994). Psalms. Interpretation: A Bible Commentary for Teaching and Preaching. Westminster John Knox Press."
-      ]
-    },
     "2 samuel 5:1-12": {
       "title": "David es reconocido como rey de todo Israel y establece Jerusalén",
       "scope": "2 Samuel 5:1-12",
@@ -277,6 +220,120 @@
       "bibliography": [
         "Cogan, M., & Tadmor, H. (1988). II Kings. Anchor Bible, 11. Doubleday.",
         "Provan, I. W. (1995). 1 and 2 Kings. New International Biblical Commentary. Hendrickson."
+      ]
+    },
+    "salmos 89:3-4": {
+      "title": "El pacto davídico y la promesa de un trono duradero",
+      "scope": "Salmos 89:3-4",
+      "testament": "Antiguo Testamento",
+      "genre": "Salmo real que celebra el pacto y lamenta su aparente contradicción histórica",
+      "sections": [
+        [
+          "Marco literario e histórico",
+          "Salmos 89:3-4 recuerda el pacto establecido por Jehová con David y la promesa de afirmar su descendencia y su trono. El salmo introduce así el fundamento de la esperanza real: la fidelidad de Dios, no la capacidad autónoma de los monarcas."
+        ],
+        [
+          "Contexto inmediato",
+          "Los versículos 1-2 proclaman el amor y la fidelidad de Jehová. Los versículos 3-4 resumen la promesa davídica que será desarrollada en el resto del poema. La sección posterior muestra cómo esa promesa se enfrenta a la crisis histórica del reino."
+        ],
+        [
+          "Exposición del pasaje",
+          "Jehová declara su compromiso con David y afirma que establecerá su descendencia y su trono. El lenguaje del pacto presenta la iniciativa divina y funda la esperanza de Israel en la fidelidad del Señor."
+        ],
+        [
+          "Términos y expresiones clave",
+          "«Pacto» expresa el compromiso establecido por Dios. «Descendencia» y «trono» apuntan a la continuidad de la casa de David. «Primogénito» expresa preeminencia real en el lenguaje del pacto. «Fidelidad» y «misericordia» describen la constancia del Señor. «Para siempre» señala la permanencia de la promesa, que el canon desarrolla en relación con el Mesías."
+        ],
+        [
+          "Relación canónica",
+          "2 Samuel 7:8-16 presenta el pacto davídico. 1 Crónicas 17:7-14 lo reafirma. Isaías 9:6-7 y 11:1-10 anuncian un rey davídico justo. Jeremías 23:5-6 habla del Renuevo justo. Lucas 1:32-33 aplica la esperanza del trono de David a Jesús. Hechos 2:29-36 relaciona la promesa con la resurrección y exaltación de Cristo."
+        ],
+        [
+          "Cautelas interpretativas",
+          "El salmo no debe leerse como si cada rey davídico fuera impecable ni como si la promesa eliminara la disciplina por la desobediencia. Tampoco se debe ignorar la lamentación de los versículos finales. La esperanza mesiánica surge de la fidelidad de Dios en medio de una historia marcada por juicio y pérdida."
+        ],
+        [
+          "Síntesis exegética",
+          "Salmos 89:3-4 presenta el recuerdo del pacto davídico como fundamento de esperanza. La promesa se desarrolla en la historia bíblica y adquiere dimensión mesiánica en la expectativa del rey definitivo."
+        ],
+        [
+          "Aplicación contextual",
+          "La comunidad debe descansar en la fidelidad de Dios y no convertir las promesas del pacto en instrumentos para exaltar gobernantes humanos. La esperanza bíblica conduce a esperar el cumplimiento de Dios."
+        ],
+        [
+          "Conclusión",
+          "El recuerdo del pacto con David sostiene la esperanza porque descansa en la fidelidad de Jehová. El canon bíblico desarrolla esta promesa hacia el Mesías, sin borrar su contexto histórico original."
+        ]
+      ],
+      "biblicalReferences": [
+        "2 Samuel 7:8-16",
+        "1 Crónicas 17:7-14",
+        "Salmos 89:1-52",
+        "Isaías 9:6-7",
+        "Jeremías 23:5-6",
+        "Lucas 1:32-33",
+        "Hechos 2:29-36"
+      ],
+      "bibliography": [
+        "Goldingay, J. (2007). Psalms, Volume 2: Psalms 42–89. Baker Academic.",
+        "Mays, J. L. (1994). Psalms. Interpretation: A Bible Commentary for Teaching and Preaching. Westminster John Knox Press."
+      ]
+    },
+    "salmos 89:19-37": {
+      "title": "La elección del rey y la permanencia del pacto davídico",
+      "scope": "Salmos 89:19-37",
+      "testament": "Antiguo Testamento",
+      "genre": "Salmo real que celebra el pacto y lamenta su aparente contradicción histórica",
+      "sections": [
+        [
+          "Marco literario e histórico",
+          "Salmos 89:19-37 desarrolla la promesa davídica mediante una descripción de la elección del rey, su relación filial con Dios y la permanencia del pacto. El poema afirma la fidelidad divina y reconoce que la desobediencia de los descendientes puede recibir disciplina."
+        ],
+        [
+          "Contexto inmediato",
+          "Los versículos 1-18 celebran la grandeza y fidelidad de Jehová. Los versículos 19-37 presentan la elección y afirmación del rey davídico. Desde el versículo 38 el salmista expresa su desconcierto ante la humillación del monarca, tensión que debe conservarse al interpretar la promesa."
+        ],
+        [
+          "Exposición del pasaje",
+          "Dios declara haber escogido y fortalecido al rey, prometiendo una relación de pacto y una descendencia duradera. La disciplina por la desobediencia no significa que Dios actúe con infidelidad; el texto sostiene a la vez la seriedad del pecado y la firmeza del compromiso divino."
+        ],
+        [
+          "Términos y expresiones clave",
+          "«Pacto» expresa el compromiso establecido por Dios. «Descendencia» y «trono» apuntan a la continuidad de la casa de David. «Primogénito» expresa preeminencia real en el lenguaje del pacto. «Fidelidad» y «misericordia» describen la constancia del Señor. «Para siempre» señala la permanencia de la promesa, que el canon desarrolla en relación con el Mesías."
+        ],
+        [
+          "Relación canónica",
+          "2 Samuel 7:8-16 presenta el pacto davídico. 1 Crónicas 17:7-14 lo reafirma. Isaías 9:6-7 y 11:1-10 anuncian un rey davídico justo. Jeremías 23:5-6 habla del Renuevo justo. Lucas 1:32-33 aplica la esperanza del trono de David a Jesús. Hechos 2:29-36 relaciona la promesa con la resurrección y exaltación de Cristo."
+        ],
+        [
+          "Cautelas interpretativas",
+          "El salmo no debe leerse como si cada rey davídico fuera impecable ni como si la promesa eliminara la disciplina por la desobediencia. Tampoco se debe ignorar la lamentación de los versículos finales. La esperanza mesiánica surge de la fidelidad de Dios en medio de una historia marcada por juicio y pérdida."
+        ],
+        [
+          "Síntesis exegética",
+          "Salmos 89:19-37 afirma que Jehová estableció su pacto con David y que la desobediencia de sus descendientes puede recibir corrección. El salmo no oculta la tensión entre la permanencia de la promesa y la crisis posterior del reino."
+        ],
+        [
+          "Aplicación contextual",
+          "La Iglesia debe confiar en la fidelidad de Dios sin negar la realidad del sufrimiento ni las consecuencias del pecado. Las promesas bíblicas se interpretan en su desarrollo canónico y encuentran su cumplimiento mesiánico en Cristo, no en la exaltación de líderes humanos."
+        ],
+        [
+          "Conclusión",
+          "El pacto davídico sostiene la esperanza porque descansa en la fidelidad del Señor. La historia de los reyes y la lamentación del salmo dirigen la mirada hacia el Rey definitivo que Dios ha prometido."
+        ]
+      ],
+      "biblicalReferences": [
+        "2 Samuel 7:8-16",
+        "1 Crónicas 17:7-14",
+        "Salmos 89:1-52",
+        "Isaías 9:6-7",
+        "Jeremías 23:5-6",
+        "Lucas 1:32-33",
+        "Hechos 2:29-36"
+      ],
+      "bibliography": [
+        "Goldingay, J. (2007). Psalms, Volume 2: Psalms 42–89. Baker Academic.",
+        "Mays, J. L. (1994). Psalms. Interpretation: A Bible Commentary for Teaching and Preaching. Westminster John Knox Press."
       ]
     }
   }
