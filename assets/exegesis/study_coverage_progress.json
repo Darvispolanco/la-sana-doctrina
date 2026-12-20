@@ -26,8 +26,8 @@
     },
     "108": {
       "status": "content_added_pending_ci_inventory",
-      "newCommentaries": 9,
-      "coverage": "Prueba automatizada añadida para nueve ámbitos exegéticos nuevos; pendiente de informe integral de CI."
+      "newCommentaries": 11,
+      "coverage": "Nueve ámbitos principales más comentarios independientes para Salmos 1, 23 y 42; pruebas automatizadas añadidas y auditoría integral pendiente de CI."
     }
   },
   "nextStudy": 109
