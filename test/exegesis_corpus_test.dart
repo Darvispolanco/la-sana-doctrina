@@ -1018,7 +1018,8 @@ void main() {
     final addendum = jsonDecode(source) as Map<String, dynamic>;
     final commentaries = addendum['commentaries'] as Map<String, dynamic>;
     expect(commentaries.keys, containsAll(<String>[
-      'salmos 89:3-4,19-37',
+      'salmos 89:3-4',
+      'salmos 89:19-37',
       '2 samuel 5:1-12',
       '2 samuel 6:1-19',
       '2 reyes 24:10-17',
