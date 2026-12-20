@@ -580,8 +580,8 @@
       "bibliography": "Hebreos 9:1–15 contrasta el acceso restringido del culto antiguo con la entrada definitiva de Cristo mediante su propia sangre. Su muerte obtiene redención eterna y fundamenta la mediación del nuevo pacto."
     },
     "salmos 1:1-6; salmos 23:1-6; salmos 42:1-11": {
-      "title": "El justo, el pastor y la sed de Dios en la poesía del Salterio",
-      "scope": "Salmos 1:1-6; Salmos 23:1-6; Salmos 42:1-11",
+      "title": "El justo que se deleita en la instrucción de Jehová",
+      "scope": "Salmos 1:1-6",
       "testament": "Antiguo Testamento",
       "genre": "Poesía hebrea: salmo sapiencial, himno de confianza y lamento",
       "sections": [
@@ -623,9 +623,10 @@
         ]
       ],
       "biblicalReferences": [
-        "Salmos 1:1-6; Salmos 23:1-6; Salmos 42:1-11",
-        "2 Timoteo 3:16-17",
-        "Hechos 17:11"
+        "Salmos 1:1-6",
+        "Salmos 23:1-6",
+        "Salmos 42:1-11",
+        "Salmos 43:1-5"
       ],
       "bibliography": [
         "Goldingay, J. (2006). Psalms, Volume 1: Psalms 1–41. Baker Academic.",
@@ -1058,6 +1059,116 @@
         "Job 1:1-42:17",
         "2 Timoteo 3:16-17",
         "Hechos 17:11"
+      ],
+      "bibliography": [
+        "Goldingay, J. (2006). Psalms, Volume 1: Psalms 1–41. Baker Academic.",
+        "Wenham, G. J. (1994). Genesis 16–50. Word Biblical Commentary. Word Books.",
+        "Longman III, T. (2012). Job. Baker Commentary on the Old Testament Wisdom and Psalms. Baker Academic."
+      ]
+    },
+    "salmos 23:1-6": {
+      "title": "Jehová, el pastor que guía y sostiene a su pueblo",
+      "scope": "Salmos 23:1-6",
+      "testament": "Antiguo Testamento",
+      "genre": "Poesía hebrea: salmo sapiencial, himno de confianza y lamento",
+      "sections": [
+        [
+          "Marco literario e histórico",
+          "Salmo 23 es un poema de confianza que utiliza la imagen del pastor y, en su segunda parte, la del anfitrión. El salmista confiesa la seguridad que encuentra en Jehová y expresa una relación de cuidado que permanece aun cuando el camino atraviesa peligro."
+        ],
+        [
+          "Contexto anterior",
+          "El Salterio reúne himnos, lamentos, acciones de gracias y poemas sapienciales. Salmo 22 expresa sufrimiento y clamor; Salmo 23 presenta confianza en el cuidado de Jehová; Salmo 24 celebra su soberanía como Rey de gloria. Esta ubicación invita a leer confianza y adoración dentro de la vida real."
+        ],
+        [
+          "Voz y destinatarios",
+          "La voz es la de un adorador que habla de Jehová en tercera persona y luego se dirige a Él directamente. El poema ofrece lenguaje de confianza para la comunidad que reconoce a Dios como guía, proveedor y protector, sin convertir la experiencia individual en fórmula mecánica."
+        ],
+        [
+          "Exposición del pasaje",
+          "Los versículos 1–3 describen provisión, descanso, restauración y dirección por sendas de justicia. El versículo 4 reconoce el paso por un valle oscuro, pero afirma la presencia de Jehová. Los versículos 5–6 cambian la imagen hacia una mesa preparada, la unción y la morada en la casa de Jehová."
+        ],
+        [
+          "Términos y expresiones clave",
+          "Pastor comunica guía, alimento, protección y responsabilidad. Nada me faltará expresa confianza en el cuidado de Dios, no una promesa de riqueza ilimitada. Vara y cayado representan protección y dirección. Misericordia y bien describen la fidelidad que acompaña al adorador."
+        ],
+        [
+          "Contexto posterior",
+          "La imagen de Dios como pastor reaparece en los profetas y en la enseñanza de Jesús. Ezequiel 34 denuncia a los pastores infieles y promete el cuidado de Dios. Juan 10 presenta a Jesús como el buen pastor que conoce a sus ovejas y entrega su vida por ellas."
+        ],
+        [
+          "Alcance doctrinal y cautelas",
+          "El poema no promete que el creyente nunca atravesará enfermedad, pérdida o peligro. El valle está presente dentro del propio salmo. La confianza consiste en la presencia y fidelidad de Jehová en medio de las circunstancias, no en la ausencia de toda adversidad."
+        ],
+        [
+          "Síntesis exegética",
+          "Salmo 23 confiesa que Jehová sostiene la vida, dirige por caminos justos y acompaña incluso en el peligro. Las imágenes del pastor y del anfitrión expresan provisión, protección, comunión y esperanza duradera."
+        ],
+        [
+          "Conclusión y aplicación contextual",
+          "El salmo enseña a confiar en la guía de Dios y a caminar con integridad. La comunidad puede utilizarlo para consolar sin prometer una vida sin problemas, recordando que la presencia de Jehová sostiene al creyente aun en los valles oscuros."
+        ]
+      ],
+      "biblicalReferences": [
+        "Salmos 1:1-6",
+        "Salmos 23:1-6",
+        "Salmos 42:1-11",
+        "Salmos 43:1-5"
+      ],
+      "bibliography": [
+        "Goldingay, J. (2006). Psalms, Volume 1: Psalms 1–41. Baker Academic.",
+        "Wenham, G. J. (1994). Genesis 16–50. Word Biblical Commentary. Word Books.",
+        "Longman III, T. (2012). Job. Baker Commentary on the Old Testament Wisdom and Psalms. Baker Academic."
+      ]
+    },
+    "salmos 42:1-11": {
+      "title": "El anhelo de Dios en medio del lamento",
+      "scope": "Salmos 42:1-11",
+      "testament": "Antiguo Testamento",
+      "genre": "Poesía hebrea: salmo sapiencial, himno de confianza y lamento",
+      "sections": [
+        [
+          "Marco literario e histórico",
+          "Salmo 42 es un lamento individual que expresa sed de Dios, memoria de la adoración y aflicción. Pertenece a los salmos de los hijos de Coré y abre el segundo libro del Salterio. Su estribillo repetido organiza el poema y muestra un diálogo interior entre angustia y esperanza."
+        ],
+        [
+          "Contexto anterior",
+          "El primer libro del Salterio concluye con una doxología en Salmo 41. Salmo 42 inicia una nueva colección y presenta a un adorador separado de la asamblea. La memoria de la presencia de Dios y de la celebración comunitaria intensifica el dolor de la distancia."
+        ],
+        [
+          "Voz y destinatarios",
+          "El salmista habla desde una experiencia de aflicción y se dirige a su propia alma mediante preguntas y exhortaciones. También se dirige a Dios y recuerda las burlas de quienes preguntan dónde está su Dios. El poema ofrece lenguaje de oración a creyentes que atraviesan tristeza."
+        ],
+        [
+          "Exposición del pasaje",
+          "La comparación con el ciervo que busca corrientes de agua expresa el deseo profundo de Dios. Las lágrimas y las burlas muestran la intensidad del sufrimiento. El recuerdo de las procesiones y cantos comunitarios contrasta con la situación presente. El estribillo invita a esperar todavía en Dios."
+        ],
+        [
+          "Términos y expresiones clave",
+          "Sed representa anhelo espiritual. Alma designa la vida interior del salmista. Abismo y olas expresan la sensación de estar sobrepasado por la aflicción. Esperar en Dios no es negar la tristeza, sino orientar la esperanza hacia el Dios que sigue siendo salvación."
+        ],
+        [
+          "Contexto posterior",
+          "Salmo 43 continúa el lamento, pide vindicación y repite el mismo estribillo de esperanza. Por esa relación literaria, ambos poemas suelen leerse como una unidad. El movimiento no elimina de inmediato la aflicción, pero sostiene la confianza en medio de ella."
+        ],
+        [
+          "Alcance doctrinal y cautelas",
+          "El salmo no condena la tristeza ni enseña que la fe exige ocultarla. Tampoco convierte la experiencia emocional en medida absoluta de la presencia de Dios. El poeta recuerda la fidelidad divina y habla con honestidad desde una situación de dolor."
+        ],
+        [
+          "Síntesis exegética",
+          "Salmo 42 muestra a un creyente que anhela a Dios, recuerda la adoración y lucha con la tristeza, pero vuelve a exhortarse a esperar en Jehová. La oración bíblica permite expresar dolor y mantener esperanza al mismo tiempo."
+        ],
+        [
+          "Conclusión y aplicación contextual",
+          "La comunidad debe acompañar a quien sufre sin reprocharle automáticamente su tristeza. El salmo ofrece palabras para orar cuando la presencia de Dios parece distante y enseña a sostener la esperanza mediante la memoria de su fidelidad."
+        ]
+      ],
+      "biblicalReferences": [
+        "Salmos 1:1-6",
+        "Salmos 23:1-6",
+        "Salmos 42:1-11",
+        "Salmos 43:1-5"
       ],
       "bibliography": [
         "Goldingay, J. (2006). Psalms, Volume 1: Psalms 1–41. Baker Academic.",
