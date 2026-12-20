@@ -273,8 +273,28 @@ List<String> expandChainedBibleReferences(
         'La referencia contiene un tramo vacío después del punto y coma.',
       );
     }
-    if (!RegExp(r'^\d').hasMatch(part)) {
+    // Un número inicial también puede identificar un libro bíblico numerado.
+    // No debe confundirse «2 Timoteo 3:5» con un capítulo abreviado de Hechos.
+    final explicitBookReference = RegExp(
+      r'^(?:[1-3]\s+)?(?:Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|'
+      r'1\s*Samuel|2\s*Samuel|1\s*Reyes|2\s*Reyes|1\s*Crónicas|2\s*Crónicas|'
+      r'Esdras|Nehemías|Ester|Job|Salmos?|Proverbios|Eclesiastés|Cantar de los Cantares|'
+      r'Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|Miqueas|'
+      r'Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|'
+      r'Romanos|1\s*Corintios|2\s*Corintios|Gálatas|Efesios|Filipenses|Colosenses|'
+      r'1\s*Tesalonicenses|2\s*Tesalonicenses|1\s*Timoteo|2\s*Timoteo|Tito|'
+      r'Filemón|Hebreos|Santiago|1\s*Pedro|2\s*Pedro|1\s*Juan|2\s*Juan|'
+      r'3\s*Juan|Judas|Apocalipsis)\s+\d{1,3}(?::|$)',
+      caseSensitive: false,
+    ).hasMatch(part);
+    if (explicitBookReference || !RegExp(r'^\d').hasMatch(part)) {
       expanded.add(part);
+      final explicitLocation = RegExp(
+        r'^(?:[1-3]\s+)?[A-Za-zÁÉÍÓÚÜÑ][A-Za-zÁÉÍÓÚÜÑ\s]*?\s+(\d{1,3}):',
+      ).firstMatch(part);
+      if (explicitLocation != null) {
+        currentChapter = int.tryParse(explicitLocation.group(1)!);
+      }
       continue;
     }
     if (part.contains(':')) {

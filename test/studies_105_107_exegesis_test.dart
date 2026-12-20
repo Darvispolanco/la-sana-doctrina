@@ -9,6 +9,21 @@ import '../lib/study_data.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  test('las referencias encadenadas distinguen libros numerados de capítulos', () {
+    expect(
+      expandChainedBibleReferences('Hechos 2:2; 2 Timoteo 3:5'),
+      <String>['Hechos 2:2', '2 Timoteo 3:5'],
+    );
+    expect(
+      expandChainedBibleReferences('Juan 1:1-14; 14:26; 15:26'),
+      <String>['Juan 1:1-14', 'Juan 14:26', 'Juan 15:26'],
+    );
+    expect(
+      expandChainedBibleReferences('2 Reyes 17:7-23; 25:1-21'),
+      <String>['2 Reyes 17:7-23', '2 Reyes 25:1-21'],
+    );
+  });
+
   test('los estudios 105 a 107 conservan referencias completas y resolubles', () async {
     final baseText = await rootBundle.loadString('assets/exegesis/passage_commentaries.json');
     final base = jsonDecode(baseText) as Map<String, dynamic>;
