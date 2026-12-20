@@ -3,8 +3,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import '../lib/main.dart';
-import '../lib/study_data.dart';
+import 'package:la_sana_doctrina/main.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -30,7 +29,7 @@ void main() {
     final repairsText = await rootBundle.loadString('assets/exegesis/corpus_quality_repairs.json');
     final repairs = jsonDecode(repairsText) as Map<String, dynamic>;
     final commentaries = Map<String, dynamic>.from(base['commentaries'] as Map)
-      ..addAll(repairs['commentaries'] as Map);
+      ..addAll(Map<String, dynamic>.from(repairs['commentaries'] as Map));
 
     final required = <String>[
       'deuteronomio 18:15-22',
