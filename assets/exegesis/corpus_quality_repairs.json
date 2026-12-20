@@ -337,7 +337,7 @@
     },
     "oseas 1:1-3:5": {
       "title": "El matrimonio profético de Oseas y la infidelidad del pacto",
-      "scope": "Oseas 1:1–3:5",
+      "scope": "Oseas 1:1-3:5",
       "testament": "Antiguo Testamento",
       "genre": "Relato profético simbólico y oráculos de juicio y restauración",
       "sections": [
@@ -485,7 +485,7 @@
     },
     "exodo 12:1-14:31": {
       "title": "La Pascua y el éxodo: liberación, juicio y memoria del pacto",
-      "scope": "Éxodo 12:1–14:31",
+      "scope": "Éxodo 12:1-14:31",
       "testament": "Antiguo Testamento",
       "genre": "Relato fundacional de liberación y celebración pascual",
       "sections": [
@@ -530,54 +530,6 @@
         "Texto inmediato y pasajes paralelos indicados en el comentario."
       ],
       "bibliography": "Éxodo 12–14 presenta la liberación de Israel como obra de Jehová, recordada mediante la Pascua y confirmada en el paso por el mar. El juicio sobre Egipto y la salvación del pueblo manifiestan la fidelidad divina y establecen una memoria comunitaria."
-    },
-    "levitico 16:1-34": {
-      "title": "El día de la expiación y la purificación del santuario",
-      "scope": "Levítico 16:1-34",
-      "testament": "Antiguo Testamento",
-      "genre": "Legislación sacerdotal sobre expiación y purificación",
-      "sections": [
-        [
-          "Marco literario e histórico",
-          "Levítico 16 describe el rito anual del día de la expiación y se ubica en el centro de las instrucciones sobre santidad, sacrificio y pureza. El capítulo comienza recordando la muerte de los hijos de Aarón y establece que el acceso al lugar santísimo no podía realizarse de cualquier manera. El rito responde a la necesidad de purificar el santuario y al pueblo de sus impurezas y transgresiones."
-        ],
-        [
-          "Contexto anterior",
-          "La lectura debe comenzar por la unidad literaria que precede al pasaje. Levítico 16 describe el rito anual del día de la expiación y se ubica en el centro de las instrucciones sobre santidad, sacrificio y pureza. El capítulo comienza recordando la muerte de los hijos de Aarón y establece que el acceso al lugar santísimo no podía realizarse de cualquier manera. El rito responde a la necesidad de purificar el santuario y al pueblo de sus impurezas y transgresiones. Este marco impide aislar una frase y convertirla en una regla ajena al argumento del libro."
-        ],
-        [
-          "Voz y destinatarios",
-          "La voz y los destinatarios se identifican por las marcas narrativas y discursivas del texto. Levítico 10 relata la muerte de Nadab y Abiú después de ofrecer fuego extraño, y Levítico 11–15 desarrolla normas de pureza. Levítico 16 retoma el peligro de acercarse indebidamente a la presencia divina y prescribe una mediación sacerdotal ordenada. El contexto muestra que la santidad de Dios y la condición del pueblo requieren expiación y purificación. No se debe atribuir al autor una intención que el pasaje no sustente ni trasladar sin mediación las circunstancias originales a otra época."
-        ],
-        [
-          "Exposición del pasaje",
-          "Levítico 10 relata la muerte de Nadab y Abiú después de ofrecer fuego extraño, y Levítico 11–15 desarrolla normas de pureza. Levítico 16 retoma el peligro de acercarse indebidamente a la presencia divina y prescribe una mediación sacerdotal ordenada. El contexto muestra que la santidad de Dios y la condición del pueblo requieren expiación y purificación."
-        ],
-        [
-          "Términos y expresiones clave",
-          "Jehová comunica las instrucciones a Moisés para que sean transmitidas a Aarón y a la comunidad. Aarón actúa como sumo sacerdote en representación del pueblo. La ceremonia posee un alcance comunitario y anual; no es una práctica privada ni una decisión ritual improvisada por el sacerdote."
-        ],
-        [
-          "Contexto posterior",
-          "El rito incluye baño y vestiduras especiales, sacrificios por el sacerdote y por el pueblo, y la entrada controlada al lugar santísimo con sangre. Un macho cabrío es sacrificado y otro es enviado al desierto después de que se confiesan sobre él las iniquidades de Israel. El conjunto expresa purificación del santuario, expiación y eliminación simbólica de la culpa."
-        ],
-        [
-          "Alcance doctrinal y cautelas",
-          "«Expiación» comunica la acción ritual mediante la cual se trata el pecado y se restaura la relación cultual. «Propiciatorio» identifica la cubierta del arca asociada con la presencia de Dios. «Azazel» aparece en relación con el macho cabrío enviado al desierto; su interpretación exacta es discutida y no debe afirmarse más de lo que permite el texto."
-        ],
-        [
-          "Síntesis exegética",
-          "Levítico 17 continúa con normas sobre la sangre y la vida, y Levítico 23 vuelve a mencionar el día de la expiación dentro del calendario sagrado. Hebreos 9–10 relee el sistema sacerdotal y sacrificial a la luz de la obra de Cristo, destacando su carácter definitivo."
-        ],
-        [
-          "Conclusión y aplicación contextual",
-          "El capítulo enseña la gravedad del pecado, la santidad de Dios y la necesidad de mediación y purificación. Hebreos utiliza este marco para explicar la superioridad del sacrificio de Cristo. La lectura cristiana no debe confundir el rito levítico con la obra de Jesús ni presentar cada elemento como equivalencia alegórica automática."
-        ]
-      ],
-      "biblicalReferences": [
-        "Texto inmediato y pasajes paralelos indicados en el comentario."
-      ],
-      "bibliography": "Levítico 16 establece un rito anual por el cual el sumo sacerdote representa al pueblo y se realiza la purificación del santuario. El capítulo prepara el contraste posterior entre los sacrificios repetidos y la obra definitiva de Cristo."
     },
     "hebreos 9:1-15": {
       "title": "El santuario, la sangre y la mediación del nuevo pacto",
