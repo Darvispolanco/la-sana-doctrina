@@ -25,24 +25,37 @@
       "unresolved": 0
     },
     "108": {
-      "status": "pending_ci_after_scope_repair",
+      "status": "complete",
       "newCommentaries": 12,
-      "coverage": "Se incorporó Salmos 1:1-6 al corpus de reparaciones para resolver el único fallo de test detectado en CI anterior. Pendiente confirmar la ejecución integral."
+      "coverage": "Las pruebas del Estudio 108 y la auditoría integral del workflow #1657 pasaron tras incorporar Salmos 1:1-6."
     },
     "109": {
-      "status": "pending_ci_and_patch",
+      "status": "complete",
       "sections": 10,
       "normalizedReferenceGroups": 35,
       "covered": 35,
       "unresolved": 0,
-      "coverage": "Las 35 referencias principales enumeradas en test/study_109_exegesis_test.dart resuelven comentarios curados en el corpus integrado. La prueba específica del Estudio 109 pasó en CI anterior; queda pendiente confirmar la ejecución integral posterior a la reparación del Estudio 108 y la publicación Shorebird."
+      "coverage": "Las pruebas específicas y la auditoría integral del workflow #1657 pasaron; las 35 referencias principales resuelven ámbitos curatoriales."
     },
     "110": {
-      "status": "references_normalized_pending_audit",
+      "status": "pending_audit",
       "sections": 10,
-      "coverage": "Pendiente de inventario y resolución exegética integral."
+      "coverage": "Referencias normalizadas; pendiente inventario de ámbitos, detección de huecos y validación completa."
     }
   },
-  "nextStudy": 109,
-  "lastBlocker": "CI run 50576105668 failed only at test/study_108_exegesis_test.dart because Salmos 1:1-6 had no matching curated scope; repair committed as b1e6619845aa517980706476703622bbc6f1bc97."
+  "nextStudy": 110,
+  "lastBlocker": "CI run 50576105668 failed only at test/study_108_exegesis_test.dart because Salmos 1:1-6 had no matching curated scope; repair committed as b1e6619845aa517980706476703622bbc6f1bc97.",
+  "lastVerifiedWorkflow": {
+    "run": 50681378550,
+    "runNumber": 1657,
+    "head": "5f50696c8f12a517e6a68577cd5635648ff6cec5",
+    "conclusion": "success",
+    "contentQuality": "passed",
+    "bibleReferences": "passed",
+    "exegesisCoverage": "passed",
+    "catalog": "passed",
+    "analysis": "passed",
+    "tests": "passed",
+    "shorebirdPatch": "successful"
+  }
 }
