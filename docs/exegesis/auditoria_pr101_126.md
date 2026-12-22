@@ -10,3 +10,10 @@ La rama declara 0.1.0+1 y el workflow utiliza 0.1.0+655 como base predeterminada
 
 ## Estado
 Auditoría documental; no se han integrado cambios de código de estos dos PR ni publicado un parche nuevo por esta revisión.
+
+## Comparación funcional adicional del PR 126
+- `lib/content_updates_tile.dart` es idéntico byte a byte en ambas ramas.
+- `lib/content_update_service.dart` de integración contiene el método adicional `loadTextLatest`; no reemplazarlo por la versión anterior.
+- El script de publicación de integración tiene 56 246 caracteres frente a 9 460 del PR 126. Revisar las diferencias antes de trasladar funciones; no sustituirlo íntegramente.
+- El PR 126 incluye `_downloadLatestApk` y `_installApp`, ligados al canal nativo de Android. La rama actual utiliza `_shareApp`. No portar el canal nativo mediante un parche Dart.
+- La integración tiene normalización de referencias bíblicas y categorías del diccionario que no deben perderse al incorporar cambios anteriores.
