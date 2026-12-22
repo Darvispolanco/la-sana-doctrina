@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22",
+  "repository": "Darvispolanco/la-sana-doctrina",
+  "branch": "fix/comentarios-exegesis-contextual",
+  "pullRequest": 133,
+  "method": "Cobertura por referencias bíblicas normalizadas y ámbitos exegéticos; no se cuenta el número bruto de comentarios.",
+  "studies": {
+    "105": {
+      "status": "complete",
+      "uniqueReferences": 39,
+      "covered": 39,
+      "unresolved": 0
+    },
+    "106": {
+      "status": "complete",
+      "uniqueReferences": 41,
+      "covered": 41,
+      "unresolved": 0
+    },
+    "107": {
+      "status": "complete",
+      "uniqueReferences": 40,
+      "covered": 40,
+      "unresolved": 0
+    },
+    "108": {
+      "status": "complete",
+      "newCommentaries": 12,
+      "coverage": "Las pruebas del Estudio 108 y la auditoría integral del workflow #1657 pasaron tras incorporar Salmos 1:1-6."
+    },
+    "109": {
+      "status": "complete",
+      "sections": 10,
+      "normalizedReferenceGroups": 35,
+      "covered": 35,
+      "unresolved": 0,
+      "coverage": "Las pruebas específicas y la auditoría integral del workflow #1657 pasaron; las 35 referencias principales resuelven ámbitos curatoriales."
+    },
+    "110": {
+      "status": "pending_exegesis",
+      "sections": 10,
+      "uniqueReferenceGroups": 33,
+      "coveredByExistingCuratedScopes": 29,
+      "missingIndependentScopes": [
+        "Deuteronomio 31:24-26",
+        "Nehemías 8:1-8",
+        "Salmo 119:89"
+      ],
+      "requiresNormalization": [
+        "Judas 3"
+      ],
+      "coverage": "Auditoría de referencias realizada sobre el contenido vigente de lib/study_data.dart y los 1.091 ámbitos del corpus principal y corpus_quality_repairs.json. No se añadieron comentarios ni se declaró completado; faltan tres ámbitos independientes y normalizar Judas 3 como referencia de capítulo único.",
+      "blocker": "La ejecución CI #1662 corresponde al commit anterior y sigue en curso; no hay todavía un commit exegético ni evidencia de parche para el Estudio 110."
+    }
+  },
+  "nextStudy": 110,
+  "lastBlocker": "Estudio 110 auditado: 29/33 referencias cubiertas por ámbitos existentes; faltan Deuteronomio 31:24-26, Nehemías 8:1-8 y Salmo 119:89; Judas 3 requiere normalización. No marcar terminado hasta añadir los ámbitos, validar el catálogo y confirmar parche.",
+  "lastVerifiedWorkflow": {
+    "run": 50681378550,
+    "runNumber": 1657,
+    "head": "5f50696c8f12a517e6a68577cd5635648ff6cec5",
+    "conclusion": "success",
+    "contentQuality": "passed",
+    "bibleReferences": "passed",
+    "exegesisCoverage": "passed",
+    "catalog": "passed",
+    "analysis": "passed",
+    "tests": "passed",
+    "shorebirdPatch": "successful"
+  }
+}
