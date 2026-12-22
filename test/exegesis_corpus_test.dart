@@ -32,4 +32,25 @@ void main() {
       expect(commentary['bibliography'], isNotEmpty, reason: entry.key);
     }
   });
+  test('los segmentos complementarios de exégesis están completos y documentados', () async {
+    final segments = <String, int>{
+      'assets/exegesis/branch_unique_merged_01.json': 313,
+      'assets/exegesis/branch_unique_merged_02.json': 210,
+      'assets/exegesis/supplemental_commentaries.json': 263,
+    };
+    for (final entry in segments.entries) {
+      final source = await rootBundle.loadString(entry.key);
+      final payload = jsonDecode(source) as Map<String, dynamic>;
+      final commentaries = payload['commentaries'] as Map<String, dynamic>;
+      expect(commentaries, hasLength(entry.value), reason: entry.key);
+      for (final commentaryEntry in commentaries.entries) {
+        final commentary = commentaryEntry.value as Map<String, dynamic>;
+        expect(commentary['sections'], hasLength(9), reason: commentaryEntry.key);
+        expect(commentary['biblicalReferences'], isNotEmpty, reason: commentaryEntry.key);
+        expect(commentary['bibliography'], isA<List<dynamic>>(), reason: commentaryEntry.key);
+        expect(commentary['bibliography'], isNotEmpty, reason: commentaryEntry.key);
+      }
+    }
+  });
+
 }
