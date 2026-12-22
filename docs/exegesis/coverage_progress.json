@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-22",
   "repository": "Darvispolanco/la-sana-doctrina",
-  "branch": "fix/comentarios-exegesis-contextual",
-  "pullRequest": 133,
+  "branch": "main",
+  "pullRequest": 137,
   "method": "Cobertura por referencias bíblicas normalizadas y ámbitos exegéticos; no se cuenta el número bruto de comentarios.",
   "studies": {
     "105": {
@@ -50,23 +50,31 @@
       "requiresNormalization": [
         "Judas 3"
       ],
-      "coverage": "Auditoría de referencias realizada sobre el contenido vigente de lib/study_data.dart y los 1.091 ámbitos del corpus principal y corpus_quality_repairs.json. No se añadieron comentarios ni se declaró completado; faltan tres ámbitos independientes y normalizar Judas 3 como referencia de capítulo único.",
-      "blocker": "La ejecución CI #1662 corresponde al commit anterior y sigue en curso; no hay todavía un commit exegético ni evidencia de parche para el Estudio 110."
+      "coverage": "Comprobación puntual tras integrar el corpus de 1,328 claves únicas: siguen faltando los ámbitos independientes Deuteronomio 31:24-26, Nehemías 8:1-8 y Salmos 119:89. Existe una clave Judas 3, pero requiere normalización en el parser antes de considerarla resuelta. No se marca completo.",
+      "blocker": "La integración general se fusionó en main mediante PR #137, pero el Estudio 110 sigue pendiente de los tres ámbitos exegéticos y de normalizar Judas 3. La ejecución CI #1670 pasó análisis, pruebas, referencias bíblicas y catálogo; no ejecutó una auditoría específica de cobertura ni publicó un parche."
     }
   },
   "nextStudy": 110,
-  "lastBlocker": "Estudio 110 auditado: 29/33 referencias cubiertas por ámbitos existentes; faltan Deuteronomio 31:24-26, Nehemías 8:1-8 y Salmo 119:89; Judas 3 requiere normalización. No marcar terminado hasta añadir los ámbitos, validar el catálogo y confirmar parche.",
+  "lastBlocker": "Estudio 110 sigue pendiente: faltan Deuteronomio 31:24-26, Nehemías 8:1-8 y Salmos 119:89 como ámbitos independientes; Judas 3 requiere normalización. No marcar terminado hasta completar esos ámbitos y ejecutar la auditoría específica.",
   "lastVerifiedWorkflow": {
-    "run": 50681378550,
-    "runNumber": 1657,
-    "head": "5f50696c8f12a517e6a68577cd5635648ff6cec5",
+    "run": 51190711293,
+    "runNumber": 1670,
+    "head": "03641fb2100cbc61ae67199f752ce5e2e6962436",
+    "mergeCommit": "3eace35bbc4b6149fd4e56fa44215f6d421a1b6c",
     "conclusion": "success",
-    "contentQuality": "passed",
+    "contentQuality": "not_run_separately",
     "bibleReferences": "passed",
-    "exegesisCoverage": "passed",
+    "exegesisCoverage": "not_run_separately",
     "catalog": "passed",
     "analysis": "passed",
     "tests": "passed",
-    "shorebirdPatch": "successful"
+    "shorebirdPatch": "skipped"
+  },
+  "consolidation": {
+    "pullRequest": 137,
+    "mergeCommit": "3eace35bbc4b6149fd4e56fa44215f6d421a1b6c",
+    "uniqueCommentaryKeys": 1328,
+    "apkBuilt": false,
+    "shorebirdPatchPublished": false
   }
 }
