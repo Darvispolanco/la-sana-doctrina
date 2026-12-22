@@ -479,273 +479,275 @@ Comprender la naturaleza divina exige reverencia, humildad y estudio cuidadoso. 
 
 
 Study(
-number: '03',
-title: 'La doctrina de la Trinidad',
-subtitle: 'Un solo Dios: Padre, Hijo y Espíritu Santo.',
-introduction: '''
-La doctrina de la Trinidad es una de las enseñanzas fundamentales de la fe cristiana histórica. Afirma que existe un solo Dios y que el Padre, el Hijo y el Espíritu Santo son tres personas realmente distintas que comparten plenamente la única naturaleza divina.
-
-Esta enseñanza no significa que existan tres dioses, ni que Dios sea una sola persona que adopta tres formas o manifestaciones diferentes. Tampoco enseña que cada persona sea una parte de Dios. La doctrina trinitaria busca expresar fielmente el conjunto del testimonio bíblico.
-
-Para comprenderla es necesario estudiar diferentes afirmaciones de las Escrituras: Dios es uno; el Padre es Dios; el Hijo es Dios; el Espíritu Santo es Dios; y el Padre, el Hijo y el Espíritu Santo se distinguen personalmente.
-
-Ninguna de estas afirmaciones debe eliminarse para favorecer las demás. La unidad divina no debe utilizarse para negar las distinciones personales, y las distinciones personales no deben utilizarse para enseñar la existencia de tres dioses.
-
-En este estudio examinaremos las bases bíblicas de la doctrina, su significado, sus límites y las principales confusiones que aparecen cuando se intenta explicarla.
-''',
-sections: [
-StudySection(
-title: '1. ¿Qué significa la palabra Trinidad?',
-content: '''
-La palabra Trinidad se utiliza para expresar una enseñanza que se encuentra fundamentada en el conjunto de las Escrituras: existe un solo Dios en tres personas distintas, el Padre, el Hijo y el Espíritu Santo.
-
-Es importante reconocer que la palabra Trinidad no aparece literalmente en la Biblia. Sin embargo, la ausencia de una palabra no significa necesariamente la ausencia de la enseñanza que esa palabra resume.
-
-Por ejemplo, el término monoteísmo tampoco aparece como una expresión literal en los textos bíblicos, pero describe correctamente la enseñanza de que existe un solo Dios.
-
-La palabra Trinidad funciona como una expresión teológica que permite resumir varias verdades bíblicas que deben estudiarse conjuntamente.
-
-Cuando hablamos de Trinidad afirmamos tres cosas fundamentales:
-
-Primero, existe un solo Dios, no tres dioses.
-
-Segundo, el Padre, el Hijo y el Espíritu Santo son personas distintas y no simplemente tres nombres de una misma persona.
-
-Tercero, cada una de estas personas posee plenamente la naturaleza divina. Ninguna es una criatura ni una parte incompleta de Dios.
-
-La doctrina no pretende explicar exhaustivamente cómo es posible la existencia divina. Su propósito es expresar de manera ordenada lo que las Escrituras revelan.
-
-Por eso, no debemos utilizar la palabra Trinidad como sustituto del estudio bíblico. Cada afirmación debe examinarse mediante los pasajes que la sustentan.
-''',
-references: 'Deuteronomio 6:4; Mateo 3:16-17; Mateo 28:19; Juan 1:1; Hechos 5:3-4; 2 Corintios 13:14.',
-),
-StudySection(
-title: '2. La Trinidad no enseña tres dioses',
-content: '''
-Una de las confusiones más frecuentes consiste en pensar que los cristianos trinitarios creen en tres dioses. Esta interpretación no representa correctamente la doctrina.
-
-La Biblia declara claramente que Dios es uno. Deuteronomio 6:4 contiene una de las confesiones fundamentales de Israel: Jehová nuestro Dios, Jehová uno es.
-
-Isaías 45:5 presenta al Señor declarando que no existe otro Dios fuera de Él. El contexto combate la idolatría y proclama la exclusividad del Dios verdadero.
-
-Primera a los Corintios 8:4 también afirma que no hay más que un Dios.
-
-Por tanto, la doctrina trinitaria no puede comenzar con la afirmación de tres dioses independientes. Eso contradice el monoteísmo bíblico.
-
-La diferencia está en comprender que la unidad divina no significa que el Padre, el Hijo y el Espíritu Santo sean una misma persona.
-
-La fe trinitaria sostiene que existe una sola naturaleza divina compartida plenamente por las tres personas.
-
-No hablamos de tres seres divinos separados que colaboran entre sí. Hablamos del único Dios que se revela en las Escrituras como Padre, Hijo y Espíritu Santo.
-
-Esta distinción es fundamental para evitar tanto el triteísmo, que multiplica los dioses, como las explicaciones que eliminan las distinciones personales.
-''',
-references: 'Deuteronomio 6:4; Isaías 43:10-11; Isaías 45:5-6; Marcos 12:29; 1 Corintios 8:4-6; Efesios 4:4-6.',
-),
-StudySection(
-title: '3. El Padre, el Hijo y el Espíritu Santo son distintos',
-content: '''
-La distinción entre el Padre, el Hijo y el Espíritu Santo puede observarse en diferentes acontecimientos y enseñanzas del Nuevo Testamento.
-
-Uno de los ejemplos más importantes aparece en Mateo 3:16-17, durante el bautismo de Jesucristo.
-
-En ese acontecimiento encontramos tres referencias simultáneas:
-
-El Hijo está siendo bautizado en el Jordán.
-
-El Espíritu de Dios desciende como paloma y viene sobre Jesús.
-
-La voz del Padre se escucha desde los cielos declarando que Jesús es su Hijo amado.
-
-El relato presenta al Hijo, al Espíritu y al Padre en una misma escena. No describe simplemente tres nombres utilizados sucesivamente para una sola persona.
-
-Juan 14:16-17 también es importante. Jesús declara que pedirá al Padre, y que el Padre dará otro Consolador, el Espíritu de verdad.
-
-En este pasaje encontramos una relación entre quien pide, aquel a quien se dirige la petición y quien será enviado.
-
-Juan 15:26 vuelve a presentar esta distinción cuando Jesús habla del Consolador que enviará desde el Padre.
-
-Estos textos no deben interpretarse de manera aislada. Deben estudiarse junto con todo el testimonio bíblico acerca de la unidad de Dios.
-
-La distinción personal no significa separación de naturaleza divina. El Padre, el Hijo y el Espíritu Santo no son tres dioses diferentes.
-''',
-references: 'Mateo 3:13-17; Juan 14:16-17, 26; Juan 15:26; Juan 16:13-15; Mateo 28:19.',
-),
-StudySection(
-title: '4. El Padre es Dios',
-content: '''
-Las Escrituras presentan claramente al Padre como Dios.
-
-En Juan 6:27, Jesús habla del Padre y lo identifica como Dios. En Efesios 1:3, Pablo bendice al Dios y Padre de nuestro Señor Jesucristo.
-
-También en 1 Pedro 1:2 aparece una referencia al conocimiento anticipado de Dios Padre, dentro de una descripción de la obra del Padre, del Espíritu y de Jesucristo.
-
-El Padre no es una criatura ni un ser inferior dentro de la creación. Es plenamente divino.
-
-La doctrina trinitaria reconoce al Padre como una de las tres personas divinas, pero no enseña que Él sea toda la Trinidad por sí solo.
-
-Es importante distinguir entre afirmar que el Padre es Dios y afirmar que solamente el Padre es Dios. La primera afirmación es bíblica; la segunda debe examinarse frente a los pasajes que presentan la divinidad del Hijo y del Espíritu Santo.
-
-Cuando Jesús se dirige al Padre, no está hablando consigo mismo como si fueran simplemente dos nombres de una misma persona. Los textos muestran una relación personal real.
-
-Esta relación será examinada con mayor profundidad en los estudios dedicados específicamente a la persona del Padre.
-''',
-references: 'Juan 6:27; Efesios 1:3; 1 Pedro 1:2; Juan 17:1-3; 1 Corintios 8:6.',
-),
-StudySection(
-title: '5. El Hijo es plenamente divino',
-content: '''
-La divinidad de Jesucristo constituye uno de los fundamentos esenciales de la doctrina trinitaria.
-
-Juan 1:1 declara que el Verbo estaba con Dios y que el Verbo era Dios. El texto presenta tanto una distinción relacional como una afirmación acerca de la naturaleza divina del Verbo.
-
-Juan 1:14 enseña que aquel Verbo se hizo carne y habitó entre nosotros. La doctrina cristiana identifica al Verbo encarnado con Jesucristo.
-
-En Juan 20:28, Tomás responde a Jesús después de la resurrección diciendo: «¡Señor mío, y Dios mío!». El relato presenta esta confesión como una respuesta de fe ante el Cristo resucitado.
-
-Colosenses 2:9 declara que en Cristo habita corporalmente toda la plenitud de la Deidad. Este texto tiene una importancia especial porque no presenta a Jesús como alguien que solamente refleja una parte de la naturaleza divina.
-
-Hebreos 1:3 también describe al Hijo como el resplandor de la gloria de Dios y la imagen misma de su sustancia.
-
-Estos pasajes deben estudiarse junto con aquellos que muestran a Jesús orando al Padre, obedeciendo su misión y hablando de haber sido enviado.
-
-La doctrina trinitaria no niega esas relaciones. Busca comprenderlas sin negar la divinidad del Hijo.
-
-Jesucristo no es una segunda divinidad independiente ni una criatura elevada a una posición especial. La enseñanza trinitaria afirma que el Hijo comparte plenamente la naturaleza divina.
-''',
-references: 'Juan 1:1-3, 14; Juan 20:28; Colosenses 1:15-17; Colosenses 2:9; Hebreos 1:1-8; Tito 2:13.',
-),
-StudySection(
-title: '6. El Espíritu Santo es plenamente divino',
-content: '''
-La Biblia presenta al Espíritu Santo como alguien que posee identidad personal y realiza obras que corresponden a Dios.
-
-En Hechos 5:3-4, Pedro confronta a Ananías por haber mentido al Espíritu Santo. En el mismo pasaje relaciona esa mentira con haber mentido a Dios.
-
-Este texto tiene una importancia especial porque establece una relación directa entre el Espíritu Santo y Dios.
-
-En 1 Corintios 2:10-11, Pablo explica que el Espíritu todo lo escudriña, aun lo profundo de Dios. La comparación presenta al Espíritu con un conocimiento que no corresponde a una fuerza impersonal ordinaria.
-
-En Juan 14:26, Jesús identifica al Espíritu Santo como el Consolador que el Padre enviará en su nombre y enseña que Él enseñará y recordará las palabras de Cristo.
-
-Juan 16:13-14 también presenta al Espíritu guiando a los discípulos a la verdad y glorificando a Jesucristo.
-
-Estos pasajes muestran que el Espíritu Santo no debe reducirse a una energía, influencia o fuerza sin identidad personal.
-
-La doctrina trinitaria afirma que el Espíritu Santo es plenamente divino y que no es una criatura. Su relación con el Padre y con el Hijo debe estudiarse respetando las distinciones que aparecen en las Escrituras.
-
-Los estudios posteriores examinarán con mayor detalle su persona, divinidad y obra.
-''',
-references: 'Mateo 28:19; Juan 14:16-17, 26; Juan 16:13-14; Hechos 5:3-4; 1 Corintios 2:10-11; 2 Corintios 3:17-18.',
-),
-StudySection(
-title: '7. Una sola naturaleza divina y tres personas distintas',
-content: '''
-Para comprender correctamente la Trinidad es necesario distinguir entre naturaleza y persona.
-
-Cuando hablamos de naturaleza divina, nos referimos a lo que Dios es. Cuando hablamos de las personas, nos referimos al Padre, al Hijo y al Espíritu Santo en sus distinciones personales.
-
-La doctrina trinitaria afirma que existe una sola naturaleza divina, no tres naturalezas divinas independientes.
-
-También afirma que el Padre no es el Hijo, el Hijo no es el Espíritu Santo y el Espíritu Santo no es el Padre.
-
-Estas distinciones no dividen a Dios en tres partes.
-
-La Biblia presenta al Padre enviando al Hijo, al Hijo orando al Padre y al Espíritu Santo siendo enviado para realizar su obra. Tales relaciones no deben confundirse.
-
-En Mateo 28:19, Jesús manda bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. La formulación reúne a los tres dentro de una misma declaración.
-
-El uso de la palabra «nombre» en singular es relevante para el estudio de la unidad divina, pero no debe utilizarse como si por sí solo demostrara todos los aspectos de la doctrina trinitaria.
-
-La enseñanza debe comprenderse a partir de todos los pasajes que presentan la unidad de Dios y las distinciones personales.
-
-La naturaleza divina no se reparte entre tres personas. El Padre, el Hijo y el Espíritu Santo son plenamente divinos.
-''',
-references: 'Mateo 3:16-17; Mateo 28:19; Juan 14:16-17; Juan 15:26; 1 Corintios 8:4-6; 2 Corintios 13:14.',
-),
-StudySection(
-title: '8. Errores que debemos evitar al explicar la Trinidad',
-content: '''
-A lo largo de la historia del cristianismo han surgido diferentes explicaciones acerca de la relación entre el Padre, el Hijo y el Espíritu Santo. Algunas intentan proteger una verdad bíblica, pero terminan debilitando otra.
-
-El triteísmo sostiene una concepción de tres dioses independientes. Esta idea contradice la enseñanza bíblica de que Dios es uno.
-
-El modalismo, en sus diferentes formulaciones históricas, entiende al Padre, al Hijo y al Espíritu Santo como manifestaciones o modos de un único sujeto personal, sin distinciones personales reales. Esta explicación tiene dificultades para interpretar pasajes donde el Padre, el Hijo y el Espíritu aparecen relacionados simultáneamente, como Mateo 3:16-17.
-
-El subordinacionismo, en determinadas formulaciones, presenta al Hijo o al Espíritu como inferiores en naturaleza divina. La doctrina trinitaria histórica distingue las relaciones y misiones personales sin afirmar que alguno sea una criatura o posea una naturaleza menos divina.
-
-También es incorrecto presentar a cada persona como una tercera parte de Dios. La Biblia no enseña que el Padre, el Hijo y el Espíritu Santo sean porciones que juntas completen la divinidad.
-
-Debemos tener cuidado con las comparaciones populares que intentan explicar la Trinidad mediante objetos, elementos o fenómenos naturales. Muchas analogías terminan sugiriendo que Dios está compuesto por partes o que una persona simplemente cambia de forma.
-
-Ninguna ilustración humana puede explicar exhaustivamente la naturaleza divina.
-
-La mejor manera de estudiar la Trinidad es examinar directamente las Escrituras, reconocer sus afirmaciones y evitar explicaciones que contradigan alguno de sus testimonios.
-''',
-references: 'Deuteronomio 6:4; Mateo 3:16-17; Juan 1:1-3; Juan 14:16-17; Juan 20:28; Hechos 5:3-4; 1 Corintios 8:4-6.',
-),
-
-StudySection(
-title: '9. La unidad y distinción trinitaria en las fórmulas apostólicas',
-content: '''
-Mateo 28:19 registra el mandato de Jesús de bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. El texto menciona a las tres personas y utiliza «nombre» en singular. La singularidad del nombre no elimina las distinciones personales; las tres personas aparecen coordinadas en la confesión y en la vida de discipulado de la Iglesia.
-
-Segunda de Corintios 13:14 presenta la gracia del Señor Jesucristo, el amor de Dios y la comunión del Espíritu Santo. Pablo pronuncia esta bendición sobre una iglesia concreta, al final de una carta en la que ha tratado problemas de conducta, unidad y fidelidad apostólica. La fórmula no es una lista accidental: sitúa a los creyentes bajo la gracia, el amor y la comunión vinculados con las tres personas.
-
-Efesios 4:4-6 también reúne un Espíritu, un Señor y un Dios y Padre de todos. El contexto trata la unidad de la Iglesia, pero esa unidad se fundamenta en la confesión del único Dios y en la obra del Espíritu y del Señor Jesucristo. Estos pasajes deben leerse junto con Deuteronomio 6:4 y 1 Corintios 8:4-6: la fe cristiana mantiene el monoteísmo bíblico y reconoce la distinción personal revelada en el Nuevo Testamento.
-
-No debemos convertir estas fórmulas en pruebas aisladas que sustituyan el estudio completo de la Biblia. Su fuerza doctrinal aparece al relacionarlas con los textos que afirman la divinidad del Padre, del Hijo y del Espíritu Santo.
-''',
-references: 'Deuteronomio 6:4; Mateo 28:18-20; 1 Corintios 8:4-6; 2 Corintios 13:14; Efesios 4:4-6; 1 Pedro 1:2.',
-),
-StudySection(
-title: '10. Preguntas difíciles y aparentes contradicciones sobre la Trinidad',
-content: '''
-¿Enseñar que el Padre, el Hijo y el Espíritu Santo son distintos significa creer en tres dioses? No. Deuteronomio 6:4 y 1 Corintios 8:4-6 afirman que hay un solo Dios; Mateo 28:19 y 2 Corintios 13:14 presentan conjuntamente a las tres personas. La doctrina debe conservar ambas afirmaciones.
-
-Si Jesús es Dios, ¿por qué ora al Padre? Juan 17:1-5 muestra al Hijo dirigiéndose al Padre. La oración no niega su divinidad; manifiesta que el Hijo es una persona distinta del Padre y que, al encarnarse, vivió una verdadera vida humana de obediencia y comunión.
-
-Si el Espíritu es Dios, ¿por qué es enviado? Juan 14:26 y 15:26 describen su misión en la historia de la salvación. Ser enviado no significa ser creado ni tener una naturaleza inferior. La misión revela el orden de la obra divina, no una diferencia de esencia.
-
-¿La palabra «Trinidad» aparece literalmente en la Biblia? No aparece como término bíblico, pero se utiliza para resumir el testimonio conjunto de las Escrituras. Una palabra teológica puede ser útil si expresa fielmente la enseñanza bíblica y no se convierte en autoridad por encima de ella.
-
-La respuesta doctrinal debe surgir de la lectura contextual y conjunta de los pasajes, no de la selección de un texto para cancelar otro.
-''',
-references: 'Deuteronomio 6:4; Juan 14:16-26; Juan 15:26; Juan 17:1-5; Mateo 28:19; 1 Corintios 8:4-6; 2 Corintios 13:14.',
-),
-StudySection(
-title: '11. Preguntas y respuestas fundamentales sobre la Trinidad',
-content: '''
-¿La Trinidad enseña que hay tres dioses? No. La Biblia afirma que Dios es uno. El Padre, el Hijo y el Espíritu Santo no son tres seres divinos independientes, sino tres personas que comparten plenamente la única naturaleza divina (Deuteronomio 6:4; 1 Corintios 8:4-6).
-
-¿El Padre es el Hijo? No. El Padre envía al Hijo, el Hijo ora al Padre y el Padre da testimonio del Hijo. La relación que presentan las Escrituras es personal y real (Mateo 3:16-17; Juan 17:1-5).
-
-¿El Espíritu Santo es solamente una fuerza? No. Habla, enseña, guía, decide y puede ser entristecido. La Escritura lo presenta como persona divina, no como energía impersonal (Juan 14:26; Hechos 13:2; Efesios 4:30).
-
-¿Jesús es Dios si también es enviado por el Padre? Sí. Ser enviado describe su misión y relación con el Padre; no demuestra por sí mismo que sea una criatura o que tenga una naturaleza inferior. Deben compararse los textos sobre su envío con los que afirman su divinidad (Juan 1:1-3, 14; Juan 5:23; Gálatas 4:4-5).
-
-¿La palabra Trinidad aparece literalmente en la Biblia? No. Es un término teológico que resume el testimonio de las Escrituras. La autoridad no está en la palabra creada por la teología, sino en la enseñanza bíblica que procura expresar.
-
-¿Podemos explicar exhaustivamente cómo existe Dios en tres personas? No. Podemos afirmar lo que Dios ha revelado y reconocer los límites de nuestra comprensión, sin inventar explicaciones ni abandonar las verdades que la Biblia enseña.
-''',
-references: 'Deuteronomio 6:4; Mateo 3:16-17; Juan 1:1-14; Juan 5:23; Juan 14:26; Juan 17:1-5; Hechos 13:2; 1 Corintios 8:4-6; Efesios 4:30.',
-),
-
-],
-conclusion: '''
-La doctrina de la Trinidad afirma que existe un solo Dios en tres personas distintas: el Padre, el Hijo y el Espíritu Santo.
-
-Las Escrituras enseñan la unicidad de Dios, presentan al Padre como Dios, revelan la divinidad del Hijo y muestran la identidad personal y divina del Espíritu Santo.
-
-También presentan relaciones reales entre el Padre, el Hijo y el Espíritu Santo. Por esta razón, no debemos confundir las personas ni convertirlas en tres dioses independientes.
-
-La Trinidad no es una invitación a especular sobre aquello que Dios no ha revelado. Es una formulación teológica que procura expresar fielmente el testimonio completo de las Escrituras.
-
-El estudio de esta doctrina requiere examinar cada pasaje en su contexto, comparar las diferentes afirmaciones bíblicas y reconocer que la naturaleza divina supera nuestra comprensión humana.
-
-La finalidad no es solamente aprender una definición, sino conocer con mayor profundidad al Dios que se ha revelado en su Palabra.
-''',
-),
+    number: '03',
+    title: 'La doctrina de la Trinidad',
+    subtitle: 'Un solo Dios: Padre, Hijo y Espíritu Santo.',
+    introduction: '''
+    La doctrina de la Trinidad es una de las enseñanzas fundamentales de la fe cristiana histórica. Afirma que existe un solo Dios y que el Padre, el Hijo y el Espíritu Santo son tres personas realmente distintas que comparten plenamente la única naturaleza divina.
+    
+    Esta enseñanza no significa que existan tres dioses, ni que Dios sea una sola persona que adopta tres formas o manifestaciones diferentes. Tampoco enseña que cada persona sea una parte de Dios. La doctrina trinitaria busca expresar fielmente el conjunto del testimonio bíblico.
+    
+    Para comprenderla es necesario estudiar diferentes afirmaciones de las Escrituras: Dios es uno; el Padre es Dios; el Hijo es Dios; el Espíritu Santo es Dios; y el Padre, el Hijo y el Espíritu Santo se distinguen personalmente.
+    
+    Ninguna de estas afirmaciones debe eliminarse para favorecer las demás. La unidad divina no debe utilizarse para negar las distinciones personales, y las distinciones personales no deben utilizarse para enseñar la existencia de tres dioses.
+    
+    En este estudio examinaremos las bases bíblicas de la doctrina, su significado, sus límites y las principales confusiones que aparecen cuando se intenta explicarla.
+    ''',
+    sections: [
+    StudySection(
+    title: '1. ¿Qué significa la palabra Trinidad?',
+    content: '''
+    La palabra Trinidad se utiliza para expresar una enseñanza que se encuentra fundamentada en el conjunto de las Escrituras: existe un solo Dios en tres personas distintas, el Padre, el Hijo y el Espíritu Santo.
+    
+    Es importante reconocer que la palabra Trinidad no aparece literalmente en la Biblia. Sin embargo, la ausencia de una palabra no significa necesariamente la ausencia de la enseñanza que esa palabra resume.
+    
+    Por ejemplo, el término monoteísmo tampoco aparece como una expresión literal en los textos bíblicos, pero describe correctamente la enseñanza de que existe un solo Dios.
+    
+    La palabra Trinidad funciona como una expresión teológica que permite resumir varias verdades bíblicas que deben estudiarse conjuntamente.
+    
+    Cuando hablamos de Trinidad afirmamos tres cosas fundamentales:
+    
+    Primero, existe un solo Dios, no tres dioses.
+    
+    Segundo, el Padre, el Hijo y el Espíritu Santo son personas distintas y no simplemente tres nombres de una misma persona.
+    
+    Tercero, cada una de estas personas posee plenamente la naturaleza divina. Ninguna es una criatura ni una parte incompleta de Dios.
+    
+    La doctrina no pretende explicar exhaustivamente cómo es posible la existencia divina. Su propósito es expresar de manera ordenada lo que las Escrituras revelan.
+    
+    Por eso, no debemos utilizar la palabra Trinidad como sustituto del estudio bíblico. Cada afirmación debe examinarse mediante los pasajes que la sustentan.
+    ''',
+    references: 'Deuteronomio 6:4; Mateo 3:16-17; Mateo 28:19; Juan 1:1; Hechos 5:3-4; 2 Corintios 13:14.',
+    ),
+    StudySection(
+    title: '2. La Trinidad no enseña tres dioses',
+    content: '''
+    Una de las confusiones más frecuentes consiste en pensar que los cristianos trinitarios creen en tres dioses. Esta interpretación no representa correctamente la doctrina.
+    
+    La Biblia declara claramente que Dios es uno. Deuteronomio 6:4 contiene una de las confesiones fundamentales de Israel: Jehová nuestro Dios, Jehová uno es.
+    
+    Isaías 45:5 presenta al Señor declarando que no existe otro Dios fuera de Él. El contexto combate la idolatría y proclama la exclusividad del Dios verdadero.
+    
+    Primera a los Corintios 8:4 también afirma que no hay más que un Dios.
+    
+    Por tanto, la doctrina trinitaria no puede comenzar con la afirmación de tres dioses independientes. Eso contradice el monoteísmo bíblico.
+    
+    La diferencia está en comprender que la unidad divina no significa que el Padre, el Hijo y el Espíritu Santo sean una misma persona.
+    
+    La fe trinitaria sostiene que existe una sola naturaleza divina compartida plenamente por las tres personas.
+    
+    No hablamos de tres seres divinos separados que colaboran entre sí. Hablamos del único Dios que se revela en las Escrituras como Padre, Hijo y Espíritu Santo.
+    
+    Esta distinción es fundamental para evitar tanto el triteísmo, que multiplica los dioses, como las explicaciones que eliminan las distinciones personales.
+    ''',
+    references: 'Deuteronomio 6:4; Isaías 43:10-11; Isaías 45:5-6; Marcos 12:29; 1 Corintios 8:4-6; Efesios 4:4-6.',
+    ),
+    StudySection(
+    title: '3. El Padre, el Hijo y el Espíritu Santo son distintos',
+    content: '''
+    La distinción entre el Padre, el Hijo y el Espíritu Santo puede observarse en diferentes acontecimientos y enseñanzas del Nuevo Testamento.
+    
+    Uno de los ejemplos más importantes aparece en Mateo 3:16-17, durante el bautismo de Jesucristo.
+    
+    En ese acontecimiento encontramos tres referencias simultáneas:
+    
+    El Hijo está siendo bautizado en el Jordán.
+    
+    El Espíritu de Dios desciende como paloma y viene sobre Jesús.
+    
+    La voz del Padre se escucha desde los cielos declarando que Jesús es su Hijo amado.
+    
+    El relato presenta al Hijo, al Espíritu y al Padre en una misma escena. No describe simplemente tres nombres utilizados sucesivamente para una sola persona.
+    
+    Juan 14:16-17 también es importante. Jesús declara que pedirá al Padre, y que el Padre dará otro Consolador, el Espíritu de verdad.
+    
+    En este pasaje encontramos una relación entre quien pide, aquel a quien se dirige la petición y quien será enviado.
+    
+    Juan 15:26 vuelve a presentar esta distinción cuando Jesús habla del Consolador que enviará desde el Padre.
+    
+    Estos textos no deben interpretarse de manera aislada. Deben estudiarse junto con todo el testimonio bíblico acerca de la unidad de Dios.
+    
+    La distinción personal no significa separación de naturaleza divina. El Padre, el Hijo y el Espíritu Santo no son tres dioses diferentes.
+    ''',
+    references: 'Mateo 3:13-17; Juan 14:16-17, 26; Juan 15:26; Juan 16:13-15; Mateo 28:19.',
+    ),
+    StudySection(
+    title: '4. El Padre es Dios',
+    content: '''
+    Las Escrituras presentan claramente al Padre como Dios.
+    
+    En Juan 6:27, Jesús habla del Padre y lo identifica como Dios. En Efesios 1:3, Pablo bendice al Dios y Padre de nuestro Señor Jesucristo.
+    
+    También en 1 Pedro 1:2 aparece una referencia al conocimiento anticipado de Dios Padre, dentro de una descripción de la obra del Padre, del Espíritu y de Jesucristo.
+    
+    El Padre no es una criatura ni un ser inferior dentro de la creación. Es plenamente divino.
+    
+    La doctrina trinitaria reconoce al Padre como una de las tres personas divinas, pero no enseña que Él sea toda la Trinidad por sí solo.
+    
+    Es importante distinguir entre afirmar que el Padre es Dios y afirmar que solamente el Padre es Dios. La primera afirmación es bíblica; la segunda debe examinarse frente a los pasajes que presentan la divinidad del Hijo y del Espíritu Santo.
+    
+    Cuando Jesús se dirige al Padre, no está hablando consigo mismo como si fueran simplemente dos nombres de una misma persona. Los textos muestran una relación personal real.
+    
+    Esta relación será examinada con mayor profundidad en los estudios dedicados específicamente a la persona del Padre.
+    ''',
+    references: 'Juan 6:27; Efesios 1:3; 1 Pedro 1:2; Juan 17:1-3; 1 Corintios 8:6.',
+    ),
+    StudySection(
+    title: '5. El Hijo es plenamente divino',
+    content: '''
+    La divinidad de Jesucristo constituye uno de los fundamentos esenciales de la doctrina trinitaria.
+    
+    Juan 1:1 declara que el Verbo estaba con Dios y que el Verbo era Dios. El texto presenta tanto una distinción relacional como una afirmación acerca de la naturaleza divina del Verbo.
+    
+    Juan 1:14 enseña que aquel Verbo se hizo carne y habitó entre nosotros. La doctrina cristiana identifica al Verbo encarnado con Jesucristo.
+    
+    En Juan 20:28, Tomás responde a Jesús después de la resurrección diciendo: «¡Señor mío, y Dios mío!». El relato presenta esta confesión como una respuesta de fe ante el Cristo resucitado.
+    
+    Colosenses 2:9 declara que en Cristo habita corporalmente toda la plenitud de la Deidad. Este texto tiene una importancia especial porque no presenta a Jesús como alguien que solamente refleja una parte de la naturaleza divina.
+    
+    Hebreos 1:3 también describe al Hijo como el resplandor de la gloria de Dios y la imagen misma de su sustancia.
+    
+    Estos pasajes deben estudiarse junto con aquellos que muestran a Jesús orando al Padre, obedeciendo su misión y hablando de haber sido enviado.
+    
+    La doctrina trinitaria no niega esas relaciones. Busca comprenderlas sin negar la divinidad del Hijo.
+    
+    Jesucristo no es una segunda divinidad independiente ni una criatura elevada a una posición especial. La enseñanza trinitaria afirma que el Hijo comparte plenamente la naturaleza divina.
+    ''',
+    references: 'Juan 1:1-3, 14; Juan 20:28; Colosenses 1:15-17; Colosenses 2:9; Hebreos 1:1-8; Tito 2:13.',
+    ),
+    StudySection(
+    title: '6. El Espíritu Santo es plenamente divino',
+    content: '''
+    La Biblia presenta al Espíritu Santo como alguien que posee identidad personal y realiza obras que corresponden a Dios.
+    
+    En Hechos 5:3-4, Pedro confronta a Ananías por haber mentido al Espíritu Santo. En el mismo pasaje relaciona esa mentira con haber mentido a Dios.
+    
+    Este texto tiene una importancia especial porque establece una relación directa entre el Espíritu Santo y Dios.
+    
+    En 1 Corintios 2:10-11, Pablo explica que el Espíritu todo lo escudriña, aun lo profundo de Dios. La comparación presenta al Espíritu con un conocimiento que no corresponde a una fuerza impersonal ordinaria.
+    
+    En Juan 14:26, Jesús identifica al Espíritu Santo como el Consolador que el Padre enviará en su nombre y enseña que Él enseñará y recordará las palabras de Cristo.
+    
+    Juan 16:13-14 también presenta al Espíritu guiando a los discípulos a la verdad y glorificando a Jesucristo.
+    
+    Estos pasajes muestran que el Espíritu Santo no debe reducirse a una energía, influencia o fuerza sin identidad personal.
+    
+    La doctrina trinitaria afirma que el Espíritu Santo es plenamente divino y que no es una criatura. Su relación con el Padre y con el Hijo debe estudiarse respetando las distinciones que aparecen en las Escrituras.
+    
+    Los estudios posteriores examinarán con mayor detalle su persona, divinidad y obra.
+    ''',
+    references: 'Mateo 28:19; Juan 14:16-17, 26; Juan 16:13-14; Hechos 5:3-4; 1 Corintios 2:10-11; 2 Corintios 3:17-18.',
+    ),
+    StudySection(
+    title: '7. Una sola naturaleza divina y tres personas distintas',
+    content: '''
+    Para comprender correctamente la Trinidad es necesario distinguir entre naturaleza y persona.
+    
+    Cuando hablamos de naturaleza divina, nos referimos a lo que Dios es. Cuando hablamos de las personas, nos referimos al Padre, al Hijo y al Espíritu Santo en sus distinciones personales.
+    
+    La doctrina trinitaria afirma que existe una sola naturaleza divina, no tres naturalezas divinas independientes.
+    
+    También afirma que el Padre no es el Hijo, el Hijo no es el Espíritu Santo y el Espíritu Santo no es el Padre.
+    
+    Estas distinciones no dividen a Dios en tres partes.
+    
+    La Biblia presenta al Padre enviando al Hijo, al Hijo orando al Padre y al Espíritu Santo siendo enviado para realizar su obra. Tales relaciones no deben confundirse.
+    
+    En Mateo 28:19, Jesús manda bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. La formulación reúne a los tres dentro de una misma declaración.
+    
+    El uso de la palabra «nombre» en singular es relevante para el estudio de la unidad divina, pero no debe utilizarse como si por sí solo demostrara todos los aspectos de la doctrina trinitaria.
+    
+    La enseñanza debe comprenderse a partir de todos los pasajes que presentan la unidad de Dios y las distinciones personales.
+    
+    La naturaleza divina no se reparte entre tres personas. El Padre, el Hijo y el Espíritu Santo son plenamente divinos.
+    ''',
+    references: 'Mateo 3:16-17; Mateo 28:19; Juan 14:16-17; Juan 15:26; 1 Corintios 8:4-6; 2 Corintios 13:14.',
+    ),
+    StudySection(
+    title: '8. Errores que debemos evitar al explicar la Trinidad',
+    content: '''
+    A lo largo de la historia del cristianismo han surgido diferentes explicaciones acerca de la relación entre el Padre, el Hijo y el Espíritu Santo. Algunas intentan proteger una verdad bíblica, pero terminan debilitando otra.
+    
+    El triteísmo sostiene una concepción de tres dioses independientes. Esta idea contradice la enseñanza bíblica de que Dios es uno.
+    
+    El modalismo, en sus diferentes formulaciones históricas, entiende al Padre, al Hijo y al Espíritu Santo como manifestaciones o modos de un único sujeto personal, sin distinciones personales reales. Esta explicación tiene dificultades para interpretar pasajes donde el Padre, el Hijo y el Espíritu aparecen relacionados simultáneamente, como Mateo 3:16-17.
+    
+    El subordinacionismo, en determinadas formulaciones, presenta al Hijo o al Espíritu como inferiores en naturaleza divina. La doctrina trinitaria histórica distingue las relaciones y misiones personales sin afirmar que alguno sea una criatura o posea una naturaleza menos divina.
+    
+    También es incorrecto presentar a cada persona como una tercera parte de Dios. La Biblia no enseña que el Padre, el Hijo y el Espíritu Santo sean porciones que juntas completen la divinidad.
+    
+    Debemos tener cuidado con las comparaciones populares que intentan explicar la Trinidad mediante objetos, elementos o fenómenos naturales. Muchas analogías terminan sugiriendo que Dios está compuesto por partes o que una persona simplemente cambia de forma.
+    
+    Ninguna ilustración humana puede explicar exhaustivamente la naturaleza divina.
+    
+    La mejor manera de estudiar la Trinidad es examinar directamente las Escrituras, reconocer sus afirmaciones y evitar explicaciones que contradigan alguno de sus testimonios.
+    ''',
+    references: 'Deuteronomio 6:4; Mateo 3:16-17; Juan 1:1-3; Juan 14:16-17; Juan 20:28; Hechos 5:3-4; 1 Corintios 8:4-6.',
+    ),
+    
+    StudySection(
+    title: '9. La Trinidad en el testimonio apostólico: un solo Dios y tres personas',
+    content: '''
+    La doctrina trinitaria no depende de una sola frase aislada. Se reconoce al reunir el testimonio de diferentes pasajes que mantienen la unidad de Dios y presentan al Padre, al Hijo y al Espíritu Santo.
+    
+    En 1 Corintios 8:4-6, Pablo reafirma que no hay más que un Dios y, dentro de esa confesión, menciona al Padre como aquel de quien proceden todas las cosas y para quien vivimos, y a Jesucristo como el único Señor por medio de quien son todas las cosas y nosotros por medio de Él. El apóstol no está presentando dos dioses. Está expresando la fe cristiana en el único Dios a la luz de la identidad y la obra del Padre y del Hijo. El contexto inmediato combate la idolatría y afirma que los ídolos no son dioses verdaderos.
+    
+    Efesios 4:4-6 presenta una secuencia de unidad: un Espíritu, un Señor y un Dios y Padre de todos. Pablo no está describiendo tres seres independientes, sino la unidad que fundamenta la vida de la Iglesia. El Espíritu, el Señor Jesucristo y el Padre aparecen distinguidos, mientras la confesión permanece monoteísta.
+    
+    Mateo 28:19 ordena bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. El nombre aparece en singular y las tres personas son mencionadas conjuntamente. Este dato es importante, aunque no debe utilizarse como si un solo detalle gramatical explicara por sí mismo toda la doctrina. Debe leerse junto con el bautismo de Jesús, las promesas del Consolador y las bendiciones apostólicas.
+    
+    En 2 Corintios 13:14, Pablo reúne la gracia del Señor Jesucristo, el amor de Dios y la comunión del Espíritu Santo en una bendición para la iglesia. La presencia conjunta de las tres personas en la vida y adoración cristianas confirma que la doctrina trinitaria surge del testimonio bíblico completo.
+    ''',
+    references: 'Mateo 3:16-17; Mateo 28:18-20; Juan 14:16-17, 26; 1 Corintios 8:4-6; 2 Corintios 13:14; Efesios 4:4-6.',
+    ),
+    StudySection(
+    title: '10. Cómo armonizar los textos que parecen presentar diferencias',
+    content: '''
+    Algunos pasajes pueden parecer contradictorios cuando se leen separados de su contexto. La interpretación responsable no debe eliminar un texto para proteger otro, sino estudiar qué afirma cada uno y cómo se relaciona con el conjunto de las Escrituras.
+    
+    Juan 17:3 llama al Padre «el único Dios verdadero» y presenta a Jesucristo como aquel que fue enviado. El contexto es la oración del Hijo al Padre y su misión redentora. El versículo distingue al Padre del Hijo; no debe aislarse para negar otros testimonios del mismo Evangelio, como Juan 1:1 y Juan 20:28, donde el Verbo es llamado Dios y Tomás confiesa a Jesús como Señor y Dios. La lectura conjunta conserva tanto la distinción personal como la divinidad del Hijo.
+    
+    Juan 14:28 registra las palabras de Jesús: «el Padre mayor es que yo». En el contexto de Juan 13–17, Jesús habla de su partida, de su misión y de su regreso al Padre. El pasaje debe estudiarse junto con Juan 1:1, Juan 5:18-23, Juan 10:30 y Filipenses 2:5-11. La misión del Hijo y su condición de siervo durante la encarnación no deben confundirse con una supuesta inferioridad de naturaleza divina.
+    
+    Juan 10:30 afirma: «Yo y el Padre uno somos». El contexto inmediato trata de la protección de las ovejas y de la autoridad del Hijo para darles vida eterna. La expresión de unidad no elimina la distinción entre Jesús y el Padre, porque el mismo Evangelio muestra que el Hijo habla con el Padre y es enviado por Él. Tampoco significa que sean dos dioses: la unidad debe comprenderse a la luz del monoteísmo bíblico.
+    
+    La regla fundamental es comparar pasajes, identificar quién habla, a quién se dirige, cuál es el asunto tratado y qué afirma el contexto. No debemos resolver una dificultad negando una enseñanza bíblica clara ni atribuyendo a un texto una conclusión que no expresa.
+    ''',
+    references: 'Juan 1:1-3; Juan 5:18-23; Juan 10:27-38; Juan 14:28; Juan 17:1-5; Juan 20:28-31; Filipenses 2:5-11.',
+    ),
+    StudySection(
+    title: '11. Preguntas y respuestas fundamentales sobre la Trinidad',
+    content: '''
+    ¿La Trinidad enseña que hay tres dioses? No. La Biblia afirma que Dios es uno. El Padre, el Hijo y el Espíritu Santo no son tres seres divinos independientes, sino tres personas que comparten plenamente la única naturaleza divina (Deuteronomio 6:4; 1 Corintios 8:4-6).
+    
+    ¿El Padre es el Hijo? No. El Padre envía al Hijo, el Hijo ora al Padre y el Padre da testimonio del Hijo. La relación que presentan las Escrituras es personal y real (Mateo 3:16-17; Juan 17:1-5).
+    
+    ¿El Espíritu Santo es solamente una fuerza? No. Habla, enseña, guía, decide y puede ser entristecido. La Escritura lo presenta como persona divina, no como energía impersonal (Juan 14:26; Hechos 13:2; Efesios 4:30).
+    
+    ¿Jesús es Dios si también es enviado por el Padre? Sí. Ser enviado describe su misión y relación con el Padre; no demuestra por sí mismo que sea una criatura o que tenga una naturaleza inferior. Deben compararse los textos sobre su envío con los que afirman su divinidad (Juan 1:1-3, 14; Juan 5:23; Gálatas 4:4-5).
+    
+    ¿La palabra Trinidad aparece literalmente en la Biblia? No. Es un término teológico que resume el testimonio de las Escrituras. La autoridad no está en la palabra creada por la teología, sino en la enseñanza bíblica que procura expresar.
+    
+    ¿Podemos explicar exhaustivamente cómo existe Dios en tres personas? No. Podemos afirmar lo que Dios ha revelado y reconocer los límites de nuestra comprensión, sin inventar explicaciones ni abandonar las verdades que la Biblia enseña.
+    ''',
+    references: 'Deuteronomio 6:4; Mateo 3:16-17; Juan 1:1-14; Juan 5:23; Juan 14:26; Juan 17:1-5; Hechos 13:2; 1 Corintios 8:4-6; Efesios 4:30.',
+    ),
+    
+    ],
+    conclusion: '''
+    La doctrina de la Trinidad afirma que existe un solo Dios en tres personas distintas: el Padre, el Hijo y el Espíritu Santo.
+    
+    Las Escrituras enseñan la unicidad de Dios, presentan al Padre como Dios, revelan la divinidad del Hijo y muestran la identidad personal y divina del Espíritu Santo.
+    
+    También presentan relaciones reales entre el Padre, el Hijo y el Espíritu Santo. Por esta razón, no debemos confundir las personas ni convertirlas en tres dioses independientes.
+    
+    La Trinidad no es una invitación a especular sobre aquello que Dios no ha revelado. Es una formulación teológica que procura expresar fielmente el testimonio completo de las Escrituras.
+    
+    El estudio de esta doctrina requiere examinar cada pasaje en su contexto, comparar las diferentes afirmaciones bíblicas y reconocer que la naturaleza divina supera nuestra comprensión humana.
+    
+    La finalidad no es solamente aprender una definición, sino conocer con mayor profundidad al Dios que se ha revelado en su Palabra.
+    ''',
+    ),
 
 
 Study(
@@ -15112,95 +15114,255 @@ Study(
   introduction: 'La trascendencia enseña que Dios no está limitado por el espacio, la materia ni las condiciones de la creación. Él es el Creador y no forma parte de aquello que creó. La inmanencia enseña que Dios no está ausente de su obra: la sostiene, la gobierna y se relaciona con ella. Ambas verdades deben mantenerse juntas para evitar imaginar a un Dios encerrado en el universo o a un Dios distante e indiferente. La revelación bíblica muestra al Padre, al Hijo y al Espíritu Santo actuando en perfecta unidad divina.',
   sections: [
     StudySection(
-      title: '1. La trascendencia distingue al Creador de la creación',
-      content:
-          'La trascendencia significa que Dios existe por encima de todo lo creado y no depende del universo para ser. Génesis presenta a Dios como Creador, mientras que Hechos enseña que no habita en templos hechos por manos humanas ni necesita servicio como si le faltara algo. Isaías recuerda que sus pensamientos superan los nuestros; esa diferencia no vuelve irracional su revelación, sino que muestra la grandeza de su sabiduría. Dios no es una criatura superior ni una parte del cosmos: es el Señor eterno de todo cuanto existe.',
-      references: 'Génesis 1:1; Isaías 55:8-9; Salmos 19:1; Salmos 113:4-6; Hechos 17:24-25; Romanos 11:33-36',
+      title: "1. La trascendencia como grandeza incomparable",
+      content: "Dios excede infinitamente todo lo creado. Isaías enseña que sus caminos y pensamientos superan los nuestros; no porque sean irracionales, sino porque su sabiduría no tiene límite. La trascendencia afirma que Dios no es una criatura más elevada, sino el Creador soberano.",
+      references: "Is 55:8-9; Sal 113:4-6",
     ),
     StudySection(
-      title: '2. La inmanencia y la omnipresencia de Dios',
-      content:
-          'La inmanencia enseña que Dios no está ausente de su creación. Él la conoce, la sostiene y obra en ella, pero su presencia no significa que el universo sea parte de su esencia. Salmos describe que no existe lugar al que una persona pueda huir de su presencia, y la oración de Salomón reconoce que ni los cielos pueden contenerlo. Tampoco debemos imaginar que Dios se divide en fragmentos para estar en muchos lugares. Está plenamente presente y actúa sin quedar limitado por el espacio.',
-      references: 'Jeremías 23:23-24; Salmos 139:7-12; 1 Reyes 8:27-30; Isaías 66:1-2',
+      title: "2. El Creador no forma parte de la creación",
+      content: "Génesis distingue al que crea de aquello que recibe existencia. El universo no es una extensión de la esencia divina ni Dios depende de él para existir. Esta distinción fundamenta la adoración exclusiva al Creador.",
+      references: "Gn 1:1; Hch 17:24-25",
     ),
     StudySection(
-      title: '3. La providencia y el gobierno de Dios',
-      content:
-          'La providencia comprende el cuidado y el gobierno de Dios sobre sus criaturas y sobre la historia. La Escritura afirma que el Altísimo gobierna sobre los reinos humanos, pero esto no significa que apruebe moralmente cada decisión de quienes ejercen autoridad. El relato de José muestra que Dios puede encaminar hacia un propósito bueno acontecimientos que otras personas realizaron con mala intención. Por tanto, la soberanía divina no elimina la responsabilidad humana ni autoriza a llamar bueno al pecado. Nos llama a confiar sin pretender conocer todas las decisiones de Dios.',
-      references: 'Salmos 103:19; Salmos 22:28; Mateo 6:25-32; Daniel 4:17,34-35; Génesis 50:20; Efesios 1:11; Hechos 17:24-28; Job 12:10',
+      title: "3. La inmanencia como presencia activa",
+      content: "Dios está presente y obra en su creación: la conoce, la sostiene y gobierna. Jeremías declara que nadie puede esconderse de Él. Su presencia no significa que esté contenido en el mundo.",
+      references: "Jer 23:23-24; Sal 139:7-10",
     ),
     StudySection(
-      title: '4. El conocimiento perfecto de Dios y los límites humanos',
-      content:
-          'Nada queda fuera del conocimiento de Dios: la Escritura afirma que sus ojos consideran los caminos humanos y que todas las cosas están descubiertas delante de él. Esta verdad no describe una vigilancia impersonal, sino el conocimiento perfecto del Señor. Al mismo tiempo, Job muestra que la criatura no puede exigir una explicación exhaustiva de cada obra divina. Reconocer esos límites no significa abandonar el estudio bíblico; significa investigar con humildad, distinguir lo revelado de lo secreto y evitar presentar nuestras deducciones como si fueran declaraciones explícitas de Dios.',
-      references: 'Proverbios 15:3; Hebreos 4:13; Job 38:1-18; Job 40:1-5; Deuteronomio 29:29; Juan 1:18; Romanos 11:33',
+      title: "4. La omnipresencia sin división",
+      content: "Dios no se reparte en fragmentos entre lugares distintos. Está plenamente presente sin quedar limitado por las dimensiones espaciales. No debemos imaginar que una parte de Dios está aquí y otra en otro sitio.",
+      references: "Sal 139:7-12; 1 R 8:27",
     ),
     StudySection(
-      title: '5. La presencia de Dios en la historia de Israel',
-      content:
-          'Los relatos del Antiguo Testamento muestran distintas formas en que Dios manifestó su presencia y guio a su pueblo. En el Edén, la humanidad disfrutó de comunión con su Creador; durante el éxodo, la nube y el fuego señalaron su dirección y cuidado. El tabernáculo y el templo fueron lugares apartados para el culto y para la manifestación de su gloria, pero nunca encerraron la esencia divina. Estos episodios deben leerse dentro de la historia del pacto: Dios se acerca a su pueblo y permanece soberano sobre toda la creación.',
-      references: 'Génesis 2:7-17; Génesis 3:8-15; Éxodo 13:21-22; Éxodo 14:19-20; Éxodo 25:8; Éxodo 40:34-38; 1 Reyes 8:10-30',
+      title: "5. Ningún edificio puede contener a Dios",
+      content: "Salomón reconoció que ni los cielos pueden contener al Señor. El templo fue un lugar dedicado al culto y al encuentro, pero nunca una estructura capaz de encerrar la plenitud divina.",
+      references: "1 R 8:27-30; Is 66:1-2",
     ),
     StudySection(
-      title: '6. La cercanía de Dios y la oración',
-      content:
-          'La cercanía de Dios se expresa en su disposición a escuchar a quienes lo buscan conforme a su voluntad. La oración no informa a un Dios ignorante ni funciona como una técnica para obligarlo a actuar. Jesús enseñó a sus discípulos a pedir que el nombre del Padre sea santificado, que venga su reino y que se haga su voluntad. La confianza en la presencia divina debe producir dependencia, gratitud y obediencia. La promesa de que Dios está cerca no elimina la reverencia ni convierte nuestros deseos personales en mandatos para él.',
-      references: 'Deuteronomio 4:7; Salmos 145:18; Mateo 6:5-13; Filipenses 4:6-7',
+      title: "6. Dios está cerca sin dejar de ser santo",
+      content: "La cercanía divina no elimina su majestad ni su santidad. Isaías presenta al Alto y Sublime habitando con el quebrantado y humilde. Su grandeza no impide su compasión.",
+      references: "Is 57:15; Sal 34:18",
     ),
     StudySection(
-      title: '7. La encarnación como cercanía del Hijo',
-      content:
-          'El Evangelio de Juan afirma que el Verbo eterno se hizo carne y habitó entre nosotros. El Hijo asumió una naturaleza humana verdadera para revelar al Padre y realizar la redención, sin dejar de ser quien eternamente es. La encarnación no significa que la esencia divina se transformara en materia ni que el Hijo dejara de ser Dios. Colosenses afirma la plenitud de la Deidad en Cristo, mientras Filipenses describe su humillación y obediencia. Así, la cercanía de Dios en Jesús es una obra real de la persona del Hijo encarnado.',
-      references: 'Juan 1:1-3,14; Filipenses 2:5-8; Colosenses 2:9',
+      title: "7. La naturaleza revela, pero no es Dios",
+      content: "Los cielos anuncian la gloria de su Autor. La creación permite reconocer aspectos del poder y sabiduría divinos, pero no debe recibir la adoración que corresponde al Creador.",
+      references: "Sal 19:1; Ro 1:19-25",
     ),
     StudySection(
-      title: '8. El Padre, el Hijo y el Espíritu en la creación',
-      content:
-          'La Biblia atribuye la creación al único Dios y presenta la obra del Padre, del Hijo y del Espíritu sin dividir la esencia divina ni enseñar tres creadores independientes. El Padre es reconocido como Señor de todo; el Verbo participa en la creación de todas las cosas y en su sostenimiento; el Espíritu aparece actuando desde el relato inicial y dando vida. Estas afirmaciones deben leerse en conjunto: la distinción de las personas no destruye el monoteísmo, y la unidad divina no borra las relaciones que las Escrituras muestran.',
-      references: 'Génesis 1:1-2; Salmos 104:30; Juan 1:1-3; Colosenses 1:16-17; Hebreos 1:3; Mateo 28:19; 2 Corintios 13:14; Efesios 4:6',
+      title: "8. Dios sostiene lo que creó",
+      content: "El universo no es autosuficiente. Colosenses afirma que todas las cosas subsisten en Cristo. La creación depende continuamente del poder sustentador de Dios.",
+      references: "Col 1:16-17; Heb 1:3",
     ),
     StudySection(
-      title: '9. La presencia del Espíritu en la Iglesia y en los creyentes',
-      content:
-          'Jesús prometió el envío del Consolador, y el libro de Hechos presenta al Espíritu Santo viniendo sobre los discípulos para capacitarlos como testigos. Las cartas apostólicas enseñan que el Espíritu habita en quienes pertenecen a Cristo y que la comunidad es templo de Dios. Esta presencia no convierte al creyente en parte de la esencia divina ni hace del Espíritu una fuerza impersonal. Es la presencia activa de una persona divina que santifica, capacita y une a la Iglesia para servir conforme a la voluntad de Dios.',
-      references: 'Juan 14:16-26; Hechos 1:8; Hechos 2:1-4; Romanos 8:9-11; 1 Corintios 3:16; 1 Corintios 6:18-20',
+      title: "9. La vida procede de Dios",
+      content: "Dios da vida, aliento y todas las cosas. La existencia humana no es independiente de Él; esta dependencia debe producir gratitud, humildad y responsabilidad.",
+      references: "Hch 17:24-28; Job 12:10",
     ),
     StudySection(
-      title: '10. Cristo acompaña a su Iglesia en la misión',
-      content:
-          'El Cristo resucitado prometió estar con sus discípulos todos los días y los envió a hacer discípulos de todas las naciones. La misión de la Iglesia no descansa en su capacidad autónoma, sino en la autoridad de Jesús y en la ayuda de Dios. Esta promesa no elimina la oposición ni garantiza que toda tarea resulte fácil; sostiene a la comunidad para anunciar el evangelio, enseñar lo que Cristo mandó y perseverar con fidelidad. La presencia de Cristo debe expresarse en obediencia, servicio y testimonio público.',
-      references: 'Mateo 28:18-20; Juan 14:18-23; Hechos 4:29-31',
+      title: "10. La providencia divina",
+      content: "La providencia comprende el cuidado y gobierno de Dios sobre sus criaturas y acontecimientos. No conocemos todas sus decisiones, pero la Escritura afirma que el mundo no está fuera de su autoridad.",
+      references: "Sal 103:19; Mt 6:25-30",
     ),
     StudySection(
-      title: '11. La presencia de Dios en el sufrimiento',
-      content:
-          'La cercanía divina no significa que los creyentes nunca atravesarán aflicciones. Los salmos reconocen el valle de sombra y la necesidad de refugio; Isaías presenta a Dios sosteniendo a su pueblo en medio de las aguas y del fuego. La fe no debe medir la presencia de Dios únicamente por las emociones o por la ausencia de problemas. Las sensaciones cambian, pero el carácter y las promesas del Señor permanecen. Esta esperanza permite lamentar con honestidad, pedir ayuda y seguir confiando sin negar la realidad del sufrimiento.',
-      references: 'Salmos 23:4; Salmos 34:18; Salmos 46:1; Isaías 43:2; Isaías 57:15; Deuteronomio 31:6; Hebreos 13:5-6',
+      title: "11. Dios gobierna sobre las naciones",
+      content: "Los poderes humanos son temporales y limitados. Daniel enseña que el Altísimo gobierna sobre los reinos humanos; esto no convierte cada decisión política en moralmente aprobada por Dios.",
+      references: "Dn 4:17, 34-35; Sal 22:28",
     ),
     StudySection(
-      title: '12. La presencia divina no significa aprobación del pecado',
-      content:
-          'Dios conoce y sostiene su creación, pero su presencia no significa que apruebe todas las acciones humanas. La Escritura afirma que Dios es santo y que no tienta a nadie al mal. Por eso debemos distinguir entre su gobierno soberano y la responsabilidad moral de las criaturas. Tampoco debemos identificar el universo con Dios: la creación revela aspectos de su poder, pero no es divina ni merece adoración. Mantener estas distinciones evita tanto el panteísmo como la idea de un Dios distante e indiferente.',
-      references: 'Romanos 1:19-25; Génesis 1:1; Colosenses 1:17; Habacuc 1:13; Santiago 1:13-17; 1 Juan 1:5',
+      title: "12. La historia bajo la soberanía de Dios",
+      content: "La historia bíblica muestra a Dios obrando para cumplir sus propósitos sin borrar la responsabilidad humana. José reconoció que Dios pudo encaminar para bien lo que otros hicieron con mala intención.",
+      references: "Gn 50:20; Ef 1:11",
     ),
     StudySection(
-      title: '13. La presencia de Dios transforma la adoración y la conducta',
-      content:
-          'La adoración bíblica reconoce tanto la majestad como la cercanía de Dios. La confianza filial no elimina la reverencia, y la reverencia no impide acercarse al Padre por medio de Cristo. Jesús enseña que el Padre busca adoradores en espíritu y en verdad; Hebreos llama a servir a Dios con temor reverente. La presencia del Espíritu también impulsa la santificación: la vida cotidiana, las palabras, el trabajo y las relaciones deben reflejar obediencia. La adoración no se reduce a una emoción o a una reunión, sino que orienta toda la existencia.',
-      references: 'Salmos 96:4-9; Juan 4:23-24; Hebreos 4:14-16; Hebreos 12:28-29; Romanos 8:12-14; Gálatas 5:16-25; Colosenses 3:17,23-24',
+      title: "13. Dios conoce cada rincón de la creación",
+      content: "Nada queda fuera de su conocimiento. Su presencia no es una vigilancia impersonal, sino el conocimiento perfecto del Señor que conoce las obras y los corazones.",
+      references: "Pr 15:3; Heb 4:13",
     ),
     StudySection(
-      title: '14. Dios actúa en la historia de la redención',
-      content:
-          'Desde el llamado de Abraham hasta la venida de Cristo y la misión de la Iglesia, la Biblia presenta una historia en la que Dios cumple sus promesas. Los profetas anuncian su propósito, el Hijo viene en el tiempo señalado y el Espíritu obra en la comunidad que proclama el evangelio. La esperanza cristiana no termina en la historia presente: Apocalipsis describe la nueva creación y la comunión definitiva de Dios con su pueblo. La presencia divina alcanza así una dimensión futura: Dios llevará a plenitud su propósito redentor.',
-      references: 'Génesis 12:1-3; Hebreos 1:1-2; Gálatas 4:4-6; Apocalipsis 21:1-4; Apocalipsis 22:1-5',
+      title: "14. La trascendencia y los límites humanos",
+      content: "Job 38–41 confronta la pretensión humana de comprenderlo todo. La respuesta adecuada no es abandonar el estudio, sino reconocer los límites de nuestra razón ante la sabiduría divina.",
+      references: "Job 38:1-18; Ro 11:33",
     ),
     StudySection(
-      title: '15. Síntesis: reverencia, confianza y comunión trinitaria',
-      content:
-          'La trascendencia nos llama a reconocer que Dios es infinitamente mayor que la creación; su inmanencia nos recuerda que no abandona la obra de sus manos. La Escritura presenta al Padre, al Hijo y al Espíritu Santo actuando en perfecta unidad, y enseña que tenemos acceso al Padre por medio de Cristo en un mismo Espíritu. Esta verdad debe producir humildad, confianza, adoración y servicio. No debemos confundir a las personas ni dividir la esencia divina, sino vivir delante del único Dios que se ha revelado y nos llama a la comunión.',
-      references: 'Mateo 28:19; 2 Corintios 13:14; Efesios 2:18; Romanos 5:1-2; Romanos 11:33-36',
+      title: "15. Dios se revela sin agotarse en la revelación",
+      content: "Dios puede ser conocido verdaderamente porque se revela, pero ninguna manifestación creada agota la plenitud de su ser. Nuestro conocimiento es real, aunque no exhaustivo.",
+      references: "Dt 29:29; Jn 1:18",
     ),
+    StudySection(
+      title: "16. La presencia de Dios en el Edén",
+      content: "El relato del Edén presenta comunión entre Dios y la humanidad. El pecado rompe esa armonía, pero Dios continúa llamando al ser humano y desarrollando su propósito redentor.",
+      references: "Gn 2:7-17; 3:8-15",
+    ),
+    StudySection(
+      title: "17. La presencia durante el éxodo",
+      content: "La nube y el fuego manifestaron la dirección y el cuidado de Dios sobre Israel. No eran dioses ni fuerzas autónomas, sino señales de su acompañamiento soberano.",
+      references: "Ex 13:21-22; 14:19-20",
+    ),
+    StudySection(
+      title: "18. El tabernáculo en medio del pueblo",
+      content: "Dios mandó construir el tabernáculo para habitar en medio de Israel. La gloria que lo llenó manifestó su presencia pactal, sin limitar su esencia a una tienda.",
+      references: "Ex 25:8; 40:34-38",
+    ),
+    StudySection(
+      title: "19. El templo y la gloria divina",
+      content: "El templo fue apartado para la adoración, pero Salomón sabía que Dios no quedaba encerrado allí. La presencia divina nunca dependió de las paredes del santuario.",
+      references: "1 R 8:10-30",
+    ),
+    StudySection(
+      title: "20. Dios escucha a quienes le buscan",
+      content: "La cercanía de Dios se expresa en su disposición a escuchar a quienes le invocan conforme a su voluntad. La oración no manipula a Dios; expresa dependencia, fe y obediencia.",
+      references: "Dt 4:7; Sal 145:18",
+    ),
+    StudySection(
+      title: "21. La encarnación como cercanía del Hijo",
+      content: "El Verbo se hizo carne y habitó entre nosotros. El Hijo eterno asumió una naturaleza humana verdadera para revelar al Padre y realizar la redención, sin dejar de ser divino.",
+      references: "Jn 1:1-3,14; Fil 2:5-8",
+    ),
+    StudySection(
+      title: "22. La encarnación no limita la esencia divina",
+      content: "Al hacerse hombre, el Hijo no dejó de ser Dios ni la esencia divina se transformó en materia. La encarnación es la unión de la naturaleza divina y humana en la persona del Hijo.",
+      references: "Col 2:9; Fil 2:6-8",
+    ),
+    StudySection(
+      title: "23. El Padre como Creador y sustentador",
+      content: "El Padre es presentado como origen y Señor de todas las cosas. Su trascendencia no significa indiferencia: conoce las necesidades de sus criaturas y cuida de ellas.",
+      references: "Mt 6:25-32; Ef 4:6",
+    ),
+    StudySection(
+      title: "24. El Hijo participa en la obra creadora",
+      content: "Todas las cosas fueron hechas por medio del Verbo y para Él. Cristo no pertenece al conjunto de las criaturas; la Escritura le atribuye la obra creadora y el sostenimiento del universo.",
+      references: "Jn 1:1-3; Col 1:16-17",
+    ),
+    StudySection(
+      title: "25. El Espíritu Santo y la creación",
+      content: "El Espíritu aparece actuando en el relato de la creación y en la renovación de la vida. No es una fuerza impersonal, sino una persona divina que obra en unidad con el Padre y el Hijo.",
+      references: "Gn 1:2; Sal 104:30",
+    ),
+    StudySection(
+      title: "26. La Trinidad y la presencia divina",
+      content: "Hay un solo Dios en tres personas distintas: Padre, Hijo y Espíritu Santo. La trascendencia y la inmanencia pertenecen al único Dios trino; no son atributos de tres dioses separados.",
+      references: "Mt 28:19; 2 Co 13:14",
+    ),
+    StudySection(
+      title: "27. La obra creadora del único Dios",
+      content: "La Escritura atribuye la creación al único Dios y presenta la participación del Padre, del Hijo y del Espíritu. No son tres creadores independientes, sino la obra del único Dios.",
+      references: "Gn 1:1-2; Jn 1:3; Col 1:16",
+    ),
+    StudySection(
+      title: "28. Pentecostés y la presencia del Espíritu",
+      content: "En Pentecostés, el Espíritu Santo vino sobre los discípulos conforme a la promesa de Jesús. Su presencia capacitó a la Iglesia para dar testimonio de Cristo.",
+      references: "Jn 14:16-17; Hch 1:8; 2:1-4",
+    ),
+    StudySection(
+      title: "29. El Espíritu habita en los creyentes",
+      content: "El Espíritu Santo habita en quienes pertenecen a Cristo. Esto expresa comunión y pertenencia a Dios, no que el creyente se convierta en parte de la esencia divina.",
+      references: "Ro 8:9-11; 1 Co 3:16",
+    ),
+    StudySection(
+      title: "30. El cuerpo como templo del Espíritu",
+      content: "La imagen del templo enseña que el cuerpo pertenece a Dios y debe ser tratado con santidad y responsabilidad. La presencia del Espíritu impulsa a glorificar a Dios con la vida.",
+      references: "1 Co 6:18-20",
+    ),
+    StudySection(
+      title: "31. Cristo acompaña a su Iglesia",
+      content: "Jesús prometió estar con sus discípulos todos los días. La Iglesia cumple su misión bajo su autoridad y con la seguridad de su presencia fiel.",
+      references: "Mt 28:18-20; Jn 14:18-23",
+    ),
+    StudySection(
+      title: "32. Dios no es autor del pecado",
+      content: "La soberanía divina no significa que Dios sea autor moral del mal. Santiago afirma que Dios no tienta a nadie; la responsabilidad moral de las criaturas permanece.",
+      references: "Stg 1:13-17; 1 Jn 1:5",
+    ),
+    StudySection(
+      title: "33. La presencia de Dios en el sufrimiento",
+      content: "La cercanía divina no promete ausencia de dificultades. La Escritura enseña que Dios sostiene a su pueblo en medio de pruebas, aflicciones y circunstancias difíciles de comprender.",
+      references: "Sal 23:4; 46:1; Is 43:2",
+    ),
+    StudySection(
+      title: "34. La humildad ante el Dios infinito",
+      content: "La grandeza de Dios corrige el orgullo intelectual y espiritual. Podemos estudiar su revelación, pero no dominar su ser ni comprender exhaustivamente todos sus caminos.",
+      references: "Job 40:1-5; Ro 11:33-36",
+    ),
+    StudySection(
+      title: "35. Vivir delante de Dios",
+      content: "La omnipresencia debe influir en nuestras decisiones cotidianas. No existe una vida separada de su conocimiento; palabras, relaciones, trabajo y conducta deben honrarlo.",
+      references: "Col 3:17,23-24; Pr 15:3",
+    ),
+    StudySection(
+      title: "36. La oración responde a su cercanía",
+      content: "Jesús enseñó a orar al Padre buscando su nombre, reino y voluntad. La oración no informa a Dios ni lo obliga; expresa confianza y dependencia.",
+      references: "Mt 6:5-13; Fil 4:6-7",
+    ),
+    StudySection(
+      title: "37. Adorar al Dios trascendente",
+      content: "La adoración reconoce la majestad y santidad de Dios. La confianza filial no elimina la reverencia; nos acercamos al Padre por medio de Cristo con respeto y gratitud.",
+      references: "Sal 96:4-9; Heb 12:28-29",
+    ),
+    StudySection(
+      title: "38. Adorar al Dios cercano",
+      content: "La cercanía divina hace posible una comunión real. La adoración no depende solamente de emociones, sino de la verdad revelada y de una vida de obediencia.",
+      references: "Jn 4:23-24; Heb 4:14-16",
+    ),
+    StudySection(
+      title: "39. La presencia no depende de sensaciones",
+      content: "Las emociones cambian, pero la fidelidad de Dios permanece. La fe descansa en sus promesas y carácter, no exclusivamente en experiencias sensibles.",
+      references: "Dt 31:6; Heb 13:5-6",
+    ),
+    StudySection(
+      title: "40. La misión bajo la presencia de Cristo",
+      content: "Los discípulos fueron enviados a hacer discípulos de todas las naciones. La misión requiere fidelidad al evangelio, dependencia de Dios y obediencia concreta.",
+      references: "Mt 28:18-20; Hch 4:29-31",
+    ),
+    StudySection(
+      title: "41. La presencia divina y la santificación",
+      content: "El Espíritu obra en los creyentes para conformarlos a la voluntad de Dios. La santificación es una transformación progresiva que se expresa en una vida apartada para Él.",
+      references: "Ro 8:12-14; Gá 5:16-25",
+    ),
+    StudySection(
+      title: "42. Dios actúa en la historia de la redención",
+      content: "Desde el llamado de Abraham hasta la venida de Cristo y la misión de la Iglesia, la Escritura muestra a Dios actuando para cumplir su propósito salvador.",
+      references: "Gn 12:1-3; Heb 1:1-2; Gá 4:4-6",
+    ),
+    StudySection(
+      title: "43. La nueva creación y la comunión eterna",
+      content: "La esperanza bíblica culmina en la nueva creación, donde Dios habitará con su pueblo. La comunión restaurada será el destino de quienes pertenecen al Señor.",
+      references: "Ap 21:1-4; 22:1-5",
+    ),
+    StudySection(
+      title: "44. Evitar confundir a Dios con el universo",
+      content: "Es incorrecto identificar la creación con Dios o afirmar que cada objeto constituye una parte de su esencia. La Biblia distingue al Creador de sus obras.",
+      references: "Ro 1:20-25; Gn 1:1",
+    ),
+    StudySection(
+      title: "45. Evitar imaginar un Dios distante",
+      content: "También es incorrecto pensar que Dios creó el mundo y después dejó de relacionarse con él. La Escritura afirma que sostiene, conoce y gobierna su creación.",
+      references: "Col 1:17; Sal 139:7-10",
+    ),
+    StudySection(
+      title: "46. La trascendencia no es indiferencia",
+      content: "Dios supera infinitamente el universo, pero se acerca a los humildes, escucha la oración y actúa en la historia. Su grandeza y compasión no se contradicen.",
+      references: "Is 57:15; Sal 145:18",
+    ),
+    StudySection(
+      title: "47. La inmanencia no es aprobación moral",
+      content: "Que Dios esté presente y conozca todas las cosas no significa que apruebe todas las acciones. Su santidad establece la diferencia entre su voluntad y el pecado humano.",
+      references: "Hab 1:13; Stg 1:13",
+    ),
+    StudySection(
+      title: "48. Las misiones personales en la Trinidad",
+      content: "El Padre envía al Hijo; el Hijo realiza la redención; el Espíritu Santo consuela, guía y aplica la obra de Cristo. Estas misiones distinguen a las personas sin dividir la esencia divina.",
+      references: "Jn 3:16-17; 14:16-26; Ef 2:18",
+    ),
+    StudySection(
+      title: "49. La comunión con Dios por medio de Cristo",
+      content: "Por medio del Hijo, los creyentes tienen acceso al Padre en un mismo Espíritu. La cercanía cristiana es trinitaria y descansa en la obra de gracia de Dios.",
+      references: "Ef 2:18; Ro 5:1-2",
+    ),
+    StudySection(
+      title: "50. Aplicación: reverencia y confianza",
+      content: "La trascendencia nos llama a reverencia y humildad; la inmanencia nos invita a confiar en el cuidado de Dios. Ambas verdades deben moldear la adoración, la conducta y la esperanza cristiana.",
+      references: "Ro 11:33-36; Col 3:17",
+    )
   ],
   conclusion: 'La trascendencia y la inmanencia de Dios son verdades complementarias. Dios es infinitamente superior a su creación: no depende de ella, no está limitado por el espacio y no puede ser encerrado en ninguna estructura. Sin embargo, está presente y activo en todo cuanto existe: sostiene la vida, gobierna la historia y se relaciona con su pueblo. La doctrina de la Trinidad muestra la obra del único Dios en las personas del Padre, del Hijo y del Espíritu Santo. El creyente debe vivir con reverencia ante la grandeza de Dios y con confianza en su cercanía.'
 ),
@@ -15469,2757 +15631,2733 @@ Study(
   number: '64',
   title: 'La gloria de Dios: su excelencia suprema y su manifestación en la creación, la Trinidad y la redención',
   subtitle: 'La gloria pertenece eternamente al único Dios y se manifiesta en sus obras, en Jesucristo y en la obra del Espíritu Santo.',
-  introduction:
-      'La gloria de Dios expresa la excelencia, santidad, majestad y dignidad incomparables de su ser. No es una cualidad que las criaturas añadan a Dios ni una fama que dependa de la aprobación humana; pertenece eternamente a su naturaleza y se manifiesta mediante sus obras y su revelación. La creación anuncia su grandeza, la historia de Israel muestra su presencia y fidelidad, y Jesucristo revela al Padre de manera culminante. El Espíritu Santo glorifica al Hijo y aplica la obra de Cristo en la Iglesia. Este estudio distingue la gloria esencial de Dios de sus manifestaciones históricas, examina la relación entre gloria y santidad y considera cómo la doctrina conduce a una adoración reverente y a una vida que honra al Señor.',
+  introduction: 'La gloria de Dios expresa su grandeza, santidad, majestad y excelencia. No es algo que las criaturas añadan a su naturaleza, sino la manifestación de quién es Él. La creación anuncia su gloria, la historia bíblica muestra sus obras y Jesucristo revela al Padre. El Espíritu Santo glorifica al Hijo y transforma a los creyentes para que reflejen el carácter de Cristo. Esta doctrina debe estudiarse desde la unidad de Dios y la distinción personal del Padre, del Hijo y del Espíritu Santo, evitando confundir la gloria divina con fama humana, prosperidad material o experiencias emocionales.',
   sections: [
     StudySection(
-      title: '1. El significado bíblico de la gloria de Dios',
-      content:
-          'En la Escritura, la gloria de Dios comunica su grandeza, honor, esplendor y excelencia. No se reduce a una luz visible ni a una experiencia emocional; expresa la dignidad incomparable del Señor. Cuando los salmos llaman a reconocer su gloria, convocan a las criaturas a confesar quién es Dios y a darle el honor que le corresponde. La gloria puede manifestarse de manera perceptible, pero no queda limitada a una señal física. Su fundamento es el propio ser de Dios: Él es glorioso antes de que cualquier criatura exista y seguirá siéndolo aunque alguien se niegue a reconocerlo.',
-      references: 'Éxodo 15:11; Salmos 19:1; Isaías 6:3',
+      title: "1. Qué significa la gloria de Dios",
+      content: "En la Biblia, la gloria de Dios expresa la grandeza, excelencia, santidad y majestad propias de su ser. No es un adorno que se añade a Dios, sino la manifestación de quién es. Cuando las Escrituras hablan de su gloria, llaman al lector a reconocer su incomparable dignidad.",
+      references: "Éxodo 15:11; Salmos 19:1; Isaías 6:3",
     ),
     StudySection(
-      title: '2. La gloria esencial pertenece eternamente a Dios',
-      content:
-          'Dios no recibe su gloria de la creación ni depende de la alabanza humana para conservarla. Su perfección existe eternamente y no aumenta cuando los seres humanos lo adoran ni disminuye cuando lo rechazan. Romanos 11:36 concluye la exposición de Pablo sobre la misericordia y la sabiduría divina afirmando que todas las cosas proceden de Dios, existen por medio de Él y tienen como fin su gloria. La afirmación coloca al Señor como origen, sustentador y fin último de todo lo creado. La adoración reconoce esa realidad; no la produce.',
-      references: 'Salmos 24:7-10; Romanos 11:33-36; Hechos 7:2',
+      title: "2. La gloria esencial de Dios",
+      content: "Dios posee gloria por su propia naturaleza, independientemente de que las criaturas la reconozcan. Ningún ser humano puede aumentar su perfección ni disminuir su dignidad. La adoración reconoce una gloria que ya pertenece eternamente al Señor.",
+      references: "Salmos 24:7-10; Hechos 7:2; Romanos 11:36",
     ),
     StudySection(
-      title: '3. La gloria manifestada no limita la esencia divina',
-      content:
-          'Dios se da a conocer mediante palabras, obras y manifestaciones que las criaturas pueden percibir. Cuando la Escritura habla de la gloria que llena el tabernáculo o el templo, describe una señal real de su presencia y favor, no que la esencia infinita de Dios haya quedado encerrada en un edificio. Salomón reconoce que ni los cielos pueden contener al Señor. Por tanto, debe distinguirse entre la presencia y manifestación histórica de Dios y la totalidad de su ser. La revelación es verdadera y suficiente para conducirnos a Él, aunque no agota el misterio de su naturaleza.',
-      references: 'Éxodo 16:7; Éxodo 24:16-17; 1 Reyes 8:27-30',
+      title: "3. La gloria manifestada",
+      content: "La gloria puede hacerse visible o perceptible mediante las obras, palabras y presencia de Dios. La manifestación no significa que su esencia quede limitada a lo que una criatura alcanza a ver; significa que Dios se da a conocer de manera comprensible para sus criaturas.",
+      references: "Éxodo 16:7; 24:16-17; Juan 1:14",
     ),
     StudySection(
-      title: '4. La gloria de Dios y su santidad',
-      content:
-          'La gloria divina nunca está separada de la santidad. En Isaías 6, los serafines proclaman la santidad del Señor y la tierra llena de su gloria. El contexto muestra que su majestad revela también su pureza moral: el profeta reconoce su propia condición delante del Dios santo. La gloria no debe interpretarse como poder sin carácter ni como esplendor separado de la justicia. Dios es glorioso precisamente como el Santo, verdadero y justo. Toda enseñanza sobre su gloria que justifique el pecado, la manipulación o la injusticia contradice el carácter que las Escrituras revelan.',
-      references: 'Isaías 6:1-5; Salmos 29:2; 1 Pedro 1:15-16',
+      title: "4. La gloria y la santidad",
+      content: "La santidad de Dios y su gloria están estrechamente relacionadas. Los serafines proclaman que toda la tierra está llena de su gloria al declarar que el Señor es santo. Su gloria no puede separarse de su pureza moral y absoluta majestad.",
+      references: "Isaías 6:1-3; Salmos 29:2",
     ),
     StudySection(
-      title: '5. La gloria y la majestad del Rey',
-      content:
-          'La majestad describe la autoridad soberana de Dios como Rey sobre toda la creación. Su gloria manifiesta que su gobierno no procede de una concesión humana ni puede ser revocado por poderes creados. Los salmos describen al Señor revestido de majestad y estableciendo su trono con justicia. Esto no significa que toda autoridad humana sea una representación perfecta de Dios; los gobernantes siguen siendo responsables ante Él. La gloria del Rey llama a la obediencia y a la reverencia, y recuerda que ninguna institución, nación o dirigente debe recibir la adoración que pertenece exclusivamente al Señor.',
-      references: 'Salmos 93:1-2; Salmos 145:11-13; Salmos 99:1-4',
+      title: "5. La gloria y la majestad",
+      content: "La majestad divina expresa su autoridad y grandeza como Rey sobre toda la creación. La gloria acompaña esa majestad y revela que ningún poder creado puede compararse con Él.",
+      references: "Salmos 93:1-2; 145:11-13",
     ),
     StudySection(
-      title: '6. La creación anuncia la gloria del Creador',
-      content:
-          'Los cielos cuentan la gloria de Dios porque la creación manifiesta su poder, sabiduría y orden. El testimonio de la naturaleza no convierte al universo en divinidad ni autoriza a adorar las criaturas. Pablo explica que lo creado permite reconocer aspectos del poder y la deidad del Creador, aunque la humanidad puede rechazar esa verdad y cambiar la adoración debida a Dios por la idolatría. La creación es testigo, no objeto de culto. Su belleza y complejidad deben conducir a la gratitud y al reconocimiento del Señor que la hizo.',
-      references: 'Salmos 19:1-6; Romanos 1:19-23; Apocalipsis 4:11',
+      title: "6. La gloria revelada en la creación",
+      content: "Los cielos anuncian la gloria de Dios porque muestran señales de su poder, sabiduría y orden. La creación no es Dios ni contiene toda su esencia; es obra suya y testimonio de su grandeza.",
+      references: "Salmos 19:1-6; Romanos 1:19-20",
     ),
     StudySection(
-      title: '7. La gloria en la historia de Israel',
-      content:
-          'En la historia de Israel, la gloria de Dios se relaciona con su presencia de pacto, su liberación y su fidelidad. En el éxodo, el Señor demuestra que no es una deidad local sometida a los poderes de Egipto; actúa para rescatar a su pueblo y revelar su nombre. En el tabernáculo y posteriormente en el templo, la manifestación de su gloria señala que Él habita en medio de su pueblo conforme a su promesa. Estos acontecimientos deben leerse dentro del pacto y no como si Dios dependiera de un santuario. El lugar de adoración sirve al encuentro del pueblo con el Señor, no contiene ni controla al Creador.',
-      references: 'Éxodo 14:17-18; Éxodo 40:34-38; 1 Reyes 8:10-13',
+      title: "7. La gloria y la obra creadora",
+      content: "Dios creó todas las cosas por su voluntad y para su gloria. La existencia del universo dirige la atención hacia el Creador, no hacia la adoración de las cosas creadas.",
+      references: "Apocalipsis 4:11; Colosenses 1:16",
     ),
     StudySection(
-      title: '8. Jesucristo revela la gloria del Padre',
-      content:
-          'El Nuevo Testamento presenta a Jesucristo como la revelación culminante de la gloria divina. Juan afirma que el Verbo se hizo carne y que los discípulos contemplaron su gloria, llena de gracia y de verdad. El Hijo no es un mensajero ajeno a Dios ni una criatura que solo refleja de manera externa la divinidad: el prólogo de Juan lo identifica como el Verbo que estaba con Dios y era Dios. En la encarnación, el Hijo asumió verdadera humanidad y dio a conocer al Padre. La gloria de Dios se revela en Cristo mediante su carácter, sus palabras, sus señales, su muerte y su resurrección.',
-      references: 'Juan 1:1-3, 14-18; Hebreos 1:1-3; Colosenses 1:15-20',
+      title: "8. La gloria de Dios en la historia de Israel",
+      content: "La historia de Israel contiene manifestaciones de la gloria divina, especialmente en la liberación de Egipto, el desierto y la dedicación del tabernáculo. Estos acontecimientos muestran que Dios actúa en la historia y cumple sus promesas.",
+      references: "Éxodo 14:17-18; 16:10; 40:34-35",
     ),
     StudySection(
-      title: '9. La gloria del Padre, del Hijo y del Espíritu Santo',
-      content:
-          'La doctrina trinitaria enseña que el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única esencia divina. El Padre glorifica al Hijo y el Hijo glorifica al Padre; el Espíritu da testimonio de Cristo y lo glorifica. Estas relaciones no dividen la gloria esencial de Dios en tres glorias independientes ni confunden a las personas. En Juan 17, Jesús habla con el Padre y se refiere a la gloria que compartía con Él antes de la existencia del mundo. La distinción personal y la unidad divina deben mantenerse juntas al interpretar estos textos.',
-      references: 'Juan 17:1-5; Juan 16:13-14; Mateo 28:19; 2 Corintios 13:14',
+      title: "9. La gloria en el tabernáculo",
+      content: "La nube cubrió el tabernáculo y la gloria del Señor lo llenó. Esta manifestación señalaba la presencia santa de Dios en medio de su pueblo, sin enseñar que la divinidad pudiera quedar encerrada en una construcción.",
+      references: "Éxodo 40:34-38; Levítico 9:23-24",
     ),
     StudySection(
-      title: '10. La gloria de Dios en la obra redentora',
-      content:
-          'La redención manifiesta la gloria de Dios porque revela su justicia, misericordia, sabiduría y amor en perfecta armonía. La salvación no se presenta como una obra humana que obliga a Dios a responder, sino como el propósito de gracia que Él realiza por medio de Jesucristo. Efesios 1 relaciona la elección, la redención y el sello del Espíritu con la alabanza de la gloria de la gracia divina. La cruz no es una derrota del carácter de Dios: en ella se manifiestan la gravedad del pecado y la provisión de salvación. La resurrección confirma la victoria del Hijo y la fidelidad del Padre.',
-      references: 'Efesios 1:3-14; Romanos 3:21-26; Juan 12:23-28',
+      title: "10. La gloria en el templo",
+      content: "Cuando Salomón dedicó el templo, la gloria del Señor llenó la casa. La manifestación confirmó la importancia del culto y del pacto, pero Salomón reconoció que ni los cielos podían contener a Dios.",
+      references: "1 Reyes 8:10-13,27; 2 Crónicas 7:1-3",
     ),
     StudySection(
-      title: '11. La gloria de Dios y la cruz de Cristo',
-      content:
-          'La cruz muestra que la gloria divina no debe definirse según los criterios humanos de prestigio, dominio o éxito visible. En el Evangelio de Juan, la hora de Jesús está relacionada con su glorificación, aunque esa hora incluye el sufrimiento y la muerte. La entrega del Hijo revela su obediencia, el amor del Padre y el propósito redentor de Dios. Pablo explica que el mensaje de la cruz parece debilidad para quienes rechazan el evangelio, pero es poder y sabiduría de Dios para los llamados. La gloria de Cristo no puede separarse de su identidad ni de su obra salvadora.',
-      references: 'Juan 12:23-33; Juan 13:31-32; 1 Corintios 1:18-25; Filipenses 2:5-11',
+      title: "11. La gloria no puede manipularse",
+      content: "La presencia y gloria de Dios no están bajo control humano. Los relatos bíblicos advierten contra tratar lo santo como instrumento de poder o como garantía automática de protección.",
+      references: "1 Samuel 4:3-11; Ezequiel 10:18-19",
     ),
     StudySection(
-      title: '12. El Espíritu Santo glorifica a Cristo',
-      content:
-          'Jesús enseña que el Espíritu de verdad lo glorificará, porque tomará de lo que pertenece al Hijo y lo hará conocer a los discípulos. Esta obra no presenta al Espíritu como inferior en naturaleza ni como una energía sin voluntad; muestra su misión personal dentro de la obra trinitaria. El Espíritu ilumina la comprensión del evangelio, da testimonio de Cristo y capacita a la Iglesia para vivir de acuerdo con la verdad. Por eso, una supuesta experiencia espiritual que desplace a Cristo, contradiga su enseñanza o promueva el engaño no puede justificarse apelando a la gloria del Espíritu.',
-      references: 'Juan 14:16-17, 26; Juan 15:26; Juan 16:13-15; 1 Corintios 12:4-11',
+      title: "12. La gloria y la revelación a Moisés",
+      content: "Moisés pidió conocer la gloria de Dios y recibió una revelación de su bondad, nombre y carácter. El pasaje relaciona la gloria divina con su misericordia, justicia, compasión y fidelidad, no solo con una experiencia visible.",
+      references: "Éxodo 33:18-23; 34:5-7",
     ),
     StudySection(
-      title: '13. La Iglesia debe vivir para la gloria de Dios',
-      content:
-          'La Iglesia existe para honrar a Dios mediante la proclamación del evangelio, la adoración, la santidad, el amor fraternal y el servicio. Pablo enseña que aun las acciones ordinarias deben realizarse para la gloria de Dios. Esto excluye utilizar el ministerio para construir fama personal, manipular a los creyentes o buscar reconocimiento como fin principal. Los dones y capacidades son recibidos y deben emplearse para edificar a otros. La gloria pertenece al Señor; los servidores son administradores responsables. La vida comunitaria debe hacer visible el carácter de Cristo mediante la verdad, la justicia, la misericordia y la unidad.',
-      references: '1 Corintios 10:31; 1 Pedro 4:10-11; Mateo 5:14-16; Efesios 3:20-21',
+      title: "13. La gloria y el nombre de Dios",
+      content: "El nombre del Señor representa su identidad y reputación reveladas. Glorificar su nombre significa reconocerlo como santo y digno, y vivir de manera que no se contradiga el testimonio que se da acerca de Él.",
+      references: "Salmos 8:1; 29:2; Mateo 6:9",
     ),
     StudySection(
-      title: '14. La adoración responde a la gloria, no la produce',
-      content:
-          'La adoración bíblica reconoce el valor de Dios y responde a su revelación. No es un medio para controlar su voluntad, comprar favores o aumentar su poder. Los salmos llaman a dar al Señor la gloria debida a su nombre y a adorarlo en la hermosura de la santidad. La adoración verdadera incluye reverencia, obediencia y gratitud, no solamente palabras o expresiones musicales. Jesús enseña que el Padre busca adoradores en espíritu y en verdad. Por eso, la sinceridad debe ir unida a la verdad revelada y a una vida coherente con el evangelio.',
-      references: 'Salmos 29:1-2; Juan 4:23-24; Romanos 12:1-2',
+      title: "14. La gloria y la palabra profética",
+      content: "Los profetas anunciaron la gloria de Dios y llamaron al pueblo a abandonar la idolatría y la injusticia. La verdadera honra al Señor exige escuchar su palabra y responder con obediencia.",
+      references: "Isaías 40:3-5; 42:8; Habacuc 2:14",
     ),
     StudySection(
-      title: '15. Esperanza futura: la gloria que será plenamente manifestada',
-      content:
-          'La esperanza cristiana mira hacia la manifestación final del reino de Dios, cuando la creación sea renovada y el pueblo redimido participe de la gloria que el Señor concede por gracia. Romanos 8 enseña que los sufrimientos presentes no se comparan con la gloria venidera y que la creación espera su liberación. Esta esperanza no significa que los creyentes se conviertan en dioses ni que compartan la esencia divina; significa que serán transformados y vivirán en comunión con Dios. La gloria final conduce a perseverar, servir y mantener la mirada en Cristo, quien llevará a cumplimiento el propósito del Padre.',
-      references: 'Romanos 8:18-25; 2 Corintios 4:16-18; Apocalipsis 21:1-5',
+      title: "15. La gloria y la idolatría",
+      content: "La idolatría atribuye a objetos o criaturas la honra que pertenece al Creador. La gloria de Dios es incomparable y no puede transferirse como si los ídolos tuvieran naturaleza divina.",
+      references: "Isaías 42:8; Romanos 1:21-25",
     ),
+    StudySection(
+      title: "16. La gloria de Dios en el nacimiento de Jesús",
+      content: "Los anuncios del nacimiento de Jesús relacionan la llegada del Salvador con la gloria de Dios y la paz anunciada a los hombres. La encarnación introduce en la historia la misión salvadora del Hijo eterno.",
+      references: "Lucas 2:9-14",
+    ),
+    StudySection(
+      title: "17. El Verbo hecho carne y su gloria",
+      content: "Juan declara que el Verbo se hizo carne y que los discípulos contemplaron su gloria. La gloria de Cristo se revela en su identidad divina y en su misión, llena de gracia y verdad.",
+      references: "Juan 1:1-3,14",
+    ),
+    StudySection(
+      title: "18. La gloria del Hijo antes de la creación",
+      content: "Jesús habla de la gloria que tenía junto al Padre antes de que el mundo existiera. Este pasaje sostiene la preexistencia del Hijo y distingue su relación personal con el Padre.",
+      references: "Juan 17:1-5,24",
+    ),
+    StudySection(
+      title: "19. El Hijo revela al Padre",
+      content: "Jesús declara que quien lo ha visto ha visto al Padre, en el sentido de que el Hijo revela perfectamente al Padre. El texto no elimina la distinción personal, pues el mismo Evangelio muestra al Hijo hablando con el Padre.",
+      references: "Juan 1:18; 14:8-11",
+    ),
+    StudySection(
+      title: "20. La gloria de Cristo en sus señales",
+      content: "Las señales de Jesús revelan su identidad y conducen a la fe. En Caná, el Evangelio afirma que manifestó su gloria y sus discípulos creyeron en Él. Los milagros no son espectáculos, sino señales del reino y de la persona de Cristo.",
+      references: "Juan 2:11; 11:4,40",
+    ),
+    StudySection(
+      title: "21. La gloria y la transfiguración",
+      content: "En la transfiguración, los discípulos reciben una manifestación extraordinaria de la majestad de Jesús. La voz del Padre identifica al Hijo amado y ordena escucharlo, mostrando distinción personal y unidad en la revelación divina.",
+      references: "Mateo 17:1-8; 2 Pedro 1:16-18",
+    ),
+    StudySection(
+      title: "22. La gloria de Cristo en la cruz",
+      content: "La cruz parece una derrota según los criterios humanos, pero el Evangelio de Juan la presenta dentro de la hora en que el Hijo es glorificado. La gloria de Dios se manifiesta también en el amor sacrificial y la obediencia redentora de Cristo.",
+      references: "Juan 12:23-28; 13:31-32",
+    ),
+    StudySection(
+      title: "23. La gloria y la resurrección de Jesús",
+      content: "La resurrección manifiesta el poder de Dios y confirma la identidad y obra del Hijo. La gloria del Cristo resucitado no es una simple recuperación de la vida anterior, sino la victoria sobre la muerte y la confirmación de su señorío.",
+      references: "Romanos 6:4; 1 Corintios 15:3-8; Filipenses 2:9-11",
+    ),
+    StudySection(
+      title: "24. La gloria y la exaltación del Hijo",
+      content: "El Padre exaltó a Jesucristo y le dio el nombre sobre todo nombre. La exaltación no significa que el Hijo comenzara entonces a ser divino, sino que su victoria y señorío son proclamados públicamente.",
+      references: "Filipenses 2:9-11; Hebreos 1:3-4",
+    ),
+    StudySection(
+      title: "25. La gloria del Padre",
+      content: "El Padre es glorioso y fuente de toda obra divina. El Nuevo Testamento dirige hacia Él la alabanza y enseña que la obra del Hijo conduce a la gloria del Padre, sin separar sus voluntades en competencia.",
+      references: "Efesios 1:3-6; Filipenses 2:11",
+    ),
+    StudySection(
+      title: "26. La gloria del Hijo",
+      content: "El Hijo comparte la gloria divina y recibe adoración en el marco de la revelación bíblica. El honor dado al Hijo no compite con el honor del Padre, porque el Hijo participa plenamente de la única naturaleza divina.",
+      references: "Juan 5:22-23; Hebreos 1:6-8; Apocalipsis 5:11-14",
+    ),
+    StudySection(
+      title: "27. La gloria del Espíritu Santo",
+      content: "El Espíritu Santo glorifica al Hijo y comunica la verdad recibida de Él. Su obra no busca una gloria independiente o rival, sino que revela y aplica la obra de Cristo en perfecta unidad con el Padre y el Hijo.",
+      references: "Juan 15:26; 16:13-14",
+    ),
+    StudySection(
+      title: "28. La gloria y la Trinidad",
+      content: "La Biblia revela al Padre, al Hijo y al Espíritu Santo como personas distintas, sin dividir al único Dios. La gloria divina es una porque la esencia divina es una; las tres personas participan plenamente de esa misma gloria.",
+      references: "Mateo 28:19; Juan 17:5; 2 Corintios 13:14",
+    ),
+    StudySection(
+      title: "29. La gloria en la bendición apostólica",
+      content: "La bendición de 2 Corintios menciona la gracia del Señor Jesucristo, el amor de Dios y la comunión del Espíritu Santo. El texto muestra la acción coordinada de las tres personas en la vida de la Iglesia.",
+      references: "2 Corintios 13:14",
+    ),
+    StudySection(
+      title: "30. La gloria y la obra del Espíritu en el creyente",
+      content: "El Espíritu transforma al creyente para reflejar progresivamente el carácter de Cristo. La gloria recibida no convierte al ser humano en Dios; expresa una transformación por gracia y dependencia del Espíritu.",
+      references: "2 Corintios 3:17-18; Gálatas 5:22-23",
+    ),
+    StudySection(
+      title: "31. La gloria del evangelio",
+      content: "El evangelio anuncia la gloria de Cristo, quien es imagen de Dios. La proclamación cristiana no debe oscurecer a Cristo mediante orgullo humano, sino presentar con fidelidad la verdad de su persona y obra.",
+      references: "2 Corintios 4:3-6",
+    ),
+    StudySection(
+      title: "32. La gloria y la salvación",
+      content: "La salvación revela la gracia y la justicia de Dios. El propósito de la redención incluye que los creyentes alaben la gloria de su gracia, no que se atribuyan el mérito de su rescate.",
+      references: "Efesios 1:5-14; Tito 3:4-7",
+    ),
+    StudySection(
+      title: "33. La gloria y la justificación",
+      content: "La justificación excluye la jactancia humana. Todos han pecado y necesitan la gracia; por eso la salvación conduce a dar gloria a Dios y no a exaltar los méritos personales.",
+      references: "Romanos 3:23-28; 4:20",
+    ),
+    StudySection(
+      title: "34. La gloria y la santificación",
+      content: "La vida santa honra a Dios porque refleja su carácter en las decisiones, relaciones y conducta. La santificación no compra la salvación, sino que es fruto de la obra de Dios en quienes le pertenecen.",
+      references: "1 Pedro 1:14-16; 1 Corintios 6:19-20",
+    ),
+    StudySection(
+      title: "35. Glorificar a Dios con el cuerpo",
+      content: "La vida física y las acciones cotidianas pertenecen al ámbito de la obediencia cristiana. El creyente está llamado a honrar a Dios también con su cuerpo, evitando separar la adoración de la conducta.",
+      references: "1 Corintios 6:19-20; Romanos 12:1",
+    ),
+    StudySection(
+      title: "36. Glorificar a Dios en las obras",
+      content: "Jesús enseña que las buenas obras pueden llevar a otros a glorificar al Padre. La conducta cristiana debe señalar hacia Dios y no convertirse en una plataforma de orgullo personal.",
+      references: "Mateo 5:16; 1 Pedro 2:12",
+    ),
+    StudySection(
+      title: "37. La gloria y la humildad",
+      content: "La gloria pertenece a Dios; por eso el creyente debe rechazar la vanagloria y reconocer que toda capacidad y oportunidad proceden de Él. La humildad no niega los dones, sino que los administra para servir.",
+      references: "Jeremías 9:23-24; 1 Corintios 4:7",
+    ),
+    StudySection(
+      title: "38. La gloria y el servicio",
+      content: "Servir a Dios significa usar los dones recibidos para el bien de otros y la edificación de la Iglesia. El servicio fiel dirige la atención al Señor, no al prestigio del servidor.",
+      references: "1 Pedro 4:10-11; Colosenses 3:17",
+    ),
+    StudySection(
+      title: "39. La gloria y la adoración congregacional",
+      content: "La reunión de la Iglesia debe orientarse a la honra de Dios y a la edificación mutua. La música, la enseñanza y la oración tienen sentido cuando se realizan conforme a la verdad y con reverencia.",
+      references: "Salmos 96:1-9; 1 Corintios 14:26",
+    ),
+    StudySection(
+      title: "40. La gloria y la oración",
+      content: "La oración comienza reconociendo la santidad y grandeza del Padre. Pedir conforme a su voluntad no es buscar que Dios sirva a nuestros deseos, sino aprender a vivir bajo su gobierno.",
+      references: "Mateo 6:9-10; Juan 14:13",
+    ),
+    StudySection(
+      title: "41. La gloria y la evangelización",
+      content: "Anunciar el evangelio procura que las personas conozcan a Dios y respondan con fe y adoración. El mensajero no debe apropiarse de la gloria que corresponde al Señor.",
+      references: "Mateo 28:18-20; 2 Corintios 4:5",
+    ),
+    StudySection(
+      title: "42. La gloria frente al sufrimiento",
+      content: "La Biblia no enseña que el sufrimiento sea bueno en sí mismo ni que deba ocultarse. Enseña que Dios puede sostener a sus hijos y que la esperanza futura supera las aflicciones presentes.",
+      references: "Romanos 8:18; 2 Corintios 4:16-18",
+    ),
+    StudySection(
+      title: "43. La gloria futura de los creyentes",
+      content: "La esperanza cristiana incluye ser transformados y participar de la gloria que Dios concede por gracia. Esto no significa compartir la esencia divina, sino recibir la plenitud de la vida y comunión prometidas en Cristo.",
+      references: "Romanos 8:17-30; Colosenses 3:4",
+    ),
+    StudySection(
+      title: "44. La gloria en la segunda venida de Cristo",
+      content: "El Nuevo Testamento anuncia que Cristo volverá en gloria y que su señorío será manifestado públicamente. La Iglesia espera este acontecimiento con fidelidad y vigilancia, sin fijar fechas.",
+      references: "Mateo 24:30; Tito 2:13; 2 Tesalonicenses 1:7-10",
+    ),
+    StudySection(
+      title: "45. La gloria en la nueva creación",
+      content: "Apocalipsis describe la nueva Jerusalén iluminada por la gloria de Dios y del Cordero. La imagen comunica comunión plena, santidad y ausencia de todo aquello que destruye la vida.",
+      references: "Apocalipsis 21:1-5,22-23; 22:3-5",
+    ),
+    StudySection(
+      title: "46. La gloria pertenece solo a Dios",
+      content: "La Escritura rechaza la idolatría y la apropiación orgullosa del honor divino. Los seres humanos pueden recibir reconocimiento limitado por sus responsabilidades, pero la adoración suprema pertenece exclusivamente al Señor.",
+      references: "Isaías 42:8; Hechos 12:21-23",
+    ),
+    StudySection(
+      title: "47. Errores al comprender la gloria divina",
+      content: "No debe confundirse la gloria de Dios con brillo físico, éxito económico, fama ministerial o emociones intensas. Las manifestaciones visibles pueden aparecer en algunos relatos, pero la gloria divina abarca su carácter, presencia, obras y dignidad.",
+      references: "Éxodo 33:18-23; Juan 1:14; 2 Corintios 3:18",
+    ),
+    StudySection(
+      title: "48. La gloria no es una sustancia separada de Dios",
+      content: "La Biblia habla de la gloria como manifestación de la grandeza divina, pero no enseña que sea un ser independiente o una cuarta persona. Debe comprenderse en relación con el propio Dios y su revelación.",
+      references: "Éxodo 33:18-19; Isaías 6:3",
+    ),
+    StudySection(
+      title: "49. La gloria y la verdad doctrinal",
+      content: "Honrar a Dios exige hablar de Él conforme a la revelación bíblica. Una enseñanza que distorsiona su identidad no puede justificarse por su popularidad, intensidad emocional o apariencia religiosa.",
+      references: "Juan 4:23-24; 17:17",
+    ),
+    StudySection(
+      title: "50. Síntesis: vivir para la gloria de Dios",
+      content: "La gloria de Dios debe orientar la doctrina, la adoración y la vida diaria. El creyente reconoce la grandeza del Padre, honra al Hijo y vive en la obra del Espíritu Santo, dando testimonio del único Dios trino.",
+      references: "1 Corintios 10:31; 2 Corintios 3:18; 1 Pedro 4:11",
+    )
   ],
-  conclusion:
-      'La gloria pertenece eternamente al único Dios y manifiesta la excelencia de su naturaleza santa. La creación la anuncia, la historia de la redención la revela y Jesucristo la da a conocer de manera culminante. El Padre, el Hijo y el Espíritu Santo comparten la única gloria divina sin confundirse como personas. La Iglesia no produce ni aumenta esa gloria: está llamada a reconocerla, proclamarla y reflejar el carácter de Cristo mediante una vida santa. La esperanza futura descansa en la promesa de que Dios llevará su obra a plenitud. Toda adoración y servicio deben dirigirse al Señor, que es digno de gloria por los siglos.',
+  conclusion: 'La gloria pertenece eternamente a Dios y revela su excelencia, santidad, majestad y amor. La creación la anuncia, la historia de la redención la manifiesta y Jesucristo, el Hijo eterno encarnado, revela al Padre. El Espíritu Santo glorifica al Hijo y transforma a los creyentes para reflejar su carácter. El Padre, el Hijo y el Espíritu Santo no son tres dioses ni tres fuentes separadas de gloria, sino las tres personas del único Dios. Por eso, la respuesta correcta es adorarlo con reverencia, vivir en santidad, servir con humildad y hacer todas las cosas para su gloria.',
 ),
 
 Study(
   number: '65',
   title: 'La bienaventuranza de Dios: la plenitud de su gozo, felicidad y perfecta satisfacción en sí mismo',
-  subtitle: 'Dios es eternamente pleno y bienaventurado; el gozo de sus criaturas procede de su bondad y comunión.',
-  introduction:
-      'La bienaventuranza divina expresa que Dios posee en sí mismo plenitud perfecta, gozo eterno y completa satisfacción. Su felicidad no depende de la creación, de la aprobación humana ni de circunstancias cambiantes. La Escritura llama bienaventurado al Dios soberano y presenta su gozo como una perfección coherente con su santidad, amor y sabiduría. La doctrina también debe comprenderse trinitariamente: el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten plenamente la única naturaleza divina y viven en comunión eterna. El gozo que reciben los creyentes no convierte a Dios en dependiente de ellos; es un don que procede de su gracia. Este estudio distingue la plenitud esencial de Dios de las emociones humanas cambiantes y examina cómo su gozo fundamenta la adoración, la esperanza y la vida cristiana.',
+  subtitle: 'Dios es eternamente pleno y bienaventurado; el gozo del creyente es un don que procede de Él.',
+  introduction: 'La bienaventuranza de Dios expresa que Él posee en sí mismo plenitud perfecta, gozo eterno y completa satisfacción. Su felicidad no depende de la creación, de la aprobación humana ni de circunstancias cambiantes. La Biblia presenta al Padre, al Hijo y al Espíritu Santo como las tres personas distintas del único Dios, que comparten plenamente la misma naturaleza divina. También enseña que el gozo de los creyentes es recibido por gracia y sostenido por el Espíritu. Este estudio distingue la plenitud esencial de Dios del gozo derivado de sus criaturas, y evita confundir la alegría bíblica con prosperidad material, euforia constante o ausencia de sufrimiento.',
   sections: [
     StudySection(
-      title: '1. El significado bíblico de bienaventurado',
-      content:
-          'La Escritura utiliza el lenguaje de bienaventuranza para expresar una condición de plenitud y dignidad. Cuando Pablo llama a Dios «bienaventurado» y «solo Soberano», no está atribuyéndole una felicidad pasajera ni una emoción producida por circunstancias favorables. Afirma que Dios posee una plenitud que no necesita ser completada. Su felicidad corresponde a la perfección de su ser: conoce perfectamente, ama sin defecto, obra con justicia y cumple sus propósitos con sabiduría. Por eso, la bienaventuranza divina no debe reducirse a una versión ilimitada de las emociones humanas.',
-      references: '1 Timoteo 1:11; 1 Timoteo 6:13-16; Salmos 16:11',
+      title: "1. El significado bíblico de bienaventurado",
+      content: "La Escritura llama bienaventurado a Dios para expresar que posee plenitud perfecta y no está sujeto a carencia ni dependencia. Su felicidad no es pasajera, sino una perfección constante de su ser.",
+      references: "1 Timoteo 1:11; 6:15",
     ),
     StudySection(
-      title: '2. Dios es plenamente feliz en sí mismo',
-      content:
-          'La felicidad de Dios no depende de que las criaturas existan, lo aprueben o respondan a su voluntad. Antes de la creación, el Señor ya poseía toda perfección. Hechos 17 enseña que Dios no necesita ser servido como si le faltara algo, porque Él es quien da vida y aliento a todos. Esta afirmación permite comprender que la creación no fue un remedio para una carencia divina. Dios crea libremente y comunica bienes por generosidad. Su plenitud no se reduce cuando una criatura lo rechaza ni aumenta cuando recibe alabanza; permanece eternamente perfecto.',
-      references: 'Hechos 17:24-25; Romanos 11:35-36; Salmos 90:2',
+      title: "2. Dios es feliz en sí mismo",
+      content: "Dios no necesita que algo externo complete su existencia. Padre, Hijo y Espíritu Santo poseen eternamente la plenitud de la única naturaleza divina.",
+      references: "Hechos 17:24-25; Juan 17:5",
     ),
     StudySection(
-      title: '3. La bienaventuranza pertenece a la naturaleza eterna de Dios',
-      content:
-          'Dios no pasa de tristeza a felicidad por cambios que corrijan una imperfección de su ser. La Escritura lo presenta como eterno e inmutable, fiel en su carácter y perfecto en sus obras. Esto no significa que los textos bíblicos que hablan del agrado, la compasión o el celo de Dios sean expresiones vacías; comunican verdaderamente su relación moral con las criaturas. Significa que debemos interpretarlos sin atribuirle ignorancia, corrupción o inestabilidad. La bienaventuranza divina es la plenitud constante del Dios vivo, cuya voluntad siempre corresponde a su santidad y sabiduría.',
-      references: 'Salmos 90:1-2; Malaquías 3:6; Santiago 1:17',
+      title: "3. La bienaventuranza como atributo",
+      content: "La bienaventuranza describe la perfección de Dios desde la perspectiva de su plenitud. No es simplemente una emoción humana elevada, sino una realidad propia del Dios eterno.",
+      references: "1 Timoteo 1:11; Salmos 16:11",
     ),
     StudySection(
-      title: '4. La comunión eterna del Padre, del Hijo y del Espíritu Santo',
-      content:
-          'La fe cristiana confiesa un solo Dios en tres personas distintas. La comunión del Padre, del Hijo y del Espíritu Santo no comenzó cuando Dios creó el universo. Juan presenta al Verbo junto a Dios desde el principio y Jesús habla de la gloria que compartía con el Padre antes de que el mundo existiera. La vida trinitaria no es una asociación de tres seres que buscan juntos una felicidad que les falta, sino la comunión eterna del único Dios. La creación y la redención manifiestan libremente esa bondad; no son condiciones necesarias para que Dios sea pleno.',
-      references: 'Juan 1:1-2; Juan 17:5, 24; Mateo 28:19; 2 Corintios 13:14',
+      title: "4. La eternidad del gozo divino",
+      content: "Dios no pasa de carencia a plenitud por cambios circunstanciales. Su gozo es eterno porque su naturaleza permanece y sus perfecciones son completas.",
+      references: "Salmos 90:2; Santiago 1:17",
     ),
     StudySection(
-      title: '5. El amor eterno del Padre hacia el Hijo',
-      content:
-          'Jesús declara que el Padre lo amó antes de la fundación del mundo. Esta afirmación muestra que la relación entre el Padre y el Hijo es eterna y personal, no un vínculo que comenzó con la encarnación. El amor del Padre hacia el Hijo no es una necesidad que la creación vino a satisfacer. Es parte de la comunión divina que el Evangelio revela. La distinción entre el Padre y el Hijo debe mantenerse: quien ama y quien es amado no son la misma persona, aunque ambos comparten la única naturaleza divina. El amor eterno de Dios fundamenta la confianza cristiana en su carácter.',
-      references: 'Juan 17:24-26; Juan 3:35; Juan 5:20',
+      title: "5. La independencia de la felicidad divina",
+      content: "Las criaturas dependen de Dios, pero Dios no depende de ellas para ser pleno. La creación no satisface una necesidad divina, sino que existe por su voluntad libre y bondad.",
+      references: "Hechos 17:24-25; Romanos 11:35-36",
     ),
     StudySection(
-      title: '6. El Hijo comparte la gloria y la plenitud divina',
-      content:
-          'El Hijo no es un ser creado que necesite alcanzar una felicidad divina que antes no poseía. Juan 1 identifica al Verbo como Dios y afirma que todas las cosas fueron hechas por medio de Él. En Juan 17, Jesús pide que el Padre lo glorifique con la gloria que tenía junto a Él antes de que el mundo existiera. El texto distingue a las personas y, al mismo tiempo, presenta la gloria compartida. Durante la encarnación, el Hijo asumió una verdadera naturaleza humana y experimentó las condiciones propias de ella, sin dejar de ser eternamente el Hijo divino.',
-      references: 'Juan 1:1-3, 14; Juan 17:1-5; Colosenses 2:9; Hebreos 1:1-3',
+      title: "6. La comunión eterna de la Trinidad",
+      content: "La fe cristiana confiesa un solo Dios en tres personas distintas. La comunión del Padre, del Hijo y del Espíritu no surgió en el tiempo, sino que es eterna.",
+      references: "Mateo 28:19; Juan 1:1-2; 17:5",
     ),
     StudySection(
-      title: '7. El Espíritu Santo y el gozo de Dios',
-      content:
-          'El Espíritu Santo es una persona divina, no una fuerza impersonal que complete una supuesta carencia en Dios. El Nuevo Testamento lo presenta actuando, hablando, guiando y distribuyendo dones conforme a su voluntad. En Lucas, Jesús se regocija en el Espíritu Santo y alaba al Padre, mostrando la relación personal que existe en la obra de salvación. La Escritura también enseña que el Espíritu produce gozo en los creyentes. Debemos distinguir el gozo que Dios posee eternamente de la alegría que el Espíritu comunica a la Iglesia como fruto de la gracia.',
-      references: 'Lucas 10:21; Juan 14:16-17, 26; Juan 16:13-14; Gálatas 5:22',
+      title: "7. El amor eterno entre Padre e Hijo",
+      content: "Jesús habla del amor del Padre hacia Él antes de la fundación del mundo. Su relación no comenzó con la encarnación ni depende de la existencia humana.",
+      references: "Juan 17:24; 3:35",
     ),
     StudySection(
-      title: '8. La complacencia del Padre en el Hijo',
-      content:
-          'En el bautismo de Jesús, el Padre declara su complacencia en el Hijo amado. La declaración no significa que el Padre comenzó a amar a Jesús en ese momento, pues otros textos hablan del amor eterno entre ambos. En el bautismo, el Padre identifica públicamente al Hijo y aprueba su misión mesiánica. La escena muestra distinción personal: el Hijo está siendo bautizado, el Espíritu desciende y el Padre habla desde los cielos. La complacencia divina en el Hijo confirma la unidad de propósito en la obra redentora y no debe confundirse con una aprobación que convierta a Jesús en una criatura.',
-      references: 'Mateo 3:16-17; Mateo 17:5; Marcos 1:9-11',
+      title: "8. El gozo del Padre en el Hijo",
+      content: "En el bautismo y la transfiguración, el Padre declara su complacencia en el Hijo amado. Esto revela una relación personal real y la aprobación perfecta del Padre.",
+      references: "Mateo 3:16-17; 17:5",
     ),
     StudySection(
-      title: '9. El gozo de Dios en sus obras justas y misericordiosas',
-      content:
-          'La Biblia habla del agrado de Dios en lo que corresponde a su carácter. El Señor se complace en la justicia, la verdad y la misericordia, y se presenta como quien se deleita en hacer bien a su pueblo. Estas expresiones no indican que Dios necesite las obras de las criaturas para sentirse completo. Revelan que sus acciones son coherentes con su bondad y que su relación con el mundo no es indiferente. También advierten que Dios no se complace en la maldad. Su gozo es santo y no debe interpretarse como aprobación indiscriminada de todo lo que ocurre.',
-      references: 'Jeremías 9:23-24; Miqueas 7:18; Sofonías 3:17; Salmos 147:10-11',
+      title: "9. El Hijo en comunión con el Padre",
+      content: "Jesús cumple la voluntad del Padre en su misión encarnada. Su obediencia no niega su naturaleza divina, sino que expresa su misión como Hijo hecho hombre.",
+      references: "Juan 5:19-23; 6:38; 8:29",
     ),
     StudySection(
-      title: '10. El gozo de Dios no debe confundirse con prosperidad material',
-      content:
-          'La bienaventuranza divina no significa que Dios prometa a cada creyente una vida libre de enfermedad, pérdida o dificultades. La Escritura reconoce el sufrimiento de los justos y enseña a perseverar con esperanza. El gozo cristiano procede de la comunión con Dios y de sus promesas, no de la posesión constante de bienes o de circunstancias cómodas. Jesús habló de la aflicción de sus discípulos y, al mismo tiempo, les prometió una alegría que nadie podría quitarles. Una enseñanza que mida la aprobación de Dios exclusivamente por la prosperidad material contradice el testimonio bíblico.',
-      references: 'Juan 16:20-22; Romanos 5:1-5; Filipenses 4:11-13; 1 Pedro 1:6-9',
+      title: "10. El Espíritu Santo y la vida divina",
+      content: "El Espíritu Santo no es una fuerza impersonal ni una criatura. La Escritura lo presenta como persona divina que conoce, habla, guía y glorifica al Hijo.",
+      references: "Hechos 5:3-4; 1 Corintios 2:10-11; Juan 16:13-14",
     ),
     StudySection(
-      title: '11. El gozo del creyente procede de Dios',
-      content:
-          'El gozo cristiano es fruto de la gracia y de la obra del Espíritu Santo. No es una emoción que el creyente pueda fabricar a voluntad ni una obligación de aparentar felicidad cuando atraviesa una prueba. La Biblia permite expresar tristeza y lamentación, mientras llama a confiar en el Señor. El gozo puede coexistir con el dolor porque se apoya en la fidelidad de Dios y en la esperanza de la salvación. Por eso, la Iglesia debe acompañar con compasión a quienes sufren y no utilizar la doctrina del gozo para silenciar preguntas, duelo o necesidad de ayuda.',
-      references: 'Nehemías 8:10; Romanos 14:17; Gálatas 5:22; 1 Tesalonicenses 5:16-18',
+      title: "11. Gozo y santidad",
+      content: "La felicidad divina nunca consiste en aprobar el mal. Dios se complace en lo que corresponde a su carácter santo y justo.",
+      references: "Salmos 5:4; 11:7; Habacuc 1:13",
     ),
     StudySection(
-      title: '12. La bienaventuranza divina y la adoración',
-      content:
-          'La adoración responde a la dignidad y plenitud de Dios. Los creyentes no cantan, oran ni sirven para completar la felicidad divina, sino porque han recibido vida y gracia de Él. La alabanza bíblica incluye verdad doctrinal, gratitud, reverencia y obediencia. También evita convertir la música o las expresiones emocionales en una medida absoluta de espiritualidad. Una persona puede adorar con profunda reverencia en medio de una etapa de tristeza. La bienaventuranza de Dios ofrece un fundamento firme para la adoración porque el Señor permanece digno y fiel más allá de las circunstancias humanas.',
-      references: 'Salmos 16:8-11; Salmos 100:1-5; Juan 4:23-24; Romanos 12:1',
+      title: "12. Dios se complace en la verdad",
+      content: "La verdad corresponde a la naturaleza de Dios. Su deleite no está en el engaño ni en la apariencia religiosa, sino en la integridad que refleja su carácter.",
+      references: "Salmos 51:6; Proverbios 12:22",
     ),
     StudySection(
-      title: '13. La salvación invita a participar del gozo que Dios concede',
-      content:
-          'El evangelio anuncia que Dios salva por gracia y lleva a los creyentes a una relación reconciliada con Él. La participación en el gozo de la salvación no significa que las criaturas compartan la esencia divina ni que se conviertan en iguales a Dios. Significa que reciben comunión, adopción y esperanza por medio de Jesucristo. Las parábolas de Jesús describen el gozo relacionado con el arrepentimiento y el regreso del perdido. La alegría del cielo ante el arrepentimiento revela la misericordia divina y el valor de la restauración, sin convertir a Dios en alguien dependiente de la respuesta humana.',
-      references: 'Lucas 15:4-10, 20-24; Romanos 5:1-2; Romanos 8:14-17',
+      title: "13. Dios se complace en la justicia",
+      content: "La justicia no es una regla superior que obligue a Dios; expresa su propio carácter recto. Por eso se opone a la opresión y llama a practicar la justicia.",
+      references: "Salmos 11:7; Jeremías 9:24; Miqueas 6:8",
     ),
     StudySection(
-      title: '14. La esperanza futura y la plenitud del gozo',
-      content:
-          'La esperanza cristiana mira hacia la consumación del reino de Dios, cuando el pecado, la muerte y el sufrimiento sean vencidos. La promesa de la nueva creación no enseña que Dios alcance entonces una felicidad que antes le faltaba; enseña que su propósito redentor llegará a su cumplimiento y que su pueblo disfrutará plenamente de la comunión prometida. La alegría futura de los redimidos será un don de Dios y estará centrada en su presencia. Esta esperanza sostiene la perseverancia presente y recuerda que la aflicción actual no tiene la última palabra.',
-      references: 'Apocalipsis 21:1-5; Apocalipsis 22:1-5; Romanos 8:18-25',
+      title: "14. Dios se complace en la misericordia",
+      content: "La Escritura presenta a Dios como compasivo y misericordioso. Su disposición a perdonar manifiesta su carácter y su propósito redentor en Cristo.",
+      references: "Miqueas 7:18-20; Efesios 2:4-7",
     ),
     StudySection(
-      title: '15. Consecuencias doctrinales y pastorales',
-      content:
-          'La bienaventuranza de Dios enseña que el Señor no necesita ser completado por nuestras obras, emociones o reconocimiento. Por eso, el servicio cristiano debe nacer de la gratitud y no del intento de comprar su favor. También enseña que la alegría del creyente descansa en Dios, pero no exige negar el sufrimiento ni fingir una emoción constante. La Iglesia está llamada a anunciar la esperanza, acompañar con compasión y cultivar el fruto del Espíritu. La plenitud divina dirige la mirada hacia el carácter de Dios: santo, fiel, amoroso y digno de confianza en toda circunstancia.',
-      references: 'Filipenses 4:4-7; 1 Pedro 1:8-9; Judas 24-25; 1 Timoteo 1:11',
+      title: "15. El gozo de Dios en sus obras",
+      content: "Al concluir la creación, Dios vio que todo era bueno en gran manera. La creación no completó una carencia divina, sino que correspondió a su propósito sabio.",
+      references: "Génesis 1:31; Salmos 104:31",
     ),
+    StudySection(
+      title: "16. La creación no aumenta la plenitud de Dios",
+      content: "Dios ya era plenamente Dios antes de crear. Las criaturas pueden reconocer su gloria y recibir su bondad, pero no añadir perfección al Creador.",
+      references: "Salmos 50:10-12; Hechos 17:24-25",
+    ),
+    StudySection(
+      title: "17. El gozo de Dios en la redención",
+      content: "La salvación revela la gracia de Dios y su propósito de reunir un pueblo para sí. La redención procede de su voluntad amorosa y santa, no de una necesidad que deba suplir.",
+      references: "Efesios 1:3-10; Tito 3:4-7",
+    ),
+    StudySection(
+      title: "18. El gozo del Hijo al cumplir su misión",
+      content: "Jesús perseveró en la misión recibida del Padre y puso delante de sí el gozo relacionado con el resultado de su obra. Su entrega revela obediencia y confianza.",
+      references: "Hebreos 12:2; Juan 4:34",
+    ),
+    StudySection(
+      title: "19. La alegría anunciada en el evangelio",
+      content: "El nacimiento del Salvador fue anunciado como buenas nuevas de gran gozo. La alegría cristiana se funda en la llegada del Mesías y su salvación, no en la ausencia de dificultades.",
+      references: "Lucas 2:10-11",
+    ),
+    StudySection(
+      title: "20. El reino de Dios y el gozo",
+      content: "El reino de Dios se caracteriza por justicia, paz y gozo en el Espíritu Santo. Este gozo nace de la reconciliación con Dios y de la vida bajo su gobierno.",
+      references: "Romanos 14:17",
+    ),
+    StudySection(
+      title: "21. El gozo como fruto del Espíritu",
+      content: "El Espíritu produce gozo en el creyente. Esto no significa que toda emoción difícil desaparezca, sino que Dios sostiene una esperanza profunda en diversas circunstancias.",
+      references: "Gálatas 5:22-23; Romanos 15:13",
+    ),
+    StudySection(
+      title: "22. El gozo de Jesús en sus discípulos",
+      content: "Jesús habló para que su gozo estuviera en sus discípulos. La alegría cristiana se relaciona con permanecer en Cristo, guardar su palabra y vivir en su amor.",
+      references: "Juan 15:9-11",
+    ),
+    StudySection(
+      title: "23. Permanecer en Cristo",
+      content: "Permanecer en Cristo implica depender de su palabra y obedecerle. El gozo no se obtiene mediante fórmulas, sino como fruto de la comunión con el Señor.",
+      references: "Juan 15:4-11",
+    ),
+    StudySection(
+      title: "24. El gozo durante las pruebas",
+      content: "La fe puede perseverar con esperanza durante las pruebas. Esto no exige negar el dolor ni fingir emociones, sino confiar en Dios mientras se atraviesan circunstancias difíciles.",
+      references: "Santiago 1:2-4; 1 Pedro 1:6-9",
+    ),
+    StudySection(
+      title: "25. Gozo no significa comodidad",
+      content: "El gozo bíblico no equivale a una vida sin problemas, recursos abundantes o reconocimiento social. Puede coexistir con lágrimas porque su fundamento está en Dios.",
+      references: "Habacuc 3:17-19; 2 Corintios 6:10",
+    ),
+    StudySection(
+      title: "26. El gozo y la esperanza futura",
+      content: "La esperanza de la gloria fortalece al creyente en el presente. La plenitud prometida aún no se ha manifestado por completo, pero la fidelidad divina sostiene la confianza.",
+      references: "Romanos 5:1-5; 8:18-25",
+    ),
+    StudySection(
+      title: "27. El gozo de la salvación",
+      content: "La salvación produce gratitud porque Dios rescata por gracia. La seguridad del creyente descansa en la obra de Cristo, no en la intensidad de sus emociones.",
+      references: "Salmos 51:12; Lucas 10:20; Filipenses 3:1",
+    ),
+    StudySection(
+      title: "28. El gozo ante el arrepentimiento",
+      content: "La Biblia describe el gozo que hay delante de Dios cuando el pecador se arrepiente. Esta enseñanza revela el valor de la restauración y llama a recibir con misericordia al que vuelve.",
+      references: "Lucas 15:7,10,20-24",
+    ),
+    StudySection(
+      title: "29. Gozo y obediencia",
+      content: "La obediencia no compra el favor de Dios. Es la respuesta agradecida de quienes han recibido su gracia y desean andar en la voluntad del Señor.",
+      references: "Juan 14:15; 1 Juan 5:3",
+    ),
+    StudySection(
+      title: "30. Gozo y adoración",
+      content: "La adoración expresa gratitud y reconocimiento de la bondad divina. No debe medirse solo por intensidad musical, sino por verdad, reverencia y sinceridad.",
+      references: "Salmos 100:1-5; Juan 4:23-24",
+    ),
+    StudySection(
+      title: "31. Gozo y oración",
+      content: "La oración permite presentar peticiones y agradecer. La paz prometida no depende de controlar cada circunstancia, sino de confiar en el Señor.",
+      references: "Filipenses 4:4-7; 1 Tesalonicenses 5:16-18",
+    ),
+    StudySection(
+      title: "32. Gozo y comunión de la Iglesia",
+      content: "La comunidad cristiana comparte cargas, consuelos y motivos de gratitud. El gozo de unos fortalece a otros cuando se practica el amor y se evita la comparación.",
+      references: "Romanos 12:15; Filipenses 2:1-4",
+    ),
+    StudySection(
+      title: "33. Gozo y servicio",
+      content: "Servir con alegría significa reconocer el privilegio de pertenecer al Señor y ayudar a otros. No implica ocultar el cansancio, sino servir con fidelidad y responsabilidad.",
+      references: "Salmos 100:2; Colosenses 3:23-24",
+    ),
+    StudySection(
+      title: "34. Gozo y generosidad",
+      content: "La generosidad cristiana nace de una disposición voluntaria, no de presión o manipulación. Dios ama al dador alegre y permite compartir con otros.",
+      references: "2 Corintios 9:7-11",
+    ),
+    StudySection(
+      title: "35. Gozo en la verdad del evangelio",
+      content: "La verdad de Cristo es motivo de alegría porque libera del engaño y orienta hacia la vida eterna. La alegría nunca justifica alterar el mensaje bíblico.",
+      references: "Juan 8:31-32; 3 Juan 3-4",
+    ),
+    StudySection(
+      title: "36. Dios no necesita al ser humano",
+      content: "La Biblia rechaza que Dios dependa de la actividad humana para subsistir o alcanzar plenitud. El servicio cristiano es respuesta a la gracia, no una contribución que complete a Dios.",
+      references: "Hechos 17:24-25; Job 22:2-3",
+    ),
+    StudySection(
+      title: "37. No siempre se debe sentir euforia",
+      content: "La Escritura reconoce el lamento, el cansancio y la tristeza. La fe no obliga a aparentar felicidad permanente ni a juzgar la espiritualidad por el estado emocional.",
+      references: "Salmos 42:5; Juan 11:33-36; 2 Corintios 1:8-9",
+    ),
+    StudySection(
+      title: "38. Bienaventuranza e inmutabilidad",
+      content: "Dios no pierde su plenitud ni necesita recuperarla. Su perfección permanece estable y sus obras en la historia son coherentes con su carácter eterno.",
+      references: "Malaquías 3:6; Santiago 1:17",
+    ),
+    StudySection(
+      title: "39. Bienaventuranza y soberanía",
+      content: "Dios gobierna con libertad y sabiduría, sin estar sometido a poderes superiores. Su soberanía no es caprichosa: corresponde a su naturaleza santa y perfecta.",
+      references: "Salmos 115:3; Daniel 4:35; Efesios 1:11",
+    ),
+    StudySection(
+      title: "40. Bienaventuranza y bondad",
+      content: "La plenitud divina no hace a Dios indiferente a su creación. Su bondad se manifiesta al sostener, proveer y llamar a las personas a recibir su gracia.",
+      references: "Salmos 145:8-9; Mateo 5:45",
+    ),
+    StudySection(
+      title: "41. Bienaventuranza y gloria",
+      content: "La gloria expresa la excelencia divina y la bienaventuranza su plenitud perfecta. Son conceptos relacionados, pero distintos: Dios es glorioso y bienaventurado por quien es.",
+      references: "1 Timoteo 1:11; 6:15-16",
+    ),
+    StudySection(
+      title: "42. Adoración trinitaria",
+      content: "La Iglesia honra al único Dios: al Padre, por medio del Hijo, en el Espíritu Santo. Esto reconoce la distinción personal sin dividir la esencia divina.",
+      references: "Efesios 2:18; 1 Pedro 1:2; Judas 20-21",
+    ),
+    StudySection(
+      title: "43. El gozo del creyente es recibido por gracia",
+      content: "El creyente no posee la autosuficiencia de Dios. Recibe vida, comunión y esperanza como dones; su felicidad es dependiente y derivada, mientras que la de Dios es esencial.",
+      references: "Salmos 16:11; Juan 15:5; Romanos 8:32",
+    ),
+    StudySection(
+      title: "44. Gozo pleno en la presencia de Dios",
+      content: "La esperanza final es estar con el Señor y disfrutar de su presencia. Esto no significa convertirse en divinidad, sino recibir vida eterna en comunión con Dios.",
+      references: "Salmos 16:11; Apocalipsis 21:3-4",
+    ),
+    StudySection(
+      title: "45. Cultivar el gozo cristiano",
+      content: "La confianza en las promesas, la oración, la comunión y la obediencia alimentan una esperanza sostenida por el Espíritu. No son técnicas para controlar emociones, sino respuestas de fe.",
+      references: "Romanos 12:12; Filipenses 4:4-7; Colosenses 3:16",
+    ),
+    StudySection(
+      title: "46. No usar el gozo para sentirse superior",
+      content: "Nadie debe declararse más espiritual por su estado emocional. La Escritura llama a consolar, acompañar y llevar las cargas mutuamente.",
+      references: "Gálatas 6:2; Romanos 12:15",
+    ),
+    StudySection(
+      title: "47. Bienaventuranza y misión cristiana",
+      content: "La misión anuncia al Dios vivo que ofrece reconciliación y vida en Cristo. No promete felicidad superficial, sino que llama a conocer al Padre, al Hijo y al Espíritu Santo.",
+      references: "Mateo 28:19-20; Juan 17:3",
+    ),
+    StudySection(
+      title: "48. La diferencia entre plenitud divina y alegría humana",
+      content: "La plenitud de Dios es esencial, eterna e independiente. La alegría humana es creada, variable y sostenida por la gracia; confundirlas borra la diferencia entre Creador y criatura.",
+      references: "Salmos 16:11; Hechos 17:24-25",
+    ),
+    StudySection(
+      title: "49. El gozo como testimonio cristiano",
+      content: "Una esperanza firme, acompañada de amor y paciencia, puede dar testimonio del evangelio. El creyente no necesita fingir que todo está bien, sino mostrar una confianza sincera en Dios.",
+      references: "1 Pedro 3:15; Filipenses 2:14-16",
+    ),
+    StudySection(
+      title: "50. Síntesis: Dios, fuente eterna de plenitud",
+      content: "Dios es eternamente bienaventurado: nada puede añadir o quitar perfección a su naturaleza. El Padre ama al Hijo, el Hijo vive en comunión perfecta con el Padre y el Espíritu participa plenamente de la única vida divina. El creyente recibe gozo por gracia y aprende a vivir en esperanza aun en las pruebas.",
+      references: "1 Timoteo 1:11; Juan 17:5,24; Romanos 15:13",
+    )
   ],
-  conclusion:
-      'Dios es eternamente bienaventurado: posee plenitud, gozo y satisfacción perfectos en su propia naturaleza. Su felicidad no depende de la creación ni de la aprobación humana. El Padre, el Hijo y el Espíritu Santo viven en comunión eterna como personas distintas del único Dios. El gozo que reciben los creyentes es un don de gracia y no una contribución que complete a Dios. Esta doctrina conduce a la adoración reverente, la gratitud, la perseverancia y una esperanza que no depende de la prosperidad material. El Señor permanece plenamente digno de confianza y llevará a término su propósito redentor.',
+  conclusion: 'La bienaventuranza pertenece a la naturaleza eterna de Dios. Él no necesita nada creado para alcanzar plenitud, porque su ser es perfecto y su comunión trinitaria es eterna. El Padre, el Hijo y el Espíritu Santo comparten la única naturaleza divina; por eso no existen tres felicidades divinas separadas, sino la plenitud del único Dios. El gozo que recibe el creyente es distinto: es un don de gracia que nace de la salvación, la comunión con Cristo y la obra del Espíritu. Puede permanecer como esperanza en medio de las pruebas, sin exigir que se niegue el dolor ni que se aparente una emoción permanente. La respuesta bíblica es confiar en Dios, obedecer su palabra y vivir agradecidos delante de Él.',
 ),
-
 Study(
   number: '66',
   title: "La voluntad de Dios: su naturaleza, sus propósitos eternos y su expresión en la vida de la Trinidad y de la creación",
   subtitle: "La voluntad de Dios expresa sus propósitos santos y sabios; el Padre, el Hijo y el Espíritu Santo actúan en perfecta unidad divina.",
-  introduction:
-      "La voluntad de Dios es el ejercicio perfecto de su decisión, conforme a su naturaleza santa, sabia y eterna. La Biblia revela que Dios tiene propósitos, da mandamientos y llama a sus criaturas a responder con fe y obediencia. Este estudio distingue entre el propósito que Dios determina y los preceptos que ordena, sin confundir lo que permite con lo que aprueba. Considera la relación entre la voluntad del Padre, la misión del Hijo encarnado y la obra personal del Espíritu Santo. La doctrina trinitaria confiesa un solo Dios en tres personas: no tres voluntades divinas rivales, sino la única voluntad de la única naturaleza divina. A la vez, la humanidad verdadera de Jesucristo incluye una voluntad humana que se somete perfectamente al Padre. El propósito es aprender a discernir la voluntad revelada de Dios y vivir responsablemente delante de Él.",
+  introduction: "La voluntad de Dios es el ejercicio perfecto de su decisión, conforme a su naturaleza santa, sabia y eterna. La Biblia revela que Dios tiene propósitos, da mandamientos y llama a sus criaturas a responder con fe y obediencia. Este estudio distingue entre el propósito que Dios determina y los preceptos que ordena, sin confundir lo que permite con lo que aprueba. Considera la relación entre la voluntad del Padre, la misión del Hijo encarnado y la obra personal del Espíritu Santo. La doctrina trinitaria confiesa un solo Dios en tres personas: no tres voluntades divinas rivales, sino la única voluntad de la única naturaleza divina. A la vez, la humanidad verdadera de Jesucristo incluye una voluntad humana que se somete perfectamente al Padre. El propósito es aprender a discernir la voluntad revelada de Dios y vivir responsablemente delante de Él.",
   sections: [
     StudySection(
       title: "1. La voluntad de Dios en la revelación bíblica",
-      content:
-          "La Escritura presenta a Dios como personal y activo; su voluntad expresa decisiones sabias y santas, coherentes con su naturaleza. Conocerla exige atender al conjunto del testimonio bíblico. La voluntad divina no es un impulso irracional ni una fuerza separada del carácter del Señor. Dios quiere conforme a su conocimiento perfecto, su justicia y su bondad. Por eso, cualquier explicación de su voluntad debe respetar lo que la Biblia revela acerca de quién es Él y de cómo actúa. La doctrina no invita a especular sobre secretos inaccesibles, sino a escuchar con obediencia la revelación que Dios ha dado.",
-      references: "Efesios 1:11; Romanos 12:1-2; Salmos 143:10",
+      content: "La Escritura presenta a Dios como personal y activo; su voluntad expresa decisiones sabias y santas, coherentes con su naturaleza. Conocerla exige atender al conjunto del testimonio bíblico.",
+      references: "Efesios 1:11; Romanos 12:2; Salmo 143:10.",
     ),
     StudySection(
-      title: "2. La voluntad divina nunca contradice la naturaleza de Dios",
-      content:
-          "La voluntad de Dios es perfectamente coherente con su santidad, justicia, amor y verdad. Él no decide caprichosamente ni puede actuar contra su propio carácter. Santiago enseña que Dios no tienta a nadie al mal, y los salmos declaran que todos sus caminos son justos. Esto impide atribuirle la maldad como si el pecado fuera una expresión de su voluntad moral. Cuando la Biblia habla de decisiones divinas difíciles de comprender, deben interpretarse dentro del testimonio completo acerca de su bondad y santidad, sin llamar bueno a lo que Dios condena.",
-      references: "Deuteronomio 32:3-4; Salmos 145:17; Santiago 1:13-17",
+      title: "2. La voluntad y la naturaleza divina",
+      content: "La voluntad de Dios nunca contradice su santidad, justicia, amor ni verdad. Él no decide caprichosamente ni puede actuar contra su carácter perfecto.",
+      references: "Deuteronomio 32:4; Salmo 145:17; Santiago 1:13.",
     ),
     StudySection(
       title: "3. Dios quiere con conocimiento perfecto",
-      content:
-          "La voluntad divina no nace de ignorancia, improvisación ni error de cálculo. Dios conoce plenamente la creación, las acciones humanas y el desarrollo de la historia. Su sabiduría no necesita corregir decisiones tomadas con información incompleta. Esto no significa que los seres humanos puedan deducir todos sus propósitos a partir de cada acontecimiento. La Escritura mantiene una diferencia entre lo que Dios ha revelado y aquello que permanece oculto. El creyente debe confiar en el carácter del Señor y actuar conforme a la verdad conocida, sin pretender dominar el conocimiento de Dios.",
-      references: "Salmos 147:5; Isaías 46:9-10; Hebreos 4:13; Deuteronomio 29:29",
+      content: "Dios conoce plenamente todas las cosas; su voluntad no nace de ignorancia, improvisación ni error de cálculo.",
+      references: "Salmo 147:5; Isaías 46:9-10; Hebreos 4:13.",
     ),
     StudySection(
       title: "4. La voluntad eterna de Dios",
-      content:
-          "Los propósitos divinos no comenzaron con la creación ni dependen de cambios históricos para adquirir sentido. El Nuevo Testamento habla del propósito eterno realizado en Cristo y de la gracia concedida antes de los tiempos. Estas expresiones enseñan que la redención no fue una improvisación ante un problema que sorprendió a Dios. Sin embargo, no autorizan a explicar cada detalle del decreto divino más allá de lo que las Escrituras revelan. La doctrina debe producir reverencia y confianza, no especulación sobre aspectos que Dios no ha dado a conocer.",
-      references: "Efesios 3:10-11; 2 Timoteo 1:9; Tito 1:2",
+      content: "Los propósitos divinos no comenzaron con la creación. La Biblia habla de un propósito eterno y de la gracia dada en Cristo antes de los tiempos de los siglos.",
+      references: "Efesios 3:11; 2 Timoteo 1:9; Tito 1:2.",
     ),
     StudySection(
-      title: "5. La voluntad del Padre en el propósito de salvación",
-      content:
-          "Jesús habla de la voluntad del Padre y presenta su misión como el cumplimiento del propósito salvador de Dios. El Padre envía al Hijo, y el Hijo viene para hacer la voluntad de quien lo envió. En Juan 6, esa voluntad se relaciona con que quienes creen en el Hijo reciban vida eterna y sean resucitados en el día final. La relación entre Padre e Hijo es personal y real; no debe reducirse a una sola persona que habla consigo misma. El texto muestra distinción personal y unidad en la obra redentora.",
-      references: "Juan 4:34; Juan 6:38-40; Gálatas 1:3-4",
+      title: "5. La voluntad del Padre",
+      content: "Jesús habló de la voluntad del Padre y vivió en obediencia a ella. El Padre envía al Hijo y establece el propósito salvador que Cristo cumple.",
+      references: "Juan 6:38-40; Juan 4:34; Gálatas 1:4.",
     ),
     StudySection(
       title: "6. La voluntad del Hijo en comunión con el Padre",
-      content:
-          "El Hijo encarnado declara que ha venido a hacer la voluntad del Padre. Su obediencia no demuestra inferioridad de naturaleza, sino la realidad de su misión mesiánica y de su humanidad asumida. Juan presenta al Hijo actuando en perfecta unidad con el Padre, sin confundir sus personas. Filipenses describe la humildad de Cristo y su obediencia hasta la muerte. La voluntad del Hijo en la economía de la salvación debe comprenderse a la luz de su identidad eterna y de la misión que libremente asumió para redimir a su pueblo.",
-      references: "Juan 5:19, 30; Juan 6:38; Filipenses 2:5-8",
+      content: "El Hijo encarnado vino a hacer la voluntad del que lo envió. Su obediencia en la misión redentora manifiesta su relación filial y su misión asumida voluntariamente.",
+      references: "Juan 5:19, 30; Juan 6:38; Filipenses 2:5-8.",
     ),
     StudySection(
-      title: "7. La obra personal del Espíritu Santo",
-      content:
-          "El Espíritu Santo actúa con voluntad personal. Pablo enseña que distribuye los dones a cada creyente como Él quiere; Hechos relata que el Espíritu dirige y aparta a los servidores para una obra concreta. Estos pasajes excluyen la idea de que sea una energía impersonal controlada por seres humanos. Su obra está en perfecta armonía con el Padre y el Hijo, y nunca contradice la verdad revelada. La dirección del Espíritu debe discernirse a la luz de las Escrituras, la edificación de la Iglesia y el carácter de Cristo.",
-      references: "1 Corintios 12:4-11; Hechos 13:2; Hechos 16:6-7",
+      title: "7. La obra del Espíritu Santo y la voluntad divina",
+      content: "El Espíritu distribuye dones como quiere y guía a los creyentes. La Escritura lo presenta actuando personalmente, no como energía impersonal.",
+      references: "1 Corintios 12:11; Hechos 13:2; Hechos 16:6-7.",
     ),
     StudySection(
-      title: "8. Una sola voluntad divina y tres personas distintas",
-      content:
-          "La doctrina cristiana confiesa que el Padre, el Hijo y el Espíritu Santo son personas distintas que comparten una única esencia divina. Por ello, no existen tres voluntades divinas rivales ni tres dioses que negocian sus propósitos. La voluntad divina pertenece a la única naturaleza de Dios, mientras que las personas se distinguen por sus relaciones y misiones. Esta afirmación debe mantenerse junto a los textos que muestran al Padre enviando al Hijo y al Espíritu. Unidad de esencia no significa confusión personal; distinción personal no significa división del ser divino.",
-      references: "Deuteronomio 6:4; Mateo 28:19; Juan 10:30; Efesios 4:4-6",
+      title: "8. Una sola voluntad divina y tres personas",
+      content: "Padre, Hijo y Espíritu Santo no poseen voluntades divinas rivales: comparten la única naturaleza y voluntad divina, distinguiéndose personalmente.",
+      references: "Deuteronomio 6:4; Juan 10:30; Efesios 4:4-6.",
     ),
     StudySection(
-      title: "9. La voluntad humana de Jesucristo",
-      content:
-          "El Hijo eterno asumió una naturaleza humana completa, incluida una voluntad humana real. En Getsemaní, Jesús expresa la angustia propia de su humanidad y se somete al propósito del Padre: no busca realizar un proyecto pecaminoso independiente, sino obedecer hasta el final la misión recibida. La obediencia de Cristo no debe interpretarse como una lucha entre dos voluntades divinas, sino como la sumisión perfecta de su voluntad humana al designio divino. Esta verdad protege tanto la plena divinidad como la verdadera humanidad del Salvador.",
-      references: "Mateo 26:36-46; Lucas 22:39-44; Filipenses 2:8; Hebreos 5:7-9",
+      title: "9. La voluntad divina y la voluntad humana de Cristo",
+      content: "El Hijo eterno asumió humanidad completa. En Getsemaní, Jesús expresa una voluntad humana real que se somete al propósito del Padre, sin oposición pecaminosa dentro de la Trinidad.",
+      references: "Mateo 26:39; Lucas 22:42; Filipenses 2:8.",
     ),
     StudySection(
       title: "10. La voluntad decretiva: lo que Dios determina",
-      content:
-          "La teología utiliza la expresión voluntad decretiva para referirse al propósito soberano por el cual Dios determina aquello que ciertamente llevará a cabo. La Biblia afirma que sus propósitos permanecen y que nadie puede frustrar su mano. El término es una herramienta explicativa y debe permanecer subordinado al lenguaje y los límites de la Escritura. No permite identificar cada acontecimiento con una aprobación moral divina ni afirmar que conocemos el motivo secreto de todo lo que sucede. La soberanía debe confesarse con humildad y sin convertirla en excusa para la injusticia.",
-      references: "Efesios 1:11; Isaías 46:9-10; Daniel 4:34-35",
+      content: "La teología llama decretiva a la voluntad por la que Dios determina lo que ciertamente llevará a cabo. El término debe permanecer subordinado al testimonio bíblico.",
+      references: "Efesios 1:11; Isaías 46:10; Daniel 4:35.",
     ),
     StudySection(
       title: "11. La voluntad preceptiva: lo que Dios manda",
-      content:
-          "La voluntad preceptiva se refiere a lo que Dios ordena a sus criaturas: amarle, practicar justicia, rechazar la idolatría, vivir en santidad y amar al prójimo. Estos mandamientos revelan lo que agrada al Señor y establecen la responsabilidad humana. La desobediencia no se vuelve buena por estar dentro de la providencia divina. El creyente no necesita descubrir un secreto para obedecer instrucciones que Dios ya ha revelado claramente. La voluntad moral de Dios se conoce mediante las Escrituras y debe aplicarse con sabiduría, justicia y amor.",
-      references: "Deuteronomio 10:12-13; Miqueas 6:8; 1 Tesalonicenses 4:3",
+      content: "La voluntad preceptiva se refiere a lo que Dios ordena: amar, obedecer, hacer justicia y apartarse del mal. Sus mandamientos revelan lo agradable a su carácter.",
+      references: "Deuteronomio 10:12-13; Miqueas 6:8; 1 Tesalonicenses 4:3.",
     ),
     StudySection(
-      title: "12. La soberanía de Dios y la responsabilidad humana",
-      content:
-          "La Biblia afirma a la vez el gobierno soberano de Dios y la responsabilidad de las personas. En la crucifixión de Jesús se cumplieron propósitos divinos, pero quienes participaron en la injusticia fueron responsables de sus actos. La soberanía no convierte a los seres humanos en máquinas ni transforma el pecado en obediencia. Tampoco la responsabilidad humana significa que Dios haya perdido el control de la historia. Debemos mantener ambas afirmaciones porque la Escritura las enseña, aunque no podamos explicar exhaustivamente cómo se relacionan en cada caso.",
-      references: "Hechos 2:22-23; Hechos 4:27-28; Romanos 2:6-8",
+      title: "12. La voluntad divina y la responsabilidad humana",
+      content: "Los propósitos de Dios no convierten a las personas en seres sin responsabilidad. La Biblia llama a obedecer, arrepentirse y responder a la verdad.",
+      references: "Ezequiel 18:30-32; Hechos 17:30; Romanos 2:6-8.",
     ),
     StudySection(
-      title: "13. Dios permite acontecimientos que no aprueba moralmente",
-      content:
-          "La Biblia distingue entre lo que Dios manda y aquello que permite dentro de su gobierno providencial. El relato de José muestra que sus hermanos actuaron con mala intención, aunque Dios encaminó los acontecimientos hacia un propósito de preservación. La cruz también revela que el propósito redentor de Dios no absuelve la maldad de quienes condenaron injustamente a Jesús. Por eso, nunca debe utilizarse la providencia para justificar abuso, violencia, engaño o injusticia. La respuesta bíblica consiste en condenar el mal, proteger al vulnerable y confiar en que Dios juzga con rectitud.",
-      references: "Génesis 50:19-20; Hechos 2:23; Santiago 1:13-15",
+      title: "13. La desobediencia a los mandamientos",
+      content: "La desobediencia humana es real y condenada por Dios. El pecado no debe atribuirse a una orden divina de hacer el mal.",
+      references: "Génesis 2:16-17; Deuteronomio 11:26-28; Santiago 1:13-15.",
     ),
     StudySection(
-      title: "14. Discernir la voluntad revelada de Dios",
-      content:
-          "Discernir la voluntad de Dios no consiste principalmente en buscar señales secretas o atribuir cada sentimiento a una revelación. Pablo llama a renovar la mente para comprobar lo que es bueno, agradable y perfecto. El creyente debe conocer las Escrituras, evaluar sus motivos, considerar los hechos, buscar consejo sabio y actuar con una conciencia formada por la verdad. Las impresiones personales pueden ser examinadas, pero no deben imponerse como mandatos divinos infalibles. Donde la Biblia no establece una instrucción específica, se requiere sabiduría, amor y responsabilidad.",
-      references: "Romanos 12:1-2; Efesios 5:15-17; Hechos 17:11; 1 Tesalonicenses 5:19-22",
+      title: "14. La voluntad de Dios y lo que permite",
+      content: "La Biblia distingue entre lo que Dios manda y aquello que permite dentro de su gobierno. No todo acontecimiento es moralmente aprobado por Dios.",
+      references: "Génesis 50:20; Job 1:12; Hechos 2:23.",
     ),
     StudySection(
-      title: "15. Vivir en obediencia, oración y confianza",
-      content:
-          "Jesús enseñó a pedir que la voluntad del Padre se haga en la tierra como en el cielo. Esta oración no elimina las peticiones personales, sino que las coloca bajo la sabiduría y el gobierno de Dios. El creyente puede planificar, trabajar y tomar decisiones, reconociendo que su conocimiento es limitado y que debe corregir sus planes cuando la Palabra lo exige. Vivir conforme a la voluntad revelada incluye amar al prójimo, practicar justicia, servir con fidelidad y perseverar en la esperanza. La doctrina debe producir obediencia humilde, no fatalismo ni pasividad.",
-      references: "Mateo 6:9-10; Santiago 4:13-15; Colosenses 1:9-10; 1 Tesalonicenses 4:1",
+      title: "15. La voluntad de Dios y el problema del pecado",
+      content: "Dios es santo y no es autor de la maldad. La existencia del pecado no transforma la maldad en bien ni elimina la responsabilidad humana.",
+      references: "Habacuc 1:13; Santiago 1:13-14; 1 Juan 1:5.",
     ),
+    StudySection(
+      title: "16. La voluntad divina en la creación",
+      content: "La creación existe porque Dios quiso y habló con autoridad. El universo no es producto de una necesidad que obligara a Dios.",
+      references: "Génesis 1:1-3; Apocalipsis 4:11; Salmo 33:6-9.",
+    ),
+    StudySection(
+      title: "17. La voluntad divina y la conservación de lo creado",
+      content: "La existencia continua de la creación depende de Dios. Todas las cosas subsisten por su poder, sin confundir al Creador con lo creado.",
+      references: "Colosenses 1:16-17; Hebreos 1:3; Nehemías 9:6.",
+    ),
+    StudySection(
+      title: "18. La voluntad de Dios en la historia de los pueblos",
+      content: "Los cambios de reinos y épocas no sorprenden a Dios. Su autoridad sobre la historia no convierte decisiones injustas en actos moralmente correctos.",
+      references: "Daniel 2:20-21; Daniel 4:17; Hechos 17:26.",
+    ),
+    StudySection(
+      title: "19. La voluntad de Dios en el llamamiento de Abraham",
+      content: "Dios llamó a Abraham y estableció promesas para bendecir a las naciones. Su respuesta de fe muestra la importancia de escuchar y obedecer.",
+      references: "Génesis 12:1-3; Génesis 15:5-6; Hebreos 11:8.",
+    ),
+    StudySection(
+      title: "20. La voluntad de Dios en la historia de Israel",
+      content: "La elección y formación de Israel muestran la fidelidad de Dios a sus promesas. Recibir privilegios no autorizaba al pueblo a vivir en desobediencia.",
+      references: "Deuteronomio 7:6-8; Deuteronomio 10:12-15; Romanos 9:4-5.",
+    ),
+    StudySection(
+      title: "21. La voluntad divina anunciada por los profetas",
+      content: "Los profetas llamaron al pueblo a abandonar la injusticia y volver a Dios. Él no se complace en una religiosidad externa que desprecia justicia y misericordia.",
+      references: "Isaías 1:16-18; Jeremías 7:23; Miqueas 6:8.",
+    ),
+    StudySection(
+      title: "22. La voluntad de Dios en la encarnación",
+      content: "La venida de Jesucristo responde al propósito salvador de Dios. El Hijo asumió humanidad verdadera y cumplió la misión que el Padre le encomendó.",
+      references: "Lucas 1:35; Gálatas 4:4-5; Hebreos 10:5-10.",
+    ),
+    StudySection(
+      title: "23. La voluntad de Dios en la cruz",
+      content: "La muerte de Jesús ocurrió conforme al consejo de Dios, pero quienes lo entregaron actuaron con responsabilidad. La cruz revela el propósito redentor sin absolver la injusticia.",
+      references: "Hechos 2:23; Hechos 4:27-28; 1 Pedro 1:18-20.",
+    ),
+    StudySection(
+      title: "24. La voluntad de Dios en la resurrección",
+      content: "La resurrección manifiesta que la muerte no frustró el propósito divino. El Padre levantó al Hijo y confirmó la victoria que sostiene la esperanza cristiana.",
+      references: "Hechos 2:24; Hechos 3:15; Romanos 6:4.",
+    ),
+    StudySection(
+      title: "25. La voluntad de Dios y la salvación",
+      content: "Dios llama a las personas a la salvación y ofrece vida en su Hijo. La salvación no debe reducirse al mérito humano ni usarse la soberanía como excusa para rechazar el evangelio.",
+      references: "1 Timoteo 2:3-4; Juan 6:40; 2 Pedro 3:9.",
+    ),
+    StudySection(
+      title: "26. La voluntad de Dios y la santificación",
+      content: "Dios llama a los creyentes a apartarse del pecado y vivir para Él. La obediencia es fruto de la gracia y respuesta a la Palabra.",
+      references: "1 Tesalonicenses 4:3-7; 1 Pedro 1:14-16; 1 Tesalonicenses 5:23-24.",
+    ),
+    StudySection(
+      title: "27. La renovación de la mente para discernir",
+      content: "El discernimiento cristiano requiere una mente renovada por la verdad. No consiste en adivinar señales ocultas, sino en pensar y vivir de acuerdo con la Palabra.",
+      references: "Romanos 12:1-2; Efesios 4:22-24; Colosenses 3:1-2.",
+    ),
+    StudySection(
+      title: "28. La voluntad revelada en los mandamientos",
+      content: "La Escritura ofrece principios y mandatos para orientar la conducta moral. No se necesita una revelación extraordinaria para obedecer lo que Dios ya expresó claramente.",
+      references: "Salmo 119:9-11; Deuteronomio 29:29; 1 Juan 5:3.",
+    ),
+    StudySection(
+      title: "29. La voluntad de Dios y la sabiduría práctica",
+      content: "La sabiduría bíblica ayuda a evaluar motivos, consecuencias y responsabilidades. Pedir sabiduría no sustituye el estudio, el consejo prudente ni la obediencia.",
+      references: "Santiago 1:5; Proverbios 3:5-6; Efesios 5:15-17.",
+    ),
+    StudySection(
+      title: "30. La voluntad de Dios y los planes personales",
+      content: "Nuestros conocimientos y control son limitados. Someter los proyectos a Dios implica humildad, responsabilidad y disposición a corregir el rumbo.",
+      references: "Proverbios 16:9; Proverbios 19:21; Santiago 4:13-15.",
+    ),
+    StudySection(
+      title: "31. El sentido bíblico de decir «si Dios quiere»",
+      content: "Esta expresión reconoce que los planes humanos son limitados y que la vida debe vivirse con dependencia y humildad ante el Señor.",
+      references: "Santiago 4:15; Hechos 18:21; 1 Corintios 4:19.",
+    ),
+    StudySection(
+      title: "32. La voluntad de Dios y la oración",
+      content: "Jesús enseñó a pedir que la voluntad del Padre se haga en la tierra como en el cielo. La oración presenta peticiones sinceras y confianza en la sabiduría divina.",
+      references: "Mateo 6:9-10; 1 Juan 5:14-15; Lucas 22:42.",
+    ),
+    StudySection(
+      title: "33. La oración de Jesús en Getsemaní",
+      content: "Jesús expresó la angustia propia de su humanidad y se sometió al propósito del Padre. Su oración muestra obediencia real, no una actuación ni ruptura de la unidad divina.",
+      references: "Mateo 26:36-46; Marcos 14:32-36; Lucas 22:39-44.",
+    ),
+    StudySection(
+      title: "34. La voluntad de Dios y el sufrimiento",
+      content: "No todo sufrimiento es señal de desaprobación divina ni debemos llamar bueno al mal. En las pruebas, el creyente puede buscar ayuda, actuar con sabiduría y confiar en Dios.",
+      references: "Romanos 8:18, 28; 2 Corintios 1:3-5; Santiago 1:2-4.",
+    ),
+    StudySection(
+      title: "35. La voluntad de Dios y la perseverancia",
+      content: "La perseverancia se sostiene en las promesas de Dios y se expresa mediante fe obediente. La seguridad bíblica no promueve pasividad, sino fidelidad continua a Cristo.",
+      references: "Juan 10:27-29; Filipenses 2:12-13; Hebreos 10:36.",
+    ),
+    StudySection(
+      title: "36. La voluntad de Dios y el amor al prójimo",
+      content: "La voluntad moral de Dios se refleja en el amor que busca el bien del prójimo. El egoísmo y la injusticia contradicen el mandamiento del amor.",
+      references: "Mateo 22:37-40; Romanos 13:8-10; Gálatas 5:13-14.",
+    ),
+    StudySection(
+      title: "37. La voluntad de Dios y la justicia",
+      content: "Dios exige justicia y rechaza la opresión. Buscar su voluntad incluye tratar rectamente a las personas y abandonar prácticas deshonestas.",
+      references: "Isaías 1:17; Amós 5:24; Zacarías 7:9-10.",
+    ),
+    StudySection(
+      title: "38. La voluntad de Dios y la vida de la iglesia",
+      content: "La iglesia debe ordenar enseñanza, servicio y comunión conforme a la Palabra. La voluntad de Dios no justifica manipulación, rivalidad ni prácticas contrarias a Cristo.",
+      references: "1 Corintios 14:26, 40; Efesios 4:1-6; Colosenses 3:12-17.",
+    ),
+    StudySection(
+      title: "39. La voluntad de Dios y los dones espirituales",
+      content: "El Espíritu distribuye los dones según su voluntad para edificación del cuerpo. Ningún don hace superior a una persona ni autoriza a abandonar el orden bíblico.",
+      references: "1 Corintios 12:4-11; Romanos 12:4-8; 1 Pedro 4:10-11.",
+    ),
+    StudySection(
+      title: "40. La voluntad de Dios y el servicio cristiano",
+      content: "El servicio nace de la gratitud y busca agradar al Señor, no conseguir reconocimiento humano. Cada creyente debe servir con fidelidad según sus capacidades.",
+      references: "Colosenses 3:23-24; Efesios 6:6-8; 1 Pedro 4:10.",
+    ),
+    StudySection(
+      title: "41. La voluntad de Dios y la conducta laboral",
+      content: "La ética cristiana incluye honestidad, diligencia y respeto en las responsabilidades ordinarias. La fe se demuestra también en las tareas cotidianas.",
+      references: "Colosenses 3:22-25; Efesios 6:5-8; Proverbios 11:1.",
+    ),
+    StudySection(
+      title: "42. La voluntad de Dios y la familia",
+      content: "Las relaciones familiares deben reflejar amor, respeto, fidelidad y responsabilidad. La autoridad nunca justifica abuso ni trato contrario a la dignidad humana.",
+      references: "Efesios 5:21-33; Efesios 6:1-4; Colosenses 3:18-21.",
+    ),
+    StudySection(
+      title: "43. La voluntad de Dios y el discernimiento doctrinal",
+      content: "Toda enseñanza debe examinarse a la luz de la Escritura. Decir «Dios me dijo» no vuelve incuestionable una idea ni exime de comprobar su fidelidad bíblica.",
+      references: "Hechos 17:11; 1 Tesalonicenses 5:19-22; 1 Juan 4:1.",
+    ),
+    StudySection(
+      title: "44. La voluntad de Dios y las impresiones personales",
+      content: "Los sentimientos pueden ser intensos, pero no son infalibles. Deben evaluarse con la Escritura, los hechos y el consejo responsable, sin imponerlos como mandatos divinos.",
+      references: "Proverbios 14:12; Jeremías 17:9; 1 Juan 4:1.",
+    ),
+    StudySection(
+      title: "45. La voluntad de Dios y las circunstancias",
+      content: "Las circunstancias pueden orientar decisiones, pero no prueban por sí solas aprobación o rechazo divino. Pablo encontró oportunidades y obstáculos y evaluó su misión a la luz del evangelio.",
+      references: "Hechos 16:6-10; 1 Corintios 16:8-9; 2 Corintios 2:12-13.",
+    ),
+    StudySection(
+      title: "46. La voluntad de Dios y el consejo sabio",
+      content: "El consejo prudente puede ayudar a decidir. Buscarlo no reemplaza la responsabilidad personal ni la evaluación de cada recomendación según la Palabra.",
+      references: "Proverbios 11:14; Proverbios 15:22; Proverbios 19:20.",
+    ),
+    StudySection(
+      title: "47. La voluntad de Dios y la libertad cristiana",
+      content: "Donde la Escritura no establece un mandato específico, el creyente debe actuar con conciencia limpia, amor y consideración. La libertad no debe ser ocasión para pecar ni despreciar al hermano.",
+      references: "Romanos 14:1-19; 1 Corintios 10:23-33; Gálatas 5:13.",
+    ),
+    StudySection(
+      title: "48. La voluntad de Dios y la esperanza futura",
+      content: "El propósito divino culminará en la renovación de todas las cosas y la manifestación plena del reino de Cristo. Esta esperanza anima a vivir con fidelidad hoy.",
+      references: "Efesios 1:9-10; Apocalipsis 21:1-5; 1 Corintios 15:24-28.",
+    ),
+    StudySection(
+      title: "49. La voluntad de Dios y la misión evangelizadora",
+      content: "El anuncio del evangelio forma parte del llamado de Cristo a su iglesia. La obediencia a Dios incluye dar testimonio con verdad, amor y respeto, sin manipular a quienes escuchan.",
+      references: "Mateo 28:18-20; Hechos 1:8; 2 Timoteo 4:2.",
+    ),
+    StudySection(
+      title: "50. Vivir cada día procurando agradar a Dios",
+      content: "No necesitamos conocer anticipadamente cada detalle del futuro para obedecer hoy. Podemos caminar en fe, practicar justicia, amar al prójimo y someter nuestros planes al Señor.",
+      references: "Colosenses 1:9-10; 1 Tesalonicenses 4:1; Hebreos 13:20-21.",
+    )
   ],
-  conclusion:
-      "La voluntad de Dios expresa sus propósitos santos y sabios. El Padre, el Hijo y el Espíritu Santo no tienen voluntades divinas rivales, sino que comparten la única voluntad de la única naturaleza divina. El Hijo encarnado asumió una voluntad humana real y obedeció perfectamente al Padre en su misión redentora. La Escritura distingue lo que Dios determina de lo que manda y de aquello que permite, sin convertir el pecado en bien ni eliminar la responsabilidad humana. El creyente está llamado a discernir la voluntad revelada, orar con confianza y vivir en obediencia humilde.",
-),
-
-Study(
-  number: '67',
-  title: 'La belleza de Dios: su hermosura perfecta, su excelencia y el resplandor de su santidad',
-  subtitle: 'La belleza divina es la perfección de su ser y carácter, revelada en sus obras y de manera suprema en Jesucristo.',
-  introduction:
-      'La belleza de Dios no consiste en una apariencia física ni depende de los gustos, modas o criterios humanos. La Escritura presenta la hermosura divina como la excelencia perfecta de su ser y de su carácter: santidad, verdad, justicia, bondad, misericordia, amor y sabiduría sin defecto. Esta belleza pertenece eternamente al único Dios y no es producida por la creación ni por la admiración de las criaturas. Se manifiesta en sus obras y, de manera especial, en Jesucristo, quien revela al Padre. El Espíritu Santo ilumina a la Iglesia para conocer la gloria de Cristo y reflejar su carácter. Este estudio distingue la belleza divina de la belleza creada, examina su relación con la santidad y la gloria y considera cómo la contemplación bíblica de la excelencia de Dios transforma la adoración y la conducta cristiana.',
-  sections: [
+  conclusion: "La voluntad de Dios es santa, sabia y coherente con todo lo que Él es. El Padre, el Hijo y el Espíritu Santo comparten la única voluntad divina, aunque cada persona actúa según su relación personal y su misión en la obra de Dios. La obediencia de Jesús en su humanidad revela la perfecta sumisión del Hijo encarnado al Padre, sin dividir la esencia divina. La Escritura llama al creyente a abandonar el pecado, renovar su mente, amar al prójimo y someter sus planes al Señor. No debemos atribuir a Dios la maldad humana ni convertir nuestras impresiones en mandamientos divinos. Con humildad, estudio bíblico, oración y sabiduría, podemos procurar aquello que agrada al Señor y confiar en que sus propósitos permanecen."
+  ),
+  Study(
+    number: '67',
+    title: 'La belleza de Dios: su hermosura perfecta, su excelencia y el resplandor de su santidad',
+    subtitle: 'La perfección divina como fuente de toda belleza y fundamento de una adoración reverente.',
+    introduction: 'La belleza de Dios no consiste en una apariencia física ni depende de los gustos humanos. La Escritura presenta la hermosura divina como la excelencia perfecta de su ser y de su carácter: santidad, verdad, justicia, amor, misericordia y sabiduría sin defecto. Esta belleza pertenece eternamente al único Dios, que existe en tres personas distintas: el Padre, el Hijo y el Espíritu Santo. Se revela en sus obras y, de manera especial, en Jesucristo, imagen del Dios invisible. Este estudio distingue la belleza divina de la gloria de Dios, ya estudiada, y examina cómo la contemplación bíblica de su excelencia transforma la adoración y la vida del creyente.',
+    sections: [
     StudySection(
-      title: '1. La belleza como perfección propia de Dios',
-      content:
-          'Cuando la Biblia habla de la hermosura del Señor, no describe una apariencia corporal ni aplica a Dios los criterios cambiantes de la estética humana. Se refiere a la excelencia incomparable de su ser. En Dios no hay defecto moral, ignorancia, injusticia ni contradicción entre sus perfecciones. Su belleza es la armonía perfecta de todo lo que Él es: santo, justo, verdadero, bueno y sabio. Por eso, conocer la belleza divina exige atender a la revelación bíblica y no construir una imagen de Dios basada únicamente en preferencias personales.',
-      references: 'Salmos 27:4; Salmos 96:6; Salmos 145:3',
+      title: "1. La belleza como perfección propia de Dios",
+      content: "Dios es hermoso por la perfección de su propio ser. Su belleza no depende de criterios humanos, modas ni apariencias; expresa que en Él no existe defecto moral ni imperfección.",
+      references: "Salmos 27:4; Salmos 96:6",
     ),
     StudySection(
-      title: '2. Dios es la fuente de toda belleza creada',
-      content:
-          'La belleza que encontramos en la creación es derivada y limitada. El orden, la vida y la diversidad del mundo pueden despertar admiración, pero no son divinos ni deben recibir la adoración que corresponde al Creador. Santiago enseña que toda buena dádiva procede de Dios, y los salmos muestran que los cielos anuncian su gloria. La belleza creada funciona como testimonio de la generosidad y sabiduría del Señor. Cuando se separa de su origen, puede convertirse en objeto de idolatría; cuando se recibe con gratitud, conduce a reconocer al Dador.',
-      references: 'Salmos 19:1-6; Romanos 1:19-23; Santiago 1:17',
+      title: "2. Dios es la fuente de toda belleza creada",
+      content: "La belleza creada es limitada y derivada. Toda excelencia procede del Creador y debe conducir a reconocerlo, nunca a dar a las criaturas la adoración que solo pertenece a Dios.",
+      references: "Salmos 19:1; Santiago 1:17",
     ),
     StudySection(
-      title: '3. La hermosura de la santidad',
-      content:
-          'La Escritura relaciona directamente la hermosura con la santidad. La invitación a adorar al Señor en la hermosura de la santidad no presenta la santidad como una decoración externa, sino como la pureza y perfección moral de Dios. Él está separado de todo pecado y nunca utiliza el mal para alcanzar sus propósitos. Isaías contempla al Señor santo y reconoce su propia impureza delante de Él. La belleza divina, por tanto, no puede separarse de la justicia, la verdad y la rectitud. Cualquier representación de Dios que minimice su santidad distorsiona su excelencia.',
-      references: '1 Crónicas 16:29; Salmos 29:2; Isaías 6:1-5',
+      title: "3. La hermosura de la santidad",
+      content: "La Escritura vincula la hermosura de Dios con su santidad. Su belleza es moral y perfecta: pureza, rectitud y separación absoluta de todo mal.",
+      references: "1 Crónicas 16:29; Salmos 29:2",
     ),
     StudySection(
-      title: '4. La belleza y la perfección del carácter divino',
-      content:
-          'Éxodo 34:6-7 presenta al Señor como misericordioso, piadoso, tardo para la ira, grande en misericordia y verdad, y también justo. El pasaje impide separar sus atributos como si compitieran entre sí. La misericordia de Dios no anula su justicia, y su justicia no elimina su compasión. Su belleza moral consiste en la perfección indivisible de su carácter. El creyente no debe escoger solamente los atributos que le resultan agradables ni ocultar aquellos que confrontan el pecado. La revelación completa del carácter divino conduce a una adoración reverente y equilibrada.',
-      references: 'Éxodo 34:5-7; Deuteronomio 32:3-4; Salmos 89:14',
+      title: "4. La belleza y la perfección del carácter divino",
+      content: "Bondad, justicia, verdad, misericordia y sabiduría no se contradicen en Dios. Todas manifiestan la excelencia indivisible de su naturaleza perfecta.",
+      references: "Éxodo 34:6-7; Deuteronomio 32:4",
     ),
     StudySection(
-      title: '5. La belleza de Dios no depende de la creación',
-      content:
-          'Antes de que existiera el universo, Dios ya poseía toda perfección. La creación manifiesta su excelencia, pero no la produce, completa ni aumenta. Jesús habla de la gloria que compartía con el Padre antes de la fundación del mundo, y Pablo enseña que Dios no es servido por manos humanas como si necesitara algo. Estas afirmaciones excluyen la idea de que Dios haya creado para obtener reconocimiento o compañía que le faltaran. La belleza divina es eterna y autosuficiente; las criaturas la contemplan por revelación y gracia, pero no son su fuente.',
-      references: 'Juan 17:5, 24; Hechos 17:24-25; Romanos 11:35-36',
+      title: "5. La belleza de Dios no depende de la creación",
+      content: "Antes de la creación, Dios ya era plenamente perfecto. El universo manifiesta su excelencia, pero no la produce, completa ni aumenta.",
+      references: "Juan 17:5; Hechos 17:24-25",
     ),
     StudySection(
-      title: '6. La belleza del Dios eterno e inmutable',
-      content:
-          'La hermosura divina no se deteriora con el tiempo ni cambia según las modas culturales. Dios permanece fiel a su naturaleza y no necesita corregir su carácter para alcanzar una perfección que antes no poseía. La inmutabilidad no significa inmovilidad ni ausencia de relación con la historia; significa que el Señor no deja de ser santo, verdadero y bueno. Sus actos en distintos momentos de la historia responden a su voluntad sabia y a sus propósitos, sin que exista corrupción o inconstancia en su ser. Esta verdad sostiene la confianza del creyente.',
-      references: 'Salmos 90:1-2; Malaquías 3:6; Santiago 1:17',
+      title: "6. La belleza del Dios eterno",
+      content: "La hermosura divina no se deteriora con el tiempo. Dios permanece eternamente el mismo en su ser y en la perfección de su carácter.",
+      references: "Salmos 90:2; Malaquías 3:6",
     ),
     StudySection(
-      title: '7. La belleza y la unidad de la esencia divina',
-      content:
-          'La belleza pertenece al único Dios, no a tres naturalezas separadas. El Padre, el Hijo y el Espíritu Santo son personas distintas que comparten plenamente la única esencia divina. La unidad de Dios impide dividir su perfección en partes independientes; la distinción personal impide confundir al Padre con el Hijo o con el Espíritu. La gloria y excelencia divinas son comunes a las tres personas, aunque la Escritura atribuye misiones personales en la obra de salvación. La doctrina trinitaria debe conservar ambas verdades sin reducirlas a una sola persona ni multiplicar los dioses.',
-      references: 'Deuteronomio 6:4; Mateo 28:19; 2 Corintios 13:14',
+      title: "7. La belleza y la unidad de la esencia divina",
+      content: "El Padre, el Hijo y el Espíritu Santo son personas distintas que comparten la única esencia divina. La belleza de Dios no se divide en tres naturalezas.",
+      references: "Deuteronomio 6:4; Mateo 28:19",
     ),
     StudySection(
-      title: '8. La belleza del Padre revelada en su bondad',
-      content:
-          'El Padre se revela como fuente de toda dádiva buena y como quien ama, envía y recibe a los suyos. Su carácter no es caprichoso ni contradictorio: actúa con verdad, justicia y misericordia. Jesús enseña que el Padre conoce las necesidades de sus hijos y los llama a confiar en Él. Esta enseñanza no convierte la paternidad divina en una proyección de las experiencias humanas, algunas de las cuales pueden ser imperfectas o dolorosas. La Escritura corrige nuestras ideas acerca de la paternidad y muestra que el Padre celestial es digno de confianza por su propio carácter.',
-      references: 'Mateo 6:8-13; Juan 3:16-17; Santiago 1:17',
+      title: "8. La belleza del Padre en las Escrituras",
+      content: "El Padre se revela como fuente de toda dádiva buena, que ama, envía y recibe a los suyos. Su carácter es digno de confianza y adoración.",
+      references: "Juan 3:16-17; Santiago 1:17",
     ),
     StudySection(
-      title: '9. La belleza del Hijo, imagen del Dios invisible',
-      content:
-          'Jesucristo revela la excelencia divina de manera culminante. Colosenses lo llama imagen del Dios invisible y explica que todas las cosas fueron creadas por medio de Él y para Él. Hebreos afirma que el Hijo es el resplandor de la gloria de Dios y la imagen misma de su sustancia. Estos textos no presentan a Jesús como una criatura de belleza moral excepcional, sino como el Hijo que revela verdaderamente al Padre y comparte la naturaleza divina. En su encarnación, obediencia, compasión, justicia, muerte y resurrección vemos la gloria del Dios que salva.',
-      references: 'Colosenses 1:15-20; Hebreos 1:1-3; Juan 1:14-18',
+      title: "9. La belleza del Hijo, imagen del Dios invisible",
+      content: "Jesucristo es la imagen del Dios invisible y revela perfectamente al Padre. No es criatura ni una divinidad inferior, sino el Hijo eterno hecho hombre.",
+      references: "Colosenses 1:15-19; Hebreos 1:3",
     ),
     StudySection(
-      title: '10. La belleza y santidad del Espíritu Santo',
-      content:
-          'El Espíritu Santo es plenamente Dios y su obra manifiesta la santidad y excelencia divinas. No es una energía impersonal ni una influencia que carezca de voluntad. Las Escrituras lo presentan hablando, enseñando, guiando y distribuyendo dones. Él convence de pecado, dirige a la verdad y glorifica a Cristo. La belleza de su obra se reconoce en la transformación del creyente hacia una vida de amor, justicia, dominio propio y fidelidad. Una experiencia que promueva confusión, orgullo o contradicción con la verdad de Cristo no debe atribuirse automáticamente al Espíritu Santo.',
-      references: 'Hechos 5:3-4; Juan 14:16-17, 26; Juan 16:13-14; Gálatas 5:22-23',
+      title: "10. La belleza del Espíritu Santo",
+      content: "El Espíritu Santo es persona divina, no una fuerza impersonal. Su santidad, verdad y obra transformadora manifiestan la excelencia del único Dios.",
+      references: "Hechos 5:3-4; 1 Corintios 2:10-11",
     ),
     StudySection(
-      title: '11. La comunión eterna de la Trinidad',
-      content:
-          'El Padre, el Hijo y el Espíritu Santo existen eternamente en comunión, sin división, rivalidad ni dependencia de la creación. Jesús habla del amor del Padre hacia Él antes de la fundación del mundo y de la gloria compartida con el Padre. Estos pasajes muestran relaciones personales reales dentro del único Dios. No debemos describir la Trinidad como tres dioses que colaboran ni como una persona que cambia de apariencia. La comunión trinitaria revela la plenitud de la vida divina y fundamenta la comunión a la que Dios llama por gracia a su pueblo.',
-      references: 'Juan 1:1-2; Juan 17:5, 24-26; Mateo 28:19',
+      title: "11. La belleza en la comunión eterna de la Trinidad",
+      content: "El Padre, el Hijo y el Espíritu Santo existen eternamente sin división ni rivalidad. La comunión trinitaria no elimina la distinción personal ni divide la esencia divina.",
+      references: "Juan 14:16-17; Juan 17:5",
     ),
     StudySection(
-      title: '12. La gloria y la belleza: conceptos relacionados pero distintos',
-      content:
-          'La gloria y la belleza de Dios están estrechamente relacionadas, pero no son términos intercambiables en todos sus usos. La gloria destaca la grandeza, el honor y la excelencia divina manifestada y reconocida; la belleza contempla esa excelencia como perfección digna de admiración. La santidad, la justicia y el amor forman parte de aquello que hace incomparable al Señor. Esta distinción ayuda a evitar definiciones superficiales y permite leer cada pasaje según su contexto. En ambos casos, el centro no es la valoración humana, sino la excelencia real del Dios que se revela.',
-      references: 'Salmos 27:4; Salmos 96:6; Isaías 6:3; Juan 1:14',
+      title: "12. La gloria y la belleza: relación sin confusión",
+      content: "La gloria alude a la excelencia divina manifestada y reconocida; la belleza contempla esa excelencia como perfección digna de admiración. Son conceptos relacionados, no idénticos.",
+      references: "Salmos 96:6; Salmos 27:4",
     ),
     StudySection(
-      title: '13. La belleza de Dios transforma la adoración',
-      content:
-          'Contemplar la excelencia divina conduce a una adoración que integra reverencia, gratitud, verdad y obediencia. No basta con utilizar expresiones solemnes o participar en una actividad religiosa; el corazón y la conducta deben responder a lo que Dios ha revelado. Jesús enseña que el Padre busca adoradores en espíritu y en verdad. Por eso, la adoración no debe convertirse en un espectáculo destinado a exaltar al dirigente o a producir una emoción determinada. Su propósito es reconocer la dignidad del Señor y orientar toda la vida hacia Él.',
-      references: 'Salmos 27:4; Juan 4:23-24; Romanos 12:1-2',
+      title: "13. La belleza divina revelada en la creación",
+      content: "Los cielos y la tierra manifiestan orden y sabiduría del Creador. La creación señala hacia Dios, pero no contiene ni representa exhaustivamente su esencia.",
+      references: "Génesis 1:31; Salmos 19:1",
     ),
     StudySection(
-      title: '14. La contemplación de Dios produce transformación moral',
-      content:
-          'La contemplación bíblica de la gloria del Señor no es una actividad pasiva ni una búsqueda de experiencias desconectadas de la obediencia. Pablo relaciona la contemplación de la gloria de Cristo con la transformación progresiva del creyente por el Espíritu. La santidad cristiana no consiste en copiar una apariencia religiosa, sino en crecer en el carácter de Cristo. La Iglesia debe reflejar la verdad, la misericordia, la justicia y el amor que ha conocido en Dios. Esa transformación es fruto de la gracia y no una forma de alcanzar por mérito propio la perfección divina.',
-      references: '2 Corintios 3:17-18; Romanos 8:28-30; Colosenses 3:12-17',
+      title: "14. La belleza y el orden de las obras de Dios",
+      content: "Las obras de Dios muestran propósito y sabiduría. Su orden invita a la gratitud y al reconocimiento del Creador, no a convertir la naturaleza en objeto de culto.",
+      references: "Salmos 104:24; Romanos 1:20",
     ),
     StudySection(
-      title: '15. La belleza divina y la esperanza de la nueva creación',
-      content:
-          'La esperanza cristiana culmina en la comunión plena con Dios dentro de la nueva creación. Apocalipsis describe una realidad en la que el pueblo de Dios disfruta de su presencia y donde ya no dominan la muerte, el dolor ni la maldición. La promesa no significa que las criaturas se conviertan en divinidad, sino que serán restauradas y vivirán bajo el reinado del Señor. La belleza de la nueva creación procede de la presencia de Dios y de la obra redentora del Cordero. Esta esperanza anima a perseverar y a vivir ahora conforme al carácter de Cristo.',
-      references: 'Apocalipsis 21:1-5; Apocalipsis 22:1-5; Romanos 8:18-25',
-    ),
-  ],
-  conclusion:
-      'La belleza de Dios es la excelencia perfecta de su ser y de su carácter. No depende de apariencias humanas ni de la creación, sino que pertenece eternamente al único Dios. Su santidad, justicia, verdad, misericordia y amor manifiestan una perfección indivisible. El Padre, el Hijo y el Espíritu Santo comparten la única esencia divina, y Jesucristo revela al Padre de manera culminante. La contemplación de esta belleza conduce a una adoración reverente y a una transformación por el Espíritu. La Iglesia está llamada a reflejar el carácter de Cristo y a esperar la nueva creación donde disfrutará plenamente de la presencia de Dios.',
-),
-
-Study(
-  number: '68',
-  title: 'La paz de Dios: su perfecta armonía, plenitud y obra reconciliadora en Jesucristo',
-  subtitle: 'La paz procede del carácter santo de Dios y se manifiesta en la reconciliación con Él por medio de Jesucristo.',
-  introduction:
-      'La paz de Dios no es simplemente ausencia de conflicto ni una emoción pasajera. En la Escritura expresa plenitud, bienestar, armonía y reconciliación conforme al carácter santo del Señor. Dios es fuente de paz porque en Él no existe desorden moral ni contradicción entre justicia, verdad y amor. Sin embargo, la paz bíblica no ignora el pecado ni llama bueno al mal: la reconciliación requiere que Dios trate justamente con el pecado y restaure la relación con el ser humano. El Nuevo Testamento presenta a Jesucristo como nuestra paz, quien por su muerte reconcilia con Dios y derriba la enemistad. El Espíritu Santo produce paz en los creyentes y capacita a la Iglesia para vivir en unidad y verdad. Este estudio examina la paz como perfección divina, don de salvación, fruto espiritual, responsabilidad comunitaria y esperanza futura.',
-  sections: [
-    StudySection(
-      title: '1. El significado bíblico de la paz',
-      content:
-          'En el uso bíblico, la paz incluye bienestar, integridad, seguridad y relaciones restauradas. No debe reducirse a un estado emocional tranquilo ni a la simple ausencia de desacuerdos. El término hebreo shalom puede expresar plenitud y bienestar dentro de una relación correcta con Dios y con el prójimo. La paz auténtica se sostiene en la verdad y la justicia; por eso, no puede construirse ocultando el pecado o silenciando a quienes sufren injusticia. Cuando la Escritura llama a buscar la paz, invita a procurar una vida ordenada conforme a la voluntad de Dios.',
-      references: 'Números 6:24-26; Salmos 34:14; Salmos 85:10',
+      title: "15. La belleza de Dios en su revelación",
+      content: "Dios se da a conocer por sus obras y por su Palabra. Podemos conocerlo verdaderamente, aunque ninguna criatura pueda comprenderlo de manera exhaustiva.",
+      references: "Salmos 19:7-9; Romanos 11:33",
     ),
     StudySection(
-      title: '2. Dios es la fuente de la paz',
-      content:
-          'La Biblia llama al Señor Dios de paz porque la paz procede de quién Él es y de su obra. No es una fuerza independiente que pueda manipularse mediante fórmulas religiosas. Dios establece la paz conforme a su carácter y a sus propósitos redentores. Esta verdad significa que la reconciliación y la estabilidad más profundas no pueden obtenerse apartándose de Él. La paz que Dios concede tampoco depende de que las circunstancias externas sean siempre favorables; está fundamentada en su fidelidad y en la relación que establece con quienes confían en Él.',
-      references: 'Romanos 15:33; Filipenses 4:9; 1 Tesalonicenses 5:23',
+      title: "16. La belleza de la Palabra de Dios",
+      content: "La Palabra de Dios es recta, verdadera y confiable. Su valor no depende de adornos externos, sino de su origen, autoridad y fidelidad.",
+      references: "Salmos 19:7-10; Salmos 119:160",
     ),
     StudySection(
-      title: '3. La paz nunca contradice la santidad divina',
-      content:
-          'La paz de Dios no significa indiferencia frente al mal. El Señor es santo y su carácter permanece completamente separado del pecado. Por eso, no puede existir una paz verdadera que exija negar la justicia, encubrir la violencia o llamar aceptable a lo que Dios condena. La disciplina y la corrección pueden formar parte de la restauración, aunque deben ejercerse con justicia y sin abuso. La paz bíblica es compatible con la santidad porque busca una reconciliación real y una vida transformada, no una apariencia superficial de tranquilidad.',
-      references: 'Isaías 6:3; Hebreos 12:10-11; 1 Pedro 1:15-16',
+      title: "17. La belleza de la verdad divina",
+      content: "La verdad divina está libre de engaño. Todo lo que Dios revela es coherente con su carácter perfecto y constituye fundamento seguro para la fe.",
+      references: "Números 23:19; Juan 17:17",
     ),
     StudySection(
-      title: '4. La paz y la justicia pertenecen al carácter de Dios',
-      content:
-          'La Escritura presenta la justicia y la paz como realidades que no compiten en Dios. El salmo que habla de misericordia y verdad encontrándose, y de justicia y paz besándose, celebra la restauración que procede del Señor. Isaías relaciona la paz con el fruto de la justicia. Por tanto, la paz no consiste en mantener el orden a cualquier precio, sino en relaciones rectas donde se reconoce la verdad y se trata al prójimo con dignidad. Una reconciliación que protege al opresor y abandona al vulnerable no representa la paz que Dios demanda.',
-      references: 'Salmos 85:10-13; Isaías 32:16-18; Miqueas 6:8',
+      title: "18. La belleza de la justicia de Dios",
+      content: "La justicia de Dios nunca es arbitraria ni corrupta. Él juzga rectamente y ama lo justo, por lo que su carácter inspira reverencia y confianza.",
+      references: "Salmos 11:7; Deuteronomio 32:4",
     ),
     StudySection(
-      title: '5. La paz de Dios está unida a la verdad',
-      content:
-          'La paz no se sostiene sobre engaños, promesas vacías ni acuerdos que encubren la injusticia. Los profetas denunciaron a quienes anunciaban paz cuando no había paz y a quienes trataban superficialmente la herida del pueblo. La verdad puede revelar conflictos que necesitan ser atendidos, pero esa confrontación no es enemiga de la paz. La Iglesia debe hablar verdad con amor, rechazar la manipulación y buscar una restauración responsable. La paz bíblica requiere sinceridad, arrepentimiento y fidelidad a la Palabra de Dios.',
-      references: 'Jeremías 6:13-15; Zacarías 8:16-19; Efesios 4:15, 25',
+      title: "19. La belleza de la misericordia divina",
+      content: "La misericordia divina muestra compasión hacia quienes necesitan perdón y ayuda. No anula la justicia, sino que actúa de manera santa y fiel.",
+      references: "Éxodo 34:6-7; Efesios 2:4-5",
     ),
     StudySection(
-      title: '6. La paz con Dios mediante la justificación',
-      content:
-          'El pecado produce enemistad y separación moral entre la humanidad y Dios. Pablo enseña que, justificados por la fe, tenemos paz para con Dios por medio de Jesucristo. Esta paz no es solamente una sensación interior: es una nueva condición de reconciliación fundada en la obra de Cristo. El creyente no obtiene esa relación mediante méritos propios, sino por la gracia recibida mediante la fe. La seguridad cristiana descansa en la obra del Salvador y no en la capacidad humana de mantener siempre una emoción tranquila.',
-      references: 'Romanos 5:1-2; Romanos 5:8-11; Colosenses 1:19-22',
+      title: "20. La belleza del amor de Dios",
+      content: "El amor de Dios es santo, fiel y generoso. Se revela de manera suprema en el envío del Hijo, sin convertir el amor en aprobación del pecado.",
+      references: "1 Juan 4:9-10; Romanos 5:8",
     ),
     StudySection(
-      title: '7. Jesucristo es nuestra paz',
-      content:
-          'Efesios presenta a Cristo como nuestra paz porque por medio de su obra derriba la enemistad y crea una nueva humanidad reconciliada con Dios. La paz no se alcanza por una negociación humana que ignore el pecado; Cristo la establece mediante su entrega. El Hijo no es simplemente un maestro que aconseja evitar conflictos, sino el Salvador que reconcilia y abre acceso al Padre. La obra de Jesús debe permanecer en el centro de toda enseñanza cristiana sobre la paz, porque sin su mediación la reconciliación con Dios no puede ser producida por esfuerzos humanos.',
-      references: 'Efesios 2:13-18; Colosenses 1:19-20; Isaías 9:6-7',
+      title: "21. La belleza de la gracia divina",
+      content: "La gracia es favor inmerecido hacia los pecadores. En Jesucristo se manifiesta la generosidad de Dios que salva y enseña a vivir conforme a su voluntad.",
+      references: "Efesios 2:8-9; Tito 2:11-12",
     ),
     StudySection(
-      title: '8. La cruz y la reconciliación',
-      content:
-          'La cruz revela que la paz con Dios tiene un costo redentor: Cristo entrega su vida y trata con el problema real del pecado. Colosenses afirma que Dios hizo la paz mediante la sangre de la cruz. Esto no significa que el Padre y el Hijo estuvieran enfrentados en naturaleza o propósito; el Nuevo Testamento presenta la obra de salvación como el propósito del único Dios, realizado por el Hijo encarnado. La reconciliación restaura la relación y establece una nueva condición para quienes estaban alejados. Por eso, la paz cristiana se fundamenta en la gracia y la justicia de Dios.',
-      references: 'Colosenses 1:19-22; Romanos 3:23-26; 2 Corintios 5:18-21',
+      title: "22. La belleza de la paciencia de Dios",
+      content: "La paciencia divina concede oportunidad para arrepentirse. No significa indiferencia ante el mal, sino dominio perfecto que no renuncia a la justicia.",
+      references: "Romanos 2:4; 2 Pedro 3:9",
     ),
     StudySection(
-      title: '9. La paz que Cristo concede a sus discípulos',
-      content:
-          'Jesús promete una paz distinta de la que el mundo ofrece. No garantiza que sus discípulos estarán libres de oposición, pérdida o dificultad; de hecho, les advierte que tendrán aflicción. La paz de Cristo se apoya en su presencia, su victoria y su relación con el Padre. Por eso, puede sostener a los creyentes aun cuando las circunstancias no cambian inmediatamente. Esta promesa no debe utilizarse para exigir que una persona oculte su tristeza o niegue el impacto de una situación difícil. La paz de Cristo acompaña y fortalece en medio de la realidad.',
-      references: 'Juan 14:27; Juan 16:32-33; Mateo 11:28-30',
+      title: "23. La belleza de la fidelidad de Dios",
+      content: "Dios cumple sus promesas y permanece fiel a su Palabra. Por eso sus hijos pueden confiar en Él aun cuando atraviesan circunstancias difíciles.",
+      references: "Lamentaciones 3:22-23; 1 Corintios 1:9",
     ),
     StudySection(
-      title: '10. La paz de Dios guarda el corazón y los pensamientos',
-      content:
-          'Filipenses enseña que la paz de Dios guarda el corazón y los pensamientos de quienes presentan sus peticiones al Señor con oración, ruego y acción de gracias. El pasaje no ofrece una técnica automática para eliminar toda emoción difícil; llama a confiar en Dios y a llevar ante Él las preocupaciones. La paz actúa como protección en la vida interior porque la confianza se dirige al Señor fiel. El creyente puede buscar ayuda, consejo y soluciones responsables mientras descansa en la presencia de Dios. La oración no sustituye la acción prudente, sino que la acompaña.',
-      references: 'Filipenses 4:4-9; 1 Pedro 5:6-7; Colosenses 3:15',
+      title: "24. La belleza de la sabiduría divina",
+      content: "La sabiduría divina es perfecta: Dios conoce todas las cosas y obra con propósito recto. Sus decisiones no necesitan corrección ni información externa.",
+      references: "Romanos 11:33; Judas 25",
     ),
     StudySection(
-      title: '11. El Espíritu Santo produce paz en la vida cristiana',
-      content:
-          'La paz forma parte del fruto del Espíritu y no debe separarse del amor, el gozo, la paciencia y el dominio propio. El Espíritu no produce una tranquilidad que permita vivir en pecado, sino una disposición transformada que busca agradar a Dios y servir al prójimo. Romanos describe el reino de Dios en términos de justicia, paz y gozo en el Espíritu Santo. La obra del Espíritu dirige a Cristo, fortalece la obediencia y forma relaciones caracterizadas por la verdad y el amor. La paz cristiana es, por tanto, fruto de la gracia y de una vida guiada por el Espíritu.',
-      references: 'Gálatas 5:22-23; Romanos 14:17-19; Romanos 8:5-6',
+      title: "25. La belleza del poder unido a la bondad",
+      content: "El poder de Dios nunca está separado de su carácter santo. Su omnipotencia siempre es coherente con su bondad y justicia.",
+      references: "Salmos 145:17; Jeremías 32:17-19",
     ),
     StudySection(
-      title: '12. La paz y la unidad de la Iglesia',
-      content:
-          'La Iglesia está llamada a guardar la unidad del Espíritu en el vínculo de la paz. Esa unidad no exige uniformidad en toda opinión secundaria ni permite tolerar falsas doctrinas que destruyan el evangelio. Efesios fundamenta la unidad en un solo cuerpo, un Espíritu, un Señor, una fe y un bautismo. La comunidad debe tratar las diferencias con humildad, paciencia y amor, evitando rivalidad, chismes y divisiones innecesarias. Cuando existe pecado o daño real, la restauración requiere verdad y responsabilidad. La paz eclesial es una tarea compartida bajo el señorío de Cristo.',
-      references: 'Efesios 4:1-6; Colosenses 3:12-15; 1 Corintios 14:33, 40',
+      title: "26. La belleza de la humildad manifestada en Cristo",
+      content: "El Hijo eterno tomó forma de siervo y obedeció hasta la muerte. Su humildad encarnada revela la excelencia del carácter divino, no una pérdida de su divinidad.",
+      references: "Filipenses 2:5-8; Juan 13:3-5",
     ),
     StudySection(
-      title: '13. Los creyentes como agentes de paz',
-      content:
-          'Jesús llama bienaventurados a los pacificadores. Esta tarea no consiste en evitar toda conversación difícil, sino en trabajar por relaciones reconciliadas conforme a la verdad. Pablo exhorta a vivir en paz con todos en cuanto dependa de nosotros, lo que reconoce que no siempre es posible controlar la respuesta de otras personas. El creyente debe renunciar a la venganza, hablar con honestidad, buscar reparación cuando sea posible y proteger a quienes sufren daño. La pacificación no obliga a permanecer en situaciones abusivas ni a ocultar delitos; debe ejercerse con sabiduría y justicia.',
-      references: 'Mateo 5:9; Romanos 12:17-21; Hebreos 12:14',
+      title: "27. La belleza de la encarnación",
+      content: "En la encarnación, el Hijo asumió verdadera naturaleza humana sin dejar de ser Dios. Jesucristo es la revelación personal de Dios en nuestra historia.",
+      references: "Juan 1:14; Colosenses 2:9",
     ),
     StudySection(
-      title: '14. La falsa paz y los límites de la reconciliación superficial',
-      content:
-          'La Biblia advierte contra quienes anuncian paz sin atender la raíz del pecado. Una tregua aparente puede mantener intacta la injusticia, y una reconciliación apresurada puede impedir que se reconozca el daño y se asuma responsabilidad. El evangelio llama al perdón y a la reconciliación, pero no elimina la necesidad de arrepentimiento, verdad, protección y justicia. La Iglesia debe evitar usar el lenguaje espiritual para presionar a las víctimas o proteger a quienes hacen mal. La paz bíblica busca restauración genuina y refleja el carácter santo del Dios que reconcilia.',
-      references: 'Jeremías 6:13-15; Lucas 17:3-4; Efesios 4:25-32',
+      title: "28. La belleza de la vida santa de Jesús",
+      content: "La vida de Jesús manifestó obediencia, compasión, verdad y pureza. Su conducta fue sin pecado y revela perfectamente al Hijo encarnado.",
+      references: "Hebreos 4:15; 1 Pedro 2:22",
     ),
     StudySection(
-      title: '15. La paz futura y la consumación del reino',
-      content:
-          'La esperanza bíblica culmina en la nueva creación, donde Dios habitará con su pueblo y ya no dominarán la muerte, el dolor ni la maldición. La paz presente es real, pero todavía vivimos en un mundo marcado por el pecado y la oposición. La promesa futura sostiene la perseverancia y orienta la conducta cristiana: quienes esperan el reino deben procurar la paz y la santidad desde ahora. La consumación no será resultado de una negociación humana universal, sino de la intervención soberana de Dios por medio de Jesucristo. La paz final será completa porque el Señor habrá llevado a término su obra.',
-      references: 'Isaías 11:1-9; Romanos 8:18-25; Apocalipsis 21:1-5',
+      title: "29. La belleza de la cruz de Cristo",
+      content: "La cruz revela la gravedad del pecado y la profundidad del amor redentor. Su belleza no está en el sufrimiento, sino en la entrega salvadora de Cristo.",
+      references: "Romanos 5:8; Gálatas 2:20",
     ),
-  ],
-  conclusion:
-      'La paz de Dios expresa la plenitud de su carácter santo y se manifiesta en la reconciliación que Él realiza por medio de Jesucristo. No es indiferencia frente al pecado ni una tranquilidad construida sobre engaños. La cruz establece la paz con Dios; el Espíritu produce paz en los creyentes; y la Iglesia está llamada a guardar la unidad, practicar la verdad y trabajar por la reconciliación con justicia. La esperanza futura anuncia una creación restaurada bajo el reinado de Cristo. Por tanto, la paz bíblica conduce a confiar en Dios, vivir en santidad y buscar el bien del prójimo.',
-),
-
+    StudySection(
+      title: "30. La belleza de la resurrección",
+      content: "La resurrección manifiesta la victoria de Cristo y confirma su identidad y obra. Dios lo levantó conforme a las Escrituras.",
+      references: "Hechos 2:24-32; 1 Corintios 15:3-4",
+    ),
+    StudySection(
+      title: "31. La belleza de la exaltación del Hijo",
+      content: "El Hijo resucitado fue exaltado y reina con autoridad. Su exaltación manifiesta su señorío; no significa que comenzó entonces a ser divino.",
+      references: "Filipenses 2:9-11; Hebreos 1:3-4",
+    ),
+    StudySection(
+      title: "32. La belleza de la obra del Espíritu en la santificación",
+      content: "El Espíritu produce una vida que refleja el carácter de Dios. La transformación cristiana no es un cambio superficial, sino crecimiento en santidad.",
+      references: "Gálatas 5:22-23; 2 Corintios 3:18",
+    ),
+    StudySection(
+      title: "33. La belleza del fruto del Espíritu",
+      content: "El fruto del Espíritu manifiesta una vida transformada: amor, gozo, paz, paciencia, benignidad, bondad, fe, mansedumbre y templanza. Procede de su obra, no del orgullo humano.",
+      references: "Gálatas 5:22-23; Efesios 5:9",
+    ),
+    StudySection(
+      title: "34. La belleza de la adoración reverente",
+      content: "La adoración bíblica responde a quién es Dios y a lo que ha hecho. Debe ser sincera, reverente y conforme a la verdad, no una exhibición humana.",
+      references: "Juan 4:23-24; Salmos 96:9",
+    ),
+    StudySection(
+      title: "35. Contemplar a Dios con reverencia",
+      content: "Buscar a Dios implica acercarse con fe, humildad y respeto. La contemplación bíblica conoce a Dios por su revelación y no pretende representar físicamente su esencia.",
+      references: "Salmos 27:4; Hebreos 12:28",
+    ),
+    StudySection(
+      title: "36. La belleza de la oración en comunión trinitaria",
+      content: "El creyente se acerca al Padre por medio del Hijo y en el Espíritu. Esta forma bíblica de oración reconoce la distinción personal y la unidad divina.",
+      references: "Efesios 2:18; Judas 20-21",
+    ),
+    StudySection(
+      title: "37. La belleza de la comunión de la iglesia",
+      content: "La iglesia refleja de manera limitada la obra reconciliadora de Dios cuando vive en amor, verdad y unidad. Su comunión no reemplaza la comunión eterna trinitaria.",
+      references: "Efesios 4:1-6; Juan 17:21",
+    ),
+    StudySection(
+      title: "38. La belleza del servicio cristiano",
+      content: "Servir al prójimo con humildad refleja el ejemplo de Cristo. El servicio cristiano no busca prestigio, sino expresar amor y obediencia a Dios.",
+      references: "Marcos 10:45; Gálatas 5:13",
+    ),
+    StudySection(
+      title: "39. La belleza de la santidad cotidiana",
+      content: "La santidad se expresa en decisiones, palabras y acciones conformes a la voluntad divina. No es apariencia religiosa, sino una vida apartada para Dios.",
+      references: "1 Pedro 1:15-16; 1 Tesalonicenses 4:3-7",
+    ),
+    StudySection(
+      title: "40. La belleza de la verdad en el carácter del creyente",
+      content: "La honestidad y la integridad reflejan la verdad de Dios en la conducta. El creyente está llamado a abandonar el engaño y hablar con sinceridad.",
+      references: "Efesios 4:25; Colosenses 3:9-10",
+    ),
+    StudySection(
+      title: "41. La belleza de la compasión hacia el prójimo",
+      content: "La compasión reconoce la dignidad del prójimo y responde con misericordia práctica. No busca superioridad, sino servir como expresión del amor recibido.",
+      references: "Lucas 10:33-37; Colosenses 3:12",
+    ),
+    StudySection(
+      title: "42. La belleza de la unidad sin uniformidad",
+      content: "La unidad cristiana no exige funciones idénticas. Se fundamenta en un solo Señor, una fe y un Espíritu, y se expresa en amor y verdad.",
+      references: "Efesios 4:3-6; 1 Corintios 12:4-6",
+    ),
+    StudySection(
+      title: "43. La belleza de la esperanza cristiana",
+      content: "La esperanza bíblica descansa en las promesas y la fidelidad de Dios. No depende de optimismo superficial ni de circunstancias favorables.",
+      references: "Romanos 15:13; Tito 2:13",
+    ),
+    StudySection(
+      title: "44. La belleza de la nueva creación",
+      content: "La nueva creación anuncia la restauración final bajo el gobierno de Dios. Estará libre de la corrupción que ahora afecta al mundo creado.",
+      references: "Apocalipsis 21:1-5; Romanos 8:21",
+    ),
+    StudySection(
+      title: "45. La visión de Dios y la esperanza futura",
+      content: "La Escritura promete que los redimidos estarán con el Señor y lo verán. Esta esperanza debe exponerse con reverencia, sin inventar detalles no revelados.",
+      references: "1 Juan 3:2; Apocalipsis 22:3-4",
+    ),
+    StudySection(
+      title: "46. La belleza de Dios frente a los ídolos",
+      content: "Los ídolos son obras humanas incapaces de compararse con el Dios vivo. La adoración pertenece al Creador, no a imágenes ni representaciones de la divinidad.",
+      references: "Salmos 115:3-8; Isaías 40:18",
+    ),
+    StudySection(
+      title: "47. La belleza divina no se reduce a la apariencia física",
+      content: "Dios es espíritu y no puede reducirse a una forma corporal creada. Las imágenes bíblicas comunican verdades, pero no describen exhaustivamente su esencia.",
+      references: "Juan 4:24; Deuteronomio 4:15-16",
+    ),
+    StudySection(
+      title: "48. La belleza de Dios y el discernimiento espiritual",
+      content: "El creyente distingue lo que agrada a Dios de aquello que solo parece atractivo. El discernimiento se forma mediante la Palabra y una mente renovada.",
+      references: "Romanos 12:2; Filipenses 1:9-10",
+    ),
+    StudySection(
+      title: "49. La belleza de Dios como fundamento de la adoración eterna",
+      content: "La adoración eterna reconoce la santidad y dignidad del Señor. La respuesta de la creación redimida no añade perfección a Dios: reconoce quién es Él.",
+      references: "Apocalipsis 4:8-11; Apocalipsis 5:12-13",
+    ),
+    StudySection(
+      title: "50. La respuesta del creyente ante la excelencia divina",
+      content: "Contemplar la excelencia divina debe producir reverencia, gratitud, obediencia y amor al prójimo. La belleza de Dios no se estudia solo para acumular conceptos, sino para orientar toda la vida hacia Él.",
+      references: "Miqueas 6:8; Colosenses 3:17",
+    ),
+    ],
+    conclusion: 'La belleza de Dios es la excelencia perfecta de su naturaleza y carácter. No es una cualidad superficial ni una proyección de los gustos humanos, sino una realidad eterna del único Dios: Padre, Hijo y Espíritu Santo. La creación señala hacia su Creador; la Palabra revela su carácter; y Jesucristo manifiesta personalmente al Padre. El Espíritu Santo obra para que los creyentes crezcan en santidad y reflejen, de manera limitada, el carácter de Dios. Por tanto, contemplar la belleza divina debe conducir a la reverencia, la adoración verdadera, el discernimiento y una vida de obediencia. Toda belleza creada es limitada y derivada; solo Dios es digno de adoración.',
+  ),
+  Study(
+    number: '68',
+    title: "La paz de Dios: su perfecta armonía, plenitud y obra reconciliadora en Jesucristo",
+    subtitle: 'La paz no es una simple sensación humana: tiene su fundamento en el carácter perfecto de Dios y se manifiesta en la reconciliación realizada por Jesucristo.',
+    introduction: "La paz de Dios expresa la perfecta armonía, plenitud e integridad de su ser. No significa indiferencia frente al pecado ni ausencia de justicia, sino la perfección de un Dios en quien no existe contradicción moral ni desorden. La Escritura lo llama Dios de paz y presenta a Jesucristo como nuestra paz, porque por medio de su cruz Dios reconcilia consigo a los que creen. El Padre envía al Hijo, el Hijo realiza la reconciliación y el Espíritu Santo aplica sus beneficios y produce fruto de paz en la vida de los creyentes. Este estudio distingue la paz como perfección divina, la paz con Dios obtenida por la justificación y la paz que el Espíritu forma en la comunidad cristiana.",
+    sections: [
+      StudySection(
+        title: "1. La paz como perfección del carácter divino",
+        content: "La paz de Dios no es una emoción pasajera, sino la plenitud y armonía de su ser. En Él no existe contradicción moral ni desorden.",
+        references: "Jueces 6:24; 1 Corintios 14:33",
+      ),
+      StudySection(
+        title: "2. Dios, fuente de paz",
+        content: "La Escritura llama al Señor Dios de paz. La paz procede de quién es Él y de su voluntad santa; no es una fuerza independiente.",
+        references: "Romanos 15:33; Filipenses 4:9",
+      ),
+      StudySection(
+        title: "3. La paz y la santidad divina",
+        content: "La paz nunca significa indiferencia frente al mal. La santidad de Dios permanece íntegra y concuerda perfectamente con su justicia.",
+        references: "Isaías 6:3; Hebreos 12:10-11",
+      ),
+      StudySection(
+        title: "4. La paz y la justicia",
+        content: "La paz verdadera no se construye negando la justicia. En Dios, justicia y paz no compiten: su carácter es perfectamente recto.",
+        references: "Salmo 85:10; Isaías 32:17",
+      ),
+      StudySection(
+        title: "5. La paz y la verdad",
+        content: "La paz divina no depende de engaños ni falsas seguridades. Dios establece la paz en la verdad y llama a su pueblo a caminar en ella.",
+        references: "Zacarías 8:16-19; Efesios 4:25",
+      ),
+      StudySection(
+        title: "6. La paz y la inmutabilidad",
+        content: "Dios no pierde su plenitud ni queda sujeto a inestabilidad como las criaturas. Su carácter y sus propósitos permanecen firmes.",
+        references: "Malaquías 3:6; Santiago 1:17",
+      ),
+      StudySection(
+        title: "7. La paz y la eternidad",
+        content: "La paz de Dios no comenzó con la creación. Él existe eternamente en la plenitud de su ser, sin necesitar condiciones externas.",
+        references: "Salmo 90:2; 1 Timoteo 1:17",
+      ),
+      StudySection(
+        title: "8. La paz y la autosuficiencia",
+        content: "Dios no necesita que las criaturas completen su felicidad ni sostengan su existencia. La creación recibe de Él, pero no lo hace más completo.",
+        references: "Hechos 17:24-25; Romanos 11:35-36",
+      ),
+      StudySection(
+        title: "9. La paz y la soberanía",
+        content: "El gobierno de Dios no es una lucha entre poderes iguales. Él reina con autoridad suprema y conduce sus propósitos con sabiduría.",
+        references: "Salmo 103:19; Daniel 4:35",
+      ),
+      StudySection(
+        title: "10. La paz y el orden de la creación",
+        content: "La creación manifiesta orden y propósito porque procede del Dios sabio. Esto no significa que hoy no exista sufrimiento, sino que el mundo depende de su Creador.",
+        references: "Génesis 1:31; Colosenses 1:16-17",
+      ),
+      StudySection(
+        title: "11. La paz en los pactos divinos",
+        content: "Dios establece sus pactos por iniciativa de su gracia. Sus promesas manifiestan fidelidad y su propósito de restaurar la relación con su pueblo.",
+        references: "Números 25:12; Ezequiel 37:26",
+      ),
+      StudySection(
+        title: "12. El Príncipe de Paz prometido",
+        content: "Isaías anuncia al Mesías como Príncipe de Paz. Su reino manifiesta la paz de Dios y su autoridad no tendrá fin.",
+        references: "Isaías 9:6-7",
+      ),
+      StudySection(
+        title: "13. La paz anunciada en el nacimiento de Jesús",
+        content: "El anuncio angelical relaciona la llegada del Salvador con la gloria de Dios y su favor. La paz mesiánica se entiende a la luz de la salvación que Cristo trae.",
+        references: "Lucas 2:10-14",
+      ),
+      StudySection(
+        title: "14. Jesucristo, nuestra paz",
+        content: "Cristo no solamente enseñó acerca de la paz: Él mismo es nuestra paz. Por su obra reconcilia con Dios a quienes estaban separados por el pecado.",
+        references: "Efesios 2:13-18; Colosenses 1:19-22",
+      ),
+      StudySection(
+        title: "15. La encarnación y la reconciliación",
+        content: "El Hijo eterno asumió verdadera naturaleza humana sin dejar de ser Dios. En su encarnación se acercó a nosotros para cumplir la redención.",
+        references: "Juan 1:1,14; Filipenses 2:6-8",
+      ),
+      StudySection(
+        title: "16. La cruz como fundamento de paz",
+        content: "La paz con Dios no se alcanza ignorando el pecado. Cristo hizo la paz mediante la sangre de su cruz y reconcilia al creyente con Dios.",
+        references: "Colosenses 1:20-22; Romanos 5:8-11",
+      ),
+      StudySection(
+        title: "17. La justificación y la paz con Dios",
+        content: "La justificación por la fe establece una nueva condición delante de Dios: tenemos paz con Él por medio de Jesucristo. Es fruto de la gracia, no de méritos humanos.",
+        references: "Romanos 5:1-2; Romanos 4:5-8",
+      ),
+      StudySection(
+        title: "18. La reconciliación como iniciativa divina",
+        content: "Dios toma la iniciativa de reconciliar consigo al ser humano por medio de Cristo. No es un acuerdo entre poderes equivalentes, sino un regalo de gracia.",
+        references: "2 Corintios 5:18-21; Romanos 5:10-11",
+      ),
+      StudySection(
+        title: "19. El Padre y el propósito de paz",
+        content: "El Padre envió al Hijo conforme a su propósito salvador. La reconciliación revela su amor y su voluntad de recibir por gracia a quienes vienen a Él mediante Cristo.",
+        references: "Juan 3:16-17; Efesios 1:3-7",
+      ),
+      StudySection(
+        title: "20. El Hijo y la paz por su sangre",
+        content: "El Hijo realiza la reconciliación mediante su entrega voluntaria. Su sacrificio muestra cómo la paz se establece sin negar la santidad ni la justicia divina.",
+        references: "Efesios 2:14-16; Colosenses 1:20",
+      ),
+      StudySection(
+        title: "21. El Espíritu Santo y la paz",
+        content: "El Espíritu aplica la obra de Cristo y produce fruto de paz en los creyentes. Su acción no sustituye la obra del Hijo, sino que la hace efectiva en la vida cristiana.",
+        references: "Gálatas 5:22-23; Romanos 8:5-6",
+      ),
+      StudySection(
+        title: "22. La bendición trinitaria y la paz",
+        content: "Las cartas apostólicas presentan la gracia de Jesucristo, el amor del Padre y la comunión del Espíritu. La paz cristiana se comprende dentro de la obra del único Dios trino.",
+        references: "2 Corintios 13:14; 1 Pedro 1:2",
+      ),
+      StudySection(
+        title: "23. La distinción personal en la obra de paz",
+        content: "El Padre envía, el Hijo reconcilia mediante su sangre y el Espíritu aplica sus beneficios. Estas acciones distinguen a las personas sin dividir la esencia divina.",
+        references: "Juan 14:26; Efesios 2:18",
+      ),
+      StudySection(
+        title: "24. La paz no confunde a las personas divinas",
+        content: "La relación del Hijo con el Padre y la misión del Espíritu muestran distinción personal real. La paz no borra estas distinciones: hay un solo Dios en tres personas.",
+        references: "Mateo 3:16-17; Mateo 28:19",
+      ),
+      StudySection(
+        title: "25. El acceso al Padre por el Hijo en el Espíritu",
+        content: "Por medio de Cristo tenemos acceso al Padre en un mismo Espíritu. La comunión cristiana es una relación restaurada y sostenida por la gracia trinitaria.",
+        references: "Efesios 2:18; Romanos 8:15-16",
+      ),
+      StudySection(
+        title: "26. La paz que Jesús deja a sus discípulos",
+        content: "Jesús promete una paz distinta de la que ofrece el mundo. No promete ausencia absoluta de dificultades, sino su presencia y el fundamento de confianza que nace de su victoria.",
+        references: "Juan 14:27; Juan 16:33",
+      ),
+      StudySection(
+        title: "27. La confianza como fruto de la paz",
+        content: "La confianza bíblica se apoya en el carácter y las promesas del Señor. El creyente descansa en Dios sin negar sus preocupaciones ni abandonar sus responsabilidades.",
+        references: "Isaías 26:3-4; Salmo 4:8",
+      ),
+      StudySection(
+        title: "28. La oración y la paz que guarda el corazón",
+        content: "La oración permite presentar necesidades delante de Dios con gratitud. La paz que guarda el corazón es un don divino, no una técnica para controlar las circunstancias.",
+        references: "Filipenses 4:6-7; Colosenses 4:2",
+      ),
+      StudySection(
+        title: "29. La mente puesta en el Espíritu",
+        content: "La orientación de la mente hacia el Espíritu produce vida y paz. La renovación implica aprender a pensar conforme a la verdad de Dios y no según el pecado.",
+        references: "Romanos 8:5-6; Romanos 12:2",
+      ),
+      StudySection(
+        title: "30. La obediencia como fruto, no precio",
+        content: "La obediencia no compra la paz con Dios; es fruto de la reconciliación recibida. Quien ha sido alcanzado por la gracia es llamado a vivir conforme a la voluntad del Señor.",
+        references: "Romanos 6:17-18; Santiago 3:17-18",
+      ),
+      StudySection(
+        title: "31. La paz y la santificación",
+        content: "El Dios de paz obra en su pueblo para hacerlo crecer en santidad. La paz bíblica no promueve pasividad moral, sino una vida transformada.",
+        references: "1 Tesalonicenses 5:23-24; Hebreos 13:20-21",
+      ),
+      StudySection(
+        title: "32. La paz como fruto del Espíritu",
+        content: "La paz aparece entre las evidencias del fruto del Espíritu. No es solamente temperamento tranquilo, sino una disposición formada por su presencia y dirección.",
+        references: "Gálatas 5:22-25",
+      ),
+      StudySection(
+        title: "33. La paz y el dominio propio",
+        content: "El Espíritu produce dominio propio para que el creyente responda con prudencia y no sea gobernado por impulsos. La paz se expresa también en decisiones responsables.",
+        references: "Gálatas 5:22-23; 2 Timoteo 1:7",
+      ),
+      StudySection(
+        title: "34. La unidad de la iglesia en paz",
+        content: "Los creyentes son llamados a conservar la unidad del Espíritu en el vínculo de la paz. La unidad requiere humildad, verdad y amor, no uniformidad forzada.",
+        references: "Efesios 4:1-6; Colosenses 3:12-15",
+      ),
+      StudySection(
+        title: "35. El perdón y la paz",
+        content: "El perdón refleja la gracia recibida de Dios. No llama bueno a lo malo ni elimina la justicia, sino que renuncia a la venganza y busca lo recto.",
+        references: "Efesios 4:31-32; Romanos 12:17-21",
+      ),
+      StudySection(
+        title: "36. La resolución de conflictos",
+        content: "La Escritura exhorta a procurar la paz en cuanto dependa de nosotros. Esto implica escuchar, hablar con verdad, corregir con mansedumbre y buscar reconciliación prudente.",
+        references: "Romanos 12:18; Mateo 5:9; Mateo 18:15",
+      ),
+      StudySection(
+        title: "37. La paz y la fidelidad doctrinal",
+        content: "La paz no justifica aceptar enseñanzas contrarias al evangelio. La iglesia debe mantener la verdad apostólica y tratar a las personas con mansedumbre.",
+        references: "Gálatas 1:6-9; Efesios 4:14-15",
+      ),
+      StudySection(
+        title: "38. La paz en medio de la oposición",
+        content: "Jesús advirtió que sus discípulos enfrentarían aflicción. La paz en Cristo permanece aun cuando exista oposición, porque se funda en su victoria.",
+        references: "Juan 16:33; 1 Pedro 3:14-16",
+      ),
+      StudySection(
+        title: "39. La paz y el sufrimiento",
+        content: "La Biblia no enseña que el creyente nunca sufrirá. Enseña que Dios sostiene a los suyos y que el sufrimiento no puede separarlos de su amor en Cristo.",
+        references: "Romanos 8:18,28-39; 2 Corintios 4:16-18",
+      ),
+      StudySection(
+        title: "40. La esperanza de la paz futura",
+        content: "La esperanza cristiana mira hacia la consumación del reino. La paz presente es real, pero espera su expresión plena cuando el Señor haga nuevas todas las cosas.",
+        references: "Apocalipsis 21:1-5; Romanos 8:23-25",
+      ),
+      StudySection(
+        title: "41. La paz y el reino de Dios",
+        content: "El reino de Dios se caracteriza por justicia, paz y gozo en el Espíritu Santo. No se reduce a prosperidad material ni tranquilidad política.",
+        references: "Romanos 14:17-19",
+      ),
+      StudySection(
+        title: "42. La iglesia como comunidad reconciliada",
+        content: "Cristo derribó la separación entre judíos y gentiles para formar un solo pueblo. La iglesia debe mostrar la reconciliación que ha recibido por medio de Él.",
+        references: "Efesios 2:11-22; Gálatas 3:26-29",
+      ),
+      StudySection(
+        title: "43. La misión del evangelio de paz",
+        content: "El evangelio anuncia la paz por medio de Jesucristo. Los mensajeros proclaman la reconciliación que Dios ha realizado mediante su Hijo.",
+        references: "Hechos 10:36; Romanos 10:14-15; Efesios 6:15",
+      ),
+      StudySection(
+        title: "44. La bendición sacerdotal y la paz",
+        content: "La bendición de Números pide que el Señor conceda paz a su pueblo. La paz es presentada como favor de Dios y expresión de su cuidado.",
+        references: "Números 6:22-27",
+      ),
+      StudySection(
+        title: "45. La paz en los Salmos",
+        content: "Los salmos relacionan la paz con confianza, justicia y protección del Señor. Enseñan a buscar a Dios como fuente de seguridad y no a absolutizar las circunstancias.",
+        references: "Salmo 29:11; Salmo 34:14; Salmo 37:37",
+      ),
+      StudySection(
+        title: "46. La paz prometida por los profetas",
+        content: "Los profetas anuncian restauración bajo el gobierno justo de Dios. Estas promesas encuentran cumplimiento decisivo en el Mesías y apuntan a la renovación final.",
+        references: "Isaías 9:6-7; Isaías 32:17; Ezequiel 37:26",
+      ),
+      StudySection(
+        title: "47. La responsabilidad de procurar la paz",
+        content: "La paz recibida debe reflejarse en acciones concretas: buscar el bien, hablar con verdad, evitar la venganza y promover reconciliación. La gracia no elimina la responsabilidad moral.",
+        references: "Salmo 34:14; 1 Pedro 3:10-11",
+      ),
+      StudySection(
+        title: "48. La paz no encubre la injusticia",
+        content: "Buscar la paz no exige tolerar abusos ni encubrir el mal. La paz bíblica camina junto a justicia, verdad y protección del prójimo.",
+        references: "Isaías 1:17; Miqueas 6:8; Santiago 3:18",
+      ),
+      StudySection(
+        title: "49. La paz como testimonio del carácter de Dios",
+        content: "Una comunidad que practica humildad, verdad, perdón y justicia ofrece testimonio visible del evangelio. Su conducta señala al Dios que reconcilia.",
+        references: "Juan 13:34-35; Filipenses 2:1-5",
+      ),
+      StudySection(
+        title: "50. La plenitud de la paz en la consumación",
+        content: "La paz alcanzará su plenitud cuando desaparezcan el pecado, la muerte y toda oposición al reino de Dios. La esperanza descansa en la promesa fiel del Señor.",
+        references: "Isaías 11:6-9; Apocalipsis 21:3-4",
+      )
+    ],
+    conclusion: "La paz pertenece al carácter perfecto del único Dios y no debe confundirse con una emoción pasajera ni con la ausencia de dificultades. En la salvación, el Padre reconcilia por medio del Hijo y el Espíritu Santo aplica esa obra, dando acceso al Padre y formando en los creyentes una vida de paz. Por eso, la iglesia está llamada a unir verdad, justicia, perdón, santidad y amor. La paz presente es un don real, aunque todavía esperamos su plenitud cuando el reino de Dios sea consumado. Toda gloria pertenece al Padre, al Hijo y al Espíritu Santo, un solo Dios en tres personas.",
+  ),
 Study(
   number: '69',
-  title: 'La Iglesia de Jesucristo: su identidad, fundamento, naturaleza y misión en la comunión del Dios trino',
-  subtitle: 'La Iglesia pertenece a Cristo, es formada por el Espíritu y vive para la gloria del Padre.',
-  introduction:
-      'La Iglesia de Jesucristo no es propiedad de un dirigente, una denominación o una institución humana. Es el pueblo que Dios reúne por medio del evangelio, redimido por Cristo y habitado por el Espíritu Santo. Su identidad se fundamenta en la obra del Hijo y en el testimonio apostólico, y su misión consiste en adorar a Dios, anunciar el evangelio, hacer discípulos, servir al prójimo y vivir en santidad. La Iglesia es una comunidad universal y también se expresa en congregaciones locales con responsabilidades concretas. Su unidad no elimina la diversidad de dones ni justifica el abuso de autoridad. Este estudio examina su origen, fundamento, naturaleza trinitaria, gobierno, comunión, disciplina, misión y esperanza futura.',
+  title: "La Iglesia de Jesucristo: su identidad, fundamento, naturaleza y misión en la comunión del Dios trino",
+  subtitle: 'La comunidad redimida por Cristo, edificada sobre su enseñanza y llamada a vivir y servir en la comunión del Padre, del Hijo y del Espíritu Santo.',
+  introduction: "La Iglesia de Jesucristo es la comunidad de personas llamadas por Dios mediante el evangelio, redimidas por el Hijo y vivificadas por el Espíritu Santo. No es simplemente un edificio, una organización humana ni el proyecto personal de un líder. La Escritura la presenta como pueblo de Dios, cuerpo de Cristo, familia espiritual y templo del Espíritu. Su identidad está arraigada en la obra del Dios trino; su fundamento es Jesucristo y la enseñanza apostólica; y su misión consiste en adorar, hacer discípulos, anunciar el evangelio, servir al prójimo y perseverar en la verdad. Este estudio examina la naturaleza, organización, vida y misión de la Iglesia sin confundir la Iglesia universal con las congregaciones locales ni permitir que las estructuras humanas sustituyan el señorío de Cristo.",
   sections: [
     StudySection(
-      title: '1. La Iglesia pertenece a Jesucristo',
-      content:
-          'Jesús declara que edificará su Iglesia y que las puertas del Hades no prevalecerán contra ella. La comunidad cristiana no es propiedad privada de un pastor, fundador o institución. Cristo la adquirió mediante su sangre y permanece como su Señor. Esta verdad limita toda autoridad humana: los dirigentes sirven bajo el señorío de Jesús y deben rendir cuentas conforme a la Palabra. Cuando una persona exige obediencia absoluta, utiliza la Iglesia para su beneficio o coloca su prestigio por encima de Cristo, contradice la identidad de la comunidad que pertenece al Salvador.',
-      references: 'Mateo 16:18; Hechos 20:28; Efesios 5:25-27',
+      title: "1. La Iglesia pertenece a Jesucristo",
+      content: "La Iglesia no es propiedad de un líder ni de una institución humana. Pertenece a Cristo, quien la redimió y es su Señor; esta identidad determina su autoridad y propósito.",
+      references: "Mateo 16:18; Hechos 20:28; Efesios 5:25-27",
     ),
     StudySection(
-      title: '2. El significado bíblico de Iglesia',
-      content:
-          'El término Iglesia traduce la palabra griega ekklesia, utilizada para hablar de una asamblea o comunidad convocada. En el Nuevo Testamento identifica a quienes han respondido al evangelio y se reúnen en el nombre de Jesucristo. No se limita a un edificio ni a una organización administrativa. Las reuniones locales son expresiones concretas de una realidad más amplia: el pueblo que Dios llama y reúne. Esta distinción ayuda a valorar tanto la congregación visible como la comunión de todos los que pertenecen a Cristo, sin confundir la Iglesia con cualquier institución que adopte ese nombre.',
-      references: 'Hechos 2:41-47; 1 Corintios 1:2; Efesios 1:22-23',
+      title: "2. El significado bíblico de Iglesia",
+      content: "La Iglesia es la asamblea del pueblo convocado por Dios mediante el evangelio. En el Nuevo Testamento describe a quienes creen en Cristo y se reúnen en su nombre.",
+      references: "Hechos 2:41-47; 1 Corintios 1:2",
     ),
     StudySection(
-      title: '3. La Iglesia como pueblo de Dios',
-      content:
-          'La Escritura describe a los creyentes como pueblo adquirido por Dios para anunciar sus virtudes. Esta identidad se comprende a la luz de las promesas del Antiguo Testamento y de la obra de Cristo, quien reúne a personas de distintos pueblos en una sola comunidad reconciliada. La Iglesia no debe utilizar su identidad para fomentar orgullo étnico, nacional o denominacional. Su llamado es vivir como pueblo santo, proclamar la misericordia recibida y mostrar mediante su conducta la fidelidad del Señor. La pertenencia al pueblo de Dios implica privilegio y responsabilidad.',
-      references: '1 Pedro 2:9-10; Efesios 2:11-22; Tito 2:14',
+      title: "3. La Iglesia como pueblo de Dios",
+      content: "Los creyentes son llamados pueblo adquirido para anunciar las virtudes de Dios. Esta identidad se entiende a la luz de las promesas bíblicas y de la obra de Cristo.",
+      references: "1 Pedro 2:9-10; Efesios 2:11-22",
     ),
     StudySection(
-      title: '4. Jesucristo es el fundamento de la Iglesia',
-      content:
-          'Pablo afirma que nadie puede poner otro fundamento que Jesucristo. La Iglesia recibe su identidad del evangelio acerca de su persona, muerte y resurrección. Los apóstoles y profetas dan testimonio autorizado de Cristo, y la comunidad es edificada sobre esa enseñanza con Jesús como piedra angular. Ninguna tradición, visión privada o personalidad religiosa puede reemplazar el fundamento apostólico. La Iglesia debe examinar sus doctrinas y prácticas a la luz de las Escrituras, porque su estabilidad no depende de modas ni de la influencia social, sino de la verdad de Cristo.',
-      references: '1 Corintios 3:10-11; Efesios 2:19-22; 1 Corintios 15:1-4',
+      title: "4. Cristo es el fundamento",
+      content: "Jesucristo es el fundamento decisivo de la Iglesia. Ninguna personalidad, tradición o estructura puede sustituir su persona y obra redentora.",
+      references: "1 Corintios 3:11; Efesios 2:20",
     ),
     StudySection(
-      title: '5. Cristo es la cabeza de la Iglesia',
-      content:
-          'El Nuevo Testamento presenta a Cristo como cabeza de la Iglesia, lo que expresa su autoridad y su función de sustentar y dirigir a la comunidad. Los líderes humanos no ocupan ese lugar. Su tarea consiste en servir, enseñar y cuidar al rebaño bajo la autoridad de Jesús. La imagen de la cabeza también comunica que la Iglesia depende de Cristo para su vida y crecimiento. Una congregación puede tener organización y actividades, pero si desplaza la enseñanza y el señorío del Hijo, pierde de vista el centro de su identidad.',
-      references: 'Efesios 1:20-23; Colosenses 1:18; Efesios 4:15-16',
+      title: "5. El testimonio apostólico",
+      content: "La enseñanza de los apóstoles da testimonio autorizado de Cristo y orienta la doctrina de la Iglesia. La comunidad no puede reemplazar el evangelio por otro mensaje.",
+      references: "Hechos 2:42; Gálatas 1:8-9",
     ),
     StudySection(
-      title: '6. La obra del Padre en la formación de la Iglesia',
-      content:
-          'El Padre llama y adopta un pueblo para sí por medio de Jesucristo. Efesios 1 presenta su propósito de gracia y la bendición espiritual concedida a quienes están en el Hijo. La identidad de la Iglesia no nace de una iniciativa humana autónoma, sino del propósito misericordioso de Dios. Esta elección no debe convertirse en motivo de orgullo ni en excusa para despreciar a quienes todavía no creen. La comunidad recibe su existencia por gracia y, por ello, está llamada a vivir en gratitud, santidad y servicio.',
-      references: 'Efesios 1:3-6; Juan 6:37-40; 1 Pedro 1:1-2',
+      title: "6. Cristo es la cabeza",
+      content: "Cristo dirige y gobierna a la Iglesia como cabeza. La comunidad depende de Él y debe someter su enseñanza y conducta a su autoridad.",
+      references: "Efesios 1:22-23; Colosenses 1:18",
     ),
     StudySection(
-      title: '7. La obra del Hijo: redención y reconciliación',
-      content:
-          'Cristo amó a la Iglesia y se entregó por ella. Su muerte no fue solamente un ejemplo moral, sino la obra redentora mediante la cual Dios reconcilia consigo a los pecadores. El Hijo derriba la enemistad y forma una nueva humanidad, uniendo a quienes antes estaban separados. La Iglesia vive de esa gracia y no puede reemplazar el evangelio por reglas humanas como fundamento de aceptación ante Dios. La redención también determina su conducta: quienes fueron amados y perdonados deben practicar amor, perdón y servicio mutuo.',
-      references: 'Efesios 5:25-27; Efesios 2:13-18; Colosenses 1:19-22',
+      title: "7. La Iglesia como cuerpo de Cristo",
+      content: "La imagen del cuerpo enseña unidad, diversidad de funciones y dependencia mutua. Cada miembro tiene valor y responsabilidad en la edificación común.",
+      references: "1 Corintios 12:12-27; Romanos 12:4-5",
     ),
     StudySection(
-      title: '8. La obra del Espíritu Santo en la Iglesia',
-      content:
-          'El Espíritu Santo habita en los creyentes, los une en un solo cuerpo y distribuye dones para la edificación común. Su presencia no crea una élite espiritual que pueda controlar a los demás, sino una comunidad en la que cada miembro sirve conforme a la gracia recibida. El Espíritu guía a la verdad, produce fruto santo y glorifica a Cristo. Por eso, toda manifestación que fomente orgullo, desorden destructivo o contradicción con el evangelio debe ser examinada. La vida de la Iglesia depende de la obra del Espíritu y permanece bajo la autoridad de la Palabra.',
-      references: '1 Corintios 12:4-13; Efesios 4:3-4; Juan 16:13-14',
+      title: "8. La obra del Padre en la Iglesia",
+      content: "El Padre llama y adopta un pueblo para sí por medio de Jesucristo. La identidad de la Iglesia nace de su propósito misericordioso.",
+      references: "Efesios 1:3-6; Juan 6:37",
     ),
     StudySection(
-      title: '9. La Iglesia universal y las congregaciones locales',
-      content:
-          'El Nuevo Testamento habla de la Iglesia en sentido amplio y también de comunidades concretas reunidas en ciudades y hogares. La Iglesia universal comprende a todos los que pertenecen a Cristo, mientras que las congregaciones locales permiten la enseñanza, la comunión, la adoración, el servicio y el cuidado pastoral. Ninguna congregación local agota por sí sola la totalidad del pueblo de Dios. Esta distinción fomenta cooperación entre iglesias fieles y previene el sectarismo. A la vez, cada comunidad local tiene responsabilidad de preservar la doctrina, cuidar a sus miembros y cumplir la misión recibida.',
-      references: '1 Corintios 1:2; Gálatas 1:2; Romanos 16:3-5; Apocalipsis 2:1',
+      title: "9. La obra del Hijo en la Iglesia",
+      content: "El Hijo redime a la Iglesia por su sangre, la ama y la santifica. La cruz fundamenta su pertenencia a Cristo y su esperanza futura.",
+      references: "Efesios 5:25-27; Colosenses 1:13-14",
     ),
     StudySection(
-      title: '10. La Iglesia como cuerpo: unidad y diversidad',
-      content:
-          'Pablo utiliza la imagen del cuerpo para enseñar que la Iglesia es una y está formada por miembros con funciones diferentes. Ningún miembro debe considerarse inútil ni superior a los demás. Los dones no se conceden para construir prestigio personal, sino para servir y edificar. La unidad tampoco exige que todos realicen la misma tarea o posean idénticas capacidades. La comunidad madura reconoce la diversidad, practica el amor y mantiene la confesión común de Cristo. La comparación con el cuerpo confronta tanto la autosuficiencia como el desprecio de los miembros más vulnerables.',
-      references: '1 Corintios 12:12-27; Romanos 12:4-8; Efesios 4:15-16',
+      title: "10. La obra del Espíritu Santo",
+      content: "El Espíritu da vida, distribuye dones y une a los creyentes en un solo cuerpo. Su presencia es esencial para la vida y misión de la Iglesia.",
+      references: "1 Corintios 12:4-13; Efesios 2:18,22",
     ),
     StudySection(
-      title: '11. La adoración, la enseñanza y la comunión',
-      content:
-          'La Iglesia se reúne para perseverar en la enseñanza apostólica, la comunión, el partimiento del pan y las oraciones. Estas prácticas no son actividades independientes de la vida cotidiana; forman a la comunidad en la verdad y la fidelidad. La adoración debe centrarse en Dios y edificarse conforme a las Escrituras. La enseñanza debe explicar fielmente la Palabra, y la comunión debe expresarse en cuidado, generosidad y responsabilidad mutua. Una congregación no cumple su misión por la cantidad de actividades, sino por su fidelidad a Cristo en la vida reunida y dispersa.',
-      references: 'Hechos 2:42-47; Colosenses 3:16-17; 1 Corintios 14:26',
+      title: "11. La comunión trinitaria y la Iglesia",
+      content: "La Iglesia se acerca al Padre por medio del Hijo y en el Espíritu. Las tres personas actúan en perfecta unidad sin confundirse personalmente.",
+      references: "Efesios 2:18; 2 Corintios 13:14",
     ),
     StudySection(
-      title: '12. El liderazgo como servicio y cuidado pastoral',
-      content:
-          'Los ancianos, pastores y demás servidores reciben responsabilidades para enseñar, cuidar y equipar al pueblo de Dios. Pedro ordena pastorear sin dominio abusivo ni búsqueda vergonzosa de ganancias, y Pablo exige carácter probado y capacidad para enseñar. La autoridad bíblica es real, pero está limitada por el ejemplo de Cristo y por la Palabra. Los dirigentes no son dueños de las conciencias ni pueden exigir lealtad personal por encima del Señor. La Iglesia debe valorar el servicio fiel, corregir abusos y cuidar a quienes han sido confiados a su responsabilidad.',
-      references: 'Hechos 20:17-28; 1 Pedro 5:1-4; 1 Timoteo 3:1-7',
+      title: "12. La Iglesia universal",
+      content: "La Iglesia universal comprende a todos los que pertenecen verdaderamente a Cristo, en todo lugar y generación. Ninguna congregación local agota por sí sola esa totalidad.",
+      references: "Efesios 1:22-23; Hebreos 12:22-24",
     ),
     StudySection(
-      title: '13. La disciplina, la restauración y la santidad comunitaria',
-      content:
-          'La Iglesia debe tratar el pecado con seriedad y buscar la restauración del que ha fallado. Jesús enseña un proceso de confrontación responsable, y Pablo llama a restaurar con espíritu de mansedumbre. La disciplina no debe utilizarse para controlar opiniones personales, proteger dirigentes o humillar públicamente. Su propósito es proteger a la comunidad, llamar al arrepentimiento y procurar la recuperación del hermano. La santidad comunitaria requiere verdad, imparcialidad, cuidado de las personas vulnerables y procedimientos que respeten la enseñanza bíblica.',
-      references: 'Mateo 18:15-20; Gálatas 6:1-2; 1 Corintios 5:1-13',
+      title: "13. La iglesia local",
+      content: "Las congregaciones locales se reúnen para adorar, aprender, servir y cumplir la misión de Cristo. Su vida debe reflejar la enseñanza apostólica.",
+      references: "1 Corintios 1:2; Hechos 14:23",
     ),
     StudySection(
-      title: '14. La misión de la Iglesia en el mundo',
-      content:
-          'Jesús envía a sus discípulos a hacer discípulos de todas las naciones, bautizándolos y enseñándoles a guardar lo que Él mandó. La misión incluye anunciar el evangelio, llamar al arrepentimiento y formar comunidades que vivan bajo el señorío de Cristo. También implica servir al prójimo y hacer visible el amor de Dios mediante obras de misericordia y justicia. La Iglesia no debe confundir la misión con el dominio político, la búsqueda de fama o la imposición coercitiva de la fe. Su testimonio debe unir verdad, amor y fidelidad.',
-      references: 'Mateo 28:18-20; Hechos 1:8; 1 Pedro 2:11-12; Mateo 5:14-16',
+      title: "14. La unidad de la Iglesia",
+      content: "La unidad cristiana se fundamenta en un Señor, una fe, un bautismo y un Espíritu. No exige uniformidad en todo asunto secundario, pero sí fidelidad al evangelio.",
+      references: "Efesios 4:1-6; Juan 17:20-23",
     ),
     StudySection(
-      title: '15. La Iglesia y la esperanza de la consumación',
-      content:
-          'La Iglesia vive entre la obra redentora ya realizada por Cristo y la consumación futura de su reino. La esperanza no se basa en que la comunidad alcance perfección por sus propios recursos, sino en la promesa de que Cristo volverá y llevará a plenitud su obra. Apocalipsis presenta al pueblo de Dios como una comunidad reunida de toda nación, que vive en la presencia del Señor. Esta esperanza anima a perseverar, corregir errores, servir con humildad y mantener la unidad en la verdad mientras se espera la venida de Jesucristo.',
-      references: 'Efesios 5:25-27; Apocalipsis 7:9-17; Apocalipsis 21:1-4',
+      title: "15. Diversidad de miembros y funciones",
+      content: "Dios concede dones y funciones diferentes para el bien común. Ningún miembro debe considerarse inútil ni superior por su servicio.",
+      references: "1 Corintios 12:14-26; Romanos 12:6-8",
     ),
+    StudySection(
+      title: "16. La santidad de la Iglesia",
+      content: "La Iglesia es llamada a vivir apartada para Dios y reflejar el carácter de Cristo. La santidad comunitaria requiere verdad, arrepentimiento y cuidado mutuo.",
+      references: "Efesios 5:25-27; 1 Pedro 1:14-16",
+    ),
+    StudySection(
+      title: "17. La Iglesia como templo del Espíritu",
+      content: "La comunidad es descrita como templo donde habita el Espíritu. Esta verdad llama a preservar la santidad, la unidad y la reverencia.",
+      references: "1 Corintios 3:16-17; Efesios 2:21-22",
+    ),
+    StudySection(
+      title: "18. La Iglesia como familia",
+      content: "Los creyentes son hermanos y hermanas por la adopción en Cristo. La familia espiritual debe expresar cuidado, respeto y amor sincero.",
+      references: "Efesios 2:19; 1 Timoteo 5:1-2",
+    ),
+    StudySection(
+      title: "19. La enseñanza apostólica",
+      content: "La doctrina apostólica es esencial para la salud de la Iglesia. Toda enseñanza debe examinarse a la luz de las Escrituras.",
+      references: "Hechos 2:42; Tito 2:1; 2 Timoteo 1:13-14",
+    ),
+    StudySection(
+      title: "20. La predicación de la Palabra",
+      content: "La predicación anuncia fielmente las Escrituras y dirige a las personas a Cristo. No debe convertirse en exhibición personal ni manipulación.",
+      references: "2 Timoteo 4:1-5; 1 Corintios 2:1-5",
+    ),
+    StudySection(
+      title: "21. La adoración congregacional",
+      content: "La Iglesia se reúne para adorar con reverencia, verdad y edificación mutua. Cristo debe ser el centro de la reunión.",
+      references: "Juan 4:23-24; Colosenses 3:16",
+    ),
+    StudySection(
+      title: "22. La oración comunitaria",
+      content: "La oración expresa dependencia del Padre, confianza en Cristo y comunión en el Espíritu. La congregación ora por sus necesidades y su misión.",
+      references: "Hechos 4:23-31; Efesios 6:18",
+    ),
+    StudySection(
+      title: "23. El bautismo cristiano",
+      content: "El bautismo es una ordenanza de Cristo y un testimonio público de fe y unión con su muerte y resurrección. No es un mérito que compre la salvación.",
+      references: "Mateo 28:19; Romanos 6:3-4; Hechos 2:38-41",
+    ),
+    StudySection(
+      title: "24. La Cena del Señor",
+      content: "La Cena recuerda y proclama la muerte de Cristo hasta que Él venga. La Iglesia participa con reverencia, discernimiento y comunión.",
+      references: "1 Corintios 10:16-17; 11:23-29",
+    ),
+    StudySection(
+      title: "25. El liderazgo como servicio",
+      content: "Los líderes reciben responsabilidades para cuidar y edificar, no para dominar. Jesús enseñó que la grandeza se expresa en servir.",
+      references: "Marcos 10:42-45; 1 Pedro 5:2-4",
+    ),
+    StudySection(
+      title: "26. El carácter de los líderes",
+      content: "La Escritura exige carácter probado, dominio propio y fidelidad en quienes ejercen responsabilidad. El talento sin integridad no satisface los requisitos bíblicos.",
+      references: "1 Timoteo 3:1-13; Tito 1:5-9",
+    ),
+    StudySection(
+      title: "27. Pastores y ancianos",
+      content: "Los pastores cuidan, enseñan y guían al rebaño bajo la autoridad de Cristo. Su labor exige humildad y rendición de cuentas.",
+      references: "Hechos 20:17,28; 1 Pedro 5:1-4",
+    ),
+    StudySection(
+      title: "28. El servicio de los diáconos",
+      content: "El servicio organizado atiende necesidades concretas y contribuye a la unidad congregacional. También requiere madurez e integridad.",
+      references: "Hechos 6:1-7; 1 Timoteo 3:8-13",
+    ),
+    StudySection(
+      title: "29. La responsabilidad de cada miembro",
+      content: "Cada creyente participa en la edificación mediante sus dones, recursos, oración y conducta. La vida cristiana no se reduce a asistir a reuniones.",
+      references: "Efesios 4:15-16; Gálatas 6:10",
+    ),
+    StudySection(
+      title: "30. Los dones espirituales",
+      content: "Los dones son concedidos por el Espíritu para el bien común. Deben ejercerse con amor, orden y sujeción a la enseñanza bíblica.",
+      references: "1 Corintios 12:4-11; 14:1,26,40",
+    ),
+    StudySection(
+      title: "31. El fruto del Espíritu en la comunidad",
+      content: "El carácter producido por el Espíritu debe verse en las relaciones congregacionales. Los dones no sustituyen el amor ni el dominio propio.",
+      references: "Gálatas 5:22-23; 1 Corintios 13:1-7",
+    ),
+    StudySection(
+      title: "32. La disciplina eclesial",
+      content: "La disciplina busca restaurar al que cae, proteger a la comunidad y honrar a Cristo. Debe aplicarse con verdad, justicia y propósito restaurador.",
+      references: "Mateo 18:15-17; Gálatas 6:1",
+    ),
+    StudySection(
+      title: "33. La reconciliación entre creyentes",
+      content: "Los conflictos deben tratarse con verdad, perdón y búsqueda de paz. La reconciliación no significa encubrir abusos ni injusticias.",
+      references: "Mateo 5:23-24; Colosenses 3:12-15",
+    ),
+    StudySection(
+      title: "34. El cuidado de los necesitados",
+      content: "La Iglesia debe recordar a los pobres y afligidos mediante ayuda concreta y trato digno. La misericordia práctica forma parte del testimonio cristiano.",
+      references: "Hechos 6:1-4; Santiago 1:27; 1 Juan 3:17-18",
+    ),
+    StudySection(
+      title: "35. La protección de los vulnerables",
+      content: "La comunidad debe rechazar la explotación, el favoritismo y el abuso de autoridad. El liderazgo cristiano protege al rebaño y no se aprovecha de él.",
+      references: "Ezequiel 34:2-4; Marcos 9:42; 1 Pedro 5:2-3",
+    ),
+    StudySection(
+      title: "36. La misión evangelizadora",
+      content: "La Iglesia anuncia arrepentimiento y perdón en el nombre de Jesucristo. La evangelización es tarea comunitaria y debe realizarse con fidelidad y amor.",
+      references: "Mateo 28:18-20; Lucas 24:46-49",
+    ),
+    StudySection(
+      title: "37. La misión entre las naciones",
+      content: "El evangelio debe proclamarse a todos los pueblos. La misión busca formar discípulos que obedezcan a Cristo.",
+      references: "Hechos 1:8; Apocalipsis 7:9-10",
+    ),
+    StudySection(
+      title: "38. La Iglesia y la verdad en la sociedad",
+      content: "La Iglesia está llamada a sostener la verdad y mantener fidelidad a Cristo en medio de presiones culturales. Su testimonio une convicción doctrinal y conducta honorable.",
+      references: "1 Timoteo 3:15; Filipenses 2:14-16",
+    ),
+    StudySection(
+      title: "39. La Iglesia y las autoridades civiles",
+      content: "Los creyentes deben actuar como ciudadanos responsables, respetando a las autoridades dentro de los límites de la obediencia a Dios.",
+      references: "Romanos 13:1-7; Hechos 5:29; 1 Pedro 2:13-17",
+    ),
+    StudySection(
+      title: "40. Unidad sin abandonar la verdad",
+      content: "La unidad no exige aceptar enseñanzas contrarias al evangelio. La Iglesia busca la paz sin abandonar la verdad ni despreciar a otros creyentes.",
+      references: "Efesios 4:3-15; Romanos 14:1-6",
+    ),
+    StudySection(
+      title: "41. La advertencia contra falsos maestros",
+      content: "La Iglesia debe examinar las enseñanzas y proteger a los creyentes de doctrinas que desvían de Cristo. El discernimiento se ejerce mediante las Escrituras.",
+      references: "Hechos 20:28-31; 1 Juan 4:1-3",
+    ),
+    StudySection(
+      title: "42. La perseverancia congregacional",
+      content: "La Iglesia está llamada a permanecer en doctrina, comunión, oración y esperanza, aun en medio de dificultades.",
+      references: "Hechos 2:42; Hebreos 10:23-25",
+    ),
+    StudySection(
+      title: "43. La Iglesia en medio de persecución",
+      content: "La oposición no debe llevar a abandonar el testimonio de Cristo. Los creyentes responden con firmeza, oración y conducta honorable.",
+      references: "Hechos 8:1-4; 1 Pedro 3:14-17",
+    ),
+    StudySection(
+      title: "44. La diversidad cultural en la Iglesia",
+      content: "La Iglesia reúne personas de distintos pueblos y condiciones en Cristo. Las diferencias culturales no deben convertirse en barreras de dignidad o comunión.",
+      references: "Gálatas 3:28; Efesios 2:14-19",
+    ),
+    StudySection(
+      title: "45. La esperanza del regreso de Cristo",
+      content: "La comunidad espera el regreso de su Señor. Esta esperanza impulsa vigilancia, santidad, consuelo mutuo y fidelidad en la misión.",
+      references: "1 Tesalonicenses 4:13-18; Tito 2:11-14",
+    ),
+    StudySection(
+      title: "46. La Iglesia será presentada a Cristo",
+      content: "La Escritura describe a la Iglesia como la esposa que Cristo ama y prepara para sí. Su esperanza depende de la gracia y obra santificadora del Señor.",
+      references: "Efesios 5:25-27; Apocalipsis 19:7-9",
+    ),
+    StudySection(
+      title: "47. La Iglesia y la nueva creación",
+      content: "La comunidad redimida espera la consumación del propósito de Dios, cuando su pueblo habitará con Él en plenitud.",
+      references: "Apocalipsis 21:1-4; 22:3-5",
+    ),
+    StudySection(
+      title: "48. La Iglesia no es un edificio",
+      content: "Aunque se reúne en lugares físicos, la Iglesia no se reduce a una construcción. El edificio sirve a la reunión, pero la Iglesia es la comunidad redimida.",
+      references: "Hechos 7:48-50; 1 Corintios 3:16",
+    ),
+    StudySection(
+      title: "49. La Iglesia no es un espectáculo ni un negocio",
+      content: "La congregación no debe medir su fidelidad por fama, riqueza o entretenimiento. Su propósito es glorificar a Dios, proclamar a Cristo y edificar con integridad.",
+      references: "1 Pedro 5:2; 2 Corintios 2:17; 1 Tesalonicenses 2:3-5",
+    ),
+    StudySection(
+      title: "50. Síntesis: una Iglesia centrada en el Dios trino",
+      content: "La Iglesia pertenece al Padre, fue redimida por el Hijo y es habitada y capacitada por el Espíritu. Su identidad y misión permanecen bajo el señorío de Cristo y la autoridad bíblica.",
+      references: "Efesios 2:18-22; Mateo 28:19-20; 1 Pedro 2:9-10",
+    )
   ],
-  conclusion:
-      'La Iglesia pertenece a Jesucristo, es llamada por el Padre y edificada por la obra del Espíritu Santo. Su fundamento es Cristo y el testimonio apostólico; su naturaleza es la de un solo pueblo y cuerpo con diversidad de miembros; su misión es adorar, anunciar el evangelio, hacer discípulos y servir en santidad. La autoridad de sus dirigentes está subordinada a la Palabra y al ejemplo del Señor. La Iglesia debe practicar unidad sin encubrir el pecado, ejercer disciplina con propósito restaurador y vivir con esperanza en la venida de Cristo. Su identidad y su futuro descansan en la fidelidad del Dios trino.',
+  conclusion: "La Iglesia es el pueblo que pertenece a Dios por medio de Jesucristo y vive por la obra del Espíritu Santo. Cristo es su fundamento y cabeza; la enseñanza apostólica guía su doctrina; y cada miembro recibe responsabilidades y dones para la edificación común. La Iglesia universal se expresa en congregaciones locales llamadas a adorar, enseñar, servir, cuidar a los necesitados y anunciar el evangelio. Su unidad no elimina la diversidad, y su amor no exige abandonar la verdad. El Padre llama y adopta, el Hijo redime y gobierna, y el Espíritu vivifica, une y capacita. Por tanto, la Iglesia debe permanecer centrada en Cristo, fiel a las Escrituras y comprometida con la misión que ha recibido hasta el regreso del Señor.",
 ),
+  Study(
+    number: '70',
+    title: "Los ángeles en la enseñanza bíblica: creación, naturaleza, servicio y límites",
+    subtitle: 'Un estudio bíblico sobre los seres espirituales creados por Dios, su función en el cumplimiento de sus propósitos y la adoración que pertenece únicamente al Señor.',
+    introduction: "La Biblia enseña que Dios creó seres espirituales llamados ángeles. Estos aparecen en distintos momentos de la historia de la redención como mensajeros, servidores y ejecutores de encargos divinos. Sin embargo, no son dioses, no son eternos, no poseen conocimiento ilimitado y no deben recibir la adoración que corresponde exclusivamente al Creador. Este estudio examina lo que las Escrituras afirman acerca de su origen, naturaleza, servicio y límites. También distingue la enseñanza bíblica de las especulaciones populares, manteniendo el centro de la doctrina en el Dios trino: el Padre gobierna todas las cosas, el Hijo es Señor sobre toda autoridad y el Espíritu Santo obra conforme al propósito divino.",
+    sections: [
+      StudySection(title: "1. Dios es el Creador de todos los seres espirituales", content: "Los ángeles no existen por sí mismos ni son eternos. Forman parte de la creación de Dios y dependen completamente de Él para su existencia.", references: "Nehemías 9:6; Colosenses 1:16"),
+      StudySection(title: "2. Los ángeles son criaturas, no dioses", content: "Aunque poseen capacidades superiores a las humanas en ciertos aspectos, siguen siendo criaturas. La diferencia entre el Creador y todo lo creado nunca debe borrarse.", references: "Salmos 148:2-5; Apocalipsis 19:10"),
+      StudySection(title: "3. La existencia de los ángeles en el testimonio bíblico", content: "La Escritura menciona a los ángeles desde los relatos antiguos hasta la consumación. Su presencia forma parte del mundo creado que sirve al gobierno de Dios.", references: "Génesis 19:1; Lucas 1:26; Apocalipsis 22:8-9"),
+      StudySection(title: "4. La naturaleza espiritual de los ángeles", content: "Los ángeles son descritos como espíritus al servicio de Dios. No deben confundirse con seres humanos glorificados ni con manifestaciones independientes de la divinidad.", references: "Hebreos 1:14; Salmos 104:4"),
+      StudySection(title: "5. Los ángeles poseen identidad personal", content: "En los relatos bíblicos los ángeles hablan, obedecen, reciben encargos y actúan de manera consciente. No son fuerzas impersonales ni simples símbolos en todos los pasajes.", references: "Lucas 1:19; Hechos 10:3-7"),
+      StudySection(title: "6. Los ángeles son numerosos, pero su número es limitado", content: "La Biblia utiliza expresiones de multitud para describir los ejércitos celestiales. Su cantidad puede ser inmensa, pero no es infinita como Dios.", references: "Daniel 7:10; Hebreos 12:22; Apocalipsis 5:11"),
+      StudySection(title: "7. Los ángeles no son omnipresentes", content: "Los ángeles aparecen en lugares y misiones concretas. La omnipresencia pertenece únicamente a Dios; ninguna criatura puede estar en todos los lugares por su propia naturaleza.", references: "Daniel 9:20-23; Lucas 1:26"),
+      StudySection(title: "8. Los ángeles no son omniscientes", content: "La Escritura indica que los ángeles no conocen por sí mismos todos los aspectos de los planes divinos. Su conocimiento es el de criaturas y no debe equipararse al conocimiento perfecto de Dios.", references: "Mateo 24:36; 1 Pedro 1:12"),
+      StudySection(title: "9. Los ángeles actúan bajo la autoridad de Dios", content: "Su actividad no es autónoma ni rivaliza con el gobierno divino. Son enviados para cumplir órdenes y propósitos que proceden del Señor.", references: "Salmos 103:20-21; Hebreos 1:14"),
+      StudySection(title: "10. El Padre gobierna también el mundo angelical", content: "Toda autoridad creada está bajo el dominio del Padre. Los seres celestiales no constituyen un poder independiente ni una esfera fuera de su soberanía.", references: "Mateo 26:53; Efesios 3:14-15"),
+      StudySection(title: "11. El Hijo es superior a los ángeles", content: "Hebreos presenta al Hijo como superior a los ángeles. Él no pertenece a su orden de criaturas: es el Hijo, digno de una honra que ningún ángel recibe.", references: "Hebreos 1:4-8"),
+      StudySection(title: "12. Los ángeles deben adorar al Hijo", content: "La Escritura ordena que los ángeles de Dios adoren al Hijo. Este testimonio confirma la dignidad incomparable de Jesucristo frente a todos los seres creados.", references: "Hebreos 1:6; Filipenses 2:9-11"),
+      StudySection(title: "13. El Espíritu Santo y la obra divina", content: "La Biblia no presenta al Espíritu Santo como un ángel ni como parte del orden angelical. Él es la persona divina que obra conforme a la voluntad del Dios trino.", references: "Hechos 5:3-4; 1 Corintios 2:10-12"),
+      StudySection(title: "14. Los ángeles como mensajeros", content: "La palabra ángel se relaciona con la función de mensajero. En diversos relatos, Dios los envía para comunicar instrucciones o anunciar acontecimientos dentro de su plan.", references: "Lucas 1:11-20; Lucas 1:26-38"),
+      StudySection(title: "15. El anuncio del nacimiento de Jesús", content: "Gabriel anunció a María el nacimiento de Jesús y explicó la identidad del niño. El mensajero no es el centro del anuncio: la atención se dirige al Hijo que habría de nacer.", references: "Lucas 1:26-35"),
+      StudySection(title: "16. Los ángeles anunciaron el nacimiento del Salvador", content: "El anuncio a los pastores proclamó el nacimiento de Cristo y dio gloria a Dios. La escena muestra a los ángeles sirviendo al propósito redentor, no recibiendo la atención principal.", references: "Lucas 2:8-14"),
+      StudySection(title: "17. Los ángeles sirvieron a Jesús después de la tentación", content: "Después de la tentación en el desierto, los ángeles ministraron a Jesús. Este servicio no disminuye la dignidad del Hijo, sino que muestra su verdadera humanidad y la obediencia de los servidores celestiales.", references: "Mateo 4:1-11; Marcos 1:12-13"),
+      StudySection(title: "18. Los ángeles estuvieron presentes en momentos de la pasión", content: "En Getsemaní, un ángel fortaleció a Jesús según el relato de Lucas. La ayuda recibida no sustituyó la entrega voluntaria del Hijo ni el propósito de la cruz.", references: "Lucas 22:39-43; Mateo 26:36-46"),
+      StudySection(title: "19. Los ángeles anunciaron la resurrección", content: "Los mensajeros celestiales anunciaron que Jesús había resucitado. Su testimonio dirigió a las mujeres hacia la realidad de la tumba vacía y las palabras que el Señor había dicho.", references: "Mateo 28:1-7; Lucas 24:1-8"),
+      StudySection(title: "20. Los ángeles estuvieron presentes en la ascensión", content: "Dos varones con vestiduras blancas explicaron a los discípulos que Jesús volvería. El mensaje llamó a esperar su regreso sin abandonar la misión recibida.", references: "Hechos 1:9-11"),
+      StudySection(title: "21. Los ángeles sirven a los herederos de la salvación", content: "Hebreos describe a los ángeles como espíritus ministradores enviados para servicio de quienes heredarán la salvación. Su ministerio permanece subordinado a la obra salvadora de Cristo.", references: "Hebreos 1:13-14"),
+      StudySection(title: "22. Los ángeles ejecutan juicios de Dios", content: "En algunos relatos, los ángeles participan en actos de juicio. No actúan por venganza personal, sino como servidores dentro de la justicia y autoridad del Señor.", references: "2 Samuel 24:15-17; Hechos 12:21-23"),
+      StudySection(title: "23. Miguel aparece como un arcángel", content: "Miguel es llamado arcángel en Judas y aparece en el conflicto descrito en Daniel y Apocalipsis. La Escritura ofrece datos concretos, pero no autoriza construir jerarquías especulativas más allá de lo revelado.", references: "Daniel 10:13; Daniel 12:1; Judas 1:9; Apocalipsis 12:7"),
+      StudySection(title: "24. Gabriel aparece como mensajero", content: "Gabriel es identificado por nombre en los relatos de Daniel y Lucas. Su función destacada es comunicar mensajes relacionados con los propósitos de Dios.", references: "Daniel 8:15-17; Daniel 9:21-23; Lucas 1:19,26"),
+      StudySection(title: "25. Querubines y serafines en la visión bíblica", content: "Los querubines y serafines aparecen en escenas relacionadas con la santidad, la gloria y el trono de Dios. Los textos deben interpretarse en su contexto, sin convertir sus imágenes en mitologías ajenas a la Biblia.", references: "Génesis 3:24; Isaías 6:1-7; Ezequiel 10:1-22"),
+      StudySection(title: "26. Los ejércitos celestiales glorifican a Dios", content: "Las visiones bíblicas muestran multitudes celestiales proclamando la santidad y la gloria del Señor. Su adoración confirma que toda criatura debe reconocer la supremacía divina.", references: "Salmos 103:20-21; Isaías 6:2-3; Apocalipsis 5:11-12"),
+      StudySection(title: "27. Los ángeles no deben recibir adoración", content: "Cuando Juan intentó postrarse ante un ángel, este lo corrigió y le ordenó adorar a Dios. La honra religiosa y la adoración pertenecen al Señor, no a sus mensajeros.", references: "Apocalipsis 19:10; Apocalipsis 22:8-9"),
+      StudySection(title: "28. Cristo es el único mediador entre Dios y los seres humanos", content: "La función de los ángeles no los convierte en mediadores de la salvación ni en intermediarios necesarios para acceder al Padre. La mediación redentora pertenece a Jesucristo.", references: "1 Timoteo 2:5-6; Hebreos 7:25; Hebreos 9:15"),
+      StudySection(title: "29. Los ángeles no deben ser invocados como objeto de confianza", content: "La Escritura enseña a depender de Dios y a acudir a Él en oración. No establece una práctica de invocar ángeles ni de atribuirles protección independiente del Señor.", references: "Salmos 20:7; Colosenses 2:18; Mateo 6:9"),
+      StudySection(title: "30. La protección divina y el lenguaje de los ángeles", content: "Algunos pasajes describen el cuidado de Dios mediante sus ángeles. La confianza del creyente debe descansar en el Señor que protege, no en fórmulas ni afirmaciones que excedan el texto bíblico.", references: "Salmos 34:7; Salmos 91:11-12"),
+      StudySection(title: "31. Los ángeles se alegran por el arrepentimiento", content: "Jesús enseña que hay gozo delante de los ángeles de Dios por un pecador que se arrepiente. La imagen destaca el valor del arrepentimiento y la alegría asociada a la obra salvadora.", references: "Lucas 15:7,10"),
+      StudySection(title: "32. Los ángeles no reemplazan la proclamación del evangelio", content: "Dios puede utilizar mensajeros celestiales en momentos particulares, pero la Iglesia recibió el encargo de anunciar el evangelio y hacer discípulos. La misión cristiana no se delega a los ángeles.", references: "Mateo 28:18-20; Hechos 10:1-8; Romanos 10:14-17"),
+      StudySection(title: "33. La caída de algunos ángeles", content: "La Biblia menciona ángeles que pecaron y no conservaron su dignidad original. La rebelión de criaturas espirituales no representa una fuerza igual a Dios ni altera su autoridad.", references: "2 Pedro 2:4; Judas 1:6"),
+      StudySection(title: "34. Satanás es una criatura rebelde, no un poder equivalente a Dios", content: "La Escritura presenta a Satanás como adversario y engañador, pero nunca como rival de igual poder frente al Señor. Su actividad está limitada y su destino final está bajo el juicio divino.", references: "Job 1:6-12; Juan 8:44; Apocalipsis 20:10"),
+      StudySection(title: "35. Los creyentes deben evitar la especulación sobre el mundo angelical", content: "La Biblia no revela todos los detalles acerca de los ángeles. La enseñanza responsable distingue lo que el texto afirma de las tradiciones, leyendas y relatos que no pueden verificarse con las Escrituras.", references: "Deuteronomio 29:29; Colosenses 2:18"),
+      StudySection(title: "36. La autoridad de Cristo sobre todo poder creado", content: "Cristo está exaltado por encima de todo principado, autoridad y potestad. Ningún ser espiritual puede desplazar su señorío ni amenazar el cumplimiento de su propósito.", references: "Efesios 1:20-22; Colosenses 2:10,15; 1 Pedro 3:22"),
+      StudySection(title: "37. Los ángeles no participan en la redención como salvadores", content: "Los ángeles anuncian y sirven, pero no derraman sangre para redimir pecadores. La salvación fue realizada por Jesucristo mediante su encarnación, muerte y resurrección.", references: "Hebreos 2:14-17; 1 Pedro 1:18-20"),
+      StudySection(title: "38. La ley fue comunicada con intervención angelical", content: "Algunos textos relacionan la entrega de la ley con la participación de ángeles. Esto no convierte a los ángeles en autores últimos de la ley: Dios es quien revela y establece su voluntad.", references: "Hechos 7:53; Gálatas 3:19; Hebreos 2:2"),
+      StudySection(title: "39. Los ángeles observan aspectos de la obra de Dios", content: "El Nuevo Testamento presenta a los ángeles como observadores de la obra de Dios en la Iglesia y en la historia de la salvación. Esta perspectiva recuerda que la vida cristiana tiene relevancia ante la creación celestial.", references: "Efesios 3:10; 1 Corintios 4:9; 1 Timoteo 5:21"),
+      StudySection(title: "40. Los ángeles acompañan la consumación del reino", content: "Los relatos sobre la venida del Hijo del Hombre describen a los ángeles acompañándolo y participando en la reunión de los escogidos y en el juicio. Toda esa actividad se encuentra bajo la autoridad de Cristo.", references: "Mateo 13:39-43; Mateo 24:30-31; 2 Tesalonicenses 1:7-8"),
+      StudySection(title: "41. El destino de los ángeles rebeldes está bajo el juicio de Dios", content: "La Escritura afirma que los ángeles que pecaron enfrentan juicio. El mal no tendrá una victoria definitiva ni un reino eterno paralelo al de Dios.", references: "Mateo 25:41; 2 Pedro 2:4; Judas 1:6"),
+      StudySection(title: "42. La adoración celestial se dirige a Dios y al Cordero", content: "Apocalipsis muestra a los seres celestiales adorando al que está sentado en el trono y al Cordero. La escena destaca la dignidad divina del Hijo y la unidad de la adoración celestial.", references: "Apocalipsis 5:8-14; Apocalipsis 7:11-12"),
+      StudySection(title: "43. La existencia de ángeles no debe desplazar a Cristo del centro", content: "El interés por los ángeles nunca debe superar el lugar que corresponde a Jesucristo. La revelación bíblica dirige la fe hacia el Hijo y hacia la gloria del Dios trino.", references: "Colosenses 1:15-20; Hebreos 1:1-4"),
+      StudySection(title: "44. La enseñanza sobre los ángeles debe producir reverencia y sobriedad", content: "Conocer que existen servidores celestiales invita a reconocer la grandeza de Dios, no a alimentar curiosidad desordenada. La doctrina debe conducir a la obediencia y a la adoración bíblica.", references: "Salmos 148:1-5; Colosenses 2:18-19"),
+      StudySection(title: "45. Los ángeles son distintos de los seres humanos", content: "La Biblia distingue a los ángeles de la humanidad. Los creyentes no se convierten en ángeles al morir; la esperanza cristiana es la resurrección y la vida eterna con Cristo.", references: "Lucas 20:34-36; 1 Corintios 15:42-49"),
+      StudySection(title: "46. La encarnación no fue asumida por un ángel", content: "El Hijo eterno asumió verdadera naturaleza humana para salvar a los descendientes de Abraham. La obra de Cristo es singular y no puede atribuirse a ningún ser angelical.", references: "Juan 1:14; Hebreos 2:14-16"),
+      StudySection(title: "47. La obediencia de los ángeles contrasta con la rebelión", content: "Los ángeles fieles son descritos como quienes cumplen la palabra de Dios. Su servicio constituye un ejemplo de obediencia a la voluntad divina, sin convertirlos en modelos de salvación por méritos.", references: "Salmos 103:20-21; Mateo 6:10"),
+      StudySection(title: "48. La Iglesia debe probar toda enseñanza espiritual", content: "Las experiencias y afirmaciones sobre seres espirituales deben evaluarse a la luz de la verdad revelada. Ninguna visión, relato o enseñanza puede colocarse por encima de las Escrituras.", references: "1 Juan 4:1; Gálatas 1:8; 2 Timoteo 3:16-17"),
+      StudySection(title: "49. La esperanza cristiana no depende de los ángeles", content: "La seguridad del creyente descansa en el amor de Dios y en la obra de Cristo. Ningún ser creado puede separar a los que están en Cristo del amor de Dios.", references: "Romanos 8:31-39; Juan 10:27-30"),
+      StudySection(title: "50. Síntesis: los ángeles sirven, pero Dios recibe la gloria", content: "Los ángeles son criaturas espirituales que cumplen encargos bajo la autoridad divina. El Padre gobierna, el Hijo es Señor sobre toda potestad y el Espíritu obra conforme al propósito del Dios trino. La adoración pertenece únicamente a Dios.", references: "Colosenses 1:16-17; Hebreos 1:6-14; Apocalipsis 5:11-14")
+    ],
+    conclusion: "La enseñanza bíblica sobre los ángeles confirma que existe una creación espiritual real, pero también establece límites claros para comprenderla. Los ángeles fueron creados por Dios, dependen de Él, cumplen misiones bajo su autoridad y no deben ser adorados ni invocados como sustitutos de la confianza en el Señor. Jesucristo es superior a todos los seres celestiales y ejerce autoridad sobre toda potestad. Por eso, el estudio de los ángeles no debe producir especulación ni temor, sino reverencia al Dios trino, confianza en Cristo y fidelidad a las Escrituras."
+  ),
+
+  Study(
+    number: '71',
+    title: "El bautismo cristiano: significado bíblico, fundamento trinitario y vida de discipulado",
+    subtitle: 'Un examen de la ordenanza de Cristo, su relación con la fe, el arrepentimiento, la unión con Jesucristo y la vida de la Iglesia.',
+    introduction: "El bautismo cristiano es una práctica ordenada por Jesucristo y presente en la misión de la Iglesia apostólica. Su significado no puede reducirse a una ceremonia externa ni separarse del evangelio que anuncia la muerte y resurrección del Señor. La Escritura lo relaciona con la respuesta de fe, el arrepentimiento, la identificación con Cristo y la incorporación visible a la comunidad de discípulos. Jesús mandó bautizar en el nombre del Padre, del Hijo y del Espíritu Santo, por lo que esta ordenanza también expresa la confesión trinitaria de la fe cristiana. En este estudio examinaremos los textos principales, distinguiendo la señal visible de la obra salvadora de Dios y evitando tanto el ritualismo como la indiferencia ante el mandato del Señor.",
+    sections: [
+      StudySection(title: "1. El bautismo fue instituido por Jesucristo", content: "El bautismo forma parte de la enseñanza y misión que Jesús confió a sus discípulos. No es una costumbre inventada por la Iglesia, sino una práctica ordenada por el Señor resucitado.", references: "Mateo 28:18-20; Marcos 16:15-16"),
+      StudySection(title: "2. El bautismo debe comprenderse a la luz del evangelio", content: "El anuncio de la muerte y resurrección de Cristo constituye el fundamento del bautismo cristiano. La ceremonia no sustituye la fe en el Salvador ni añade mérito humano a su obra perfecta.", references: "Romanos 6:3-4; 1 Corintios 15:1-4"),
+      StudySection(title: "3. El bautismo y la respuesta de fe", content: "En Hechos, quienes recibían el mensaje respondían con arrepentimiento y bautismo. El texto presenta una respuesta consciente al evangelio y una identificación pública con Jesucristo.", references: "Hechos 2:37-41; Hechos 8:12"),
+      StudySection(title: "4. El arrepentimiento y el bautismo", content: "El llamado apostólico une el arrepentimiento con la respuesta bautismal. El arrepentimiento implica volverse a Dios, abandonar el pecado y confiar en Cristo.", references: "Hechos 2:38; Hechos 3:19"),
+      StudySection(title: "5. La fe personal y el bautismo", content: "Los relatos de conversiones muestran la recepción del mensaje y la fe en Cristo como elementos centrales. El bautismo expresa públicamente esa respuesta de fe.", references: "Hechos 8:35-38; Hechos 16:30-34"),
+      StudySection(title: "6. El bautismo en el nombre del Padre, del Hijo y del Espíritu Santo", content: "Jesús mandó bautizar en el nombre singular del Padre, del Hijo y del Espíritu Santo. La fórmula manifiesta la identidad trinitaria del Dios en quien entra el discípulo.", references: "Mateo 28:19; 2 Corintios 13:14"),
+      StudySection(title: "7. El único Dios y las tres personas en la confesión bautismal", content: "La referencia conjunta al Padre, al Hijo y al Espíritu Santo no presenta tres dioses, sino al único Dios revelado en tres personas distintas. El bautismo confiesa la fe cristiana trinitaria.", references: "Mateo 28:19; Efesios 4:4-6"),
+      StudySection(title: "8. El bautismo identifica al creyente con Jesucristo", content: "Pablo explica que el bautismo representa la unión con Cristo en su muerte y resurrección. La vida cristiana se define por pertenecer al Señor y caminar en novedad de vida.", references: "Romanos 6:3-5; Gálatas 3:27"),
+      StudySection(title: "9. La muerte al pecado representada en el bautismo", content: "La imagen de ser sepultados con Cristo señala que el dominio del pecado no debe gobernar al creyente. El bautismo llama a vivir de acuerdo con la nueva identidad recibida en Cristo.", references: "Romanos 6:6-11; Colosenses 2:12"),
+      StudySection(title: "10. La nueva vida en Cristo", content: "La resurrección de Jesús fundamenta la esperanza y la nueva conducta del bautizado. La señal externa debe corresponder a una vida transformada por la gracia de Dios.", references: "Romanos 6:4; 2 Corintios 5:17"),
+      StudySection(title: "11. El bautismo y la unión con el cuerpo de Cristo", content: "La incorporación a la comunidad cristiana se relaciona con la obra del Espíritu y la pertenencia al cuerpo de Cristo. El bautismo no convierte al creyente en un miembro aislado, sino en parte de una comunidad de fe.", references: "1 Corintios 12:12-13; Gálatas 3:26-28"),
+      StudySection(title: "12. El bautismo de Jesús", content: "Jesús recibió el bautismo de Juan para cumplir toda justicia. En ese acontecimiento se distinguen el Hijo bautizado, el Espíritu que desciende y la voz del Padre, una escena importante para la doctrina trinitaria.", references: "Mateo 3:13-17; Marcos 1:9-11"),
+      StudySection(title: "13. La diferencia entre el bautismo de Juan y el bautismo cristiano", content: "El bautismo de Juan preparaba al pueblo para la llegada del Mesías y llamaba al arrepentimiento. La enseñanza apostólica anuncia el cumplimiento en Jesucristo y la recepción del Espíritu Santo.", references: "Hechos 19:1-6; Mateo 3:1-11"),
+      StudySection(title: "14. El bautismo y el perdón de los pecados", content: "Los textos relacionan el bautismo con el arrepentimiento y el perdón, pero la salvación descansa en la gracia de Dios y en la obra de Cristo recibida por fe. El agua no tiene poder independiente para limpiar la culpa.", references: "Hechos 2:38; Hechos 10:43-48; Efesios 2:8-9"),
+      StudySection(title: "15. La limpieza espiritual y la obra de Cristo", content: "El lenguaje de lavamiento apunta a la purificación que Dios concede por medio de Jesucristo y del Espíritu. No debe atribuirse al agua una eficacia separada de la promesa divina.", references: "1 Corintios 6:11; Tito 3:4-7; Hebreos 9:14"),
+      StudySection(title: "16. El bautismo como confesión pública", content: "Al bautizarse, el creyente declara públicamente que ha recibido el evangelio y desea seguir a Jesús. Esta confesión debe ser sincera y acompañarse de perseverancia.", references: "Hechos 8:12; Romanos 10:9-10"),
+      StudySection(title: "17. El bautismo y la obediencia del discípulo", content: "Jesús relacionó hacer discípulos con bautizarlos y enseñarles a guardar sus mandamientos. El bautismo se integra en un proceso de discipulado que continúa durante toda la vida.", references: "Mateo 28:19-20; Juan 14:15"),
+      StudySection(title: "18. El bautismo y la enseñanza apostólica", content: "Los apóstoles practicaron el bautismo en el marco de la proclamación de Cristo. Sus relatos deben leerse atendiendo a cada contexto y sin convertir una narración aislada en una regla contraria al conjunto bíblico.", references: "Hechos 2:41; Hechos 8:12; Hechos 10:47-48"),
+      StudySection(title: "19. El bautismo del eunuco etíope", content: "El encuentro de Felipe con el funcionario etíope muestra la explicación de las Escrituras, la proclamación de Jesús y la respuesta bautismal del oyente. La comprensión del evangelio ocupa un lugar central en el relato.", references: "Hechos 8:26-39"),
+      StudySection(title: "20. El bautismo de Cornelio y su casa", content: "El Espíritu Santo descendió sobre quienes escuchaban el mensaje antes de que fueran bautizados en agua. El episodio muestra que Dios no está limitado por el orden que los seres humanos esperan y que la señal bautismal sigue a la obra divina.", references: "Hechos 10:34-48"),
+      StudySection(title: "21. El bautismo del carcelero de Filipos", content: "Pablo y Silas anunciaron la palabra del Señor al carcelero y a los de su casa. El relato vincula la fe en Cristo con una respuesta inmediata y una vida transformada.", references: "Hechos 16:25-34"),
+      StudySection(title: "22. El bautismo y la unidad de la Iglesia", content: "Pablo llama a conservar la unidad porque hay un solo Señor, una fe y un bautismo. La práctica bautismal debe señalar la pertenencia común a Cristo, no alimentar divisiones orgullosas.", references: "Efesios 4:1-6; 1 Corintios 1:10-13"),
+      StudySection(title: "23. El bautismo no es motivo de orgullo denominacional", content: "Pablo corrigió a quienes convertían los nombres de los ministros que los bautizaron en motivo de división. La gloria pertenece a Cristo, no al ministro ni a una identidad humana.", references: "1 Corintios 1:12-17; 3:4-7"),
+      StudySection(title: "24. El bautismo y la responsabilidad de la congregación", content: "La comunidad cristiana acompaña al nuevo discípulo con enseñanza, oración y cuidado. El bautismo no debe reducirse a un acto aislado sin integración en la vida de la Iglesia.", references: "Hechos 2:41-42; Hebreos 10:24-25"),
+      StudySection(title: "25. El bautismo y la madurez espiritual", content: "Después del bautismo, el discípulo necesita crecer en conocimiento, obediencia y amor. La señal inicial no reemplaza la formación continua en la Palabra.", references: "Colosenses 2:6-7; 2 Pedro 3:18"),
+      StudySection(title: "26. El bautismo y la conciencia delante de Dios", content: "Primera de Pedro explica que el bautismo se relaciona con una buena conciencia hacia Dios por la resurrección de Jesucristo. El pasaje dirige la confianza a la victoria del Salvador, no a una acción ritual aislada.", references: "1 Pedro 3:18-22"),
+      StudySection(title: "27. El bautismo y la resurrección de Jesucristo", content: "La esperanza cristiana se apoya en que Cristo resucitó. El bautismo representa la identificación con Él y anuncia que la vida del creyente depende del poder de Dios que levantó a Jesús.", references: "Colosenses 2:12; Romanos 6:4-5"),
+      StudySection(title: "28. La inmersión y el lenguaje bíblico de sepultura", content: "Romanos 6 y Colosenses 2 emplean imágenes de sepultura y resurrección con Cristo. Estas figuras han sido importantes en la comprensión histórica de la inmersión, aunque la doctrina central es la unión con Cristo y la obediencia a su mandato.", references: "Romanos 6:3-5; Colosenses 2:12"),
+      StudySection(title: "29. El bautismo y el significado del agua", content: "El agua funciona como signo visible en el acto bautismal. Su uso debe entenderse según el mandato de Cristo y el testimonio apostólico, sin atribuirle poder mágico ni convertirla en objeto de veneración.", references: "Mateo 28:19; Hechos 8:36-38"),
+      StudySection(title: "30. El bautismo no compra la salvación", content: "La salvación es un regalo de gracia y no puede comprarse ni ganarse mediante obras. La obediencia bautismal es una respuesta de fe, no un precio pagado para obtener el favor de Dios.", references: "Efesios 2:8-10; Romanos 3:24-28"),
+      StudySection(title: "31. La relación entre fe, gracia y obediencia", content: "La fe verdadera recibe la gracia de Dios y produce obediencia. Por eso, no se debe separar el bautismo de la fe ni convertirlo en sustituto de una confianza genuina en Jesucristo.", references: "Santiago 2:17-18; Efesios 2:8-10"),
+      StudySection(title: "32. El bautismo y los niños: responsabilidad de interpretar los textos", content: "Los pasajes sobre familias bautizadas deben estudiarse en su contexto, sin afirmar detalles que el texto no declara. Las iglesias cristianas mantienen distintas prácticas respecto a la edad del bautismo; la enseñanza debe exponerse con fidelidad bíblica y respeto.", references: "Hechos 16:31-34; Hechos 18:8; Marcos 16:16"),
+      StudySection(title: "33. La preparación para el bautismo", content: "La preparación debe incluir explicación del evangelio, comprensión del significado del acto y disposición a seguir a Cristo. No se trata de exigir conocimiento exhaustivo, sino de procurar una respuesta consciente y sincera.", references: "Hechos 8:12; Hechos 8:35-38"),
+      StudySection(title: "34. El bautismo y la confesión de pecados", content: "La confesión y el arrepentimiento acompañan la respuesta al evangelio. El bautismo no debe usarse para ocultar una vida deliberadamente contraria a la fe que se profesa.", references: "Marcos 1:4-5; Hechos 2:38"),
+      StudySection(title: "35. El bautismo y la perseverancia", content: "La vida cristiana continúa después del bautismo mediante la fe, la obediencia y la dependencia de Dios. La perseverancia no compra la salvación, sino que evidencia una fe viva que permanece en Cristo.", references: "Colosenses 1:21-23; Hebreos 3:14"),
+      StudySection(title: "36. El bautismo y la santidad cotidiana", content: "Quienes han sido unidos a Cristo son llamados a considerarse muertos al pecado y vivos para Dios. La identidad bautismal debe reflejarse en decisiones, relaciones y conducta diaria.", references: "Romanos 6:11-14; 1 Pedro 1:14-16"),
+      StudySection(title: "37. El bautismo y el testimonio ante el mundo", content: "La confesión pública de Cristo debe ir acompañada de una conducta honorable. El creyente anuncia con palabras y hechos que pertenece al Señor.", references: "Mateo 5:14-16; 1 Pedro 2:9-12"),
+      StudySection(title: "38. El bautismo y la misión de hacer discípulos", content: "El mandato bautismal está unido a la misión de enseñar a todas las naciones. La Iglesia no debe separar la ceremonia de la evangelización y la formación de discípulos obedientes.", references: "Mateo 28:18-20; Hechos 14:21-23"),
+      StudySection(title: "39. El bautismo y la obra del Espíritu Santo", content: "El Espíritu Santo regenera, santifica y capacita al creyente. El bautismo en agua no debe confundirse automáticamente con todas las enseñanzas bíblicas acerca del bautismo o llenura del Espíritu; cada pasaje debe examinarse en su contexto.", references: "Juan 3:5-8; Tito 3:5-6; Hechos 1:5"),
+      StudySection(title: "40. El Espíritu Santo no es el agua bautismal", content: "La persona del Espíritu Santo no puede reducirse a un símbolo material. Él es Dios, actúa con voluntad y poder propios y aplica la obra de Cristo en la vida del creyente.", references: "Hechos 5:3-4; 1 Corintios 12:11; Juan 14:16-17"),
+      StudySection(title: "41. El bautismo y la distinción entre señal y realidad espiritual", content: "La señal externa apunta a la realidad de la fe y la unión con Cristo. La Escritura no autoriza confiar en el rito mientras se rechaza al Señor al que el rito señala.", references: "Romanos 2:28-29; Colosenses 2:11-13"),
+      StudySection(title: "42. El bautismo en la historia de la Iglesia apostólica", content: "Hechos presenta el bautismo como práctica habitual en la expansión del evangelio. La Iglesia debe aprender de ese testimonio sin añadir requisitos humanos que oscurezcan la sencillez del mandato de Cristo.", references: "Hechos 2:41; 8:12; 10:48; 18:8"),
+      StudySection(title: "43. La autoridad de Cristo en la práctica bautismal", content: "La Iglesia debe practicar el bautismo conforme a la enseñanza del Señor y no según preferencias que contradigan las Escrituras. Cristo es la autoridad suprema de la comunidad cristiana.", references: "Mateo 28:18-20; Colosenses 1:18"),
+      StudySection(title: "44. El bautismo y la esperanza futura", content: "La unión con Cristo apunta a la esperanza de participar plenamente en la vida de resurrección. El bautismo recuerda que la historia del creyente está ligada al triunfo definitivo de Jesús.", references: "Romanos 6:5; Filipenses 3:20-21"),
+      StudySection(title: "45. El bautismo no debe convertirse en espectáculo", content: "La solemnidad del bautismo debe dirigir la atención a Cristo y al testimonio de fe. La presentación pública puede ser gozosa, pero no debe transformarse en exhibición personal ni competencia.", references: "Gálatas 6:14; 1 Corintios 10:31"),
+      StudySection(title: "46. El cuidado pastoral de quienes desean bautizarse", content: "Los responsables de la congregación deben enseñar con paciencia, escuchar preguntas y acompañar sin manipulación. La decisión debe responder a la fe y convicción del discípulo, no a presión social.", references: "1 Pedro 5:2-3; 2 Timoteo 2:24-25"),
+      StudySection(title: "47. La unidad y las diferencias de práctica entre cristianos", content: "Existen diferencias históricas entre comunidades respecto al modo y momento del bautismo. El diálogo debe distinguir las convicciones doctrinales de los juicios precipitados sobre la fe de otras personas, manteniendo la centralidad del evangelio.", references: "Romanos 14:1-13; Efesios 4:1-6"),
+      StudySection(title: "48. Errores que deben evitarse al enseñar sobre el bautismo", content: "Debe evitarse afirmar que el agua actúa mágicamente, que el rito sustituye la fe, que el bautismo otorga méritos humanos o que una tradición particular puede colocarse por encima de la Escritura. La enseñanza debe conservar el equilibrio bíblico entre mandato, fe y gracia.", references: "Efesios 2:8-10; 1 Pedro 3:21; Mateo 28:19-20"),
+      StudySection(title: "49. Síntesis: el bautismo como obediencia y confesión de fe", content: "El bautismo cristiano es una ordenanza instituida por Jesús, practicada por la Iglesia apostólica y vinculada a la confesión de fe, el arrepentimiento y la identificación con Cristo. Se realiza en el nombre del Padre, del Hijo y del Espíritu Santo, y debe conducir a una vida de discipulado, unidad y fidelidad.", references: "Mateo 28:19-20; Hechos 2:38-42; Romanos 6:3-11")
+    ],
+    conclusion: "El bautismo cristiano es una ordenanza del Señor Jesús que expresa públicamente la fe y la identificación del discípulo con su muerte y resurrección. Se administra en el nombre del Padre, del Hijo y del Espíritu Santo y pertenece a la misión de hacer discípulos. El agua no es un poder independiente ni el bautismo compra la salvación: la salvación es por gracia, mediante la fe en Jesucristo. Sin embargo, la gracia recibida llama a la obediencia, y el bautismo es una respuesta importante a la autoridad de Cristo. Por tanto, la Iglesia debe enseñarlo con fidelidad bíblica, acompañar pastoralmente a quienes lo reciben y recordar que la vida bautismal continúa en santidad, comunión y perseverancia, para gloria del Dios trino."
+  ),
+  Study(
+    number: '72',
+    title: "Los dones espirituales en la Iglesia: diversidad, propósito, discernimiento y edificación bajo la obra del Espíritu Santo",
+    subtitle: "Un estudio bíblico sobre el origen, la diversidad, el propósito y el ejercicio responsable de los dones espirituales para la edificación de la Iglesia y la gloria del Dios trino.",
+    introduction: "La Escritura enseña que el Espíritu Santo concede dones a los creyentes para el bien común y la edificación del cuerpo de Cristo. Estas capacidades no son motivo de orgullo ni instrumentos de competencia, sino expresiones de la gracia de Dios que deben ejercerse con amor, humildad, orden y fidelidad a la Palabra. El Nuevo Testamento presenta distintas listas y funciones: algunas relacionadas con el servicio, la enseñanza y la misericordia; otras con manifestaciones como profecía, lenguas, interpretación, fe y sanidades; y también ministerios destinados a preparar a los santos para la obra. Este estudio examina esos pasajes en su contexto, distingue los dones del fruto del Espíritu y establece criterios bíblicos para discernir su ejercicio. La perspectiva trinitaria reconoce que el Espíritu distribuye, el Señor Jesucristo gobierna y edifica a su Iglesia, y Dios obra en todos; por tanto, el propósito final es que el Padre sea glorificado por medio de Jesucristo en el poder del Espíritu Santo.",
+    sections: [
+      StudySection(title: "1. Origen en el Espíritu", content: "Los dones son manifestaciones concedidas por el Espíritu Santo; proceden de la gracia divina, no de la autosuficiencia humana.", references: "1 Co 12:4-11; Heb 2:4"),
+      StudySection(title: "2. Unidad trinitaria", content: "Pablo relaciona dones, ministerios y operaciones con el Espíritu, el Señor y Dios. La diversidad de servicios refleja la obra armoniosa del Dios trino.", references: "1 Co 12:4-6"),
+      StudySection(title: "3. Bien común", content: "Los dones no se conceden para prestigio personal, sino para provecho y fortalecimiento de la comunidad de fe.", references: "1 Co 12:7; Ef 4:12"),
+      StudySection(title: "4. Gracia, no mérito", content: "Recibir una capacidad para servir no significa superioridad moral. La respuesta apropiada es gratitud, humildad y responsabilidad.", references: "Ro 12:6; 1 P 4:10"),
+      StudySection(title: "5. Distribución soberana", content: "El Espíritu reparte a cada uno en particular como quiere. Ninguna experiencia individual puede convertirse en medida universal.", references: "1 Co 12:11"),
+      StudySection(title: "6. Un cuerpo, muchos miembros", content: "La Iglesia es un cuerpo con funciones distintas. La diversidad no justifica divisiones, pues todos dependen de Cristo y se necesitan.", references: "1 Co 12:12-20; Ro 12:4-5"),
+      StudySection(title: "7. Ningún miembro innecesario", content: "La imagen del cuerpo corrige el orgullo y el sentimiento de inutilidad. Los miembros menos visibles también tienen valor y función.", references: "1 Co 12:21-24"),
+      StudySection(title: "8. Cuidado mutuo", content: "Dios dispuso los miembros para que exista cuidado mutuo. Los dones deben favorecer compasión, cooperación y responsabilidad compartida.", references: "1 Co 12:24-26"),
+      StudySection(title: "9. Cristo gobierna la Iglesia", content: "Los dones no desplazan la autoridad de Jesucristo. Toda capacidad debe ejercerse conforme a su Palabra y bajo su señorío.", references: "Ef 1:22-23; Col 1:18"),
+      StudySection(title: "10. El amor es indispensable", content: "Sin amor, incluso las manifestaciones más llamativas pierden su valor como servicio. El amor debe gobernar el ejercicio de los dones.", references: "1 Co 13:1-3"),
+      StudySection(title: "11. Carácter y servicio", content: "La capacidad no reemplaza el crecimiento en paciencia, bondad, dominio propio y humildad. El servicio debe reflejar a Cristo.", references: "Gá 5:22-23; 1 Co 13:4-7"),
+      StudySection(title: "12. Dones y fruto", content: "Los dones son capacidades para servir; el fruto describe el carácter que el Espíritu produce. La Iglesia necesita servicio y madurez.", references: "Gá 5:22-25; 1 Co 12:4-7"),
+      StudySection(title: "13. Dones en Romanos 12", content: "Pablo menciona profecía, servicio, enseñanza, exhortación, generosidad, dirección y misericordia. La edificación incluye tareas diversas.", references: "Ro 12:6-8"),
+      StudySection(title: "14. Enseñanza", content: "Quien enseña debe comunicar fielmente la verdad bíblica y ayudar a comprenderla, sin sustituir la Escritura por opiniones personales.", references: "Ro 12:7; 2 Ti 2:15"),
+      StudySection(title: "15. Exhortación", content: "Exhortar es llamar a perseverar, corregir el rumbo y aplicar la verdad con esperanza, paciencia y consideración.", references: "Ro 12:8; 1 Ts 5:14"),
+      StudySection(title: "16. Generosidad", content: "Compartir recursos con sencillez es servicio. La contribución cristiana busca atender necesidades, no obtener reconocimiento.", references: "Ro 12:8; 2 Co 9:6-8"),
+      StudySection(title: "17. Liderazgo diligente", content: "Quien dirige debe servir con integridad y constancia. La autoridad no es dominio personal, sino responsabilidad bajo Cristo.", references: "Ro 12:8; 1 P 5:2-3"),
+      StudySection(title: "18. Misericordia", content: "El servicio compasivo evita la frialdad y la superioridad; acompaña y ayuda con disposición sincera.", references: "Ro 12:8; Lc 6:36"),
+      StudySection(title: "19. Palabra de sabiduría", content: "La palabra de sabiduría debe permanecer sometida a la verdad de Dios y orientarse a la edificación de la Iglesia.", references: "1 Co 12:8; Stg 1:5"),
+      StudySection(title: "20. Palabra de conocimiento", content: "La mención de palabra de conocimiento exige prudencia: afirmaciones humanas no adquieren autoridad equivalente a la Escritura.", references: "1 Co 12:8; 1 Ts 5:20-21"),
+      StudySection(title: "21. Fe para el servicio", content: "La fe aparece entre las manifestaciones del Espíritu como confianza concedida para servir, sin negar que todo creyente vive por fe.", references: "1 Co 12:9; Ro 1:17"),
+      StudySection(title: "22. Dones de sanidades", content: "La oración por los enfermos debe depender de la misericordia divina, evitar promesas irresponsables y tratar a cada persona con dignidad.", references: "1 Co 12:9,28; Stg 5:14-16"),
+      StudySection(title: "23. Hacer milagros", content: "Las obras poderosas señalan la autoridad de Dios y sirven a sus propósitos; no deben convertirse en espectáculo ni exaltación humana.", references: "1 Co 12:10; Hch 14:3"),
+      StudySection(title: "24. Profecía que edifica", content: "Pablo relaciona la profecía con edificación, exhortación y consolación. Su ejercicio debe fortalecer a la Iglesia y someterse al discernimiento.", references: "1 Co 14:3-5"),
+      StudySection(title: "25. Discernimiento de espíritus", content: "La Iglesia debe evaluar enseñanzas y manifestaciones, sin aceptar todo lo que se presenta como espiritual ni juzgar solo por apariencias.", references: "1 Co 12:10; 1 Jn 4:1"),
+      StudySection(title: "26. Diversas lenguas", content: "Primera de Corintios menciona diversas clases de lenguas. El pasaje debe leerse en contexto, sin producir confusión o competencia.", references: "1 Co 12:10; 14:2,9"),
+      StudySection(title: "27. Interpretación de lenguas", content: "La interpretación permite que la congregación comprenda y sea edificada. Sin interpretación, Pablo manda guardar silencio en la asamblea.", references: "1 Co 12:10; 14:5,27-28"),
+      StudySection(title: "28. Ministerios de Efesios 4", content: "Efesios menciona apóstoles, profetas, evangelistas, pastores y maestros para preparar a los santos y edificar el cuerpo.", references: "Ef 4:11-13"),
+      StudySection(title: "29. Cuidado pastoral", content: "El cuidado pastoral alimenta, protege y acompaña conforme a la Palabra. La Iglesia pertenece a Dios, no a sus dirigentes.", references: "Hch 20:28; 1 P 5:2-4"),
+      StudySection(title: "30. Evangelismo", content: "La labor evangelística comunica las buenas nuevas de Jesucristo y llama a responder al evangelio con fidelidad y claridad.", references: "Ef 4:11; Mt 28:19-20"),
+      StudySection(title: "31. Preparar a los santos", content: "Los ministerios deben equipar a los creyentes para participar responsablemente en la obra, no concentrar toda actividad en pocas personas.", references: "Ef 4:12; 1 P 4:10"),
+      StudySection(title: "32. Madurez doctrinal", content: "La edificación busca madurez y estabilidad frente a enseñanzas engañosas. Los dones deben contribuir a la semejanza a Cristo.", references: "Ef 4:13-15"),
+      StudySection(title: "33. Servir conforme a lo recibido", content: "Cada uno debe ministrar a otros conforme al don recibido. La diversidad es responsabilidad práctica, no competencia por posiciones.", references: "1 P 4:10"),
+      StudySection(title: "34. Hablar y servir para Dios", content: "Pedro enseña a hablar conforme a las palabras de Dios y servir con la fuerza que Dios da, para que él sea glorificado por Jesucristo.", references: "1 P 4:11"),
+      StudySection(title: "35. La reunión debe edificar", content: "Todo debe hacerse para edificación. La reunión no debe girar alrededor de la exhibición individual, sino del fortalecimiento de todos.", references: "1 Co 14:12,26"),
+      StudySection(title: "36. Orden en el ejercicio", content: "La libertad espiritual no significa desorden. Las intervenciones deben ser comprensibles, limitadas y evaluadas, reflejando reverencia y paz.", references: "1 Co 14:27-33,40"),
+      StudySection(title: "37. Evaluar las profecías", content: "Pablo manda que los demás juzguen lo dicho. Ninguna declaración humana queda fuera de examen por atribuirse origen espiritual.", references: "1 Co 14:29; 1 Ts 5:20-21"),
+      StudySection(title: "38. No apagar ni aceptar sin examen", content: "La Iglesia no debe despreciar toda manifestación ni aceptar cualquier afirmación. Debe examinarlo todo y retener lo bueno.", references: "1 Ts 5:19-22"),
+      StudySection(title: "39. La Escritura como norma", content: "Toda enseñanza y práctica debe evaluarse por la revelación bíblica. Una experiencia no puede contradecir ni reemplazar la Palabra.", references: "Is 8:20; 2 Ti 3:16-17; Hch 17:11"),
+      StudySection(title: "40. Los dones no garantizan madurez", content: "Las manifestaciones no eliminan la necesidad de corregir divisiones, orgullo y conducta carnal. Los dones deben acompañarse de amor.", references: "1 Co 1:7; 3:1-3; 13:1-3"),
+      StudySection(title: "41. Evitar comparación y celos", content: "Comparar capacidades produce rivalidad. La enseñanza del cuerpo invita a reconocer la diversidad y honrar el servicio ajeno.", references: "1 Co 12:14-25; Gá 5:26"),
+      StudySection(title: "42. Humildad al servir", content: "Nadie debe pensar de sí mismo más de lo que corresponde. El servicio exige sobriedad, dependencia de la gracia y cooperación.", references: "Ro 12:3-6; Fil 2:3-4"),
+      StudySection(title: "43. Responsabilidad con lo recibido", content: "La parábola de los talentos enseña responsabilidad ante lo confiado. Las capacidades deben ponerse al servicio de Dios.", references: "Mt 25:14-30; 1 P 4:10"),
+      StudySection(title: "44. Carácter de quienes sirven", content: "El servicio público requiere integridad y dominio propio. Los requisitos para responsables muestran que el carácter no puede ser desplazado por la capacidad.", references: "1 Ti 3:1-13; Tit 1:5-9"),
+      StudySection(title: "45. Libertad y cuidado del débil", content: "El ejercicio de cualquier capacidad debe considerar la conciencia y el bienestar de los demás. La libertad se expresa mediante el amor.", references: "Ro 14:13-19; 1 Co 8:9-13"),
+      StudySection(title: "46. No hay superioridad por el don", content: "Las funciones diversas no permiten clasificar el valor de los creyentes según su visibilidad. Todos pertenecen a Cristo.", references: "1 Co 12:22-27; Ro 12:4-5"),
+      StudySection(title: "47. Oración y dependencia", content: "La Iglesia debe buscar a Dios en oración y depender del Espíritu. La oración expresa confianza y comunión, no una técnica para controlar dones.", references: "Lc 11:13; Hch 4:29-31; Ef 6:18"),
+      StudySection(title: "48. El Espíritu glorifica al Hijo", content: "El Espíritu no compite con Jesucristo ni lo desplaza. Jesús enseñó que el Espíritu daría testimonio de él y lo glorificaría.", references: "Jn 15:26; 16:13-14"),
+      StudySection(title: "49. El Padre equipa a su pueblo", content: "La Escritura atribuye a Dios la disposición de los miembros y la operación de los servicios. Su provisión llama a gratitud y cooperación.", references: "1 Co 12:18,28; Heb 13:20-21"),
+      StudySection(title: "50. Cooperación en la misión", content: "La proclamación, el discipulado, la enseñanza y el cuidado mutuo requieren participación de toda la comunidad bajo Cristo.", references: "Mt 28:19-20; Ef 4:15-16"),
+    ],
+    conclusion: "Los dones espirituales son provisiones de la gracia de Dios para el servicio y la edificación de la Iglesia. Su diversidad no rompe la unidad del cuerpo, porque todos proceden de la obra soberana del Espíritu y se ejercen bajo el señorío de Jesucristo. La Biblia no permite convertirlos en motivo de superioridad, espectáculo o confusión; los sitúa bajo el amor, el orden, el discernimiento y la autoridad de la Palabra. Cada creyente debe servir con humildad conforme a lo recibido, procurando el bien de los demás y el crecimiento de toda la comunidad. En la obra del Dios trino, el Espíritu capacita, Cristo dirige y edifica a su Iglesia, y el Padre recibe la gloria. Por ello, la pregunta central no debe ser quién parece tener el don más destacado, sino cómo puede cada uno servir fielmente para que la Iglesia crezca en verdad, amor y madurez."
+  ),
+
+
+  Study(
+    number: '73',
+    title: "La mayordomía cristiana: responsabilidad delante de Dios en el uso del tiempo, las capacidades, los recursos y la creación",
+    subtitle: "Un estudio bíblico sobre la fidelidad del creyente en la administración del tiempo, las capacidades, los bienes, las relaciones y la creación que Dios ha confiado.",
+    introduction: "La mayordomía cristiana parte de una verdad fundamental: Dios es el Creador y dueño de todo, mientras que el ser humano recibe de él la vida y diversas responsabilidades. Por eso, administrar no consiste únicamente en manejar dinero, sino en vivir con fidelidad delante de Dios en el uso del tiempo, las capacidades, el cuerpo, el trabajo, los recursos materiales, las oportunidades, las relaciones y la creación. La Escritura enseña que los administradores deben ser hallados fieles y que cada persona dará cuenta de su vida delante del Señor. Este estudio examina los principios bíblicos de propiedad divina, responsabilidad, planificación, honestidad, generosidad, justicia, moderación y rendición de cuentas. También distingue la mayordomía de la búsqueda de prosperidad como señal de aprobación divina, y recuerda que las buenas obras no compran la salvación: son fruto de la gracia recibida. Desde la perspectiva trinitaria, el Padre es Creador, el Hijo es Señor y modelo de entrega, y el Espíritu Santo capacita para servir; así, toda la vida del creyente debe administrarse para la gloria de Dios.",
+    sections: [
+      StudySection(title: "1. Dios es dueño de todo", content: "Dios es Creador y dueño de cuanto existe. El ser humano no es propietario absoluto, sino criatura que recibe bienes y responsabilidades bajo el Señor.", references: "Sal 24:1; 1 Cr 29:11-14"),
+      StudySection(title: "2. El ser humano como administrador", content: "Desde la creación, Dios confió al ser humano responsabilidades sobre la tierra. Esto implica cuidado y servicio, no explotación egoísta.", references: "Gn 1:26-28; 2:15"),
+      StudySection(title: "3. La mayordomía nace de la creación", content: "La responsabilidad no comienza con la posesión de riquezas. Toda vida, capacidad y oportunidad procede de Dios y debe orientarse a sus propósitos.", references: "Gn 2:7; Hch 17:24-25"),
+      StudySection(title: "4. Fidelidad en lo encomendado", content: "La fidelidad se demuestra al cuidar lo confiado, aunque parezca pequeño o poco visible. Dios llama a administrar con integridad y constancia.", references: "Lc 16:10-12; 1 Co 4:2"),
+      StudySection(title: "5. Responsabilidad ante el Señor", content: "El administrador debe recordar que rendirá cuentas a Dios. Esta verdad invita a actuar con reverencia y responsabilidad moral.", references: "Ro 14:12; 2 Co 5:10"),
+      StudySection(title: "6. Gracia y bienes recibidos", content: "Las capacidades y oportunidades no son motivo de orgullo, porque dependen de la bondad de Dios. La gratitud conduce al servicio responsable.", references: "1 Co 4:7; Stg 1:17"),
+      StudySection(title: "7. El tiempo como encargo", content: "La vida tiene duración limitada. Administrar el tiempo significa ordenar prioridades conforme a la voluntad de Dios.", references: "Sal 90:12; Ef 5:15-16"),
+      StudySection(title: "8. Prioridades del reino", content: "Jesús enseñó a buscar primero el reino de Dios y su justicia. Las prioridades cristianas no deben quedar gobernadas por la ansiedad material.", references: "Mt 6:25-34"),
+      StudySection(title: "9. Diligencia y trabajo", content: "La diligencia permite cumplir responsabilidades y contribuir al bienestar propio y ajeno. El trabajo debe realizarse sin pereza ni engaño.", references: "Pr 6:6-11; Col 3:23-24"),
+      StudySection(title: "10. El trabajo como servicio", content: "El creyente puede realizar sus labores como servicio al Señor. La calidad del trabajo nace de una conciencia delante de Dios.", references: "Col 3:17,23; Ef 6:7"),
+      StudySection(title: "11. Honestidad económica", content: "La administración exige verdad en los acuerdos, medidas justas y rechazo del fraude. La ganancia por engaño contradice la justicia divina.", references: "Pr 11:1; Lv 19:35-36; Ef 4:28"),
+      StudySection(title: "12. Planificación prudente", content: "La prudencia considera recursos disponibles y responsabilidades, y evita compromisos temerarios. Planificar es actuar con sensatez.", references: "Pr 21:5; Lc 14:28-30"),
+      StudySection(title: "13. Dependencia al planificar", content: "Santiago advierte contra presumir del mañana. La planificación cristiana reconoce que la vida y los resultados están en manos de Dios.", references: "Stg 4:13-16; Pr 16:3"),
+      StudySection(title: "14. Uso de recursos materiales", content: "Los bienes deben utilizarse con gratitud, moderación y propósito. No deben convertirse en medida del valor personal.", references: "1 Ti 6:17-19; Mt 6:19-21"),
+      StudySection(title: "15. Posesión y avaricia", content: "La Biblia no identifica toda posesión con pecado, pero advierte contra el deseo desordenado de acumular. La avaricia compite con Dios.", references: "Lc 12:15; Col 3:5"),
+      StudySection(title: "16. No servir a las riquezas", content: "Jesús enseñó que nadie puede servir a dos señores. El dinero puede ser herramienta, pero nunca debe recibir la devoción debida a Dios.", references: "Mt 6:24; 1 Ti 6:9-10"),
+      StudySection(title: "17. Contentamiento", content: "El contentamiento permite vivir con gratitud sin hacer de la abundancia una condición para la paz. Pablo aprendió a depender de Dios en toda situación.", references: "Fil 4:11-13; Heb 13:5"),
+      StudySection(title: "18. Generosidad agradecida", content: "La generosidad responde a la gracia recibida y procura el bien del prójimo. Debe ser voluntaria y sincera, no un intento de comprar el favor divino.", references: "2 Co 9:6-8; Hch 20:35"),
+      StudySection(title: "19. Ayuda al necesitado", content: "La administración fiel considera las necesidades reales de otros. La fe se expresa mediante ayuda concreta, compasión y solidaridad.", references: "1 Jn 3:17-18; Stg 2:15-17"),
+      StudySection(title: "20. Justicia con el trabajador", content: "La Biblia condena retener injustamente el salario y aprovecharse de quien trabaja. La mayordomía exige tratar a colaboradores con justicia.", references: "Dt 24:14-15; Stg 5:4; Col 4:1"),
+      StudySection(title: "21. Cuidado de la familia", content: "Las responsabilidades familiares forman parte de la vida confiada por Dios. Proveer y cuidar debe hacerse con amor y equilibrio.", references: "1 Ti 5:8; Ef 6:4"),
+      StudySection(title: "22. Capacidades como encargos", content: "Las habilidades intelectuales, prácticas y creativas deben desarrollarse y ponerse al servicio del bien, no para manipular o perjudicar.", references: "Ex 31:1-6; 1 P 4:10"),
+      StudySection(title: "23. Formación y aprendizaje", content: "Desarrollar conocimientos puede ser una forma de administrar oportunidades recibidas. El conocimiento debe acompañarse de humildad y servicio.", references: "Pr 1:5; 18:15"),
+      StudySection(title: "24. Responsabilidad sobre el cuerpo", content: "El cuerpo no debe tratarse con desprecio ni considerarse propiedad sin propósito. La vida corporal debe honrar a Dios con decisiones prudentes.", references: "1 Co 6:19-20; Ro 12:1"),
+      StudySection(title: "25. Mayordomía de las palabras", content: "Las palabras pueden edificar o dañar. Administrar el habla exige verdad, prudencia y consideración por quienes escuchan.", references: "Ef 4:29; Col 4:6"),
+      StudySection(title: "26. Influencia y ejemplo", content: "Toda persona ejerce influencia en su entorno. Debe utilizarla para animar al bien, modelar integridad y evitar el abuso de autoridad.", references: "Mt 5:13-16; 1 Ti 4:12"),
+      StudySection(title: "27. Oportunidades para servir", content: "Las oportunidades no deben desperdiciarse por indiferencia ni buscarse por reconocimiento. El creyente debe hacer el bien cuando tenga ocasión.", references: "Gá 6:9-10; Tit 3:14"),
+      StudySection(title: "28. Responsabilidades en la Iglesia", content: "Quienes reciben tareas en la congregación deben cumplirlas con fidelidad, transparencia y espíritu de servicio. La obra pertenece al Señor.", references: "1 Co 4:1-2; 1 P 5:2-3"),
+      StudySection(title: "29. Transparencia en los fondos", content: "La administración de recursos comunitarios requiere procedimientos honestos y rendición de cuentas. La confianza se protege evitando prácticas ocultas.", references: "2 Co 8:20-21; Ro 12:17"),
+      StudySection(title: "30. Ofrenda voluntaria", content: "La contribución cristiana debe surgir de una decisión libre y alegre. La Escritura rechaza la presión manipuladora.", references: "2 Co 9:7; 1 Co 16:1-2"),
+      StudySection(title: "31. Las obras no compran salvación", content: "La generosidad no compra el perdón ni hace merecedor de salvación. Las buenas obras son respuesta de gratitud y fruto de la gracia.", references: "Ef 2:8-10; Tit 3:5-8"),
+      StudySection(title: "32. Mayordomía de la creación", content: "La humanidad recibió responsabilidad de cuidar la tierra. Su uso debe reconocer que la creación pertenece a Dios.", references: "Gn 2:15; Sal 24:1"),
+      StudySection(title: "33. Cuidado de los animales", content: "La responsabilidad sobre la creación incluye trato considerado hacia los animales. La compasión y el cuidado expresan justicia.", references: "Pr 12:10; Gn 1:26"),
+      StudySection(title: "34. Consumo moderado", content: "El consumo debe distinguir entre necesidad, comodidad y deseo desordenado. La moderación evita desperdicio y considera al prójimo.", references: "Pr 25:16; 1 Co 10:31"),
+      StudySection(title: "35. Evitar el desperdicio", content: "La abundancia no justifica desperdiciar. Jesús mandó recoger lo sobrante después de alimentar a la multitud, mostrando cuidado de los recursos.", references: "Jn 6:12-13; Pr 18:9"),
+      StudySection(title: "36. Deuda y prudencia", content: "La Escritura advierte del peligro de quedar sometido por obligaciones financieras. Endeudarse exige prudencia, honestidad y capacidad de cumplir.", references: "Pr 22:7; Ro 13:7-8"),
+      StudySection(title: "37. Generosidad sin ostentación", content: "Jesús enseñó que la ayuda no debe realizarse para recibir aplausos. La motivación correcta busca agradar al Padre y atender al necesitado.", references: "Mt 6:1-4"),
+      StudySection(title: "38. Abundancia y previsión", content: "La abundancia exige responsabilidad y previsión. La prosperidad no debe producir orgullo, sino administración prudente y atención a otros.", references: "Gn 41:33-36; 1 Ti 6:17-19"),
+      StudySection(title: "39. Fidelidad en escasez", content: "La escasez requiere decisiones cuidadosas y confianza en Dios. La comunidad debe acompañar a quienes atraviesan necesidad.", references: "Fil 4:12-13; 2 Co 8:1-4"),
+      StudySection(title: "40. Evitar comparación material", content: "Comparar la vida con la riqueza ajena puede alimentar envidia y descontento. La identidad del creyente no se define por su nivel económico.", references: "Sal 73:1-3,16-17; Gá 6:4"),
+      StudySection(title: "41. Riqueza y responsabilidad social", content: "Quienes poseen recursos deben hacer el bien y compartir. La riqueza debe administrarse con humildad y esperanza puesta en Dios.", references: "1 Ti 6:17-19; Stg 1:10-11"),
+      StudySection(title: "42. Rendición de cuentas", content: "Las parábolas de Jesús recuerdan que el administrador responde por lo recibido. Esto impulsa fidelidad y responsabilidad.", references: "Mt 25:14-30; Lc 12:42-48"),
+      StudySection(title: "43. No confundir prosperidad con aprobación", content: "La prosperidad no demuestra por sí sola mayor favor espiritual. La Biblia presenta fieles que atravesaron pruebas y advierte contra juzgar por apariencias.", references: "Job 1:1-3; Lc 16:19-31; 1 Ti 6:5"),
+      StudySection(title: "44. Humildad ante los logros", content: "Los logros deben recibirse con gratitud, reconociendo que capacidades y oportunidades dependen de Dios. El éxito no autoriza despreciar a otros.", references: "Dt 8:17-18; 1 Co 4:7"),
+      StudySection(title: "45. Mayordomía y justicia", content: "La administración fiel no se limita al beneficio privado; debe respetar la dignidad humana, evitar opresión y procurar relaciones justas.", references: "Mi 6:8; Pr 14:31"),
+      StudySection(title: "46. Uso responsable de tecnología", content: "Las herramientas tecnológicas y medios deben utilizarse con prudencia, verdad y propósito, sin desplazar responsabilidades ni facilitar daño.", references: "Ef 5:15-16; Fil 4:8"),
+      StudySection(title: "47. Equilibrio entre descanso y labor", content: "La responsabilidad no significa actividad ininterrumpida. El descanso reconoce los límites humanos y que la vida depende de Dios.", references: "Ex 20:8-11; Mr 6:31"),
+      StudySection(title: "48. La mayordomía bajo el Dios trino", content: "El Padre es Creador y dueño, el Hijo es Señor y modelo de entrega, y el Espíritu capacita para servir. La vida se administra bajo la autoridad trinitaria.", references: "1 Co 8:6; Col 1:16-17; 1 Co 12:4-6"),
+      StudySection(title: "49. Vivir para la gloria de Dios", content: "La finalidad no es acumular ni construir imagen personal, sino honrar a Dios en cada área de la vida.", references: "1 Co 10:31; Col 3:17"),
+      StudySection(title: "50. Transmitir responsabilidad a la siguiente generación", content: "La fidelidad incluye enseñar a los más jóvenes a reconocer a Dios como dueño de todo y a usar con sabiduría lo que reciben.", references: "Dt 6:6-7; Sal 78:4-7"),
+    ],
+    conclusion: "La mayordomía cristiana es una responsabilidad integral que abarca mucho más que el dinero. El tiempo, las capacidades, el cuerpo, el trabajo, los recursos, las relaciones y la creación pertenecen a Dios y deben administrarse con fidelidad. La Biblia llama a la diligencia, la honestidad, la generosidad, la justicia, la moderación y la transparencia, sin convertir la prosperidad material en medida de espiritualidad. El creyente no sirve para comprar la salvación, sino porque ha recibido la gracia de Dios y desea honrarlo con toda su vida. La certeza de que rendirá cuentas al Señor debe producir humildad y constancia, no temor servil ni orgullo. Bajo la obra del Padre, del Hijo y del Espíritu Santo, cada responsabilidad cotidiana puede convertirse en servicio fiel. La pregunta decisiva no es cuánto se ha acumulado, sino si aquello que Dios confió ha sido administrado para el bien del prójimo y para la gloria de su nombre."
+  ),
+
+
+  Study(
+    number: '74',
+    title: "El diseño bíblico de la familia: matrimonio, paternidad, crianza y relaciones bajo el señorío de Dios",
+    subtitle: "Un estudio bíblico sobre el matrimonio, la paternidad, la crianza, el cuidado mutuo y la vida familiar bajo la autoridad de Dios.",
+    introduction: "La familia ocupa un lugar importante en la enseñanza bíblica, desde el relato de la creación hasta las instrucciones apostólicas para la vida cotidiana. La Escritura presenta la dignidad del hombre y de la mujer, el matrimonio como pacto, la responsabilidad de los padres, la formación de los hijos y el cuidado de los familiares vulnerables. También reconoce que los hogares atraviesan conflictos, pérdidas y circunstancias difíciles, por lo que sus relaciones necesitan verdad, paciencia, justicia y gracia. Este estudio examina esos principios sin confundir la familia humana con la familia espiritual de Dios ni convertir una estructura social en medida del valor de las personas. Desde una perspectiva trinitaria, el Padre es fuente de toda familia creada, Jesucristo enseña el amor sacrificial y el Espíritu Santo produce el fruto necesario para una convivencia santa. El propósito es comprender cómo honrar a Dios en las relaciones familiares concretas.",
+    sections: [
+      StudySection(title: "1. La familia en el propósito creador", content: "La familia forma parte del orden de la creación y constituye un ámbito de compañía, responsabilidad y cuidado. Su comprensión debe partir de lo que Dios revela, no únicamente de las costumbres de cada época.", references: "Génesis 1:27-28; 2:18-24"),
+      StudySection(title: "2. El hombre y la mujer como imagen de Dios", content: "Varón y mujer poseen igual dignidad porque ambos fueron creados a imagen de Dios. Las diferencias personales no autorizan desprecio, abuso ni desigualdad de valor.", references: "Génesis 1:26-27; Santiago 3:9"),
+      StudySection(title: "3. La dignidad compartida", content: "La dignidad humana no depende del estado civil, la capacidad económica ni la posibilidad de tener hijos. Cada persona debe ser tratada con honra y justicia dentro de la familia.", references: "Génesis 1:27; Gálatas 3:28"),
+      StudySection(title: "4. La compañía y la ayuda mutua", content: "La expresión de que no es bueno que el hombre esté solo presenta la compañía como parte del propósito creador. La relación familiar debe cultivar apoyo, responsabilidad y cuidado mutuo.", references: "Génesis 2:18"),
+      StudySection(title: "5. El matrimonio como pacto", content: "La unión matrimonial se presenta como un compromiso de fidelidad y vida compartida. No debe reducirse a un acuerdo pasajero basado solamente en emociones o conveniencias.", references: "Génesis 2:24; Malaquías 2:14"),
+      StudySection(title: "6. Dejar y unirse", content: "Génesis 2:24 describe el establecimiento de una nueva unidad familiar. Formar un hogar implica asumir responsabilidades propias y establecer límites sanos con las familias de origen.", references: "Génesis 2:24; Mateo 19:4-6"),
+      StudySection(title: "7. Una sola carne", content: "La expresión una sola carne señala una unión profunda que comprende compromiso, intimidad y proyecto de vida. Jesús reafirma la seriedad de esta unión delante de Dios.", references: "Génesis 2:24; Mateo 19:5-6"),
+      StudySection(title: "8. Fidelidad matrimonial", content: "La fidelidad protege la confianza y honra el pacto matrimonial. La Escritura llama a guardar el matrimonio y rechazar la infidelidad que hiere a las personas y destruye la confianza.", references: "Éxodo 20:14; Hebreos 13:4"),
+      StudySection(title: "9. El amor dentro del matrimonio", content: "El amor matrimonial debe expresarse en entrega, consideración y servicio, no en egoísmo o dominio. El modelo de Cristo orienta una conducta que busca el bien del otro.", references: "Efesios 5:25-29; Colosenses 3:19"),
+      StudySection(title: "10. Respeto y consideración mutua", content: "La vida matrimonial requiere respeto recíproco y disposición a escuchar. Ningún texto bíblico debe utilizarse para justificar humillación, amenazas o violencia.", references: "Efesios 5:21; 1 Pedro 3:7"),
+      StudySection(title: "11. Responsabilidad del esposo", content: "El llamado al esposo es amar de manera sacrificial, cuidar y tratar a su esposa con honra. La autoridad nunca debe convertirse en abuso ni anular la dignidad de ella.", references: "Efesios 5:25-29; Colosenses 3:19"),
+      StudySection(title: "12. Responsabilidad de la esposa", content: "La enseñanza apostólica llama a la esposa a actuar con respeto y fidelidad dentro del matrimonio. Este llamado debe leerse junto al mandato general de sumisión mutua y al amor sacrificial del esposo.", references: "Efesios 5:21-24,33; Colosenses 3:18"),
+      StudySection(title: "13. La relación matrimonial y Cristo", content: "Pablo utiliza el matrimonio para ilustrar el amor de Cristo por la Iglesia. La comparación exige que el trato matrimonial refleje cuidado, entrega y fidelidad, nunca manipulación.", references: "Efesios 5:25-32"),
+      StudySection(title: "14. El matrimonio y la santidad", content: "La intimidad matrimonial debe vivirse con fidelidad, respeto y pureza. La enseñanza bíblica presenta el cuerpo y la sexualidad como asuntos que deben honrar a Dios y proteger al cónyuge.", references: "Hebreos 13:4; 1 Corintios 7:3-5"),
+      StudySection(title: "15. La comunicación en el hogar", content: "Hablar con verdad, escuchar con paciencia y evitar palabras destructivas fortalece las relaciones familiares. La comunicación cristiana debe edificar y buscar la reconciliación.", references: "Efesios 4:25,29; Santiago 1:19"),
+      StudySection(title: "16. Resolver conflictos con humildad", content: "Los desacuerdos deben tratarse sin insultos ni violencia. La humildad permite reconocer errores, pedir perdón y buscar soluciones que respeten a todos los integrantes del hogar.", references: "Efesios 4:26-32; Colosenses 3:12-13"),
+      StudySection(title: "17. El perdón en la familia", content: "El perdón cristiano se fundamenta en la misericordia recibida de Dios. No significa negar el daño ni impedir que se establezcan límites y se busque protección ante conductas abusivas.", references: "Efesios 4:32; Colosenses 3:13"),
+      StudySection(title: "18. La soltería también tiene dignidad", content: "La Biblia no presenta el matrimonio como requisito para tener valor o servir a Dios. Pablo reconoce la soltería como una condición desde la cual también puede vivirse con fidelidad al Señor.", references: "1 Corintios 7:7-8,32-35"),
+      StudySection(title: "19. El matrimonio no es salvación", content: "Estar casado no hace justo a nadie ni reemplaza la fe en Jesucristo. La salvación es por gracia y cada persona responde delante de Dios por su propia vida.", references: "Efesios 2:8-9; Romanos 14:12"),
+      StudySection(title: "20. La decisión de casarse con sabiduría", content: "Las decisiones matrimoniales deben considerar la fe, el carácter, la responsabilidad y la compatibilidad de convicciones. La atracción por sí sola no basta para sostener un pacto.", references: "1 Corintios 7:39; Proverbios 19:2"),
+      StudySection(title: "21. Los hijos como responsabilidad confiada", content: "Los hijos son personas con dignidad y no posesiones de sus padres. La crianza es una responsabilidad de cuidado, enseñanza y protección delante de Dios.", references: "Salmo 127:3-5; Marcos 10:13-16"),
+      StudySection(title: "22. La responsabilidad de los padres", content: "Los padres están llamados a cuidar y formar a sus hijos con paciencia y constancia. La responsabilidad incluye atender necesidades materiales, emocionales, educativas y espirituales.", references: "Deuteronomio 6:6-7; Efesios 6:4"),
+      StudySection(title: "23. Enseñar la Palabra en la vida cotidiana", content: "La formación espiritual no se limita a una reunión religiosa. Deuteronomio presenta la enseñanza de la Palabra integrada en las conversaciones y actividades diarias del hogar.", references: "Deuteronomio 6:6-9"),
+      StudySection(title: "24. Instrucción con amor y paciencia", content: "La corrección debe procurar formación y madurez, no descargar ira. Los padres deben evitar provocar desaliento y deben instruir con paciencia y buen ejemplo.", references: "Efesios 6:4; Colosenses 3:21"),
+      StudySection(title: "25. La disciplina sin violencia", content: "La disciplina bíblica busca enseñar responsabilidad y dominio propio. No autoriza maltrato, humillación ni daño; la corrección debe ser proporcionada, segura y respetuosa.", references: "Hebreos 12:10-11; Efesios 6:4"),
+      StudySection(title: "26. El ejemplo de los padres", content: "Los hijos aprenden no solo por instrucciones, sino también al observar la conducta de los adultos. La coherencia entre palabras y acciones fortalece la enseñanza del hogar.", references: "Deuteronomio 6:6-7; Filipenses 4:9"),
+      StudySection(title: "27. Escuchar a los hijos", content: "La crianza requiere escuchar y comprender, no solamente ordenar. La disposición a oír permite conocer necesidades, orientar con sabiduría y construir confianza.", references: "Santiago 1:19; Proverbios 18:13"),
+      StudySection(title: "28. Proteger la dignidad y seguridad de los niños", content: "Los niños deben ser protegidos de abuso, explotación, negligencia y cualquier forma de violencia. Jesús mostró una actitud de acogida y cuidado hacia ellos.", references: "Mateo 18:5-6; 19:14"),
+      StudySection(title: "29. La responsabilidad de los hijos", content: "La Escritura llama a los hijos a honrar y obedecer a sus padres en el Señor. Esta enseñanza no obliga a obedecer instrucciones que impliquen pecado o peligro.", references: "Efesios 6:1-3; Colosenses 3:20"),
+      StudySection(title: "30. Honrar a los padres durante la vida", content: "Honrar a los padres incluye respeto, gratitud y consideración. En la adultez también puede expresarse mediante el cuidado responsable, sin permitir que se perpetúe el abuso.", references: "Éxodo 20:12; Marcos 7:9-13"),
+      StudySection(title: "31. El cuidado de familiares vulnerables", content: "La fe debe expresarse en el cuidado de familiares que necesitan apoyo. La responsabilidad familiar no debe convertirse en abandono de personas vulnerables.", references: "1 Timoteo 5:4,8; Santiago 1:27"),
+      StudySection(title: "32. La familia y el trabajo", content: "El trabajo y las responsabilidades del hogar deben organizarse con justicia y consideración. Ninguna búsqueda de éxito debe justificar el abandono del cuidado familiar.", references: "Colosenses 3:23; 1 Timoteo 5:8"),
+      StudySection(title: "33. La administración de los recursos del hogar", content: "La familia necesita administrar sus recursos con honestidad, previsión y generosidad. Las decisiones económicas deben evitar la codicia y proteger las necesidades esenciales.", references: "Proverbios 21:5; 1 Timoteo 6:17-19"),
+      StudySection(title: "34. La hospitalidad familiar", content: "El hogar puede convertirse en un espacio de acogida, servicio y generosidad. La hospitalidad cristiana no depende de la riqueza, sino de una disposición sincera para compartir.", references: "Romanos 12:13; Hebreos 13:2"),
+      StudySection(title: "35. La oración y la vida espiritual del hogar", content: "La familia puede cultivar la oración y la lectura bíblica como prácticas de comunión con Dios. Estas actividades deben realizarse con sinceridad y no como una apariencia religiosa.", references: "Deuteronomio 6:6-7; Colosenses 4:2"),
+      StudySection(title: "36. La fe no se impone mediante coerción", content: "Los padres pueden enseñar y dar ejemplo, pero cada persona debe responder a Dios con convicción. La manipulación y el temor no producen una fe auténtica.", references: "Josué 24:15; Romanos 14:12"),
+      StudySection(title: "37. La familia frente a las diferencias", content: "Las diferencias de personalidad y opinión deben tratarse con paciencia y verdad. La unidad familiar no exige que todos piensen igual en asuntos secundarios.", references: "Romanos 12:16-18; Efesios 4:2-3"),
+      StudySection(title: "38. El trato digno a los adultos mayores", content: "La vejez merece honra y consideración. La familia y la comunidad deben evitar el abandono y reconocer la experiencia y dignidad de las personas mayores.", references: "Levítico 19:32; 1 Timoteo 5:1-2"),
+      StudySection(title: "39. La familia extendida y los límites sanos", content: "La relación con abuelos, tíos y otros parientes puede ser una fuente de apoyo, pero debe respetar las responsabilidades del nuevo hogar y los límites necesarios para la paz.", references: "Génesis 2:24; Romanos 12:18"),
+      StudySection(title: "40. La familia en tiempos de dificultad", content: "Las enfermedades, pérdidas y crisis requieren compasión y apoyo. La familia no siempre puede resolver cada problema, pero puede acompañar y buscar ayuda sabia.", references: "Gálatas 6:2; Romanos 12:15"),
+      StudySection(title: "41. El cuidado ante el conflicto y la violencia", content: "La violencia nunca debe justificarse como disciplina o autoridad. Quien está en peligro necesita protección y apoyo responsable; la reconciliación no exige permanecer en una situación dañina.", references: "Salmo 82:3-4; Proverbios 22:3"),
+      StudySection(title: "42. La familia y la comunidad de fe", content: "La congregación puede apoyar a hogares y personas en distintas circunstancias, sin sustituir sus responsabilidades ni imponer una única estructura familiar como medida de dignidad.", references: "Gálatas 6:10; Romanos 12:13"),
+      StudySection(title: "43. El testimonio del hogar", content: "La conducta familiar puede mostrar el efecto del evangelio mediante amor, justicia, servicio y dominio propio. El testimonio cristiano comienza también en las relaciones cotidianas.", references: "Mateo 5:16; Colosenses 3:12-17"),
+      StudySection(title: "44. La crianza en un mundo cambiante", content: "Los padres deben formar criterio bíblico y enseñar a evaluar ideas, hábitos y contenidos con sabiduría. La formación requiere diálogo, acompañamiento y ejemplo coherente.", references: "Proverbios 4:1-7; Filipenses 4:8"),
+      StudySection(title: "45. La responsabilidad compartida en el hogar", content: "Las tareas y responsabilidades domésticas deben distribuirse con justicia y consideración por las capacidades y circunstancias de cada integrante. El servicio mutuo fortalece la convivencia.", references: "Gálatas 5:13; Filipenses 2:3-4"),
+      StudySection(title: "46. El valor de la vida familiar cotidiana", content: "Los actos ordinarios de cuidado, trabajo, escucha y servicio tienen valor delante de Dios. La fidelidad familiar se expresa en decisiones diarias, no solo en momentos extraordinarios.", references: "Colosenses 3:17,23; 1 Corintios 10:31"),
+      StudySection(title: "47. La familia y la esperanza cristiana", content: "La esperanza de la familia no depende de una vida libre de problemas, sino de la fidelidad de Dios. La fe ayuda a perseverar, acompañarse y buscar consuelo en Cristo.", references: "Romanos 15:4,13; 1 Tesalonicenses 4:13-18"),
+      StudySection(title: "48. El Dios trino y el fundamento del hogar", content: "El Padre es fuente de toda familia creada, el Hijo enseña el amor sacrificial y el Espíritu produce fruto para una convivencia santa. Esta relación no convierte a la familia humana en una réplica de la Trinidad, sino que orienta su vida hacia Dios.", references: "Efesios 3:14-15; Juan 15:9-12; Gálatas 5:22-23"),
+      StudySection(title: "49. La familia como ámbito de servicio a Dios", content: "El hogar puede ser un lugar donde se practica la fe mediante hospitalidad, enseñanza, justicia, generosidad y servicio. Cada integrante puede honrar a Dios desde sus responsabilidades.", references: "Josué 24:15; Colosenses 3:17"),
+      StudySection(title: "50. La gracia de Dios para familias imperfectas", content: "Ninguna familia humana es perfecta. El evangelio ofrece perdón, dirección y esperanza para reconocer errores, buscar ayuda, reparar relaciones cuando sea posible y crecer en obediencia a Dios.", references: "Romanos 3:23-24; 1 Juan 1:9; 2 Corintios 12:9"),
+    ],
+    conclusion: "La enseñanza bíblica sobre la familia comienza con la dignidad de cada persona creada a imagen de Dios y continúa con responsabilidades de amor, fidelidad, cuidado y servicio. El matrimonio es un pacto que requiere compromiso y respeto; la crianza exige paciencia, instrucción y protección; los hijos son llamados a honrar a sus padres; y todos los integrantes del hogar deben procurar relaciones marcadas por la verdad y la misericordia. Ningún pasaje bíblico debe utilizarse para justificar abuso, violencia o humillación. La familia humana no es perfecta ni reemplaza la salvación en Cristo, pero puede convertirse en un ámbito donde se manifiesten la gracia y la obediencia a Dios. El Padre, el Hijo y el Espíritu Santo orientan al creyente a vivir con amor, justicia y santidad, para que aun en las tareas cotidianas el hogar honre al Señor.",
+  ),
+
+
+  Study(
+    number: '75',
+    title: "El estado intermedio: la condición del ser humano entre la muerte y la resurrección final",
+    subtitle: "Un estudio bíblico y trinitario sobre la condición humana entre la muerte física y la resurrección final, con atención a los textos, sus contextos y los límites de la revelación.",
+    introduction: "La muerte es una realidad que atraviesa la experiencia humana, pero la fe cristiana no la considera el destino definitivo de quienes pertenecen a Jesucristo. La Escritura enseña que habrá resurrección, juicio y consumación del propósito de Dios. Entre la muerte física y la resurrección final existe un período que la teología denomina estado intermedio. Para estudiarlo es necesario examinar pasajes como Lucas 23:43, Filipenses 1:21-23, 2 Corintios 5:1-8, Juan 5:28-29 y 1 Tesalonicenses 4:13-18, sin aislarlos de la enseñanza bíblica completa. Los cristianos han sostenido distintas interpretaciones acerca de la conciencia después de la muerte; por ello, este estudio distinguirá las afirmaciones explícitas de la Escritura de las conclusiones debatidas, evitando especulaciones. La esperanza central no está en dominar los detalles del mundo invisible, sino en Jesucristo, quien murió, resucitó y levantará a los suyos. El Padre sostiene su propósito, el Hijo tiene autoridad sobre la vida y la muerte, y el Espíritu Santo es garantía de la redención futura.",
+    sections: [
+      StudySection(title: "1. La muerte y la esperanza bíblica", content: "La muerte es real, pero no es el destino definitivo de quienes pertenecen a Cristo. La esperanza cristiana mira hacia la resurrección y la consumación de la obra redentora.", references: "Hebreos 9:27; 1 Corintios 15:20-23"),
+      StudySection(title: "2. Definición del estado intermedio", content: "Se denomina estado intermedio al período entre la muerte física y la resurrección final. Es una categoría teológica que organiza diversos textos, no una expresión técnica bíblica.", references: "Lucas 23:43; Filipenses 1:21-23; 1 Corintios 15:51-54"),
+      StudySection(title: "3. Muerte y resurrección son distintas", content: "La muerte física y la resurrección son acontecimientos diferentes. La enseñanza apostólica anuncia que los muertos serán levantados y los creyentes transformados cuando Cristo venga.", references: "Juan 5:28-29; 1 Tesalonicenses 4:13-17"),
+      StudySection(title: "4. La naturaleza corporal del ser humano", content: "La creación humana incluye el cuerpo. La esperanza bíblica no consiste en despreciarlo, sino en esperar la redención completa de la persona.", references: "Génesis 2:7; Romanos 8:23; 1 Corintios 15:42-44"),
+      StudySection(title: "5. La muerte como consecuencia del pecado", content: "La muerte entró en la experiencia humana por el pecado. Cristo es presentado como aquel que venció la muerte y ofrece vida a quienes están unidos a él.", references: "Génesis 3:19; Romanos 5:12; 1 Corintios 15:21-22"),
+      StudySection(title: "6. La victoria de Jesucristo", content: "La resurrección de Jesús fundamenta la esperanza futura. El Hijo venció la muerte y garantiza la resurrección de los suyos.", references: "Juan 11:25-26; 1 Corintios 15:20-22"),
+      StudySection(title: "7. La promesa al malhechor arrepentido", content: "En la cruz, Jesús prometió al malhechor arrepentido estar con él en el paraíso. El texto es relevante y debe leerse considerando su contexto y las cuestiones de puntuación textual.", references: "Lucas 23:39-43"),
+      StudySection(title: "8. Pablo desea estar con Cristo", content: "Pablo expresa su deseo de partir y estar con Cristo, lo cual considera muchísimo mejor. El pasaje es central en el debate sobre la comunión con Cristo después de morir.", references: "Filipenses 1:21-23"),
+      StudySection(title: "9. Ausentes del cuerpo y presentes al Señor", content: "Pablo contrasta la vida presente en el cuerpo con estar presentes al Señor. Este pasaje ofrece consuelo y debe leerse junto con la enseñanza sobre la resurrección futura.", references: "2 Corintios 5:1-8"),
+      StudySection(title: "10. La comunión con Cristo como esperanza", content: "La esperanza no descansa en conocer cada detalle del más allá, sino en pertenecer a Cristo. La muerte no puede separar al creyente del amor de Dios.", references: "Romanos 8:35-39"),
+      StudySection(title: "11. El lenguaje bíblico del sueño", content: "Diversos pasajes describen la muerte mediante la figura del sueño. Esta imagen destaca la temporalidad de la muerte frente al despertar que Dios realizará.", references: "Daniel 12:2; Juan 11:11-14; 1 Tesalonicenses 4:13-15"),
+      StudySection(title: "12. El sueño y la esperanza de resurrección", content: "La figura del sueño no debe aislarse para negar otros textos. Jesús habló de la resurrección y Pablo anunció que los muertos en Cristo resucitarán.", references: "Juan 5:28-29; 1 Corintios 15:51-54"),
+      StudySection(title: "13. Dormir en Cristo", content: "Pablo llama a los creyentes fallecidos los que durmieron en Cristo. La expresión une la realidad de la muerte con la esperanza de que Dios los levantará.", references: "1 Corintios 15:18; 1 Tesalonicenses 4:14"),
+      StudySection(title: "14. Dios sostiene frente a la muerte", content: "Los salmos presentan a Dios como refugio y pastor incluso ante la muerte. La confianza no depende de conocer todos los detalles del estado intermedio.", references: "Salmos 23:4-6; 139:7-12"),
+      StudySection(title: "15. La promesa de vida eterna", content: "Jesús promete vida eterna a quienes creen en él. Esta vida comienza en la relación con el Hijo y alcanza su consumación en la resurrección final.", references: "Juan 5:24-29; 6:39-40"),
+      StudySection(title: "16. La resurrección en el día final", content: "Jesús enseña que levantará a los suyos en el día final. La esperanza no se reduce a una existencia desencarnada e indefinida.", references: "Juan 6:39-40,44,54"),
+      StudySection(title: "17. La resurrección corporal", content: "Pablo explica que el cuerpo resucitado será transformado: lo corruptible será revestido de incorrupción. La transformación corporal es parte de la esperanza bíblica.", references: "1 Corintios 15:35-54"),
+      StudySection(title: "18. La transformación de los creyentes vivos", content: "La venida de Cristo transformará también a quienes estén vivos. La esperanza comprende a los muertos en Cristo y a quienes permanezcan hasta su manifestación.", references: "1 Corintios 15:51-53; 1 Tesalonicenses 4:15-17"),
+      StudySection(title: "19. La reunión con el Señor", content: "Pablo consuela a la Iglesia con la promesa de que los creyentes estarán para siempre con el Señor. El centro de la esperanza es la comunión definitiva con Jesús.", references: "1 Tesalonicenses 4:16-18"),
+      StudySection(title: "20. La esperanza expresada por Job", content: "Job expresa confianza en que verá a su Redentor. Aunque el pasaje tiene dificultades interpretativas, comunica esperanza en la vindicación final de Dios.", references: "Job 19:25-27"),
+      StudySection(title: "21. El despertar anunciado por Daniel", content: "Daniel anuncia que muchos de los que duermen en el polvo despertarán. El texto vincula la muerte con una resurrección futura y con destinos distintos.", references: "Daniel 12:1-3"),
+      StudySection(title: "22. Los mártires y la justicia divina", content: "Apocalipsis presenta a los mártires clamando por justicia. La visión comunica que Dios conoce el sufrimiento de sus siervos y no olvida su fidelidad.", references: "Apocalipsis 6:9-11"),
+      StudySection(title: "23. La multitud ante el trono", content: "Apocalipsis describe una multitud ante el trono de Dios y del Cordero. La visión proclama la salvación divina, sin ofrecer un esquema exhaustivo de cada condición temporal después de morir.", references: "Apocalipsis 7:9-17"),
+      StudySection(title: "24. El paraíso en el lenguaje apostólico", content: "Pablo menciona haber sido arrebatado al paraíso en una experiencia extraordinaria. El término aparece en la Escritura, pero no autoriza especulaciones fuera de lo revelado.", references: "2 Corintios 12:2-4"),
+      StudySection(title: "25. El altar y los mártires", content: "La visión de las almas de los mártires bajo el altar emplea lenguaje apocalíptico. Debe interpretarse atendiendo al género literario y al mensaje de justicia y vindicación.", references: "Apocalipsis 6:9-11"),
+      StudySection(title: "26. El rico y Lázaro", content: "Jesús presenta destinos posteriores a la muerte en una parábola que subraya la urgencia de escuchar la Palabra. Su propósito principal no es responder cada pregunta sobre el más allá.", references: "Lucas 16:19-31"),
+      StudySection(title: "27. Los límites de la revelación", content: "La enseñanza sobre los muertos debe permanecer dentro de lo que Dios ha revelado. No corresponde convertir visiones y símbolos en mapas completos del mundo invisible.", references: "Deuteronomio 29:29; 2 Timoteo 3:16-17"),
+      StudySection(title: "28. Diferencias interpretativas cristianas", content: "Existen distintas explicaciones cristianas sobre la conciencia después de la muerte. El estudio responsable presenta los textos, reconoce las diferencias y no afirma como explícito lo que el pasaje no define.", references: "Filipenses 1:21-23; 2 Corintios 5:1-8; 1 Tesalonicenses 4:13-17"),
+      StudySection(title: "29. Evitar especulaciones", content: "La curiosidad no debe desplazar las verdades centrales: Cristo murió, resucitó, volverá y levantará a los muertos. La doctrina debe producir esperanza y fidelidad.", references: "1 Corintios 15:1-4,12-20; Colosenses 2:18-19"),
+      StudySection(title: "30. La muerte no separa de Cristo", content: "Pablo afirma que ni la muerte ni la vida pueden separar al creyente del amor de Dios en Cristo. La seguridad descansa en la fidelidad del Señor.", references: "Romanos 8:38-39"),
+      StudySection(title: "31. El consuelo en el duelo", content: "La Iglesia no debe negar el dolor. Jesús lloró ante la tumba de Lázaro y acompañó a quienes sufrían, mostrando que la esperanza es compatible con el duelo sincero.", references: "Juan 11:32-36; 1 Tesalonicenses 4:13-18"),
+      StudySection(title: "32. La muerte de los santos ante Dios", content: "El salmista declara que la muerte de los santos es estimada delante del Señor. La vida de quienes pertenecen a Dios no cae en el olvido.", references: "Salmos 116:15"),
+      StudySection(title: "33. No consultar a los muertos", content: "La Escritura prohíbe buscar dirección espiritual mediante prácticas de consulta a los muertos. La confianza del creyente debe dirigirse a Dios y a su Palabra.", references: "Deuteronomio 18:10-12; Isaías 8:19-20"),
+      StudySection(title: "34. Cristo, único mediador", content: "La esperanza no depende de intermediarios humanos ni de rituales para controlar el destino de los difuntos. Jesucristo es el único mediador entre Dios y los seres humanos.", references: "1 Timoteo 2:5; Hebreos 7:24-25"),
+      StudySection(title: "35. El Espíritu como garantía", content: "El Espíritu Santo es sello y garantía de la herencia prometida. Su presencia confirma que la obra de Dios llegará a su cumplimiento en la redención final.", references: "Efesios 1:13-14; Romanos 8:11,23"),
+      StudySection(title: "36. El Padre, fuente de esperanza", content: "El Padre es presentado como Dios que resucita a los muertos y sostiene la esperanza de su pueblo. La vida futura descansa en su propósito fiel.", references: "2 Corintios 1:9; Romanos 6:4"),
+      StudySection(title: "37. El Hijo tiene autoridad sobre la muerte", content: "Jesús declara tener autoridad para dar vida y llama a los muertos a salir de sus sepulcros. La esperanza cristiana está centrada en la persona y autoridad del Hijo.", references: "Juan 5:21-29; Apocalipsis 1:17-18"),
+      StudySection(title: "38. La obra del Dios trino en la resurrección", content: "El Nuevo Testamento relaciona la resurrección con la acción de Dios, la autoridad del Hijo y la vivificación por el Espíritu. La esperanza revela la obra unida del Dios trino.", references: "Romanos 8:11; Juan 5:21; 1 Pedro 1:3-5"),
+      StudySection(title: "39. Resurrección y juicio", content: "La Escritura relaciona la resurrección con el juicio de Dios. La humanidad comparecerá ante el Señor y su justicia será manifestada plenamente.", references: "Juan 5:28-29; Hechos 24:15; Apocalipsis 20:11-13"),
+      StudySection(title: "40. La nueva creación", content: "La meta final no es una existencia incompleta, sino la renovación de todas las cosas. Dios promete cielos nuevos y tierra nueva donde habitará la justicia.", references: "Isaías 65:17; 2 Pedro 3:13; Apocalipsis 21:1-5"),
+      StudySection(title: "41. La muerte será destruida", content: "La promesa final anuncia que la muerte será destruida y que Dios enjugará toda lágrima. La muerte no tendrá la última palabra sobre la creación redimida.", references: "1 Corintios 15:25-26; Apocalipsis 21:4"),
+      StudySection(title: "42. La esperanza transforma la vida", content: "Esperar la resurrección no conduce a la pasividad. Pablo llama a permanecer firmes y abundar en la obra del Señor.", references: "1 Corintios 15:58; Tito 2:11-13"),
+      StudySection(title: "43. Santidad ante la eternidad", content: "La esperanza futura impulsa pureza y obediencia. Quien espera al Señor procura vivir de manera coherente con la promesa recibida.", references: "1 Juan 3:2-3; 2 Pedro 3:11-14"),
+      StudySection(title: "44. La misión de la Iglesia", content: "La realidad de la muerte recuerda a la Iglesia la urgencia de anunciar el evangelio y acompañar a quienes sufren. La proclamación ofrece esperanza en la resurrección de Jesús.", references: "Mateo 28:19-20; 2 Corintios 5:18-20"),
+      StudySection(title: "45. Consuelo mutuo", content: "Pablo manda que los creyentes se consuelen con la promesa de la venida del Señor y la reunión de su pueblo. La doctrina tiene una función pastoral concreta.", references: "1 Tesalonicenses 4:18; 5:11"),
+      StudySection(title: "46. La fidelidad de Dios sostiene la esperanza", content: "La confianza no depende de resolver cada detalle del estado intermedio. Se apoya en el carácter fiel de Dios y en las promesas confirmadas por la resurrección de Jesús.", references: "Hebreos 10:23; 1 Pedro 1:3-5"),
+      StudySection(title: "47. Estado intermedio y estado eterno", content: "El estado intermedio es temporal y debe distinguirse de la consumación final. La Biblia sitúa resurrección, juicio y nueva creación en el horizonte definitivo.", references: "1 Corintios 15:20-26; Apocalipsis 20:11-15; 21:1-4"),
+      StudySection(title: "48. La esperanza centrada en Cristo", content: "La pregunta decisiva no es satisfacer toda curiosidad sobre el mundo invisible, sino pertenecer a Jesucristo. Él es la resurrección y la vida.", references: "Juan 11:25-26; Filipenses 3:20-21"),
+      StudySection(title: "49. Vivir y morir para el Señor", content: "Pablo enseña que tanto la vida como la muerte del creyente pertenecen al Señor. Esta convicción da sentido a la existencia presente y esperanza ante la muerte.", references: "Romanos 14:7-9"),
+      StudySection(title: "50. La consumación de la esperanza trinitaria", content: "El Padre cumplirá su propósito, el Hijo levantará a los suyos y el Espíritu vivificará sus cuerpos. La esperanza descansa en el Dios trino y culmina en comunión eterna con él.", references: "Romanos 8:11,23; Juan 6:40; 1 Corintios 15:24-28"),
+    ],
+    conclusion: "El estado intermedio debe estudiarse a la luz de toda la enseñanza bíblica y con humildad ante aquello que Dios no ha revelado por completo. Los textos ofrecen consuelo y esperanza, pero no autorizan a construir descripciones detalladas más allá de su propósito. La verdad fundamental es que la muerte no separa al creyente del amor de Dios en Cristo, y que la esperanza cristiana no termina en una existencia incompleta: espera la resurrección corporal, el juicio justo y la nueva creación. Jesucristo es la resurrección y la vida; el Padre cumplirá su propósito y el Espíritu vivificará a los que pertenecen al Señor. Por eso, esta doctrina debe producir consuelo en el duelo, santidad, perseverancia, servicio y confianza en las promesas divinas. La Iglesia anuncia con seguridad lo que Dios ha dicho y mantiene reverencia donde la Escritura guarda silencio, esperando la consumación de la salvación para gloria del Padre, del Hijo y del Espíritu Santo."
+  ),
+
+
+  Study(
+    number: '76',
+    title: "La Cena del Señor: institución, significado del nuevo pacto, comunión y esperanza del regreso de Cristo",
+    subtitle: "Un estudio bíblico sobre la institución de la Cena del Señor, su significado en el nuevo pacto, la comunión de la Iglesia y la esperanza del regreso de Jesucristo.",
+    introduction: "La Cena del Señor fue instituida por Jesucristo y entregada a sus discípulos como una práctica de memoria, proclamación y comunión. El pan y la copa remiten al cuerpo entregado y a la sangre del nuevo pacto, anunciando la muerte del Señor hasta que él venga. La enseñanza apostólica muestra que esta celebración no debe convertirse en un rito vacío, un acto mágico, una repetición del sacrificio de Cristo ni una ocasión de división social o espiritual. La Cena llama a recordar con fe, examinarse, discernir el cuerpo, vivir en unidad y esperar la consumación del reino. Este estudio desarrolla su institución en el contexto de la Pascua, su fundamento en la obra suficiente de Cristo, su dimensión congregacional, las correcciones de Pablo a la iglesia de Corinto y su orientación hacia el regreso del Señor. También distingue la Cena del bautismo y considera la participación del Padre, del Hijo y del Espíritu Santo en la comunión del pueblo redimido.",
+    sections: [
+      StudySection(title: "1. Instituida por Jesucristo", content: "La Cena fue establecida por instrucción directa del Señor Jesús durante su última cena con los discípulos. Su práctica debe permanecer ligada a sus palabras y propósito.", references: "Mateo 26:26-29; Lucas 22:14-20"),
+      StudySection(title: "2. El contexto de la última cena", content: "Jesús instituyó esta ordenanza en el contexto de la Pascua y dirigió la atención hacia su entrega y el cumplimiento del propósito redentor de Dios.", references: "Mateo 26:17-20; Lucas 22:7-16"),
+      StudySection(title: "3. La Pascua y su cumplimiento en Cristo", content: "La Pascua recordaba la liberación de Israel de Egipto. Jesús relacionó su muerte con una liberación mayor y con el cumplimiento de las promesas de Dios.", references: "Éxodo 12:1-14; Lucas 22:14-20; 1 Corintios 5:7"),
+      StudySection(title: "4. El pan tomado por Jesús", content: "Jesús tomó el pan, dio gracias, lo partió y lo entregó a sus discípulos. Sus palabras establecen el sentido memorial de la ordenanza.", references: "Mateo 26:26; Marcos 14:22"),
+      StudySection(title: "5. El significado del pan", content: "El pan señala el cuerpo de Cristo entregado por nosotros. La Iglesia recuerda la entrega real del Hijo y proclama el evangelio de su sacrificio.", references: "Lucas 22:19; 1 Corintios 11:23-24"),
+      StudySection(title: "6. La copa y la sangre del pacto", content: "Jesús relacionó la copa con su sangre derramada. Su muerte establece el fundamento del nuevo pacto prometido por Dios.", references: "Mateo 26:27-28; Jeremías 31:31-34"),
+      StudySection(title: "7. El nuevo pacto en la sangre de Cristo", content: "El perdón y la reconciliación se fundamentan en la obra sacrificial de Jesús. Su entrega cumple la promesa del nuevo pacto.", references: "Lucas 22:20; Hebreos 8:6-13; 9:15"),
+      StudySection(title: "8. Memorial de la obra de Cristo", content: "Jesús mandó hacer esto en memoria de él. La Cena dirige la memoria de la Iglesia hacia su persona, su muerte y el significado salvador de su entrega.", references: "Lucas 22:19; 1 Corintios 11:24-25"),
+      StudySection(title: "9. Anunciar la muerte del Señor", content: "Cada vez que la Iglesia participa, anuncia la muerte del Señor hasta que él venga. La Cena es una proclamación visible del evangelio.", references: "1 Corintios 11:26"),
+      StudySection(title: "10. La Cena no repite el sacrificio", content: "El sacrificio de Jesús fue ofrecido una vez y es suficiente. La Cena recuerda y proclama esa obra consumada; no añade otro sacrificio ni repite la crucifixión.", references: "Hebreos 9:24-28; 10:10-14"),
+      StudySection(title: "11. La suficiencia de la cruz", content: "La confianza del creyente descansa en la obra completa de Jesucristo. Ningún acto litúrgico puede completar el sacrificio perfecto del Hijo.", references: "Juan 19:30; Hebreos 10:12-14"),
+      StudySection(title: "12. La participación de la congregación", content: "La Cena es una práctica de la comunidad reunida. Su dimensión corporativa recuerda que los creyentes participan de un mismo Señor y forman un solo cuerpo.", references: "1 Corintios 10:16-17; 11:18-20"),
+      StudySection(title: "13. Comunión con Cristo", content: "Pablo habla de la participación en el cuerpo y la sangre de Cristo. La Cena expresa comunión con el Señor y debe comprenderse a la luz de la fe.", references: "1 Corintios 10:16"),
+      StudySection(title: "14. Un solo pan y un solo cuerpo", content: "Participar de un mismo pan señala la unidad de la Iglesia. No es coherente acercarse a la mesa mientras se alimentan divisiones o rivalidades.", references: "1 Corintios 10:17; 11:18-22"),
+      StudySection(title: "15. Unidad y diversidad en la Iglesia", content: "La comunión de la mesa no exige idénticas funciones o circunstancias. Sí exige reconocer que todos dependen de Cristo y deben tratarse con amor y dignidad.", references: "Romanos 12:4-5; 1 Corintios 12:12-27"),
+      StudySection(title: "16. Corrección de los abusos en Corinto", content: "Pablo corrigió las divisiones y comportamientos egoístas que deshonraban la Cena. La práctica externa contradice su propósito cuando se desprecia a otros creyentes.", references: "1 Corintios 11:17-22"),
+      StudySection(title: "17. Esperar a los demás", content: "La instrucción de esperarse unos a otros muestra que la Cena no debía convertirse en una comida de privilegio para algunos. La consideración mutua forma parte de su celebración.", references: "1 Corintios 11:21-22,33"),
+      StudySection(title: "18. Examinarse a uno mismo", content: "Pablo llama a cada participante a examinarse. Esto implica reconocer la seriedad de la ordenanza, revisar la propia conducta y acercarse con fe y reverencia.", references: "1 Corintios 11:27-28"),
+      StudySection(title: "19. Discernir el cuerpo", content: "La advertencia sobre no discernir el cuerpo exige tomar en serio lo que la Cena significa y la comunidad que participa. No debe reducirse a un gesto automático.", references: "1 Corintios 11:29"),
+      StudySection(title: "20. Reverencia sin terror servil", content: "Participar con reverencia significa reconocer la santidad de Cristo y el significado de su sacrificio. No significa creer que la gracia se obtiene por miedo o mérito ceremonial.", references: "Hebreos 4:14-16; 1 Corintios 11:27-29"),
+      StudySection(title: "21. Confesión y arrepentimiento", content: "La mesa invita a una respuesta sincera ante Dios. Quien reconoce su pecado debe acudir a Cristo con arrepentimiento y fe, buscando vivir conforme al evangelio.", references: "1 Juan 1:7-9; 1 Corintios 11:28"),
+      StudySection(title: "22. La Cena y el perdón", content: "La Cena recuerda que el perdón se fundamenta en la sangre de Cristo. No debe presentarse como mecanismo automático al margen de la fe y el arrepentimiento.", references: "Mateo 26:28; Efesios 1:7"),
+      StudySection(title: "23. La Cena y la fe", content: "La participación debe expresar confianza en Jesucristo y su obra. El acto externo no reemplaza la fe ni convierte los elementos en garantía independiente de la gracia.", references: "Romanos 5:1; 1 Corintios 11:26"),
+      StudySection(title: "24. La Cena y la gracia", content: "La mesa anuncia una salvación recibida por gracia. Participar no es pagar por el favor divino, sino recordar agradecidamente lo que Cristo hizo.", references: "Efesios 2:8-9; 1 Corintios 11:24-26"),
+      StudySection(title: "25. La Cena y la gratitud", content: "Jesús dio gracias antes de repartir el pan y la copa. La gratitud debe caracterizar la celebración porque recuerda el amor de Dios demostrado en Cristo.", references: "Mateo 26:26-27; Colosenses 3:15-17"),
+      StudySection(title: "26. La Cena y el amor fraternal", content: "La mesa confronta el egoísmo y llama a reconocer las necesidades de otros. La comunión con Cristo debe expresarse en servicio y cuidado de los hermanos.", references: "Juan 13:1-17; 1 Corintios 11:20-22"),
+      StudySection(title: "27. La Cena y la reconciliación", content: "La unidad alrededor de Cristo exige buscar la paz y atender responsablemente los conflictos. La ordenanza no debe usarse para ocultar divisiones persistentes.", references: "Mateo 5:23-24; Efesios 4:1-3"),
+      StudySection(title: "28. La mesa y la santidad de la Iglesia", content: "La comunión cristiana está llamada a reflejar la santidad de Dios. La Cena no aprueba el pecado persistente ni reemplaza la disciplina bíblica restauradora.", references: "1 Corintios 5:6-8; 11:27-32"),
+      StudySection(title: "29. La disciplina y la restauración", content: "Pablo explica que la corrección del Señor busca que su pueblo no sea condenado con el mundo. La disciplina debe conducir al arrepentimiento, no a la humillación.", references: "1 Corintios 11:31-32; Gálatas 6:1"),
+      StudySection(title: "30. La Cena y la esperanza futura", content: "Jesús habló de un cumplimiento futuro en el reino de su Padre. La Cena mira hacia atrás, al sacrificio de la cruz, y hacia adelante, a la consumación del reino.", references: "Mateo 26:29; Lucas 22:16-18"),
+      StudySection(title: "31. Hasta que Cristo venga", content: "La Iglesia celebra la Cena mientras espera el regreso del Señor. La ordenanza mantiene viva la esperanza y recuerda que Cristo cumplirá sus promesas.", references: "1 Corintios 11:26; Tito 2:13"),
+      StudySection(title: "32. El banquete del reino", content: "La Biblia presenta la consumación como celebración de comunión con Dios. La Cena anticipa la plenitud del reino y la presencia del Señor.", references: "Mateo 8:11; Apocalipsis 19:6-9"),
+      StudySection(title: "33. La nueva comunidad del pacto", content: "La mesa identifica a una comunidad que vive bajo el nuevo pacto inaugurado por Cristo. La Iglesia debe reflejar la gracia, fidelidad y unidad recibidas.", references: "Jeremías 31:31-34; Hebreos 12:22-24"),
+      StudySection(title: "34. La relación entre Cena y bautismo", content: "El bautismo identifica públicamente al discípulo con Cristo, mientras la Cena recuerda y proclama su sacrificio en la vida congregacional. Son prácticas distintas.", references: "Mateo 28:19; Lucas 22:19-20; Hechos 2:41-42"),
+      StudySection(title: "35. La Cena en la Iglesia primitiva", content: "Los primeros creyentes perseveraban en la enseñanza apostólica, la comunión, el partimiento del pan y las oraciones. La mesa formaba parte de la vida compartida.", references: "Hechos 2:42,46; 20:7"),
+      StudySection(title: "36. La frecuencia de la celebración", content: "El Nuevo Testamento muestra a la Iglesia participando de la Cena, pero no fija en todos los pasajes una frecuencia universal. La congregación debe actuar con fidelidad y orden.", references: "Hechos 2:42; 20:7; 1 Corintios 11:25-26"),
+      StudySection(title: "37. Los elementos y su significado", content: "El pan y la copa deben comprenderse desde las palabras de Jesús y la enseñanza apostólica. Su significado está ligado a la entrega de Cristo.", references: "Mateo 26:26-28; 1 Corintios 11:23-26"),
+      StudySection(title: "38. Evitar afirmaciones que excedan la Escritura", content: "Las tradiciones cristianas han explicado de diversas maneras la relación entre los elementos y Cristo. La Iglesia debe exponer con precisión los textos y no afirmar más de lo revelado.", references: "Lucas 22:19-20; 1 Corintios 10:16-17; 11:23-26"),
+      StudySection(title: "39. La Cena no es un acto mágico", content: "La participación no actúa automáticamente sin fe, discernimiento ni obediencia. La confianza está en Cristo y su obra, no en una fórmula ceremonial.", references: "1 Corintios 11:27-29; Hebreos 10:19-22"),
+      StudySection(title: "40. La Cena proclama el evangelio", content: "El pan y la copa ofrecen una proclamación visible de la muerte del Señor. La celebración debe acompañarse de enseñanza clara para que su significado sea comprendido.", references: "1 Corintios 11:26; Romanos 10:14-17"),
+      StudySection(title: "41. Responsabilidad de quienes sirven", content: "Quienes preparan y administran la celebración deben hacerlo con reverencia, claridad y consideración. El liderazgo no debe usar la mesa para favoritismo o control.", references: "1 Corintios 11:20-22,33-34; 1 Pedro 5:2-3"),
+      StudySection(title: "42. La participación y la conciencia", content: "La Iglesia debe enseñar con claridad cómo participar, evitando reglas arbitrarias y también la indiferencia ante las instrucciones apostólicas. La orientación pastoral debe fundarse en la Escritura.", references: "1 Corintios 11:27-29; Romanos 14:1-4"),
+      StudySection(title: "43. La mesa no crea clases de creyentes", content: "La Cena no debe convertirse en símbolo de superioridad social, económica o ministerial. En Cristo, la comunidad rechaza el favoritismo y honra a todos.", references: "Santiago 2:1-9; 1 Corintios 11:21-22"),
+      StudySection(title: "44. La Cena y el servicio de Cristo", content: "El Señor que instituyó la mesa también lavó los pies de sus discípulos. La memoria de su entrega llama a servir con humildad, no a buscar posiciones de honor.", references: "Juan 13:1-17; Marcos 10:42-45"),
+      StudySection(title: "45. La Cena y la obra del Espíritu Santo", content: "El Espíritu forma y fortalece la comunión del pueblo de Dios. La celebración debe vivirse en dependencia del Espíritu, quien dirige a la Iglesia a glorificar a Cristo.", references: "1 Corintios 12:13; Efesios 4:3-4; Juan 16:14"),
+      StudySection(title: "46. El Padre recibe gloria por medio del Hijo", content: "La Cena anuncia la obra del Hijo conforme al propósito salvador del Padre. La gratitud de la Iglesia debe conducir a glorificar a Dios por Jesucristo.", references: "Juan 6:38-40; Efesios 1:3-7; 1 Corintios 11:26"),
+      StudySection(title: "47. La mesa y la unidad del Dios trino", content: "El Padre llama y salva, el Hijo entrega su vida y el Espíritu une a los creyentes. La Cena proclama la obra de Cristo dentro de la comunión trinitaria.", references: "Efesios 2:18-22; 1 Corintios 10:16-17"),
+      StudySection(title: "48. La Cena como memoria activa", content: "Recordar a Cristo no es un ejercicio vacío del pasado. La memoria bíblica lleva a confesar su señorío, vivir en obediencia y anunciar su obra.", references: "Lucas 22:19; 1 Corintios 11:26; Colosenses 3:1-4"),
+      StudySection(title: "49. Una celebración que edifica", content: "La Cena debe contribuir al crecimiento de la comunidad cuando se celebra con comprensión, amor, orden y fidelidad a la enseñanza apostólica.", references: "1 Corintios 10:17; 14:26; 11:33"),
+      StudySection(title: "50. La esperanza sostiene a la Iglesia", content: "Cada celebración recuerda que Cristo volverá y que su pueblo no espera en vano. La mesa fortalece fe, unidad y perseverancia mientras la Iglesia aguarda su venida.", references: "1 Corintios 11:26; Apocalipsis 22:20"),
+    ],
+    conclusion: "La Cena del Señor es una ordenanza instituida por Jesucristo para que su Iglesia recuerde y proclame su sacrificio hasta que él vuelva. El pan y la copa señalan su cuerpo entregado y su sangre del nuevo pacto; no repiten ni completan la obra perfecta de la cruz. La participación debe realizarse con fe, reverencia, examen personal, discernimiento y amor fraternal. La mesa no admite orgullo, favoritismo ni divisiones, porque quienes participan confiesan a un mismo Señor y forman un solo cuerpo. La Cena mira al pasado, anunciando la muerte de Cristo; al presente, fortaleciendo la comunión y el servicio; y al futuro, esperando el banquete del reino. En la obra del Dios trino, el Padre cumple su propósito salvador, el Hijo entrega su vida y el Espíritu une y edifica a la Iglesia. Por eso, cada celebración debe conducir a gratitud, fidelidad y esperanza, para gloria de Dios por medio de Jesucristo.",
+  ),
+
+
+  Study(
+    number: '77',
+    title: "La segunda venida de Jesucristo: promesa, propósito, esperanza y preparación de la Iglesia",
+    subtitle: "Un estudio bíblico sobre la promesa del regreso glorioso de Jesucristo, su propósito, la esperanza de la Iglesia y la preparación fiel de los creyentes.",
+    introduction: "La segunda venida de Jesucristo es una esperanza central del Nuevo Testamento. El mismo Señor que murió, resucitó y ascendió prometió volver, y los apóstoles enseñaron a la Iglesia a esperar ese acontecimiento con fe, paciencia y santidad. La doctrina no fue dada para alimentar cálculos de fechas, rumores o temor constante, sino para consolar a los creyentes, afirmar la justicia de Dios, fortalecer la perseverancia y orientar la vida presente. Este estudio examina las promesas de Jesús, el testimonio apostólico, la reunión de los creyentes con el Señor, la resurrección vinculada a su venida, el juicio y la consumación de la esperanza cristiana. También considera las advertencias contra los falsos cristos, el engaño y la especulación profética. Desde la perspectiva trinitaria, el Padre establece su propósito, el Hijo volverá con gloria y el Espíritu sostiene a la Iglesia en la esperanza. La respuesta bíblica es vivir fielmente mientras aguardamos al Señor.",
+    sections: [
+      StudySection(title: "1. La promesa del regreso", content: "Jesús prometió que volvería. La esperanza cristiana no se apoya en especulaciones humanas, sino en la palabra del Señor resucitado, quien aseguró que reuniría a los suyos.", references: "Juan 14:1-3; Hechos 1:9-11"),
+      StudySection(title: "2. La enseñanza de Jesús", content: "En los Evangelios, Jesús habló de su venida y llamó a sus discípulos a vivir preparados. Sus enseñanzas buscan formar fidelidad, vigilancia y confianza, no curiosidad desordenada.", references: "Mateo 24:30-44; Lucas 21:25-28"),
+      StudySection(title: "3. La confirmación apostólica", content: "Los apóstoles anunciaron el retorno de Cristo como parte de la esperanza de la Iglesia. La doctrina pertenece al testimonio del Nuevo Testamento y no a una tradición aislada.", references: "1 Tesalonicenses 4:13-18; Tito 2:11-13"),
+      StudySection(title: "4. El mismo Jesús que ascendió", content: "Los mensajeros declararon que Jesús vendría de la misma manera en que fue visto ascender. El que regresará es el mismo Hijo encarnado, crucificado, resucitado y exaltado.", references: "Hechos 1:9-11"),
+      StudySection(title: "5. Un acontecimiento futuro y real", content: "La segunda venida no es solamente una metáfora de la influencia de Jesús ni una descripción de su presencia espiritual en los creyentes. La Escritura la presenta como una intervención futura del Señor.", references: "Hechos 1:11; Apocalipsis 1:7"),
+      StudySection(title: "6. La venida será manifiesta", content: "El Nuevo Testamento presenta el regreso de Cristo como un acontecimiento reconocible y glorioso. No debe confundirse con apariciones secretas atribuidas a supuestos salvadores o líderes humanos.", references: "Mateo 24:23-27; Apocalipsis 1:7"),
+      StudySection(title: "7. La gloria del Hijo", content: "Cristo volverá en gloria y majestad. Su humillación durante la primera venida no significa falta de autoridad; el Padre le ha dado honra y autoridad universal.", references: "Mateo 25:31; Filipenses 2:9-11"),
+      StudySection(title: "8. El Padre conoce el tiempo", content: "Jesús enseñó que el día y la hora no han sido revelados a los seres humanos. La autoridad sobre los tiempos pertenece a Dios, por lo que fijar fechas contradice la enseñanza de Cristo.", references: "Mateo 24:36; Hechos 1:7"),
+      StudySection(title: "9. No calcular fechas", content: "Las señales y exhortaciones bíblicas no autorizan establecer calendarios exactos. Los intentos de anunciar fechas han desviado la atención de la obediencia y han producido falsas expectativas.", references: "Mateo 24:36,42; Marcos 13:32-33"),
+      StudySection(title: "10. La vigilancia cristiana", content: "Velar significa vivir atentos a la voluntad de Dios, perseverar en la fe y no permitir que la indiferencia espiritual domine. No significa vivir aterrorizados ni abandonar las responsabilidades cotidianas.", references: "Mateo 24:42-44; Lucas 21:34-36"),
+      StudySection(title: "11. La parábola de las diez vírgenes", content: "Jesús utilizó la parábola para enseñar la necesidad de estar preparados. La demora aparente no debe conducir al descuido, porque la responsabilidad espiritual no puede delegarse en otros.", references: "Mateo 25:1-13"),
+      StudySection(title: "12. El siervo fiel y prudente", content: "La espera del Señor debe reflejarse en fidelidad a las responsabilidades recibidas. Jesús contrapone al siervo responsable con quien utiliza la demora como excusa para actuar injustamente.", references: "Mateo 24:45-51"),
+      StudySection(title: "13. Los talentos y la responsabilidad", content: "La parábola de los talentos enseña que los siervos deben administrar fielmente lo que recibieron. La esperanza futura impulsa servicio responsable, no pasividad.", references: "Mateo 25:14-30"),
+      StudySection(title: "14. El juicio de las naciones", content: "La enseñanza de Mateo 25 relaciona la venida gloriosa del Hijo del Hombre con su autoridad para juzgar. La fe debe expresarse en misericordia y atención al prójimo.", references: "Mateo 25:31-46"),
+      StudySection(title: "15. Consuelo para los creyentes", content: "Pablo presentó la venida del Señor como consuelo para creyentes que enfrentaban la muerte y la separación. La esperanza futura sostiene a la comunidad en el duelo y la perseverancia.", references: "1 Tesalonicenses 4:13-18"),
+      StudySection(title: "16. Los que murieron en Cristo", content: "La esperanza cristiana incluye a quienes murieron perteneciendo a Cristo. Pablo enseña que Dios no los olvida y que participarán de la consumación que acompaña el regreso del Señor.", references: "1 Tesalonicenses 4:14-16"),
+      StudySection(title: "17. La resurrección de los creyentes", content: "En relación con la venida de Cristo, los muertos en él resucitarán. Este acontecimiento debe distinguirse de la resurrección histórica de Jesús, que es su fundamento y garantía.", references: "1 Corintios 15:20-23,51-54; 1 Tesalonicenses 4:16"),
+      StudySection(title: "18. La transformación de los creyentes vivos", content: "Pablo enseña que los creyentes que estén vivos serán transformados. La esperanza no depende de escapar de la condición humana por esfuerzo propio, sino del poder de Dios.", references: "1 Corintios 15:51-53; 1 Tesalonicenses 4:17"),
+      StudySection(title: "19. El encuentro con el Señor", content: "La Iglesia será reunida con Cristo. El centro de esta esperanza no es satisfacer curiosidad sobre detalles, sino estar para siempre con el Señor.", references: "1 Tesalonicenses 4:17-18"),
+      StudySection(title: "20. La esperanza de la reunión", content: "La venida de Cristo significa que la separación y la muerte no tendrán la última palabra sobre quienes le pertenecen. La comunión definitiva con el Señor sostiene la esperanza cristiana.", references: "Juan 14:3; 1 Tesalonicenses 4:17"),
+      StudySection(title: "21. La manifestación de Cristo y la vida nueva", content: "Cuando Cristo se manifieste, los creyentes serán manifestados con él en gloria. Esta esperanza impulsa a vivir ahora de acuerdo con la identidad recibida en el Hijo.", references: "Colosenses 3:1-4; 1 Juan 3:2-3"),
+      StudySection(title: "22. La purificación de la esperanza", content: "Juan relaciona la esperanza de ver a Cristo con la purificación de la vida. Esperar su venida no es una excusa para descuidar la santidad, sino un llamado a vivir en ella.", references: "1 Juan 3:2-3; 2 Pedro 3:11-14"),
+      StudySection(title: "23. La gracia que enseña a esperar", content: "La gracia de Dios educa al creyente para renunciar a la impiedad y vivir sobriamente mientras espera la manifestación gloriosa de Jesucristo.", references: "Tito 2:11-14"),
+      StudySection(title: "24. La perseverancia bajo presión", content: "La esperanza del regreso de Cristo fortalece a los creyentes que atraviesan dificultades. La perseverancia no nace de negar el sufrimiento, sino de confiar en la fidelidad del Señor.", references: "Santiago 5:7-8; 1 Pedro 1:6-9"),
+      StudySection(title: "25. La paciencia del Señor", content: "La aparente demora no significa que Dios haya olvidado su promesa. Pedro enseña que la paciencia divina ofrece oportunidad para el arrepentimiento y debe ser comprendida con reverencia.", references: "2 Pedro 3:8-9,15"),
+      StudySection(title: "26. Rechazar las burlas", content: "La Escritura advierte que algunos se burlarán de la promesa del regreso de Cristo. La Iglesia debe responder con fidelidad bíblica y no con disputas orgullosas o afirmaciones sin fundamento.", references: "2 Pedro 3:3-7"),
+      StudySection(title: "27. La venida no es motivo de especulación", content: "Los pasajes proféticos deben interpretarse con cuidado, respetando su contexto y propósito. La doctrina no debe convertirse en fuente de rumores, cálculos o sensacionalismo.", references: "Mateo 24:4-5,23-27; 2 Tesalonicenses 2:1-3"),
+      StudySection(title: "28. Advertencia contra los falsos cristos", content: "Jesús advirtió que surgirían personas que afirmarían ser el Cristo o anunciarían su presencia en lugares ocultos. La Iglesia debe permanecer fiel al testimonio bíblico.", references: "Mateo 24:23-26"),
+      StudySection(title: "29. La apostasía y el engaño", content: "Pablo advirtió sobre el engaño y la rebelión antes del día del Señor. Estos pasajes requieren interpretación responsable y no deben usarse para identificar arbitrariamente a personas o acontecimientos actuales.", references: "2 Tesalonicenses 2:1-3"),
+      StudySection(title: "30. La revelación del hombre de pecado", content: "Segunda de Tesalonicenses presenta una figura de oposición y engaño cuya manifestación está bajo el límite soberano de Dios. El pasaje llama a permanecer firmes en la verdad apostólica.", references: "2 Tesalonicenses 2:3-10"),
+      StudySection(title: "31. El anticristo y el discernimiento", content: "Las cartas de Juan advierten sobre el espíritu del anticristo y los falsos maestros. La Iglesia debe discernir por su confesión acerca de Jesucristo y su fidelidad al evangelio.", references: "1 Juan 2:18-23; 4:1-3"),
+      StudySection(title: "32. La esperanza no es temor constante", content: "La enseñanza sobre la venida de Cristo busca consolar, fortalecer y llamar a la fidelidad. No debe utilizarse para manipular a las personas mediante pánico o amenazas humanas.", references: "1 Tesalonicenses 4:18; 5:9-11"),
+      StudySection(title: "33. La sobriedad y la vigilancia", content: "Pablo exhorta a vivir despiertos y sobrios, revestidos de fe, amor y esperanza. La preparación cristiana es una forma de vida sostenida por la gracia.", references: "1 Tesalonicenses 5:1-8"),
+      StudySection(title: "34. La vida cotidiana mientras esperamos", content: "Esperar al Señor incluye trabajar responsablemente, hacer el bien y cumplir las tareas ordinarias. La expectativa futura no justifica abandonar las obligaciones presentes.", references: "1 Tesalonicenses 4:9-12; 2 Tesalonicenses 3:6-13"),
+      StudySection(title: "35. La santidad en comunidad", content: "La esperanza de la venida debe fortalecer el amor fraternal, la paz y la edificación mutua. La preparación no es individualismo, sino fidelidad compartida en la Iglesia.", references: "1 Tesalonicenses 5:11-15,23"),
+      StudySection(title: "36. La fidelidad doctrinal", content: "La Iglesia debe conservar la enseñanza recibida y no dejarse mover fácilmente por mensajes que atribuyan falsamente autoridad apostólica a sus afirmaciones.", references: "2 Tesalonicenses 2:1-2,15; 2 Timoteo 1:13-14"),
+      StudySection(title: "37. La venida y la justicia de Dios", content: "El regreso de Cristo manifiesta la justicia divina frente a la maldad y consuela a quienes sufren injustamente. La respuesta cristiana no es la venganza personal, sino confiar en el Juez justo.", references: "2 Tesalonicenses 1:5-10; Romanos 12:19"),
+      StudySection(title: "38. La manifestación del reino de Cristo", content: "La venida de Jesús está relacionada con la manifestación plena de su autoridad. Su reino no depende de la fuerza política ni de la ambición humana, sino del propósito de Dios.", references: "1 Corintios 15:24-28; Apocalipsis 11:15"),
+      StudySection(title: "39. La derrota definitiva de la muerte", content: "La esperanza futura incluye la derrota final de la muerte y de todo poder contrario al gobierno de Dios. Esta consumación se fundamenta en la victoria de Cristo resucitado.", references: "1 Corintios 15:25-26,54-57"),
+      StudySection(title: "40. La creación espera su liberación", content: "La esperanza bíblica no se limita al destino individual: la creación misma espera ser liberada de la corrupción. La venida de Cristo pertenece a la consumación del propósito redentor de Dios.", references: "Romanos 8:18-23; 2 Pedro 3:13"),
+      StudySection(title: "41. La nueva creación", content: "Pedro y Apocalipsis orientan la esperanza hacia cielos nuevos y tierra nueva donde habita la justicia. La expectativa futura llama a vivir hoy en santidad y fidelidad.", references: "2 Pedro 3:13; Apocalipsis 21:1-5"),
+      StudySection(title: "42. El juicio y la responsabilidad humana", content: "La venida del Señor está vinculada al juicio justo. Cada persona es responsable delante de Dios, y esta verdad llama al arrepentimiento, a la fe y a una vida íntegra.", references: "Mateo 25:31-46; 2 Corintios 5:10"),
+      StudySection(title: "43. La recompensa y la fidelidad", content: "El Nuevo Testamento habla de la recompensa del Señor para quienes le sirven. Esta esperanza no convierte las obras en precio de salvación, sino que reconoce la fidelidad de Dios hacia sus siervos.", references: "2 Timoteo 4:7-8; Apocalipsis 22:12"),
+      StudySection(title: "44. La oración por la venida del Señor", content: "La Iglesia expresa su esperanza pidiendo que el Señor venga. Esta oración manifiesta amor por Cristo y deseo de que el propósito de Dios llegue a su plenitud.", references: "Apocalipsis 22:20; 1 Corintios 16:22"),
+      StudySection(title: "45. El Espíritu y la esperanza de la Iglesia", content: "El Espíritu Santo fortalece a los creyentes y los orienta hacia Cristo. La esperanza de la venida se vive en dependencia del Espíritu, quien produce perseverancia y fidelidad.", references: "Romanos 8:23-25; Gálatas 5:5"),
+      StudySection(title: "46. La perspectiva trinitaria de la consumación", content: "El Padre ha establecido su propósito, el Hijo volverá con gloria y el Espíritu sostiene a la Iglesia en la esperanza. Las personas divinas no son tres salvadores ni tres planes separados, sino el único Dios obrando conforme a su voluntad.", references: "Mateo 24:36; Juan 14:16-18; Tito 2:13-14"),
+      StudySection(title: "47. La Iglesia anuncia la esperanza", content: "La comunidad cristiana proclama la muerte y resurrección de Cristo y espera su regreso. Su testimonio debe unir verdad, amor, servicio y perseverancia.", references: "1 Corintios 11:26; Mateo 28:18-20"),
+      StudySection(title: "48. Consolar sin fijar fechas", content: "La enseñanza profética debe comunicarse para edificación y consuelo. Los responsables deben evitar pronósticos, amenazas y calendarios que la Escritura no revela.", references: "1 Tesalonicenses 4:18; 5:11; Hechos 1:7"),
+      StudySection(title: "49. La preparación es fidelidad presente", content: "Estar preparados significa permanecer en Cristo, obedecer su Palabra, amar al prójimo y servir con constancia. No consiste en abandonar la vida diaria ni en buscar señales a cada momento.", references: "Mateo 24:45-46; Juan 15:4-10"),
+      StudySection(title: "50. La certeza de la promesa", content: "La esperanza descansa en la fidelidad de Jesucristo. Quien prometió volver es digno de confianza, por lo que la Iglesia puede esperar con paciencia, fe y firmeza.", references: "Hebreos 10:23,35-37; Apocalipsis 22:20"),
+    ],
+    conclusion: "La segunda venida de Jesucristo es una promesa segura que llama a la Iglesia a vivir con esperanza, vigilancia y fidelidad. El Señor volverá conforme a la voluntad del Padre, reunirá a los que le pertenecen, manifestará su justicia y llevará a plenitud el propósito redentor de Dios. La Escritura no revela una fecha que los seres humanos puedan calcular, por lo que toda predicción debe rechazarse. La espera cristiana tampoco es pasividad ni temor permanente: se expresa en santidad, amor, servicio, perseverancia y consuelo mutuo. La resurrección de los creyentes y la derrota final de la muerte muestran que la esperanza descansa en la victoria de Cristo. El Espíritu fortalece a la Iglesia mientras espera, y el Padre cumplirá fielmente su propósito por medio del Hijo. Por eso, la respuesta apropiada de la Iglesia es permanecer firme en la Palabra y vivir de tal manera que pueda decir con confianza: ven, Señor Jesús.",
+  ),
+
+
+  Study(
+    number: '78',
+    title: "La persecución de la Iglesia: sufrimiento, fidelidad y testimonio cristiano en medio de la oposición",
+    subtitle: "Un estudio bíblico sobre la oposición contra los creyentes, la respuesta de la Iglesia y la fidelidad del Dios trino en medio del sufrimiento.",
+    introduction: "La persecución de la Iglesia es una realidad que aparece desde los primeros relatos bíblicos hasta las enseñanzas de Jesús y los escritos apostólicos. El Señor advirtió que sus discípulos podrían enfrentar rechazo por causa de su nombre, y el libro de Hechos registra cómo la Iglesia respondió mediante oración, valentía, servicio y proclamación del evangelio. Este estudio examina las causas y formas de la oposición, la diferencia entre sufrir por hacer el bien y afrontar consecuencias de conductas incorrectas, y la manera bíblica de responder sin venganza ni violencia. También considera la responsabilidad de la comunidad cristiana de acompañar a quienes padecen injusticia, proteger a los vulnerables y mantener un testimonio íntegro. Desde la perspectiva trinitaria, el Padre consuela, Jesucristo es el ejemplo y Señor de la Iglesia, y el Espíritu Santo fortalece a los creyentes para testificar. La finalidad no es glorificar el sufrimiento, sino aprender a permanecer fieles a Cristo con verdad, prudencia, amor y esperanza.",
+    sections: [
+      StudySection(title: "1. La realidad de la persecución", content: "Jesús advirtió que sus discípulos enfrentarían oposición por causa de su nombre. La persecución puede adoptar distintas formas y debe comprenderse a la luz del testimonio bíblico.", references: "Juan 15:18-20; 2 Timoteo 3:12"),
+      StudySection(title: "2. La causa de la oposición", content: "La oposición surge cuando la fidelidad a Cristo confronta valores, prácticas o autoridades contrarias al evangelio. No todo desacuerdo es persecución; es necesario discernir con honestidad.", references: "Juan 3:19-21; 1 Pedro 4:15-16"),
+      StudySection(title: "3. Jesús, el perseguido y fiel", content: "Jesucristo sufrió rechazo e injusticia sin abandonar su misión. Su vida ofrece el modelo supremo de fidelidad, verdad y obediencia al Padre.", references: "Isaías 53:3; Hebreos 12:2-3"),
+      StudySection(title: "4. El anuncio de Jesús a sus discípulos", content: "Jesús no prometió una vida sin dificultades. Preparó a sus seguidores para responder con confianza, prudencia y perseverancia cuando fueran rechazados.", references: "Mateo 10:16-23; Juan 16:1-4"),
+      StudySection(title: "5. La persecución en el libro de Hechos", content: "Hechos muestra que la oposición no detuvo la proclamación apostólica. La Iglesia respondió con oración, valentía y dependencia del Espíritu Santo.", references: "Hechos 4:18-31; 5:40-42"),
+      StudySection(title: "6. La valentía de los apóstoles", content: "Pedro y Juan afirmaron que debían obedecer a Dios antes que a los hombres. Su respuesta muestra que la fidelidad a Dios tiene prioridad ante órdenes injustas que exigen desobediencia.", references: "Hechos 4:18-20; 5:27-29"),
+      StudySection(title: "7. Esteban y el testimonio hasta el final", content: "Esteban mantuvo su testimonio acerca de Cristo ante una oposición violenta. Su relato muestra la importancia de la verdad, el valor y la confianza en Dios.", references: "Hechos 6:8-15; 7:54-60"),
+      StudySection(title: "8. La conversión de Saulo", content: "Saulo participó en la persecución de la Iglesia, pero Cristo lo confrontó y transformó. Su historia demuestra que Dios puede cambiar a quien antes se oponía al evangelio.", references: "Hechos 8:1-3; 9:1-22"),
+      StudySection(title: "9. La Iglesia dispersada y la misión", content: "La dispersión de los creyentes llevó el mensaje a otros lugares. Dios puede obrar aun en circunstancias adversas, sin que eso signifique que la injusticia sea buena.", references: "Hechos 8:1-8; 11:19-21"),
+      StudySection(title: "10. La oración de la Iglesia perseguida", content: "Ante las amenazas, los creyentes oraron pidiendo valentía para anunciar la Palabra. No se concentraron únicamente en pedir que desapareciera la dificultad.", references: "Hechos 4:23-31"),
+      StudySection(title: "11. El poder del Espíritu Santo", content: "El Espíritu capacita a los creyentes para dar testimonio de Cristo con valor y sabiduría. La valentía cristiana no depende solo de fuerza de carácter.", references: "Hechos 1:8; 4:31"),
+      StudySection(title: "12. La persecución y la identidad cristiana", content: "La oposición no define el valor del creyente. Su identidad descansa en Cristo y en la gracia de Dios, no en la aceptación de la sociedad.", references: "1 Pedro 2:9-12; Romanos 8:15-17"),
+      StudySection(title: "13. Sufrir por hacer el bien", content: "Pedro distingue el sufrimiento por hacer el bien del sufrimiento causado por conductas injustas. El cristiano debe examinar su conducta y no atribuir automáticamente toda consecuencia a persecución.", references: "1 Pedro 3:14-17; 4:15-16"),
+      StudySection(title: "14. La diferencia entre persecución y consecuencias personales", content: "No toda crítica, conflicto o sanción constituye persecución religiosa. La Escritura llama a vivir con integridad y asumir las consecuencias de acciones incorrectas.", references: "1 Pedro 2:19-20; 4:15"),
+      StudySection(title: "15. La respuesta sin venganza", content: "El creyente no debe responder al mal con mal ni buscar venganza personal. Está llamado a confiar en la justicia de Dios y actuar con rectitud.", references: "Romanos 12:17-21; 1 Pedro 2:21-23"),
+      StudySection(title: "16. Amar a los enemigos", content: "Jesús ordenó amar y orar por quienes persiguen. Este mandato no aprueba la injusticia, sino que impide que el odio gobierne el corazón del discípulo.", references: "Mateo 5:43-48; Lucas 6:27-28"),
+      StudySection(title: "17. Bendecir y no maldecir", content: "La enseñanza apostólica llama a bendecir a quienes persiguen y evitar palabras de odio. La respuesta cristiana debe reflejar el carácter de Cristo.", references: "Romanos 12:14; 1 Corintios 4:12-13"),
+      StudySection(title: "18. La mansedumbre al defender la fe", content: "El creyente debe estar preparado para explicar su esperanza con mansedumbre y respeto. La defensa de la fe no autoriza insultos ni arrogancia.", references: "1 Pedro 3:15-16; 2 Timoteo 2:24-25"),
+      StudySection(title: "19. La prudencia ante el peligro", content: "Jesús enseñó a combinar la sencillez con la prudencia. Buscar seguridad, evitar riesgos innecesarios y actuar con sabiduría no equivale a negar la fe.", references: "Mateo 10:16,23; Proverbios 22:3"),
+      StudySection(title: "20. La obediencia a Dios y los límites de la autoridad", content: "Las autoridades cumplen funciones legítimas, pero ninguna autoridad humana debe ocupar el lugar de Dios. Cuando se exige desobedecer claramente al Señor, los creyentes deben mantener su fidelidad con responsabilidad.", references: "Hechos 5:29; Romanos 13:1-7"),
+      StudySection(title: "21. La libertad de conciencia", content: "La fe no debe imponerse mediante violencia o coerción. La convicción cristiana se comunica con verdad y respeto, reconociendo la responsabilidad personal delante de Dios.", references: "Romanos 14:4,12; 2 Corintios 4:2"),
+      StudySection(title: "22. La perseverancia en la prueba", content: "La Escritura llama a permanecer firmes cuando llega la oposición. La perseverancia no significa negar el dolor, sino continuar confiando en Dios.", references: "Santiago 1:2-4; Romanos 5:3-5"),
+      StudySection(title: "23. El consuelo de Dios", content: "Dios es presentado como Padre de misericordias y Dios de toda consolación. Su consuelo sostiene a quienes atraviesan aflicción y también los capacita para acompañar a otros.", references: "2 Corintios 1:3-7"),
+      StudySection(title: "24. La presencia de Cristo en el sufrimiento", content: "Jesús prometió estar con sus discípulos y no abandonarlos. La presencia del Señor sostiene la fe aun cuando las circunstancias no cambian de inmediato.", references: "Mateo 28:20; Juan 14:18"),
+      StudySection(title: "25. La esperanza que no avergüenza", content: "La esperanza cristiana se fundamenta en el amor de Dios derramado por el Espíritu Santo. La oposición presente no anula las promesas divinas.", references: "Romanos 5:1-5; 8:18"),
+      StudySection(title: "26. La perspectiva eterna", content: "Pablo enseña a mirar más allá de las aflicciones temporales hacia la gloria eterna. Esto no minimiza el sufrimiento, sino que sitúa la esperanza en la fidelidad de Dios.", references: "2 Corintios 4:16-18"),
+      StudySection(title: "27. La comunión de los creyentes", content: "La Iglesia debe acompañar a quienes sufren, orar por ellos y atender sus necesidades concretas. La persecución no debe enfrentarse en aislamiento.", references: "1 Corintios 12:25-26; Hebreos 13:3"),
+      StudySection(title: "28. Compartir las cargas", content: "Los creyentes son llamados a llevar las cargas unos de otros. El apoyo puede incluir oración, ayuda material, acompañamiento y defensa responsable de quienes padecen injusticia.", references: "Gálatas 6:2; Romanos 12:13"),
+      StudySection(title: "29. La responsabilidad de los pastores", content: "Quienes dirigen la Iglesia deben cuidar al rebaño, proteger a los vulnerables y no utilizar el sufrimiento ajeno para controlar o manipular.", references: "1 Pedro 5:1-4; Hechos 20:28"),
+      StudySection(title: "30. No abandonar a quienes sufren", content: "La comunidad cristiana no debe olvidar a quienes enfrentan prisión, rechazo o necesidad por su fe. La solidaridad es una expresión concreta del amor cristiano.", references: "Hebreos 10:32-34; 13:3"),
+      StudySection(title: "31. El testimonio público de la Iglesia", content: "La conducta de los creyentes puede dar testimonio incluso ante quienes no comparten su fe. La integridad y las buenas obras deben acompañar la proclamación.", references: "Mateo 5:14-16; 1 Pedro 2:12"),
+      StudySection(title: "32. La proclamación del evangelio sin violencia", content: "El evangelio se anuncia mediante la verdad, el amor y la persuasión, nunca mediante coacción o agresión. El poder de la misión procede de Dios.", references: "2 Corintios 4:1-2; 5:20"),
+      StudySection(title: "33. La fidelidad frente a la presión social", content: "La aprobación de las personas no debe convertirse en el criterio supremo del creyente. La fidelidad a Cristo requiere discernir y mantener convicciones bíblicas.", references: "Gálatas 1:10; Romanos 12:2"),
+      StudySection(title: "34. El peligro del temor humano", content: "El temor a la opinión de otros puede llevar a ocultar convicciones o actuar contra la conciencia. La Escritura llama a confiar en Dios por encima de la aprobación humana.", references: "Proverbios 29:25; Mateo 10:28"),
+      StudySection(title: "35. La negación de Cristo y la restauración", content: "Los relatos de Pedro muestran que una caída no tiene que ser el final de la historia. Cristo puede restaurar al arrepentido y llamarlo nuevamente al servicio.", references: "Lucas 22:54-62; Juan 21:15-19"),
+      StudySection(title: "36. La fidelidad de Pablo en las aflicciones", content: "Pablo describe dificultades y oposición mientras cumple su misión. Su ejemplo destaca la dependencia de Cristo y la centralidad del evangelio.", references: "2 Corintios 11:23-28; 2 Timoteo 4:6-8"),
+      StudySection(title: "37. La iglesia de Tesalónica", content: "Los creyentes de Tesalónica recibieron la Palabra en medio de aflicción y llegaron a ser ejemplo para otros. Su fe se manifestó en perseverancia y esperanza.", references: "1 Tesalonicenses 1:6-8; 2:14"),
+      StudySection(title: "38. Las iglesias de Asia y el llamado a vencer", content: "Los mensajes de Apocalipsis reconocen las dificultades de las iglesias y las llaman a permanecer fieles. La victoria se relaciona con la fidelidad a Cristo.", references: "Apocalipsis 2:8-11; 3:10-12"),
+      StudySection(title: "39. La promesa de recompensa", content: "Jesús anima a quienes sufren por causa de la justicia con la promesa del reino. La recompensa no convierte el sufrimiento en algo deseable por sí mismo, sino que afirma la justicia y fidelidad de Dios.", references: "Mateo 5:10-12; Lucas 6:22-23"),
+      StudySection(title: "40. La sangre de los mártires y la justicia divina", content: "Apocalipsis presenta a los testigos fieles clamando por justicia. El texto afirma que Dios conoce el sufrimiento y no permitirá que la injusticia tenga la última palabra.", references: "Apocalipsis 6:9-11"),
+      StudySection(title: "41. La verdad frente a la propaganda y el engaño", content: "En contextos hostiles pueden difundirse acusaciones falsas. El creyente debe evitar la mentira, verificar la información y responder con verdad y dominio propio.", references: "Éxodo 20:16; Efesios 4:25; 1 Pedro 2:12"),
+      StudySection(title: "42. La unidad en medio de la oposición", content: "La presión externa no debe convertirse en motivo de divisiones internas. La Iglesia está llamada a conservar la unidad en Cristo y a tratar sus diferencias con humildad.", references: "Efesios 4:1-6; Filipenses 1:27-28"),
+      StudySection(title: "43. La misión continúa en circunstancias difíciles", content: "La oposición no cancela el llamado a hacer discípulos. La Iglesia debe buscar formas responsables y pacíficas de continuar enseñando y sirviendo.", references: "Mateo 28:19-20; Hechos 5:42"),
+      StudySection(title: "44. El discernimiento ante falsas acusaciones", content: "Los cristianos deben distinguir entre una acusación verdadera, una crítica legítima y una calumnia. La humildad permite corregir errores propios y rechazar injusticias sin arrogancia.", references: "Proverbios 18:17; 1 Pedro 3:16"),
+      StudySection(title: "45. La protección de los vulnerables", content: "La comunidad debe prestar especial atención a niños, familias y personas expuestas a amenazas. La fe bíblica exige justicia, compasión y protección del débil.", references: "Salmo 82:3-4; Proverbios 31:8-9"),
+      StudySection(title: "46. La paz como testimonio", content: "En cuanto dependa del creyente, debe procurar la paz con todos. La paz no exige renunciar a la verdad, sino rechazar la hostilidad y buscar el bien.", references: "Romanos 12:18; Hebreos 12:14"),
+      StudySection(title: "47. El Padre sostiene a sus hijos", content: "La Escritura presenta al Padre como fuente de consuelo y fortaleza. Su cuidado no significa ausencia de pruebas, sino fidelidad durante ellas.", references: "2 Corintios 1:3-4; 1 Pedro 1:3-5"),
+      StudySection(title: "48. El Hijo es el ejemplo y Señor de la Iglesia", content: "Jesucristo sufrió injustamente, venció mediante la obediencia y es el Señor a quien la Iglesia confiesa. Seguirlo implica imitar su fidelidad y depender de su gracia.", references: "1 Pedro 2:21-24; Hebreos 12:2-3"),
+      StudySection(title: "49. El Espíritu Santo fortalece el testimonio", content: "El Espíritu Santo capacita para dar testimonio de Cristo y produce amor, dominio propio y valentía. Su obra no promueve violencia ni orgullo.", references: "Hechos 1:8; 2 Timoteo 1:7-8"),
+      StudySection(title: "50. La Trinidad y la esperanza de la Iglesia perseguida", content: "El Padre consuela, el Hijo acompaña y gobierna a su Iglesia, y el Espíritu la fortalece para testificar. La esperanza cristiana descansa en la fidelidad del Dios trino.", references: "2 Corintios 1:3-4; Mateo 28:20; Juan 15:26; Hechos 1:8"),
+    ],
+    conclusion: "La Escritura enseña que la Iglesia puede enfrentar oposición por causa de su fidelidad a Jesucristo, pero también establece cómo debe responder: con verdad, mansedumbre, prudencia, oración, amor a los enemigos y perseverancia. No todo conflicto es persecución, y el creyente debe examinar su conducta antes de atribuir a la fe cualquier consecuencia. La comunidad cristiana tiene la responsabilidad de acompañar a quienes sufren, proteger a los vulnerables y continuar anunciando el evangelio sin violencia ni coerción. El sufrimiento no debe buscarse ni romantizarse; cuando llega, la esperanza descansa en la presencia y fidelidad de Dios. El Padre consuela a sus hijos, el Hijo gobierna y acompaña a su Iglesia, y el Espíritu Santo fortalece su testimonio. Así, aun en circunstancias difíciles, la Iglesia está llamada a reflejar el carácter de Cristo y a permanecer firme en la verdad.",
+  ),
+
 
 Study(
-  number: '70',
-  title: 'Los ángeles en la enseñanza bíblica: creación, naturaleza, servicio y límites',
-  subtitle: 'Los ángeles son criaturas espirituales al servicio de Dios y nunca deben recibir la adoración que pertenece al Creador.',
-  introduction:
-      'La Biblia enseña la existencia de seres espirituales creados por Dios, llamados ángeles, que cumplen funciones de servicio y mensajería dentro de su gobierno. Son criaturas personales, limitadas y dependientes del Señor; no son dioses, energías autónomas ni seres humanos que hayan alcanzado otra forma de existencia. La Escritura también habla de ángeles que se rebelaron y se oponen a los propósitos de Dios, pero su actividad permanece limitada bajo la soberanía divina. Jesucristo es superior a todos los seres angelicales y recibe la adoración que ninguna criatura debe aceptar. Este estudio examina la creación, naturaleza, servicio, límites, relación con Cristo y lugar de los ángeles en el testimonio bíblico, evitando especulaciones que excedan la revelación.',
-  sections: [
-    StudySection(
-      title: '1. Dios es el Creador de todos los seres angelicales',
-      content:
-          'Los ángeles no existen por sí mismos ni son eternos. La Escritura enseña que Dios creó todas las cosas visibles e invisibles, incluidos los seres espirituales. Por tanto, los ángeles dependen del Creador para su existencia y no comparten la eternidad propia de Dios. Esta verdad establece una diferencia fundamental entre el Señor y todo ser creado. Aunque los ángeles poseen capacidades que superan las humanas en determinados aspectos, siguen siendo criaturas y deben permanecer bajo la autoridad de Dios.',
-      references: 'Nehemías 9:6; Colosenses 1:16; Salmos 148:2-5',
-    ),
-    StudySection(
-      title: '2. Los ángeles son criaturas espirituales',
-      content:
-          'Hebreos los describe como espíritus ministradores enviados para servicio a favor de quienes heredarán la salvación. Esta descripción señala su naturaleza espiritual y su función, pero no autoriza a imaginar que sean manifestaciones de la esencia divina. Los ángeles pertenecen al orden creado y no deben confundirse con el Espíritu Santo. La Biblia utiliza a veces lenguaje visible para describir apariciones angelicales, pero tales manifestaciones no convierten a los ángeles en seres humanos ni eliminan su condición espiritual.',
-      references: 'Hebreos 1:7, 14; Salmos 104:4; Lucas 24:39',
-    ),
-    StudySection(
-      title: '3. Los ángeles poseen identidad personal',
-      content:
-          'En los relatos bíblicos, los ángeles hablan, reciben encargos, obedecen, anuncian mensajes y actúan de manera consciente. Gabriel se identifica y comunica una palabra recibida de Dios; otros ángeles aparecen para cumplir misiones concretas. Estas acciones muestran que no son simples fuerzas impersonales. Sin embargo, la Escritura no ofrece una psicología exhaustiva de los seres angelicales ni permite atribuirles cualquier capacidad imaginada. Debemos afirmar lo que el texto enseña y evitar construir doctrinas a partir de leyendas o experiencias no verificadas.',
-      references: 'Lucas 1:19, 26-38; Hechos 10:3-7; Hebreos 1:14',
-    ),
-    StudySection(
-      title: '4. Los ángeles son numerosos, pero su número es limitado',
-      content:
-          'La Biblia utiliza expresiones de multitud para describir los ejércitos celestiales. Daniel contempla miles que sirven delante del Anciano de días, y Apocalipsis presenta incontables ángeles alrededor del trono. Estas imágenes comunican la grandeza del mundo angelical, pero no enseñan que los ángeles sean infinitos. Solo Dios es infinito en su ser y poder. La multitud angelical debe conducir a reconocer la grandeza del Creador, no a desarrollar cálculos especulativos sobre cifras que la Escritura no proporciona.',
-      references: 'Daniel 7:9-10; Hebreos 12:22; Apocalipsis 5:11',
-    ),
-    StudySection(
-      title: '5. Los ángeles sirven a Dios y cumplen sus mandatos',
-      content:
-          'La función principal de los ángeles en la Escritura es servir a Dios y ejecutar las tareas que Él les encomienda. Los salmos los describen como poderosos que obedecen la voz del Señor, y Hebreos los presenta como servidores enviados conforme a su voluntad. No actúan como autoridades independientes ni pueden frustrar el propósito divino. Su servicio demuestra que el gobierno de Dios alcanza también el ámbito espiritual y que toda criatura debe responder a su autoridad.',
-      references: 'Salmos 103:20-21; Salmos 104:4; Hebreos 1:7, 14',
-    ),
-    StudySection(
-      title: '6. Los ángeles anuncian mensajes recibidos de Dios',
-      content:
-          'En distintos momentos de la historia bíblica, Dios utiliza ángeles para comunicar anuncios, instrucciones o advertencias. Gabriel anuncia el nacimiento de Juan y de Jesús, y otros mensajeros aparecen en momentos decisivos de la historia de la salvación. El mensajero no es el origen autónomo de la revelación: transmite lo que Dios le encarga. Por eso, la autoridad del mensaje procede del Señor. La Iglesia no debe considerar que una supuesta aparición o comunicación angelical tenga autoridad automática; todo mensaje debe ser examinado a la luz del evangelio apostólico.',
-      references: 'Lucas 1:11-20, 26-38; Gálatas 1:8; Hebreos 2:1-4',
-    ),
-    StudySection(
-      title: '7. Los ángeles adoran y glorifican a Dios',
-      content:
-          'Los ángeles aparecen en la Escritura adorando al Señor y proclamando su santidad. Apocalipsis los muestra alrededor del trono, atribuyendo bendición, honra y gloria a Dios y al Cordero. Su actividad confirma que la adoración pertenece al Creador y que los seres celestiales también están sujetos a Él. El ejemplo angelical no autoriza a dirigirles oraciones ni a atribuirles poder salvador. La adoración bíblica tiene como centro a Dios y reconoce a Jesucristo como digno de recibir honra divina.',
-      references: 'Isaías 6:1-3; Apocalipsis 4:8-11; Apocalipsis 5:11-14',
-    ),
-    StudySection(
-      title: '8. Los ángeles no deben recibir adoración',
-      content:
-          'Cuando Juan intenta postrarse ante el ángel que le muestra la visión, el mensajero lo reprende y le ordena adorar a Dios. El episodio establece un límite claro: los ángeles fieles no buscan culto ni aceptan el lugar que corresponde al Señor. Pablo también advierte contra prácticas que desplazan la centralidad de Cristo y promueven culto a los ángeles. La reverencia por la obra de Dios no debe transformarse en devoción religiosa hacia criaturas. La Iglesia debe mantener la adoración dirigida al Padre, por medio del Hijo, en el Espíritu Santo.',
-      references: 'Apocalipsis 19:10; Apocalipsis 22:8-9; Colosenses 2:18',
-    ),
-    StudySection(
-      title: '9. Jesucristo es superior a todos los ángeles',
-      content:
-          'Hebreos enseña que el Hijo posee un nombre y una dignidad superiores a los ángeles. Ellos son servidores; el Hijo es el heredero y Creador de todas las cosas. El autor cita pasajes del Antiguo Testamento para mostrar que los ángeles adoran al Hijo y que su trono permanece para siempre. Esta enseñanza impide reducir a Jesús a un ángel exaltado o a un ser espiritual creado. Cristo es el Hijo eterno, y los ángeles están sometidos a su autoridad.',
-      references: 'Hebreos 1:1-14; Colosenses 1:15-17; Juan 1:1-3',
-    ),
-    StudySection(
-      title: '10. Los ángeles no son omnipresentes ni omniscientes',
-      content:
-          'Los ángeles son criaturas y, por tanto, poseen límites. Los relatos bíblicos los muestran enviados a lugares y misiones concretas, mientras que la omnipresencia y el conocimiento perfecto pertenecen a Dios. Jesús declara que ciertas realidades del día final no son conocidas por los ángeles. Estas afirmaciones impiden atribuirles capacidades divinas. La Iglesia debe evitar el lenguaje que presenta a los ángeles como seres capaces de escuchar simultáneamente toda oración o conocer todos los pensamientos. Solo Dios posee esos atributos por naturaleza.',
-      references: 'Mateo 24:36; Daniel 9:20-23; Salmos 139:1-12',
-    ),
-    StudySection(
-      title: '11. Los ángeles no son seres humanos fallecidos',
-      content:
-          'La Biblia distingue entre la humanidad y los seres angelicales. Los ángeles fueron creados como una categoría distinta, mientras que los seres humanos fueron creados a imagen de Dios y poseen una historia y vocación propias. Jesús enseña que en la resurrección los redimidos serán como los ángeles en cuanto a que no se casarán ni morirán, pero no afirma que se conviertan en ángeles. La esperanza cristiana es la resurrección y la vida eterna con Dios, no una transformación de la identidad humana en otra especie espiritual.',
-      references: 'Mateo 22:29-30; Lucas 20:34-36; 1 Corintios 15:42-49',
-    ),
-    StudySection(
-      title: '12. La Escritura habla de ángeles fieles y de seres rebeldes',
-      content:
-          'El Nuevo Testamento menciona ángeles que no guardaron su dignidad y que quedaron bajo juicio. También habla del diablo y de sus ángeles como adversarios de los propósitos de Dios. La Biblia no presenta el mal como un poder eterno equivalente al Señor: los seres rebeldes son criaturas y su actividad está limitada. No debemos convertir estos pasajes en una mitología detallada ni atribuir al diablo atributos divinos. La enseñanza central es que existe oposición espiritual real, pero Dios sigue siendo soberano y Cristo ha vencido.',
-      references: '2 Pedro 2:4; Judas 6; Mateo 25:41; Apocalipsis 12:7-12',
-    ),
-    StudySection(
-      title: '13. Los ángeles participan en el servicio providencial de Dios',
-      content:
-          'La Escritura relata ocasiones en que los ángeles protegen, fortalecen o guían a personas conforme a la voluntad divina. Daniel recibe ayuda en medio de una situación difícil, Jesús es fortalecido en Getsemaní según el relato de Lucas y los apóstoles reciben liberación en Hechos. Estos ejemplos muestran que Dios puede utilizar a sus mensajeros en su providencia. No autorizan a prometer que cada creyente tendrá una intervención angelical visible ni a atribuir a un ángel específico toda circunstancia favorable. La confianza debe permanecer en Dios, quien gobierna y envía a sus servidores.',
-      references: 'Daniel 6:22; Lucas 22:43; Hechos 5:19-20; Hebreos 1:14',
-    ),
-    StudySection(
-      title: '14. La actividad angelical no reemplaza la obra de Cristo',
-      content:
-          'Los ángeles sirven dentro del propósito de Dios, pero no redimen, justifican ni reconcilian a los pecadores. La salvación pertenece al Señor y se realiza por medio de Jesucristo. Hebreos contrasta el servicio angelical con la supremacía del Hijo y enseña que el mensaje anunciado por medio de ángeles no puede compararse con la salvación proclamada por Cristo. La curiosidad por el mundo espiritual nunca debe desplazar el evangelio. El centro de la fe cristiana es el Hijo encarnado, crucificado y resucitado, no la búsqueda de experiencias angelicales.',
-      references: 'Hebreos 1:1-14; Hebreos 2:1-4; Colosenses 2:18-19',
-    ),
-    StudySection(
-      title: '15. Discernimiento y aplicación para la Iglesia',
-      content:
-          'La enseñanza bíblica sobre los ángeles llama a reconocer la grandeza de Dios, recibir con gratitud su providencia y evitar toda forma de culto a las criaturas. La Iglesia no debe basar doctrinas en relatos sensacionalistas ni aceptar mensajes que contradigan el evangelio, aunque se atribuyan a un ángel. Los creyentes deben examinar toda enseñanza, mantener a Cristo en el centro y confiar en el Señor por encima de cualquier ser espiritual. La doctrina produce reverencia, sobriedad y esperanza: el Creador gobierna sobre todas las criaturas visibles e invisibles.',
-      references: 'Gálatas 1:8; Colosenses 1:16-18; 1 Juan 4:1-3; Apocalipsis 22:8-9',
-    ),
-  ],
-  conclusion:
-      'Los ángeles son criaturas espirituales, personales y limitadas, creadas por Dios para servir conforme a su voluntad. No son eternos, omnipresentes ni omniscientes, y tampoco deben confundirse con seres humanos glorificados. La Escritura enseña que algunos se rebelaron, pero su oposición no iguala el poder del Creador. Los ángeles fieles adoran a Dios y sirven dentro de su providencia; nunca deben recibir culto. Jesucristo es superior a todos ellos, porque es el Hijo eterno y el centro de la redención. La Iglesia debe estudiar esta doctrina con sobriedad, rechazar la especulación y mantener su adoración centrada en el Dios trino.',
-),
+    number: '79',
+    title: "Satanás y los demonios: identidad, límites, oposición y victoria de Cristo",
+    subtitle: "Un examen bíblico de la realidad del adversario, la actividad de los espíritus malignos, los límites de su poder y la victoria definitiva de Jesucristo.",
+    introduction: "La Biblia enseña que existe una oposición espiritual real contra Dios y contra su obra, pero nunca presenta a Satanás como un poder igual al Creador. El adversario es una criatura, tiene límites y está sujeto al juicio divino. Los Evangelios muestran la autoridad de Jesucristo sobre los espíritus malignos y los escritos apostólicos explican que, mediante su muerte y resurrección, Cristo venció el poder del pecado y de la muerte. Este estudio examina la identidad y actividad de Satanás y los demonios, distingue las afirmaciones bíblicas de las especulaciones, y presenta la respuesta que corresponde a la Iglesia: verdad, oración, fe, sobriedad, santidad, amor y confianza en el Señor. También advierte contra el sensacionalismo, la manipulación del miedo y la atribución automática de enfermedades o dificultades a causas demoníacas. Desde la perspectiva trinitaria, el Padre lleva adelante su propósito soberano, el Hijo ha triunfado sobre los poderes del mal y el Espíritu Santo fortalece al creyente para vivir en fidelidad. La atención central no debe estar en el adversario, sino en Jesucristo, cuya autoridad y victoria son definitivas.",
+    sections: [
+      StudySection(title: "1. La existencia de Satanás en el testimonio bíblico", content: "La Biblia presenta a Satanás como un adversario real, no como una fuerza equivalente a Dios. Su existencia debe afirmarse dentro de los límites de lo que la revelación enseña, sin añadir mitos ni especulaciones.", references: "Job 1:6-12; Zacarías 3:1-2; Mateo 4:1-11; Apocalipsis 12:9"),
+      StudySection(title: "2. El significado de los nombres y títulos del adversario", content: "Los títulos Satanás, diablo, tentador, maligno y acusador describen aspectos de su oposición. Cada nombre ilumina su actividad, pero ninguno indica que posea atributos divinos.", references: "Mateo 4:3; Juan 8:44; Efesios 6:11; Apocalipsis 12:10"),
+      StudySection(title: "3. Satanás es una criatura, no un segundo dios", content: "La fe bíblica es monoteísta: solo el Señor es Dios eterno y todopoderoso. Satanás pertenece al orden creado y depende de los límites que Dios establece.", references: "Deuteronomio 6:4; Nehemías 9:6; Colosenses 1:16-17; Job 1:12"),
+      StudySection(title: "4. La rebelión y caída del diablo: lo que la Biblia afirma y lo que no especifica", content: "Algunos pasajes se han relacionado tradicionalmente con la caída de Satanás, pero deben leerse en su contexto histórico y literario. La Escritura afirma su maldad y oposición, aunque no ofrece una narración completa de todos los detalles de su origen.", references: "Isaías 14:4-15; Ezequiel 28:1-19; Juan 8:44; 1 Timoteo 3:6"),
+      StudySection(title: "5. El orgullo como raíz de la oposición a Dios", content: "La arrogancia aparece asociada con la caída y con la conducta del adversario. El orgullo busca exaltarse y rechaza la dependencia del Creador; por eso la humildad es una virtud esencial del creyente.", references: "1 Timoteo 3:6; Proverbios 16:18; Santiago 4:6-7"),
+      StudySection(title: "6. El diablo como mentiroso y padre de mentira", content: "Jesús identifica la mentira como característica del diablo. La falsedad distorsiona el carácter de Dios, confunde la conciencia y conduce a decisiones contrarias a la verdad.", references: "Juan 8:44; Génesis 3:1-5; 2 Corintios 11:3"),
+      StudySection(title: "7. El adversario como tentador", content: "La tentación busca inducir al ser humano a desconfiar de Dios y desobedecer su Palabra. La responsabilidad moral de cada persona no desaparece por la existencia de tentaciones externas.", references: "Mateo 4:1-11; 1 Tesalonicenses 3:5; Santiago 1:13-15"),
+      StudySection(title: "8. El acusador y la condenación", content: "La Biblia describe al diablo como acusador, pero enseña que la justificación y la intercesión de Cristo son fundamento de la seguridad del creyente. La acusación no tiene autoridad para anular la obra redentora de Dios.", references: "Zacarías 3:1-5; Apocalipsis 12:10-11; Romanos 8:1, 33-34"),
+      StudySection(title: "9. El engaño religioso y la apariencia de verdad", content: "La oposición espiritual puede presentarse con apariencia de piedad o de verdad. Por ello, la Iglesia debe examinar las enseñanzas y no aceptar una afirmación solo por su apariencia, popularidad o lenguaje religioso.", references: "2 Corintios 11:13-15; Mateo 7:15-20; 1 Juan 4:1"),
+      StudySection(title: "10. La actividad de Satanás en el libro de Job", content: "Job muestra que el adversario actúa bajo límites y no posee autoridad independiente sobre la creación. El relato no explica cada sufrimiento humano como ataque demoníaco, sino que llama a evitar conclusiones precipitadas.", references: "Job 1:6-22; Job 2:1-10; Job 42:1-6"),
+      StudySection(title: "11. La serpiente y el engaño en Génesis", content: "Génesis 3 narra la entrada del engaño y la desobediencia en la experiencia humana. La identificación de la serpiente con Satanás aparece explícitamente en textos posteriores y debe entenderse desde el testimonio bíblico completo.", references: "Génesis 3:1-15; Apocalipsis 12:9; 20:2"),
+      StudySection(title: "12. La oposición del diablo al ministerio de Jesús", content: "Los Evangelios presentan a Satanás intentando desviar a Jesús de su misión. Cristo responde con obediencia al Padre y fidelidad a las Escrituras, sin ceder a propuestas que contradicen la voluntad divina.", references: "Mateo 4:1-11; Marcos 1:12-13; Lucas 4:1-13"),
+      StudySection(title: "13. La tentación de Jesús y su victoria obediente", content: "Jesús fue tentado, pero no pecó. Su victoria muestra su fidelidad perfecta y no debe confundirse con la idea de que el mal tuviera dominio moral sobre Él.", references: "Hebreos 4:15; Mateo 4:1-11; 1 Pedro 2:22"),
+      StudySection(title: "14. Los demonios en la enseñanza de los Evangelios", content: "Los Evangelios registran la actividad de espíritus malignos y la autoridad de Jesús sobre ellos. Estos relatos deben leerse con seriedad, sin convertir cada enfermedad, dificultad o conducta humana en una supuesta manifestación demoníaca.", references: "Marcos 1:23-27; Lucas 8:26-39; Mateo 12:22-28"),
+      StudySection(title: "15. La identidad de los demonios según el testimonio bíblico", content: "La Escritura presenta a los demonios como seres espirituales malignos que se oponen a Dios y perjudican a las personas. No deben confundirse con seres humanos fallecidos ni recibir atributos que pertenecen únicamente al Señor.", references: "Mateo 8:28-32; Marcos 5:1-13; Santiago 2:19"),
+      StudySection(title: "16. La diferencia entre ángeles fieles y espíritus malignos", content: "Los ángeles fieles sirven a Dios, mientras que los espíritus malignos aparecen asociados con rebelión y oposición. La Biblia no invita a rendir culto a ninguno de ellos, sino a adorar exclusivamente al Creador.", references: "Salmos 103:20-21; Hebreos 1:14; Judas 6; Apocalipsis 22:8-9"),
+      StudySection(title: "17. La limitación del conocimiento y poder demoníacos", content: "Los seres malignos no son omniscientes, omnipresentes ni omnipotentes. Esos atributos pertenecen a Dios. La Biblia advierte sobre su actividad, pero prohíbe convertirla en motivo de temor supersticioso.", references: "Job 1:12; Mateo 24:36; Salmos 139:1-12; 1 Juan 4:4"),
+      StudySection(title: "18. La autoridad de Jesucristo sobre los demonios", content: "Jesús ordena a los espíritus malignos y estos se someten a su autoridad. Su poder no procede de prácticas mágicas, fórmulas o negociación con los espíritus, sino de su identidad y autoridad divinas.", references: "Marcos 1:27; Lucas 4:36; Lucas 11:20"),
+      StudySection(title: "19. La liberación como señal del reino de Dios", content: "Las liberaciones realizadas por Jesús muestran que el reino de Dios confronta el dominio del mal. No son espectáculos ni herramientas de prestigio personal, sino manifestaciones de la autoridad misericordiosa de Cristo.", references: "Mateo 12:28-29; Lucas 11:20; Hechos 10:38"),
+      StudySection(title: "20. La derrota del adversario en la cruz", content: "La muerte de Cristo no fue una victoria de Satanás, sino parte del propósito redentor de Dios. Por medio de su muerte, Jesús quebrantó el poder de aquel que tenía el imperio de la muerte y abrió el camino de la reconciliación.", references: "Colosenses 2:13-15; Hebreos 2:14-15; Juan 12:31-33"),
+      StudySection(title: "21. La resurrección de Cristo y la derrota del poder de la muerte", content: "La resurrección confirma la victoria de Jesús y garantiza que la muerte no tendrá la última palabra. La esperanza cristiana descansa en el Cristo resucitado, no en el temor al adversario.", references: "1 Corintios 15:20-26, 54-57; Apocalipsis 1:17-18"),
+      StudySection(title: "22. La exaltación de Cristo sobre todo poder", content: "El Hijo resucitado está exaltado sobre todo principado, autoridad y dominio. Ningún poder espiritual puede colocarse al mismo nivel que Jesucristo ni frustrar su señorío final.", references: "Efesios 1:20-23; Filipenses 2:9-11; Colosenses 2:10"),
+      StudySection(title: "23. El testimonio apostólico sobre la derrota del diablo", content: "Los apóstoles anuncian que Cristo apareció para deshacer las obras del diablo y que el poder del maligno no puede separar al creyente del amor de Dios. La Iglesia vive desde la victoria de Cristo y espera su consumación.", references: "1 Juan 3:8; Romanos 8:35-39; Hebreos 2:14"),
+      StudySection(title: "24. La armadura de Dios y la resistencia espiritual", content: "Efesios 6 describe la armadura de Dios mediante la verdad, la justicia, el evangelio de la paz, la fe, la salvación y la Palabra. La resistencia cristiana se fundamenta en Dios y no en objetos considerados mágicos.", references: "Efesios 6:10-18; 2 Corintios 10:3-5"),
+      StudySection(title: "25. La verdad como defensa frente al engaño", content: "La verdad bíblica permite reconocer enseñanzas falsas y rechazar la mentira. El creyente debe formar su criterio mediante el estudio responsable de las Escrituras y la obediencia a Cristo.", references: "Juan 17:17; Efesios 4:14-15; 2 Timoteo 3:16-17"),
+      StudySection(title: "26. La fe como escudo frente a los ataques", content: "La fe confía en el carácter y las promesas de Dios aun cuando aparecen dudas, presiones o acusaciones. No es pensamiento mágico ni garantía de ausencia de problemas, sino dependencia perseverante del Señor.", references: "Efesios 6:16; 1 Pedro 5:8-9; 1 Juan 5:4"),
+      StudySection(title: "27. La oración y la dependencia de Dios", content: "La oración expresa dependencia del Padre y busca su voluntad. Jesús enseñó a pedir protección del mal; la oración no debe convertirse en una fórmula repetitiva para controlar poderes espirituales.", references: "Mateo 6:9-13; Efesios 6:18; Filipenses 4:6-7"),
+      StudySection(title: "28. La Palabra de Dios frente a la mentira", content: "Jesús respondió a la tentación citando correctamente las Escrituras. El uso fiel de la Palabra exige comprender el contexto y rechazar la manipulación de versículos para justificar errores.", references: "Mateo 4:4-10; Salmos 119:105; 2 Timoteo 2:15"),
+      StudySection(title: "29. La sobriedad y vigilancia del creyente", content: "La vigilancia bíblica no significa vivir obsesionado con el diablo. Significa mantener dominio propio, discernimiento y firmeza en la fe, reconociendo que la oposición existe sin atribuirle todo acontecimiento.", references: "1 Pedro 5:8-9; 1 Tesalonicenses 5:6-8; Marcos 14:38"),
+      StudySection(title: "30. Resistir al diablo y acercarse a Dios", content: "Santiago relaciona la resistencia al diablo con someterse primero a Dios, acercarse a Él, limpiar las manos y purificar el corazón. La vida espiritual no se reduce a confrontaciones verbales.", references: "Santiago 4:7-10; 1 Pedro 5:9"),
+      StudySection(title: "31. No dar lugar al diablo mediante el pecado", content: "Pablo advierte que la ira no resuelta puede abrir espacio al pecado y al adversario. El contexto destaca el perdón, la verdad y la conducta nueva, no una interpretación supersticiosa de cada conflicto.", references: "Efesios 4:25-32; 2 Corintios 2:10-11"),
+      StudySection(title: "32. El perdón y la unidad como protección comunitaria", content: "La falta de perdón y las divisiones pueden ser aprovechadas para dañar la comunión de la Iglesia. La respuesta apostólica es perdonar, restaurar con sabiduría y actuar con amor y verdad.", references: "2 Corintios 2:5-11; Colosenses 3:12-15; Efesios 4:1-3"),
+      StudySection(title: "33. El discernimiento de espíritus y la prueba de las enseñanzas", content: "La Iglesia debe probar los espíritus y examinar los mensajes a la luz de la confesión bíblica de Jesucristo. Ninguna profecía, visión o experiencia está por encima de la Palabra de Dios.", references: "1 Juan 4:1-3; 1 Corintios 12:10; 1 Tesalonicenses 5:19-22"),
+      StudySection(title: "34. Falsas doctrinas y engaño espiritual", content: "La Escritura advierte sobre doctrinas de demonios y maestros engañosos. El discernimiento requiere conocer el evangelio, examinar el fruto y evitar tanto la credulidad como las acusaciones irresponsables.", references: "1 Timoteo 4:1-5; 2 Pedro 2:1-3; Mateo 24:4-5"),
+      StudySection(title: "35. La idolatría y la participación en prácticas ocultistas", content: "La Biblia prohíbe buscar dirección o poder mediante prácticas ocultistas y llama a la fidelidad exclusiva a Dios. La respuesta cristiana es abandonar esas prácticas y acudir al Señor, no experimentar con ellas.", references: "Deuteronomio 18:9-14; Hechos 19:18-20; 1 Corintios 10:20-21"),
+      StudySection(title: "36. La autoridad espiritual no es un poder humano autónomo", content: "Los discípulos ejercieron autoridad recibida de Cristo, pero no como propiedad personal ni medio de fama. Toda autoridad ministerial está subordinada al Señor y debe ejercerse con humildad y responsabilidad.", references: "Lucas 10:17-20; Hechos 3:12-16; 2 Corintios 4:5"),
+      StudySection(title: "37. El nombre de Jesús no es una fórmula mágica", content: "En Hechos, el nombre de Jesús representa su autoridad e identidad. El relato de los hijos de Esceva advierte contra repetirlo como conjuro sin relación de fe y obediencia al Señor.", references: "Hechos 19:13-17; Hechos 3:6; Colosenses 3:17"),
+      StudySection(title: "38. La diferencia entre opresión espiritual y problemas humanos", content: "La Biblia reconoce la realidad de la oposición espiritual, pero no enseña que todo sufrimiento, enfermedad, conflicto o trastorno tenga origen demoníaco. Es necesario actuar con prudencia y buscar ayuda apropiada según cada situación.", references: "Juan 9:1-3; Lucas 13:1-5; 1 Timoteo 5:23; Santiago 5:14-16"),
+      StudySection(title: "39. La dignidad y el cuidado de las personas vulnerables", content: "Los relatos de liberación muestran a Jesús restaurando dignidad y atendiendo a personas marginadas. La Iglesia debe proteger a quienes sufren, nunca humillarlos, amenazarlos o exponerlos a prácticas dañinas.", references: "Marcos 5:1-20; Lucas 8:35; Mateo 9:35-36"),
+      StudySection(title: "40. La responsabilidad pastoral en asuntos de guerra espiritual", content: "Los líderes deben enseñar con sobriedad, evitar el sensacionalismo y no manipular el miedo. La oración y el acompañamiento deben respetar la dignidad, seguridad y conciencia de cada persona.", references: "1 Pedro 5:1-4; 2 Timoteo 2:24-26; Tito 2:1"),
+      StudySection(title: "41. La prohibición de la curiosidad y el sensacionalismo", content: "La Biblia dirige la atención hacia Dios y su voluntad, no hacia detalles secretos del mundo demoníaco. Las especulaciones sobre jerarquías, nombres o rituales no revelados no deben convertirse en doctrina.", references: "Deuteronomio 29:29; Colosenses 2:18-19; 1 Timoteo 1:3-7"),
+      StudySection(title: "42. La protección de Dios y la confianza del creyente", content: "La protección divina no significa que el cristiano nunca enfrente pruebas. Significa que Dios permanece fiel, sostiene a los suyos y guarda su propósito incluso en circunstancias difíciles.", references: "Salmos 121:1-8; Juan 17:15; 2 Tesalonicenses 3:3"),
+      StudySection(title: "43. El Espíritu Santo fortalece al creyente", content: "El Espíritu Santo guía a la verdad, produce fruto y capacita para vivir en santidad. La resistencia al mal no se consigue mediante autosuficiencia, sino por la obra del Espíritu en quienes pertenecen a Cristo.", references: "Juan 14:16-17, 26; Gálatas 5:16-25; Romanos 8:13-16"),
+      StudySection(title: "44. La comunión del Padre, del Hijo y del Espíritu Santo en la victoria cristiana", content: "El Padre libra conforme a su voluntad, el Hijo venció mediante su obra redentora y el Espíritu aplica la vida nueva al creyente. La Escritura presenta una sola obra divina de salvación sin confundir a las personas de la Trinidad.", references: "Efesios 1:3-14; Romanos 8:11-17; 1 Pedro 1:2"),
+      StudySection(title: "45. La Iglesia unida en la verdad y el amor", content: "La comunidad cristiana se fortalece mediante enseñanza sana, oración, servicio, perdón y cuidado mutuo. La unidad no se basa en miedo compartido, sino en la verdad del evangelio y el amor de Cristo.", references: "Hechos 2:42-47; Efesios 4:1-16; Colosenses 3:14-16"),
+      StudySection(title: "46. La misión de la Iglesia frente a un mundo en oposición", content: "La Iglesia no fue enviada a perseguir personas, sino a anunciar el evangelio, hacer discípulos y servir con compasión. La lucha cristiana no es contra seres humanos, sino una perseverancia en la verdad y la justicia de Dios.", references: "Mateo 28:18-20; Efesios 6:12; 2 Timoteo 2:24-26"),
+      StudySection(title: "47. El juicio final sobre Satanás y sus obras", content: "La Biblia anuncia que el diablo será juzgado definitivamente. Su actividad presente es temporal y no puede alterar el desenlace establecido por Dios.", references: "Mateo 25:41; Apocalipsis 20:1-3, 10"),
+      StudySection(title: "48. La derrota definitiva del mal en la nueva creación", content: "La esperanza final incluye el fin de la muerte, el dolor y toda oposición contra Dios. La nueva creación será la morada de justicia y comunión, donde el mal no tendrá lugar.", references: "Apocalipsis 21:1-5; 22:1-5; 1 Corintios 15:24-28"),
+      StudySection(title: "49. Vivir sin temor supersticioso y con reverencia a Dios", content: "El creyente no debe negar la realidad del mal ni vivir dominado por el miedo. La respuesta bíblica es confiar en Dios, obedecer a Cristo, practicar el bien y permanecer sobrio en la fe.", references: "Romanos 8:31-39; 2 Timoteo 1:7; 1 Juan 4:4"),
+      StudySection(title: "50. La victoria de Cristo como fundamento de la esperanza diaria", content: "La victoria cristiana no consiste en prometer una vida sin conflictos, sino en permanecer unidos a Cristo, quien sostiene a su pueblo y asegura la consumación de su reino. Por eso la Iglesia puede perseverar con confianza y humildad.", references: "Juan 16:33; Romanos 16:20; 1 Corintios 15:57-58"),
+    ],
+    conclusion: "La enseñanza bíblica sobre Satanás y los demonios debe producir discernimiento, no fascinación; vigilancia, no temor supersticioso; y confianza en Dios, no autosuficiencia. Satanás es un adversario real, pero no es eterno, omnipotente ni igual a Dios. Los demonios son seres espirituales malignos, pero están sujetos a la autoridad del Señor. Jesucristo manifestó su autoridad sobre ellos, venció mediante la cruz y la resurrección, y será quien consuma definitivamente la derrota del mal. Por tanto, la Iglesia está llamada a permanecer firme en la verdad, revestirse de la armadura de Dios, orar, cuidar a los vulnerables, rechazar toda práctica ocultista y anunciar el evangelio con amor. El Padre sostiene su propósito, el Hijo reina victorioso y el Espíritu Santo fortalece a los creyentes. La esperanza cristiana no se apoya en conocer supuestos secretos del mundo espiritual, sino en conocer y obedecer al Dios verdadero revelado en las Escrituras."
+  ),
 
 Study(
-  number: '71',
-  title: 'El bautismo cristiano: significado bíblico, fundamento trinitario y vida de discipulado',
-  subtitle: 'El bautismo en agua es la señal pública de fe y unión con Cristo, realizada bajo el nombre del Padre, del Hijo y del Espíritu Santo.',
-  introduction:
-      'El bautismo cristiano fue instituido por Jesucristo y forma parte de la misión de hacer discípulos. En el Nuevo Testamento aparece unido al arrepentimiento, la fe en Cristo, la recepción del evangelio y la incorporación visible a la comunidad de creyentes. Jesús ordena bautizar en el nombre del Padre, del Hijo y del Espíritu Santo, mostrando el fundamento trinitario de la vida cristiana. Los relatos de Hechos también describen bautismos realizados en el nombre de Jesús, expresión que señala la autoridad y confesión de Cristo, no una negación de la enseñanza trinitaria. El bautismo no debe convertirse en una obra humana que compre la salvación ni reducirse a un rito vacío. Este estudio examina su institución, significado, relación con la fe, práctica en la Iglesia y vínculo con el discipulado.',
-  sections: [
-    StudySection(
-      title: '1. El bautismo fue instituido por Jesucristo',
-      content:
-          'Después de su resurrección, Jesús comisionó a sus discípulos para hacer discípulos de todas las naciones, bautizándolos y enseñándoles a guardar sus mandamientos. El bautismo no es una invención posterior de la Iglesia ni una costumbre cultural que pueda redefinirse libremente. Forma parte de la instrucción del Señor a su pueblo. La orden aparece unida a la misión evangelizadora y a la enseñanza continua, de modo que el bautismo debe comprenderse dentro del proceso de hacer discípulos y no como un acto aislado sin relación con la fe y la obediencia.',
-      references: 'Mateo 28:18-20; Marcos 16:15-16; Hechos 2:38-41',
-    ),
-    StudySection(
-      title: '2. El significado de bautizar en agua',
-      content:
-          'El bautismo en agua es una señal pública mediante la cual el creyente confiesa su fe en Jesucristo y se identifica con su muerte y resurrección. El acto visible comunica una realidad espiritual que depende de la obra de Cristo. No es un espectáculo ni una ceremonia que otorgue prestigio religioso. Su sentido debe explicarse con la enseñanza apostólica y practicarse con reverencia. La Iglesia debe evitar tanto minimizarlo como atribuirle un poder independiente de la gracia de Dios y de la fe en el evangelio.',
-      references: 'Romanos 6:3-5; Colosenses 2:12; 1 Pedro 3:21',
-    ),
-    StudySection(
-      title: '3. El fundamento trinitario del bautismo',
-      content:
-          'Jesús ordena bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. La fórmula identifica al Dios trino y sitúa al discípulo bajo la autoridad y el señorío del único Dios. El texto distingue a las tres personas sin enseñar tres dioses. El Padre, el Hijo y el Espíritu Santo comparten la única esencia divina, y el bautismo confiesa la fe cristiana en esa revelación. La Iglesia no debe borrar la distinción personal ni convertir la mención de las tres personas en tres fuentes separadas de salvación.',
-      references: 'Mateo 28:19; 2 Corintios 13:14; Efesios 4:4-6',
-    ),
-    StudySection(
-      title: '4. Bautizar en el nombre de Jesús en el libro de Hechos',
-      content:
-          'Hechos describe bautismos realizados en el nombre de Jesucristo o del Señor Jesús. Estas expresiones destacan la autoridad de Cristo, la identificación de los convertidos con Él y la diferencia respecto de otras lealtades religiosas. No deben tratarse automáticamente como transcripciones de una fórmula litúrgica que contradiga Mateo 28:19. Lucas narra la respuesta al evangelio y la pertenencia a Jesús; Mateo registra la instrucción explícita del Señor sobre el nombre del Padre, del Hijo y del Espíritu Santo. Una interpretación fiel permite que ambos testimonios se expliquen mutuamente.',
-      references: 'Hechos 2:38; Hechos 8:16; Hechos 10:48; Hechos 19:5; Mateo 28:19',
-    ),
-    StudySection(
-      title: '5. El bautismo y el arrepentimiento',
-      content:
-          'Pedro llama a sus oyentes a arrepentirse y ser bautizados en el nombre de Jesucristo. El arrepentimiento implica reconocer el pecado y volverse a Dios; no es simplemente sentir remordimiento ni cumplir una ceremonia. En Hechos, la respuesta al anuncio del evangelio incluye recibir la palabra, arrepentirse y manifestar públicamente la fe. El bautismo no sustituye la conversión del corazón. Tampoco debe separarse del llamado a una vida nueva, porque el discípulo que confiesa a Cristo está llamado a abandonar el pecado y seguir al Señor.',
-      references: 'Hechos 2:37-41; Hechos 3:19; Hechos 17:30',
-    ),
-    StudySection(
-      title: '6. El bautismo y la fe en Jesucristo',
-      content:
-          'Los relatos de conversiones en Hechos vinculan la recepción del evangelio con la fe y el bautismo. La persona cree en Cristo y expresa públicamente esa confianza mediante el acto ordenado por Jesús. El bautismo no es una sustitución de la fe ni una garantía automática independiente de ella. La salvación es por gracia, y el bautismo es una respuesta de obediencia que confiesa esa gracia. La Iglesia debe enseñar con claridad el evangelio para que nadie confunda el rito externo con una confianza real en el Salvador.',
-      references: 'Hechos 8:12-13, 36-38; Hechos 16:30-34; Efesios 2:8-10',
-    ),
-    StudySection(
-      title: '7. Unión con Cristo en su muerte y resurrección',
-      content:
-          'Romanos 6 explica que el bautismo representa la identificación del creyente con la muerte y resurrección de Cristo. La imagen comunica que la vida anterior bajo el dominio del pecado no debe continuar como si nada hubiera ocurrido. El creyente está llamado a andar en vida nueva porque pertenece al Señor resucitado. Pablo no enseña que el agua posea poder autónomo para transformar el corazón; el argumento descansa en la obra de Cristo y en la unión con Él. La señal bautismal apunta a una realidad que debe expresarse en la conducta.',
-      references: 'Romanos 6:1-11; Colosenses 2:11-13; Gálatas 3:26-27',
-    ),
-    StudySection(
-      title: '8. El bautismo y el perdón de los pecados',
-      content:
-          'Hechos 2 relaciona el arrepentimiento, el bautismo y el perdón dentro de la respuesta al evangelio. Primera de Pedro aclara que el bautismo no consiste en quitar suciedad corporal, sino que se relaciona con una buena conciencia delante de Dios por la resurrección de Jesucristo. Estos pasajes deben leerse en conjunto para no reducir el bautismo a un mecanismo físico ni separar la señal de la fe. El perdón tiene su fundamento en la obra redentora de Cristo y se recibe por gracia. El bautismo confiesa públicamente esa confianza y obediencia.',
-      references: 'Hechos 2:38; Hechos 22:16; 1 Pedro 3:18-22; Efesios 1:7',
-    ),
-    StudySection(
-      title: '9. El bautismo y la incorporación a la comunidad cristiana',
-      content:
-          'En Hechos, quienes reciben el mensaje y son bautizados se incorporan a una comunidad que persevera en la enseñanza apostólica, la comunión, el partimiento del pan y las oraciones. El bautismo tiene una dimensión pública y comunitaria: el creyente confiesa su pertenencia a Cristo y es recibido en la vida visible de la Iglesia. No debe tratarse como un acto privado desligado de la congregación. La comunidad, por su parte, asume la responsabilidad de enseñar, acompañar y ayudar al nuevo discípulo a crecer en la fe.',
-      references: 'Hechos 2:41-47; 1 Corintios 12:12-13; Gálatas 3:26-28',
-    ),
-    StudySection(
-      title: '10. El bautismo como comienzo visible de una vida de discipulado',
-      content:
-          'Jesús une el bautismo con la enseñanza de guardar todo lo que Él mandó. Por tanto, el bautismo no es la meta final de la vida cristiana, sino una señal vinculada al seguimiento continuo de Cristo. El discípulo aprende, obedece, sirve y crece en santidad dentro de la comunidad. La Iglesia no debe limitar su labor a organizar ceremonias; debe acompañar a quienes bautiza para que comprendan las Escrituras y desarrollen una vida coherente con el evangelio. La señal apunta a una existencia entera bajo el señorío de Jesús.',
-      references: 'Mateo 28:19-20; Hechos 2:42; Colosenses 2:6-7',
-    ),
-    StudySection(
-      title: '11. La práctica del bautismo y la responsabilidad de la Iglesia',
-      content:
-          'La Iglesia debe administrar el bautismo conforme a la enseñanza de Cristo, explicando su significado y procurando que quienes lo reciben comprendan la confesión que realizan. El Nuevo Testamento presenta bautismos asociados a la recepción del evangelio y a la fe. Las comunidades cristianas han debatido aspectos de la práctica, pero ninguna costumbre debe colocarse por encima de la Escritura. La preparación pastoral debe incluir enseñanza, claridad sobre el evangelio y acompañamiento posterior. El bautismo no debe convertirse en presión social, competencia numérica ni instrumento de control.',
-      references: 'Hechos 8:12-13, 35-38; Hechos 10:44-48; 1 Corintios 1:13-17',
-    ),
-    StudySection(
-      title: '12. El bautismo no es una obra para comprar la salvación',
-      content:
-          'La salvación se recibe por gracia mediante la fe y no por obras con las que una persona pueda exigir reconocimiento ante Dios. El bautismo es un mandato de Cristo y, por ello, no debe despreciarse; sin embargo, tampoco debe convertirse en un mérito humano que obligue a Dios. La obediencia cristiana es fruto de la gracia, no su precio. Esta distinción protege tanto la importancia del bautismo como la centralidad de la obra redentora de Jesús. La Iglesia debe enseñar la obediencia sin convertirla en una nueva forma de justificación por méritos.',
-      references: 'Efesios 2:8-10; Romanos 3:21-28; Tito 3:4-7',
-    ),
-    StudySection(
-      title: '13. El bautismo y la nueva identidad en Cristo',
-      content:
-          'Pablo enseña que quienes han sido bautizados en Cristo se han revestido de Cristo. Esta imagen expresa una nueva identidad y pertenencia: el creyente ya no define su vida por las antiguas divisiones que dominaban su condición, sino por su unión con el Salvador. La unidad en Cristo no borra las diferencias personales o culturales, pero impide convertirlas en motivo de superioridad dentro de la Iglesia. El bautismo señala una vida nueva que debe expresarse en amor, santidad y servicio mutuo.',
-      references: 'Gálatas 3:26-29; Romanos 6:4; Colosenses 3:9-11',
-    ),
-    StudySection(
-      title: '14. Errores que deben evitarse al enseñar el bautismo',
-      content:
-          'La enseñanza bíblica debe evitar dos extremos: tratar el bautismo como un rito vacío sin relación con la fe, o atribuir al agua un poder automático que sustituya la obra de Cristo. También debe evitarse presentar los relatos de Hechos como una negación de la fórmula trinitaria de Mateo, ignorar el llamado al arrepentimiento o utilizar el bautismo para controlar a las personas. Toda explicación debe respetar el contexto de cada pasaje y el testimonio completo del Nuevo Testamento. La doctrina correcta conduce a obediencia, claridad y confianza en Cristo.',
-      references: 'Mateo 28:19-20; Hechos 2:38-41; 1 Pedro 3:21; Gálatas 1:8-9',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'El bautismo cristiano es una ordenanza instituida por Jesús, vinculada a la fe, el arrepentimiento, la confesión pública y la vida de discipulado. Su fundamento es trinitario y su significado está relacionado con la muerte y resurrección de Cristo. No compra la salvación ni reemplaza la transformación del corazón; señala la pertenencia al Salvador y la incorporación visible a su pueblo. La Iglesia debe practicarlo con fidelidad bíblica, explicarlo con claridad y acompañar a los bautizados en su crecimiento. La obediencia bautismal debe conducir a una vida que honra al Padre, sigue al Hijo y camina por el Espíritu.',
-      references: 'Mateo 28:18-20; Romanos 6:3-11; Hechos 2:41-42; 2 Corintios 13:14',
-    ),
-  ],
-  conclusion:
-      'El bautismo cristiano fue instituido por Jesucristo y expresa públicamente la fe y la identificación del discípulo con su muerte y resurrección. Su fundamento trinitario confiesa al único Dios: Padre, Hijo y Espíritu Santo. Los bautismos descritos en Hechos en el nombre de Jesús destacan la autoridad y pertenencia a Cristo y deben leerse en armonía con la instrucción de Mateo 28:19. El bautismo no compra la salvación ni sustituye el arrepentimiento, pero tampoco debe despreciarse como un rito vacío. Es una señal de obediencia que introduce visiblemente al creyente en una vida de discipulado y comunión con la Iglesia.',
-),
+    number: '80',
+    title: "El juicio final de Dios: justicia, responsabilidad humana y destino eterno",
+    subtitle: "Un estudio bíblico sobre el juicio universal, la justicia divina, la autoridad de Jesucristo y la esperanza de quienes pertenecen a Él.",
+    introduction: "La Biblia enseña que Dios juzgará al mundo con justicia y que toda persona dará cuenta de su vida delante de Él. Este estudio no repite el estado intermedio ni la segunda venida, tratados anteriormente, sino que examina el juicio definitivo: su certeza, la santidad de Dios, la responsabilidad humana, la evaluación de las obras, la autoridad judicial del Hijo y el destino final. También explica la relación entre la salvación por gracia y el juicio según las obras: estas no compran la salvación, pero manifiestan la realidad de la fe. El propósito no es alimentar miedo ni especulaciones, sino llamar al arrepentimiento, fortalecer la esperanza de quienes están en Cristo y recordar a la Iglesia su responsabilidad de vivir y anunciar el evangelio. Desde la perspectiva trinitaria, el Padre es el Juez justo, el Hijo ejerce la autoridad judicial que le ha sido confiada y el Espíritu Santo convence al mundo de pecado, justicia y juicio. Estas distinciones personales expresan la unidad del único Dios en su obra santa y justa.",
+    sections: [
+      StudySection(title: "1. La certeza del juicio", content: "La historia humana culminará en un juicio justo de Dios; esta verdad llama a vivir responsablemente y no a especular sobre fechas.", references: "Hebreos 9:27; Hechos 17:30-31; Romanos 2:5-6"),
+      StudySection(title: "2. Dios, Juez de toda la tierra", content: "El juicio pertenece al carácter santo de Dios. El Juez de toda la tierra hará lo recto; su veredicto no es arbitrario.", references: "Génesis 18:25; Salmos 9:7-8; 96:13"),
+      StudySection(title: "3. La universalidad del juicio", content: "Todos comparecerán ante Dios. Ninguna posición social, riqueza o influencia coloca a alguien fuera de su autoridad.", references: "Romanos 14:10-12; 2 Corintios 5:10; Apocalipsis 20:12"),
+      StudySection(title: "4. La responsabilidad personal", content: "Cada persona dará cuenta de su propia vida. Nadie puede trasladar a otros la responsabilidad de sus decisiones.", references: "Romanos 14:12; Ezequiel 18:20; Gálatas 6:5"),
+      StudySection(title: "5. La imparcialidad del Juez", content: "Dios no puede ser sobornado por riquezas, reputación o favoritismos. Su juicio no está condicionado por apariencias.", references: "Romanos 2:2,11; 1 Pedro 1:17; Deuteronomio 10:17"),
+      StudySection(title: "6. El conocimiento perfecto de Dios", content: "Nada permanece oculto delante del Señor. Su conocimiento garantiza que el juicio considere la verdad completa de cada vida.", references: "Salmos 139:1-4; Hebreos 4:12-13; Eclesiastés 12:14"),
+      StudySection(title: "7. La santidad como norma moral", content: "Dios no define el bien y el mal por conveniencia. Su naturaleza santa expone el pecado y muestra la necesidad de redención.", references: "Levítico 19:2; Isaías 6:3; 1 Pedro 1:15-16"),
+      StudySection(title: "8. La justicia frente a la maldad", content: "La justicia final asegura que la violencia y la injusticia no tendrán la última palabra. Dios no ignora el sufrimiento.", references: "Salmos 9:7-10; Eclesiastés 3:16-17; Romanos 12:19"),
+      StudySection(title: "9. La paciencia antes del juicio", content: "La demora del juicio no significa aprobación del pecado. La paciencia divina ofrece oportunidad para el arrepentimiento.", references: "Romanos 2:4-5; 2 Pedro 3:9; Romanos 9:22-23"),
+      StudySection(title: "10. El llamado al arrepentimiento", content: "Dios llama a abandonar el pecado y volverse a Él. El anuncio del juicio comunica la urgencia del arrepentimiento y la esperanza del evangelio.", references: "Hechos 17:30-31; Hechos 3:19; Lucas 13:3"),
+      StudySection(title: "11. La conciencia y la responsabilidad moral", content: "La conciencia da testimonio de deberes morales, aunque puede equivocarse. Dios juzga con conocimiento perfecto.", references: "Romanos 2:14-16; Romanos 1:18-20; 1 Corintios 4:4-5"),
+      StudySection(title: "12. La responsabilidad conforme a la luz recibida", content: "La Escritura enseña que existe responsabilidad relacionada con el conocimiento recibido. El juicio de casos particulares pertenece a Dios.", references: "Lucas 12:47-48; Romanos 2:12-16; Juan 15:22"),
+      StudySection(title: "13. Las obras serán examinadas", content: "Las obras son evidencia de la vida y de la respuesta a Dios. No compran la salvación, pero manifiestan la realidad de la fe.", references: "Romanos 2:6-8; Mateo 16:27; Apocalipsis 20:12-13"),
+      StudySection(title: "14. La gracia y el juicio según las obras", content: "La salvación es regalo recibido por fe, no salario por méritos. El juicio manifiesta la vida sin convertir las obras en causa de justificación.", references: "Efesios 2:8-10; Romanos 3:23-28; 2 Corintios 5:10"),
+      StudySection(title: "15. La fe genuina produce fruto", content: "Las obras no sustituyen la fe, pero una fe viva produce obediencia. Santiago combate una profesión vacía sin misericordia.", references: "Santiago 2:14-26; Gálatas 5:6,22-23; Juan 15:5-8"),
+      StudySection(title: "16. Las palabras y las intenciones", content: "Jesús enseñó que las palabras revelan aspectos del corazón y que las motivaciones importan delante de Dios.", references: "Mateo 12:36-37; 1 Corintios 4:5; Romanos 2:16"),
+      StudySection(title: "17. Los secretos del corazón", content: "Dios puede revelar las intenciones que las personas ocultan. Esta verdad llama a la sinceridad y al abandono de la hipocresía.", references: "Romanos 2:16; 1 Corintios 4:5; Lucas 12:2-3"),
+      StudySection(title: "18. Jesucristo, Juez establecido por Dios", content: "El Padre ha confiado el juicio al Hijo. Jesucristo ejerce esta autoridad conforme a la voluntad del Padre.", references: "Juan 5:22-27; Hechos 10:42; Hechos 17:31"),
+      StudySection(title: "19. La autoridad judicial y la identidad del Hijo", content: "La autoridad de Jesús para juzgar está vinculada con su identidad y dignidad como Hijo. Los creyentes reconocen su señorío.", references: "Juan 5:23-27; Colosenses 1:15-20; Hebreos 1:8"),
+      StudySection(title: "20. El juicio del Hijo en unidad con el Padre", content: "El juicio de Jesucristo no contradice al Padre. Ambos actúan en perfecta unidad divina, sin confusión de personas.", references: "Juan 5:19-23; Juan 8:16; Juan 10:30"),
+      StudySection(title: "21. El Espíritu Santo y la convicción de juicio", content: "Jesús enseñó que el Espíritu convencería al mundo de pecado, justicia y juicio. Su obra señala la gravedad del rechazo a Cristo.", references: "Juan 16:7-11; Juan 15:26-27"),
+      StudySection(title: "22. La Trinidad en la obra de juzgar", content: "El Padre es Juez, el Hijo recibe autoridad judicial y el Espíritu convence al mundo. Estas distinciones personales no dividen al único Dios.", references: "Romanos 2:16; Juan 5:22-27; Juan 16:8-11"),
+      StudySection(title: "23. El tribunal de Cristo", content: "Los creyentes comparecerán ante el tribunal de Cristo. Esto destaca la responsabilidad de vivir para agradar al Señor.", references: "2 Corintios 5:9-10; Romanos 14:10-12"),
+      StudySection(title: "24. La evaluación de la obra de los creyentes", content: "La obra edificada sobre Jesucristo será probada. El pasaje llama a servir con fidelidad y calidad.", references: "1 Corintios 3:10-15; Colosenses 3:23-25"),
+      StudySection(title: "25. La recompensa y la fidelidad", content: "La Biblia habla de recompensa para quienes sirven fielmente, pero advierte contra buscar reconocimiento humano. La recompensa no compra la gracia.", references: "Mateo 6:1-4; 1 Corintios 3:8; 2 Timoteo 4:7-8"),
+      StudySection(title: "26. Ninguna condenación en Cristo", content: "Quienes pertenecen a Cristo reciben justificación y no están bajo condenación. Esta seguridad conduce a vivir por el Espíritu.", references: "Romanos 8:1-4,33-34; Juan 5:24"),
+      StudySection(title: "27. La seguridad y la perseverancia", content: "La seguridad cristiana descansa en Cristo y la fidelidad de Dios. Las advertencias llaman a perseverar y no caer en presunción.", references: "Juan 10:27-29; Colosenses 1:21-23; Hebreos 3:12-14"),
+      StudySection(title: "28. La disciplina presente y el juicio final", content: "La disciplina divina busca corregir a sus hijos, mientras el juicio final pertenece a la consumación de la justicia. No toda dificultad es castigo.", references: "Hebreos 12:5-11; 1 Corintios 11:31-32; Juan 9:1-3"),
+      StudySection(title: "29. El juicio de las naciones", content: "Mateo 25 presenta la separación de las naciones y relaciona la respuesta hacia los necesitados con la relación con el Rey.", references: "Mateo 25:31-46; Santiago 2:14-17"),
+      StudySection(title: "30. La separación entre justicia e injusticia", content: "La separación final hará manifiesta la diferencia entre quienes pertenecen al Señor y quienes persisten en rechazarlo. No anticipemos veredictos individuales.", references: "Mateo 13:40-43,47-50; Mateo 25:32-33"),
+      StudySection(title: "31. El libro de la vida", content: "Apocalipsis utiliza la imagen del libro de la vida para hablar de quienes pertenecen a Dios. No debemos pretender conocer información no revelada.", references: "Éxodo 32:32-33; Filipenses 4:3; Apocalipsis 20:12,15"),
+      StudySection(title: "32. Los libros y el registro de las obras", content: "Apocalipsis presenta libros abiertos y a las personas juzgadas según sus obras. Nada queda olvidado delante de la justicia divina.", references: "Daniel 7:9-10; Apocalipsis 20:11-13; Eclesiastés 12:14"),
+      StudySection(title: "33. El gran trono blanco", content: "Apocalipsis 20 describe el gran trono blanco y la comparecencia de los muertos ante Dios. Proclama la solemnidad del juicio universal.", references: "Apocalipsis 20:11-15"),
+      StudySection(title: "34. La muerte segunda y el destino final", content: "Apocalipsis utiliza la expresión muerte segunda para describir el destino final asociado con el lago de fuego. Es una advertencia solemne sin sensacionalismo.", references: "Apocalipsis 20:14-15; 21:8"),
+      StudySection(title: "35. El juicio de los ángeles rebeldes", content: "La Escritura enseña que los ángeles que pecaron no quedarán fuera de la justicia divina. Ninguna criatura puede rebelarse impunemente.", references: "2 Pedro 2:4; Judas 6; 1 Corintios 6:3"),
+      StudySection(title: "36. La justicia frente a las víctimas", content: "El juicio ofrece esperanza a quienes padecieron injusticia, porque Dios conoce su sufrimiento. La Iglesia debe defender al vulnerable.", references: "Salmos 10:14-18; Lucas 18:7-8; Romanos 12:19"),
+      StudySection(title: "37. El juicio no autoriza la venganza", content: "La certeza de que Dios juzgará no permite tomar justicia por las propias manos. La respuesta cristiana incluye hacer el bien.", references: "Romanos 12:17-21; 1 Pedro 2:21-23; Miqueas 6:8"),
+      StudySection(title: "38. La responsabilidad de quienes enseñan", content: "Quienes enseñan la Palabra tienen responsabilidad especial. El liderazgo exige fidelidad, integridad y cuidado de las personas.", references: "Santiago 3:1; 1 Pedro 5:2-3; 2 Timoteo 4:1-5"),
+      StudySection(title: "39. El juicio y la proclamación del evangelio", content: "Anunciar el juicio sin proclamar la gracia presenta un mensaje incompleto. El evangelio llama al arrepentimiento y ofrece perdón en Cristo.", references: "Marcos 1:14-15; Juan 3:16-18; Hechos 17:30-31"),
+      StudySection(title: "40. La esperanza cristiana ante el juicio", content: "El creyente espera el día de Dios con confianza reverente, porque su esperanza está en Cristo. Esta expectativa impulsa una vida santa.", references: "2 Pedro 3:11-14; 1 Juan 4:17-18; Tito 2:11-14"),
+      StudySection(title: "41. La santidad ante el juicio venidero", content: "La esperanza del juicio conduce a una vida apartada para Dios. La santidad es fruto de la gracia y respuesta al Señor justo.", references: "2 Pedro 3:10-14; 1 Pedro 1:13-17; Hebreos 12:14"),
+      StudySection(title: "42. La humildad ante el juicio de Dios", content: "No conocemos perfectamente las motivaciones ni el destino de otras personas. Debemos evitar condenas precipitadas y dejar el veredicto al Juez.", references: "Mateo 7:1-5; Romanos 14:4,10-13; 1 Corintios 4:5"),
+      StudySection(title: "43. La misericordia y la verdad", content: "Quien ha recibido misericordia debe actuar con misericordia, sin relativizar la verdad ni justificar injusticias. La fe se expresa en trato compasivo.", references: "Mateo 5:7; Mateo 23:23; Santiago 2:12-13"),
+      StudySection(title: "44. La resurrección y la comparecencia", content: "La enseñanza bíblica conecta la resurrección con el juicio: los muertos serán levantados y comparecerán ante Dios. Aquí se estudia su función judicial.", references: "Juan 5:28-29; Hechos 24:15; Apocalipsis 20:12-13"),
+      StudySection(title: "45. El juicio y la renovación de todas las cosas", content: "El juicio se relaciona con la eliminación definitiva del mal y la manifestación de justicia en la nueva creación, bajo el gobierno perfecto de Dios.", references: "2 Pedro 3:13; Apocalipsis 21:1-5; Romanos 8:19-23"),
+      StudySection(title: "46. El fin de la injusticia y la rebelión", content: "El juicio establece que la rebelión contra Dios no continuará. El mal será juzgado y la creación liberada de aquello que la corrompe.", references: "Apocalipsis 20:10-15; 21:4; 1 Corintios 15:24-26"),
+      StudySection(title: "47. La adoración al Juez justo", content: "La respuesta adecuada ante la justicia de Dios es reverencia y adoración. Su carácter perfecto es digno de confianza y alabanza.", references: "Apocalipsis 15:3-4; 19:1-2; Salmos 98:7-9"),
+      StudySection(title: "48. Vivir a la luz del juicio venidero", content: "Esta doctrina debe transformar las decisiones presentes: hablar con verdad, actuar con justicia, perdonar, servir y perseverar en la fe.", references: "2 Corintios 5:9-11; Colosenses 3:17; 1 Pedro 4:5-7"),
+      StudySection(title: "49. Anunciar a Cristo como Salvador y Juez", content: "La Iglesia anuncia a Jesucristo como Salvador y Juez, llamando a la reconciliación con Dios con claridad, respeto y compasión.", references: "2 Corintios 5:18-20; Hechos 10:42-43; 2 Timoteo 4:1-2"),
+      StudySection(title: "50. La consumación de la justicia y la gloria de Dios", content: "La justicia divina quedará plenamente manifestada. El Padre cumple su propósito, el Hijo ejerce el juicio confiado y el Espíritu da testimonio.", references: "Romanos 2:16; Juan 5:22-27; Apocalipsis 21:1-7"),
+    ],
+    conclusion: "El juicio final es una verdad central de la esperanza y la responsabilidad cristianas. Dios juzgará con conocimiento perfecto, sin parcialidad y conforme a su justicia. Jesucristo ha sido establecido como Juez, y toda persona comparecerá ante Él. Las obras serán examinadas como evidencia de la vida, pero la salvación sigue siendo por gracia mediante la fe, no por mérito humano. Para quienes están en Cristo no hay condenación, y esa seguridad debe producir perseverancia, santidad y servicio. El juicio sostiene también la esperanza de las víctimas de la injusticia, porque el mal no tendrá la última palabra. La Iglesia debe anunciar el evangelio con verdad y misericordia, evitar condenas precipitadas y dejar el veredicto definitivo en manos de Dios. El Padre juzga con justicia, el Hijo ejerce el juicio y el Espíritu Santo da testimonio de la verdad. Vivamos con reverencia, confianza y fidelidad, esperando la consumación de la justicia y la renovación de todas las cosas."
+  ),
 
 Study(
-  number: '72',
-  title: 'Los dones espirituales en la Iglesia: diversidad, propósito, discernimiento y edificación bajo la obra del Espíritu Santo',
-  subtitle: 'El Espíritu distribuye dones diversos para edificar el único cuerpo de Cristo y glorificar a Dios.',
-  introduction:
-      'Los dones espirituales son capacidades y servicios que el Espíritu Santo concede por gracia para la edificación de la Iglesia y el cumplimiento de su misión. No son títulos de superioridad, señales para controlar a otros ni recursos para construir fama personal. El Nuevo Testamento presenta diversidad de dones y funciones dentro de un solo cuerpo, y coloca el amor, la verdad y el orden como principios que regulan su ejercicio. Los dones deben evaluarse según la enseñanza apostólica, la confesión de Cristo y el fruto que producen en la comunidad. Este estudio examina su origen, diversidad, propósito, relación con el amor, discernimiento y práctica congregacional, manteniendo al Espíritu Santo como Señor soberano que capacita a su pueblo.',
-  sections: [
-    StudySection(
-      title: '1. El significado de los dones espirituales',
-      content:
-          'Los dones espirituales son manifestaciones de la gracia de Dios concedidas para servir. El Nuevo Testamento utiliza distintos términos para describir capacidades, servicios y operaciones que el Señor produce en su pueblo. No deben confundirse con talentos naturales, aunque Dios también puede utilizar habilidades personales en el servicio cristiano. Un don no convierte a quien lo recibe en una persona más valiosa ni le concede autoridad ilimitada. Su propósito es que la Iglesia sea edificada y que Cristo sea honrado por medio del servicio humilde de sus miembros.',
-      references: 'Romanos 12:4-8; 1 Corintios 12:4-7; 1 Pedro 4:10-11',
-    ),
-    StudySection(
-      title: '2. El Espíritu Santo es quien distribuye los dones',
-      content:
-          'Pablo enseña que el mismo Espíritu reparte los dones a cada uno en particular como Él quiere. La distribución no está bajo el control de dirigentes humanos ni puede comprarse mediante ofrendas o prácticas religiosas. El Espíritu es una persona divina que actúa con voluntad y sabiduría. Por eso, los creyentes reciben sus capacidades con gratitud y no con orgullo. La Iglesia debe reconocer los dones con discernimiento, sin convertir una experiencia particular en requisito universal para todos los cristianos.',
-      references: '1 Corintios 12:7-11; Hechos 13:2; Hebreos 2:3-4',
-    ),
-    StudySection(
-      title: '3. Un solo cuerpo con diversidad de miembros',
-      content:
-          'La imagen del cuerpo enseña que la Iglesia posee unidad y diversidad. No todos los miembros cumplen la misma función, y ninguno debe considerarse innecesario. La diversidad de dones no fragmenta la Iglesia, sino que permite que sus miembros se sirvan mutuamente. Quien enseña necesita a quien sirve, y quien dirige necesita a quienes ejercen misericordia y cuidado. La comparación también confronta la envidia y la autosuficiencia: cada creyente debe reconocer su lugar y valorar la contribución de los demás.',
-      references: '1 Corintios 12:12-27; Romanos 12:4-5; Efesios 4:15-16',
-    ),
-    StudySection(
-      title: '4. El propósito principal es la edificación de la Iglesia',
-      content:
-          'Los dones no se conceden para entretenimiento religioso ni para exhibir espiritualidad individual. Pablo repite que su uso debe producir edificación, exhortación y consuelo. Una manifestación que confunde, humilla o divide a la congregación contradice el propósito que el apóstol establece. La edificación incluye enseñar la verdad, fortalecer la fe, acompañar al débil y capacitar a la comunidad para servir. El criterio no es la espectacularidad de una experiencia, sino su fidelidad a Cristo y el bien espiritual que produce en el cuerpo.',
-      references: '1 Corintios 12:7; 1 Corintios 14:3-5, 12, 26; Efesios 4:11-13',
-    ),
-    StudySection(
-      title: '5. El amor gobierna el ejercicio de los dones',
-      content:
-          'Primera de Corintios 13 aparece en medio de la enseñanza sobre los dones porque el amor es indispensable para su ejercicio correcto. Una persona puede hablar, enseñar o realizar acciones extraordinarias y, sin embargo, actuar sin amor. El don no compensa la falta de carácter ni convierte el orgullo en servicio. El amor busca el bien del otro, tiene paciencia, rechaza la jactancia y se alegra con la verdad. Por eso, la madurez de la Iglesia no se mide solamente por la presencia de dones, sino por el amor que acompaña su uso.',
-      references: '1 Corintios 13:1-13; Juan 13:34-35; Gálatas 5:13-14',
-    ),
-    StudySection(
-      title: '6. Dones de servicio, enseñanza y cuidado',
-      content:
-          'Romanos 12 menciona servicios como profecía, ministerio, enseñanza, exhortación, generosidad, dirección y misericordia. La lista muestra que la obra del Espíritu no se limita a manifestaciones extraordinarias. Enseñar con fidelidad, organizar el servicio, compartir recursos y cuidar al que sufre son expresiones importantes de la gracia. Cada tarea debe realizarse conforme a la medida de fe y con responsabilidad. La Iglesia necesita valorar los servicios visibles y los que se realizan sin reconocimiento público, porque todos pueden contribuir a la edificación.',
-      references: 'Romanos 12:6-8; 1 Pedro 4:10-11; Efesios 4:11-12',
-    ),
-    StudySection(
-      title: '7. Dones de palabra y conocimiento',
-      content:
-          'Primera de Corintios menciona palabra de sabiduría, palabra de conocimiento, profecía y enseñanza dentro de la diversidad de operaciones del Espíritu. Estos dones deben servir a la comprensión de la verdad y a la edificación, no a crear dependencia de una persona que afirma poseer información incuestionable. Toda enseñanza debe examinarse conforme a la revelación bíblica. La sabiduría cristiana conduce a Cristo, promueve justicia y produce humildad. El conocimiento que se utiliza para dominar o avergonzar a otros contradice el amor que debe gobernar los dones.',
-      references: '1 Corintios 12:8-10; 1 Corintios 13:2; Santiago 3:13-18',
-    ),
-    StudySection(
-      title: '8. Fe, sanidades y obras poderosas',
-      content:
-          'Pablo menciona dones de fe, sanidades y operaciones de milagros. Estos textos reconocen que Dios puede actuar poderosamente y que la Iglesia puede depender de Él en situaciones que superan los recursos humanos. Sin embargo, los dones no deben convertirse en espectáculo, promesa comercial ni criterio para juzgar la espiritualidad de quienes atraviesan enfermedad. La Escritura enseña a orar por los enfermos y confiar en el Señor, sin garantizar que toda petición recibirá la respuesta esperada. El poder pertenece a Dios y debe conducir a la gratitud y a la compasión.',
-      references: '1 Corintios 12:9-10, 28-30; Santiago 5:13-16; Hechos 3:1-10',
-    ),
-    StudySection(
-      title: '9. Profecía y discernimiento',
-      content:
-          'El Nuevo Testamento llama a examinar las profecías y retener lo bueno. Una afirmación no se vuelve palabra infalible de Dios simplemente porque alguien la introduzca con esa fórmula. Debe evaluarse a la luz de la Escritura, la confesión verdadera de Jesucristo y el orden establecido para la congregación. La profecía bíblica no puede contradecir el evangelio ni añadir doctrinas que desplacen la autoridad apostólica. El discernimiento protege a la Iglesia del engaño y permite recibir con responsabilidad aquello que edifica conforme a la verdad.',
-      references: '1 Corintios 14:29-33; 1 Tesalonicenses 5:19-22; 1 Juan 4:1-3',
-    ),
-    StudySection(
-      title: '10. Lenguas e interpretación en la congregación',
-      content:
-          'Primera de Corintios 12–14 aborda el uso de lenguas y su interpretación dentro de la reunión. Pablo no desprecia el don, pero insiste en que la congregación debe ser edificada y que el mensaje público necesita ser comprensible. Si no hay interpretación, el ejercicio debe guardar el orden que el apóstol establece. El texto no permite utilizar las lenguas para medir la superioridad espiritual de una persona ni para imponer una experiencia uniforme a todos. La libertad del Espíritu no contradice el orden ni la edificación comunitaria.',
-      references: '1 Corintios 12:10, 28-30; 1 Corintios 14:5-19, 27-28',
-    ),
-    StudySection(
-      title: '11. El orden y la paz en el ejercicio de los dones',
-      content:
-          'Pablo enseña que Dios no es Dios de confusión, sino de paz, y concluye que todo debe hacerse decentemente y con orden. El orden no apaga al Espíritu; protege a la comunidad y permite que la enseñanza sea comprendida. La participación debe respetar los límites apostólicos y considerar a los demás. La espontaneidad no justifica interrupciones constantes, descontrol ni afirmaciones que nadie puede examinar. La reunión cristiana debe reflejar reverencia, claridad y amor, de manera que los dones sirvan a la adoración y a la edificación.',
-      references: '1 Corintios 14:26-40; Colosenses 2:5; Efesios 4:1-3',
-    ),
-    StudySection(
-      title: '12. Ningún don concede superioridad espiritual',
-      content:
-          'Pablo pregunta si todos son apóstoles, profetas, maestros o si todos tienen los mismos dones. La respuesta esperada es negativa: Dios distribuye funciones diferentes. Esto impide convertir una capacidad particular en condición de salvación o medida absoluta de madurez. La madurez se reconoce también por el fruto del Espíritu, la fidelidad doctrinal, el amor y la perseverancia. La Iglesia debe rechazar comparaciones orgullosas y acompañar a cada creyente para que sirva según la gracia recibida.',
-      references: '1 Corintios 12:27-31; Gálatas 5:22-23; Efesios 4:13-16',
-    ),
-    StudySection(
-      title: '13. Los dones y el fruto del Espíritu',
-      content:
-          'Los dones capacitan para tareas de servicio, mientras que el fruto del Espíritu describe el carácter que debe crecer en la vida del creyente. No son realidades opuestas ni intercambiables. Una persona puede ejercer una capacidad y necesitar todavía madurar en paciencia, dominio propio o amor. La Iglesia no debe valorar la actividad pública por encima de la transformación moral. El ejercicio de los dones debe acompañarse de una vida que manifieste el carácter de Cristo y que someta las capacidades al servicio de los demás.',
-      references: 'Gálatas 5:16-25; 1 Corintios 13:1-7; Colosenses 3:12-17',
-    ),
-    StudySection(
-      title: '14. Errores y abusos que deben evitarse',
-      content:
-          'Entre los abusos se encuentran comercializar los dones, manipular a las personas mediante supuestas revelaciones, buscar prestigio, despreciar a quienes no manifiestan una experiencia concreta y tolerar desorden en la congregación. También es un error negar que el Espíritu concede capacidades para servir o reducir todos los dones a una sola función. La corrección bíblica exige examinar las afirmaciones, proteger a la comunidad y conservar el evangelio como norma. Ninguna experiencia puede ocupar el lugar de Cristo ni contradecir la Escritura.',
-      references: 'Mateo 7:15-23; 1 Corintios 14:37-40; 2 Pedro 2:1-3',
-    ),
-    StudySection(
-      title: '15. Síntesis y aplicación para la Iglesia',
-      content:
-          'Los dones espirituales son regalos de gracia que el Espíritu distribuye para edificar el cuerpo de Cristo. Su diversidad debe producir servicio mutuo, no competencia; su ejercicio debe estar gobernado por el amor, la verdad y el orden. La Iglesia debe enseñar a reconocerlos, probar las manifestaciones, cuidar a los vulnerables y dar oportunidad para que todos sirvan conforme a la gracia recibida. El objetivo final no es exaltar a quienes poseen capacidades visibles, sino glorificar a Dios y formar una comunidad madura que refleje el carácter de Jesucristo.',
-      references: '1 Corintios 12:4-7; 1 Corintios 14:12, 26; Efesios 4:11-16',
-    ),
-  ],
-  conclusion:
-      'Los dones espirituales proceden del Espíritu Santo y son distribuidos por gracia para el bien común. La Iglesia es un solo cuerpo con diversidad de miembros y funciones; por eso, ningún don concede superioridad ni debe ejercerse para buscar fama. El amor, la verdad, el discernimiento y el orden regulan su práctica. Las manifestaciones deben evaluarse conforme a la enseñanza apostólica y a la edificación de la comunidad. El propósito es que Cristo sea glorificado, que los creyentes maduren y que la Iglesia cumpla su misión con fidelidad al Dios trino.',
-),
+    number: '81',
+    title: "La nueva creación y el estado eterno: cielos nuevos, tierra nueva y la morada de Dios con su pueblo",
+    subtitle: "Un estudio bíblico sobre la renovación de todas las cosas, la nueva Jerusalén y la comunión eterna de los redimidos con Dios.",
+    introduction: "La esperanza bíblica alcanza su expresión culminante en la promesa de cielos nuevos y tierra nueva, donde mora la justicia y Dios habita con su pueblo. Aunque el estudio anterior examinó el juicio final y mencionó la renovación de todas las cosas, aquí la atención se concentra en el estado eterno y en la descripción bíblica de la nueva creación. Las Escrituras anuncian el fin de la muerte, el dolor y la maldición; la presencia permanente de Dios; la nueva Jerusalén; el río y el árbol de la vida; y el reinado de Dios y del Cordero. Estas imágenes deben estudiarse respetando el lenguaje profético y sin afirmar detalles que la Biblia no revela. La nueva creación no es una utopía construida por la humanidad ni una excusa para despreciar el mundo presente. Es la promesa de Dios de llevar su propósito creador y redentor a plenitud. Desde la perspectiva trinitaria, el Padre cumple su propósito, el Hijo aparece como el Cordero y centro de la ciudad, y el Espíritu sostiene la esperanza e invita a recibir gratuitamente el agua de vida. Esta esperanza fortalece la santidad, la perseverancia y la responsabilidad cristiana en el presente.",
+    sections: [
+      StudySection(title: "1. La promesa de una creación renovada", content: "La esperanza bíblica no termina con la eliminación del mal: Dios promete cielos nuevos y tierra nueva donde habite la justicia. Esta promesa orienta la mirada hacia la consumación de su propósito creador.", references: "Isaías 65:17; 2 Pedro 3:13; Apocalipsis 21:1"),
+      StudySection(title: "2. La continuidad y transformación de la creación", content: "La nueva creación no debe imaginarse simplemente como el abandono de todo lo creado. La Escritura anuncia una renovación radical bajo el gobierno de Dios, aunque no explica todos los mecanismos de esa transformación.", references: "Romanos 8:19-23; 2 Pedro 3:10-13; Apocalipsis 21:5"),
+      StudySection(title: "3. Cielos nuevos y tierra nueva", content: "La expresión bíblica señala el orden renovado que Dios establecerá. La creación será liberada de la corrupción y quedará plenamente sometida a la justicia divina.", references: "Isaías 66:22; 2 Pedro 3:13; Apocalipsis 21:1"),
+      StudySection(title: "4. La morada de Dios con su pueblo", content: "La culminación de la esperanza es la comunión plena de Dios con los redimidos. La presencia divina ya no será experimentada bajo las limitaciones y aflicciones de la historia presente.", references: "Apocalipsis 21:3; Ezequiel 37:26-27; Zacarías 2:10-11"),
+      StudySection(title: "5. La nueva Jerusalén", content: "Apocalipsis presenta la nueva Jerusalén como imagen de la comunidad redimida y de la presencia de Dios. La ciudad desciende de Dios; su seguridad y gloria proceden de Él, no del poder humano.", references: "Apocalipsis 21:2,9-14; Hebreos 11:10,16; 12:22"),
+      StudySection(title: "6. La santidad de la ciudad", content: "La nueva Jerusalén es descrita como santa. La imagen comunica que la comunidad final estará completamente apartada para Dios y libre de la corrupción moral que caracteriza al pecado.", references: "Apocalipsis 21:2,10,27; Isaías 52:1; Zacarías 14:20-21"),
+      StudySection(title: "7. La gloria de Dios como luz", content: "La ciudad no depende de las fuentes habituales de iluminación porque la gloria de Dios la alumbra y el Cordero es su lumbrera. El lenguaje expresa la presencia y el gobierno glorioso de Dios.", references: "Apocalipsis 21:23; 22:5; Isaías 60:19-20"),
+      StudySection(title: "8. El Cordero y la luz de la ciudad", content: "Jesucristo, el Cordero, ocupa un lugar central en la visión de la ciudad. La gloria de Dios y la obra del Hijo no compiten: la revelación presenta al Cordero como luz de la comunidad redimida.", references: "Apocalipsis 21:22-23; Juan 1:4-9; Juan 8:12"),
+      StudySection(title: "9. La ausencia del templo como edificio", content: "Juan declara que no vio templo en la ciudad, porque el Señor Dios Todopoderoso y el Cordero son su templo. La comunión con Dios será directa y plena, sin las estructuras provisionales del antiguo culto.", references: "Apocalipsis 21:22; Juan 4:21-24; Hebreos 9:11-12"),
+      StudySection(title: "10. La presencia permanente de Dios", content: "La promesa de que Dios habitará con su pueblo anuncia una comunión estable y definitiva. Ya no habrá separación causada por el pecado ni distancia relacional como la que marca la historia presente.", references: "Apocalipsis 21:3; Levítico 26:11-12; 2 Corintios 6:16"),
+      StudySection(title: "11. El fin de la muerte", content: "En la nueva creación la muerte ya no existirá. La promesa responde al enemigo que ha marcado la experiencia humana desde la caída y anuncia la plenitud de la victoria de Dios.", references: "Apocalipsis 21:4; 1 Corintios 15:26,54-57; Isaías 25:8"),
+      StudySection(title: "12. El fin del duelo y del dolor", content: "Dios enjugará toda lágrima y terminarán el luto, el clamor y el dolor. La esperanza futura no minimiza el sufrimiento actual; asegura que no será eterno ni tendrá la última palabra.", references: "Apocalipsis 21:4; Isaías 35:10; 65:19"),
+      StudySection(title: "13. La desaparición de las cosas primeras", content: "La expresión sobre las cosas primeras señala el cierre del orden marcado por pecado, muerte y sufrimiento. Dios hace nuevas todas las cosas y lleva su propósito a plenitud.", references: "Apocalipsis 21:4-5; 2 Corintios 5:17; Isaías 43:18-19"),
+      StudySection(title: "14. La promesa: he aquí, yo hago nuevas todas las cosas", content: "La renovación procede de la iniciativa soberana de Dios. No es el resultado del progreso humano ni de una utopía construida por la sociedad, sino del acto creador del Señor.", references: "Apocalipsis 21:5; Isaías 42:9; 2 Pedro 3:13"),
+      StudySection(title: "15. La fidelidad de Dios a sus promesas", content: "La esperanza de la nueva creación descansa en la fidelidad del Dios que promete. Sus palabras son verdaderas y dignas de confianza, incluso cuando su cumplimiento completo todavía se espera.", references: "Apocalipsis 21:5-6; Números 23:19; Tito 1:2"),
+      StudySection(title: "16. El agua de vida", content: "La invitación a recibir gratuitamente del agua de la vida representa la satisfacción y vida que Dios concede. La plenitud futura es don de gracia, no recompensa comprada por méritos humanos.", references: "Apocalipsis 21:6; 22:17; Juan 4:10-14"),
+      StudySection(title: "17. La herencia de los vencedores", content: "Dios promete herencia a quienes vencen y perseveran en fidelidad. La victoria cristiana no es autosuficiencia, sino permanecer en Cristo confiando en la gracia de Dios.", references: "Apocalipsis 21:7; Romanos 8:16-17; 1 Juan 5:4-5"),
+      StudySection(title: "18. La identidad de los hijos de Dios", content: "La promesa de que Dios será Dios de su pueblo y ellos serán sus hijos expresa la consumación de la relación filial. La adopción recibida ahora alcanzará su manifestación plena.", references: "Apocalipsis 21:7; Romanos 8:15-17,23; 1 Juan 3:1-2"),
+      StudySection(title: "19. La exclusión de la maldad persistente", content: "Apocalipsis afirma que nada inmundo entrará en la ciudad. La nueva creación no será una continuación de la rebelión, sino el ámbito de la justicia y santidad de Dios.", references: "Apocalipsis 21:8,27; 1 Corintios 6:9-11; Gálatas 5:19-21"),
+      StudySection(title: "20. La pureza de la comunidad redimida", content: "La comunidad final estará libre de engaño, idolatría y maldad. Esta promesa llama desde ahora a vivir en verdad y a rechazar prácticas incompatibles con el reino de Dios.", references: "Apocalipsis 21:27; Efesios 5:5-11; 1 Juan 3:2-3"),
+      StudySection(title: "21. La visión del río de agua de vida", content: "El río que sale del trono de Dios y del Cordero representa la vida que procede del gobierno divino. La imagen retoma promesas proféticas de restauración y abundancia.", references: "Apocalipsis 22:1; Ezequiel 47:1-12; Zacarías 14:8"),
+      StudySection(title: "22. El árbol de la vida", content: "El árbol de la vida aparece nuevamente en la visión final. Lo que se perdió por la entrada del pecado es presentado ahora en un escenario de vida y comunión bajo la gracia de Dios.", references: "Génesis 2:9; 3:22-24; Apocalipsis 22:2,14"),
+      StudySection(title: "23. La sanidad de las naciones", content: "Las hojas del árbol se relacionan con la sanidad de las naciones. La imagen anuncia restauración completa y excluye la hostilidad y la maldición que han dividido a los pueblos.", references: "Apocalipsis 22:2; Isaías 2:2-4; 60:1-5"),
+      StudySection(title: "24. La ausencia de maldición", content: "La maldición ya no estará presente. La creación y la vida humana serán liberadas de las consecuencias del pecado, conforme al propósito restaurador de Dios.", references: "Apocalipsis 22:3; Génesis 3:14-19; Romanos 8:20-21"),
+      StudySection(title: "25. El trono de Dios y del Cordero", content: "El trono expresa el gobierno soberano de Dios y del Cordero. La visión mantiene la distinción personal entre Dios y el Cordero y presenta su reinado unido e incontestable.", references: "Apocalipsis 22:1,3; 5:6-13; 7:10"),
+      StudySection(title: "26. El servicio y la adoración eterna", content: "Los siervos de Dios le servirán y su servicio estará libre de frustración, corrupción y pecado. La eternidad no se presenta como inactividad vacía, sino como comunión y servicio gozoso.", references: "Apocalipsis 22:3; 7:15; 1 Corintios 13:12"),
+      StudySection(title: "27. El rostro de Dios", content: "La promesa de ver el rostro de Dios expresa la intimidad y comunión que alcanzará su plenitud. La visión debe entenderse a la luz de la santidad divina y de la obra redentora.", references: "Apocalipsis 22:4; Mateo 5:8; 1 Juan 3:2"),
+      StudySection(title: "28. El nombre de Dios en sus siervos", content: "El nombre en la frente simboliza pertenencia, identidad y lealtad al Señor. Los redimidos estarán plenamente identificados como pueblo suyo.", references: "Apocalipsis 22:4; 3:12; 14:1"),
+      StudySection(title: "29. El reinado de los redimidos", content: "La Escritura afirma que los siervos de Dios reinarán por los siglos. Esta participación no convierte a los redimidos en divinidades; es una responsabilidad concedida bajo la autoridad del Señor.", references: "Apocalipsis 22:5; Daniel 7:18,27; 2 Timoteo 2:12"),
+      StudySection(title: "30. La nueva creación y el propósito original", content: "La esperanza final guarda relación con el propósito de Dios al crear al ser humano y darle responsabilidad sobre la tierra. La restauración supera la ruina del pecado y manifiesta el buen propósito del Creador.", references: "Génesis 1:26-28; Salmos 8:4-8; Apocalipsis 22:3-5"),
+      StudySection(title: "31. La creación liberada de corrupción", content: "Pablo describe a la creación esperando ser liberada de la esclavitud de corrupción. La esperanza futura incluye el mundo creado y no solamente la experiencia interior de los creyentes.", references: "Romanos 8:19-23; Isaías 11:6-9; 2 Pedro 3:13"),
+      StudySection(title: "32. La redención del cuerpo y la esperanza futura", content: "La esperanza cristiana incluye la redención del cuerpo. La nueva creación no debe reducirse a una existencia incorpórea; Dios lleva a plenitud su obra redentora sobre la persona completa.", references: "Romanos 8:23; Filipenses 3:20-21; 1 Corintios 15:42-49"),
+      StudySection(title: "33. La justicia como característica del mundo venidero", content: "Pedro anuncia cielos nuevos y tierra nueva en los cuales mora la justicia. La nueva realidad estará completamente de acuerdo con el carácter santo de Dios.", references: "2 Pedro 3:13; Isaías 32:16-18; Apocalipsis 21:27"),
+      StudySection(title: "34. La paz y la reconciliación de la creación", content: "Los profetas describen una realidad de paz bajo el gobierno de Dios. Estas imágenes anuncian el fin de la violencia y la armonía de la creación restaurada.", references: "Isaías 11:6-9; 65:25; Colosenses 1:19-20"),
+      StudySection(title: "35. La comunión de pueblos y naciones", content: "La visión incluye naciones que caminan a la luz de la gloria de Dios y llevan su honor a la ciudad. La diversidad de pueblos no desaparece, sino que queda bajo el señorío justo del Señor.", references: "Apocalipsis 21:24-26; Isaías 60:3-11; Daniel 7:14"),
+      StudySection(title: "36. La gloria de las naciones sometida a Dios", content: "La gloria y los recursos de las naciones son presentados bajo la autoridad de Dios. Ninguna cultura ni poder humano será objeto de adoración; todo honor legítimo se ordenará hacia el Señor.", references: "Apocalipsis 21:24-26; Salmos 86:9; Isaías 60:5-7"),
+      StudySection(title: "37. La ausencia de noche y la seguridad eterna", content: "La ausencia de noche en la ciudad comunica luz y seguridad permanentes. No habrá amenaza, ocultamiento ni temor que interrumpa la comunión con Dios.", references: "Apocalipsis 21:25; 22:5; Zacarías 14:7"),
+      StudySection(title: "38. La nueva creación como cumplimiento profético", content: "Las promesas de restauración anunciadas por los profetas encuentran su horizonte en la nueva creación. La lectura cristiana reconoce su cumplimiento en el propósito de Dios revelado en Cristo.", references: "Isaías 65:17-25; 66:22-23; 2 Pedro 3:13"),
+      StudySection(title: "39. La esperanza futura y la vida presente", content: "Esperar la nueva creación no conduce a despreciar el mundo actual. Motiva a cuidar la creación, practicar justicia y vivir de manera coherente con el futuro prometido.", references: "2 Pedro 3:11-14; Romanos 8:24-25; Colosenses 3:1-4"),
+      StudySection(title: "40. La perseverancia en medio del sufrimiento", content: "La promesa de un mundo sin dolor fortalece a quienes sufren en el presente. La esperanza cristiana permite perseverar sin llamar bueno al sufrimiento ni considerarlo definitivo.", references: "Romanos 8:18; 2 Corintios 4:16-18; Apocalipsis 21:4"),
+      StudySection(title: "41. La nueva creación y la santidad de la Iglesia", content: "Quien espera estar con Dios en santidad debe buscar la santidad ahora. La esperanza futura purifica las motivaciones y orienta las decisiones cotidianas.", references: "1 Juan 3:2-3; 2 Pedro 3:14; Hebreos 12:14"),
+      StudySection(title: "42. La responsabilidad ecológica a la luz de la esperanza", content: "La promesa de renovación no justifica destruir ni despreciar la creación. El ser humano sigue llamado a ejercer una mayordomía responsable mientras espera la restauración que solo Dios consumará.", references: "Génesis 2:15; Salmos 24:1; Romanos 8:19-22"),
+      StudySection(title: "43. La esperanza no es una utopía humana", content: "La nueva creación no será construida por la capacidad política, tecnológica o moral de la humanidad. Es una promesa divina que orienta el trabajo presente sin confundirlo con la consumación del reino.", references: "Hebreos 11:10,16; 2 Pedro 3:13; Apocalipsis 21:1-5"),
+      StudySection(title: "44. La Trinidad y la consumación de la nueva creación", content: "La esperanza final se comprende dentro de la obra del único Dios: el Padre lleva a cumplimiento su propósito, el Hijo es el Cordero y centro de la ciudad, y el Espíritu aparece en la invitación a recibir el agua de vida. Las personas divinas no se confunden ni se dividen en la obra de salvación.", references: "Apocalipsis 21:22-23; 22:1,17; Efesios 1:9-14"),
+      StudySection(title: "45. El Espíritu y la esperanza de la herencia", content: "El Espíritu Santo es las arras de la herencia del creyente. Su presencia actual confirma que la salvación será llevada a su plenitud y sostiene la esperanza mientras aguardamos la redención completa.", references: "Efesios 1:13-14; Romanos 8:23; 2 Corintios 1:21-22"),
+      StudySection(title: "46. El Cordero como centro de la adoración eterna", content: "La nueva Jerusalén está vinculada inseparablemente con Dios y el Cordero. La adoración final reconoce la obra redentora de Jesucristo y la dignidad que le corresponde.", references: "Apocalipsis 5:9-14; 7:9-12; 21:22-23"),
+      StudySection(title: "47. La certeza de las palabras proféticas", content: "La visión concluye afirmando la fidelidad de las palabras reveladas. La Iglesia debe recibirlas con reverencia, sin añadir especulaciones ni convertir símbolos proféticos en afirmaciones que el texto no hace.", references: "Apocalipsis 22:6-7,18-19; 2 Pedro 1:19-21"),
+      StudySection(title: "48. La invitación del Espíritu y la Iglesia", content: "El Espíritu y la esposa dicen: Ven. La Iglesia, sostenida por el Espíritu, mantiene viva la esperanza del cumplimiento de la promesa y anuncia la invitación de Dios a recibir gratuitamente la vida.", references: "Apocalipsis 22:17; Romanos 8:26-27; 1 Corintios 1:7"),
+      StudySection(title: "49. La esperanza que impulsa fidelidad hasta el fin", content: "La expectativa de la nueva creación llama a permanecer firmes, servir al Señor y no abandonar la fe. La promesa de Dios da sentido a la perseverancia y al trabajo cristiano.", references: "1 Corintios 15:58; Hebreos 10:23; Apocalipsis 22:12"),
+      StudySection(title: "50. La plenitud de la comunión con Dios", content: "La meta de la esperanza no es solamente un lugar sin sufrimiento, sino la comunión plena con Dios. Su pueblo verá su rostro, le servirá y participará de la vida que procede de Él.", references: "Apocalipsis 21:3-4; 22:3-5; 1 Tesalonicenses 4:17"),
+    ],
+    conclusion: "La nueva creación es la consumación de la esperanza bíblica: Dios hará nuevas todas las cosas, habitará con su pueblo y eliminará definitivamente la muerte, el duelo, el clamor y el dolor. La nueva Jerusalén representa la comunidad santa que vive en la presencia de Dios y del Cordero. El río y el árbol de la vida anuncian la abundancia que procede del Señor; la ausencia de maldición proclama que el pecado y sus consecuencias no dominarán el orden eterno. La promesa incluye la creación liberada de corrupción y la redención plena de los hijos de Dios. No conocemos todos los detalles de esa realidad, por lo que debemos evitar especulaciones y permanecer fieles a lo revelado. Esta esperanza no nos lleva a abandonar nuestras responsabilidades presentes, sino a vivir con santidad, justicia, misericordia y cuidado de la creación. El Padre llevará a cumplimiento su propósito, Jesucristo será reconocido como el Cordero digno y el Espíritu sostendrá a la Iglesia en la esperanza. La meta final no es solamente vivir sin sufrimiento, sino disfrutar para siempre de la comunión plena con el Dios trino.",
+  ),
 
-Study(
-  number: '73',
-  title: 'La mayordomía cristiana: responsabilidad delante de Dios en el uso del tiempo, las capacidades, los recursos y la creación',
-  subtitle: 'Todo pertenece al Señor; el creyente administra con fidelidad lo que ha recibido para servir y hacer el bien.',
-  introduction:
-      'La mayordomía cristiana enseña que la vida y todo lo que una persona administra proceden de Dios. El tiempo, las capacidades, los recursos materiales, las relaciones y la creación no son posesiones absolutas e independientes, sino responsabilidades recibidas del Creador. La Biblia llama a trabajar con diligencia, compartir con generosidad, actuar con justicia y cuidar aquello que ha sido confiado. La mayordomía no es una fórmula para obtener prosperidad ni una forma de comprar el favor divino; es una respuesta de gratitud a la gracia. Este estudio examina la propiedad de Dios, la responsabilidad humana, el uso del tiempo, el trabajo, los recursos, el servicio, la generosidad, el cuidado de la creación y la rendición de cuentas.',
-  sections: [
-    StudySection(
-      title: '1. Dios es el dueño de todo lo creado',
-      content:
-          'La mayordomía comienza reconociendo que Dios es el Creador y dueño de todas las cosas. La tierra y cuanto existe le pertenecen; el ser humano recibe la vida y los recursos como bienes confiados. Esta verdad confronta la idea de propiedad absoluta: podemos administrar bienes legítimamente, pero no somos dueños últimos de la existencia ni estamos libres de responsabilidad moral. Reconocer al Señor como dueño conduce a gratitud, humildad y obediencia. También impide utilizar los recursos como si su posesión concediera superioridad sobre otras personas.',
-      references: 'Salmos 24:1; Salmos 50:10-12; 1 Crónicas 29:11-14',
-    ),
-    StudySection(
-      title: '2. La humanidad recibe una responsabilidad sobre la creación',
-      content:
-          'Génesis presenta al ser humano creado a imagen de Dios y encargado de ejercer dominio sobre la tierra. Ese dominio no significa explotación destructiva ni licencia para tratar la creación con desprecio. La responsabilidad humana debe reflejar el carácter del Creador: cuidado, orden y uso sabio. La creación pertenece a Dios y el ser humano actúa como administrador. Por eso, la mayordomía incluye atender las consecuencias de nuestras decisiones sobre los recursos naturales, los animales y las generaciones futuras.',
-      references: 'Génesis 1:26-28; Génesis 2:15; Salmos 8:4-8',
-    ),
-    StudySection(
-      title: '3. La fidelidad en lo pequeño',
-      content:
-          'Jesús enseña que la fidelidad en responsabilidades pequeñas revela el carácter de quien administra. La parábola de los talentos presenta servidores que reciben recursos y deben responder por el uso que hacen de ellos. El punto no es que todos reciban la misma cantidad, sino que cada uno debe actuar con responsabilidad según lo que se le confió. La mayordomía rechaza la negligencia y la comparación orgullosa. El creyente debe administrar con integridad incluso cuando nadie observa y cuando la tarea parece poco importante.',
-      references: 'Lucas 16:10-12; Mateo 25:14-30; 1 Corintios 4:2',
-    ),
-    StudySection(
-      title: '4. El tiempo como recurso recibido de Dios',
-      content:
-          'La vida humana es limitada y los días no pueden recuperarse una vez transcurridos. La Escritura llama a contar los días para adquirir sabiduría y a caminar con diligencia, aprovechando bien el tiempo. Esto no significa llenar cada momento de actividad ni convertir el descanso en culpa. La buena administración del tiempo incluye adoración, trabajo, familia, servicio, descanso y atención a las necesidades del prójimo. El creyente debe evaluar sus prioridades y evitar que la distracción o la búsqueda de reconocimiento consuman aquello que podría emplear para hacer el bien.',
-      references: 'Salmos 90:12; Efesios 5:15-17; Colosenses 4:5',
-    ),
-    StudySection(
-      title: '5. Las capacidades y los dones deben ponerse al servicio',
-      content:
-          'Las habilidades, conocimientos y dones no deben utilizarse únicamente para la exaltación personal. Pedro enseña que cada creyente debe servir a los demás conforme al don recibido, como buen administrador de la multiforme gracia de Dios. Esto incluye capacidades intelectuales, manuales, artísticas, organizativas y espirituales. La responsabilidad consiste en desarrollarlas con diligencia y ponerlas al servicio del bien común. La Iglesia debe valorar diferentes formas de servicio y evitar medir el valor de las personas por la visibilidad o el prestigio de sus tareas.',
-      references: '1 Pedro 4:10-11; Romanos 12:4-8; 1 Corintios 12:4-7',
-    ),
-    StudySection(
-      title: '6. El trabajo como responsabilidad y servicio',
-      content:
-          'La Biblia presenta el trabajo como parte de la responsabilidad humana y no solamente como una consecuencia del pecado. Después de la caída, el trabajo experimenta dificultad y frustración, pero conserva su dignidad. El creyente debe trabajar con honestidad, diligencia y responsabilidad, sin convertir el empleo en un ídolo ni medir toda su identidad por el rendimiento. Pablo exhorta a trabajar de corazón como para el Señor. La mayordomía laboral incluye cumplir compromisos, evitar el fraude y tratar con justicia a quienes dependen de nuestro trabajo.',
-      references: 'Génesis 2:15; Colosenses 3:22-24; Efesios 4:28; 2 Tesalonicenses 3:10-12',
-    ),
-    StudySection(
-      title: '7. La administración responsable de los recursos económicos',
-      content:
-          'Los recursos materiales deben administrarse con prudencia, honestidad y contentamiento. Jesús advierte contra servir al dinero y Pablo enseña que el amor al dinero puede conducir a muchos males. La Escritura no declara malo todo recurso económico; denuncia la avaricia, la injusticia y la confianza puesta en las riquezas. Una administración responsable considera necesidades reales, obligaciones, ahorro prudente, generosidad y ayuda al prójimo. La riqueza no es prueba automática de aprobación divina ni la pobreza una señal de falta de fe.',
-      references: 'Mateo 6:19-24; 1 Timoteo 6:6-10, 17-19; Proverbios 21:5',
-    ),
-    StudySection(
-      title: '8. La generosidad y el cuidado del necesitado',
-      content:
-          'La generosidad cristiana responde a la gracia recibida y busca aliviar necesidades reales. Pablo enseña que cada uno debe dar conforme a lo que haya decidido en su corazón, no por tristeza ni por obligación manipuladora. La ayuda debe ser sincera, responsable y respetuosa de la dignidad de quien la recibe. La Iglesia está llamada a cuidar a los pobres, las viudas, los huérfanos y quienes atraviesan necesidad. Dar no compra bendiciones ni obliga a Dios; expresa gratitud y amor al prójimo.',
-      references: '2 Corintios 8:1-15; 2 Corintios 9:6-8; Santiago 1:27; 1 Juan 3:17-18',
-    ),
-    StudySection(
-      title: '9. La mayordomía de la creación y los recursos naturales',
-      content:
-          'El encargo de cultivar y guardar el jardín muestra que la humanidad debe cuidar la creación. El uso de recursos debe considerar la sostenibilidad, el daño evitable y la responsabilidad hacia otras personas. La Biblia no convierte la naturaleza en objeto de adoración, pero tampoco permite tratarla como algo sin valor. El mundo pertenece al Señor y manifiesta su sabiduría. Cuidar el entorno es una forma de responsabilidad ante el Creador, siempre subordinada a la adoración que solo Él merece.',
-      references: 'Génesis 2:15; Salmos 24:1; Salmos 104:10-24; Apocalipsis 11:18',
-    ),
-    StudySection(
-      title: '10. La mayordomía de las relaciones y la familia',
-      content:
-          'Las relaciones personales también son responsabilidades recibidas. El creyente debe administrar sus palabras, compromisos y vínculos con amor, verdad y fidelidad. La familia requiere tiempo, cuidado y enseñanza; la amistad exige lealtad y respeto; la comunidad demanda servicio y consideración. No es coherente administrar cuidadosamente bienes materiales mientras se descuidan las personas. La mayordomía incluye escuchar, cumplir promesas, corregir con mansedumbre y proteger a quienes dependen de nosotros.',
-      references: 'Deuteronomio 6:6-7; Efesios 5:21-33; Efesios 6:1-4; Colosenses 3:12-21',
-    ),
-    StudySection(
-      title: '11. La mayordomía dentro de la Iglesia',
-      content:
-          'Los recursos, dones y responsabilidades de la congregación deben administrarse con transparencia y fidelidad. Los dirigentes no son propietarios de los bienes ni pueden utilizarlos para beneficio personal. Pablo insiste en que los administradores sean hallados fieles, y el Nuevo Testamento presenta el servicio como una tarea compartida. La Iglesia debe rendir cuentas, proteger a los vulnerables y evitar toda manipulación financiera o espiritual. La buena administración facilita la misión y fortalece la confianza comunitaria.',
-      references: '1 Corintios 4:1-2; Hechos 4:32-35; 2 Corintios 8:20-21; 1 Pedro 5:2-3',
-    ),
-    StudySection(
-      title: '12. El contentamiento frente a la comparación y la avaricia',
-      content:
-          'La mayordomía bíblica no se mide por la cantidad de bienes acumulados. Pablo aprendió a vivir con contentamiento en distintas circunstancias y advierte que la piedad no debe convertirse en una fuente de ganancia. Compararse constantemente con otros puede alimentar envidia, ansiedad y decisiones imprudentes. El creyente debe trabajar y planificar, pero sin permitir que el deseo de tener más gobierne su corazón. El contentamiento reconoce la provisión de Dios y libera recursos para compartir y servir.',
-      references: 'Filipenses 4:11-13; Hebreos 13:5; 1 Timoteo 6:6-8',
-    ),
-    StudySection(
-      title: '13. La mayordomía y la justicia',
-      content:
-          'Administrar fielmente también significa rechazar prácticas económicas injustas. La Biblia condena el fraude, el salario retenido, la explotación y el uso de poder para perjudicar al débil. Una persona puede cumplir formalmente con sus obligaciones religiosas y, sin embargo, administrar de manera injusta sus recursos o tratar mal a sus trabajadores. La mayordomía cristiana exige honestidad en los negocios, pago justo, cuidado de quienes dependen de nosotros y generosidad hacia el necesitado. La justicia es parte del carácter que debe reflejar el administrador de Dios.',
-      references: 'Levítico 19:13; Proverbios 11:1; Amós 8:4-6; Santiago 5:1-6',
-    ),
-    StudySection(
-      title: '14. Rendición de cuentas delante de Dios',
-      content:
-          'Jesús enseña que los administradores deben responder por lo que recibieron. La rendición de cuentas no debe producir pánico ni una búsqueda de perfección por mérito propio; recuerda que la vida pertenece al Señor y que nuestras decisiones tienen importancia moral. El creyente administra bajo la gracia, pero esa gracia no elimina la responsabilidad. La fidelidad se demuestra mediante decisiones concretas, integridad y servicio. Dios juzga con justicia y conoce tanto las acciones visibles como las motivaciones del corazón.',
-      references: 'Mateo 25:14-30; Romanos 14:10-12; 2 Corintios 5:10',
-    ),
-    StudySection(
-      title: '15. Síntesis: vivir como administradores fieles',
-      content:
-          'La mayordomía cristiana abarca toda la vida: tiempo, capacidades, trabajo, dinero, relaciones y creación. Todo procede de Dios y debe administrarse conforme a su Palabra. La fidelidad no consiste en acumular, competir o buscar reconocimiento, sino en servir con gratitud, justicia y generosidad. El creyente debe planificar responsablemente, cuidar a los vulnerables y poner sus dones al servicio del cuerpo de Cristo. La esperanza está en el Señor, no en los recursos que se poseen. La buena mayordomía es una respuesta práctica a la gracia recibida.',
-      references: 'Lucas 12:42-48; 1 Corintios 4:1-2; 1 Pedro 4:10-11; Colosenses 3:23-24',
-    ),
-  ],
-  conclusion:
-      'La mayordomía cristiana reconoce que Dios es dueño de todo y que las personas administran por un tiempo los bienes, capacidades y responsabilidades recibidos. La fidelidad se expresa en el uso del tiempo, el trabajo honesto, la generosidad, el cuidado de la creación, la justicia y el servicio a la Iglesia y al prójimo. Los recursos no compran el favor de Dios ni determinan el valor de una persona. Quien ha recibido gracia está llamado a administrar con humildad y rendir cuentas al Señor, buscando que toda su vida honre al Creador.',
-),
+  Study(
+    number: '82',
+    title: "La ley de Dios: propósito, cumplimiento en Cristo y vida bajo la gracia",
+    subtitle: "Un análisis bíblico de la ley mosaica, su propósito, su cumplimiento en Jesucristo y la obediencia cristiana bajo la gracia.",
+    introduction: "La ley de Dios ocupa un lugar importante en la historia bíblica. Fue dada a Israel dentro del pacto del Sinaí y reguló su adoración, su vida comunitaria y su responsabilidad moral. Sus mandamientos revelan la santidad y justicia del Señor, pero también ponen de manifiesto el pecado y la incapacidad humana para alcanzar justificación mediante sus propias obras.\n\nEl Nuevo Testamento no presenta a Jesucristo como enemigo de la ley: Él vino a cumplirla y a llevar a su propósito la historia de la redención. Por medio de su muerte y resurrección, inaugura el nuevo pacto; la salvación se recibe por gracia mediante la fe, y el Espíritu Santo transforma al creyente para vivir en obediencia.\n\nEste estudio distingue la función histórica de las disposiciones del pacto mosaico, la continuidad de la voluntad moral de Dios y la libertad cristiana. Evita dos extremos: convertir la observancia de la ley en medio de justificación o utilizar la gracia como excusa para el pecado. Desde la perspectiva trinitaria, el Padre llama a la santidad, el Hijo cumple la voluntad divina y el Espíritu capacita para una vida nueva, sin confundir sus personas ni dividir la única obra de Dios.",
+    sections: [
+      StudySection(title: "1. La ley revela la voluntad moral de Dios", content: "La ley comunica lo que el Señor considera justo y bueno. No es un medio para comprar su favor; debe comprenderse dentro del pacto y la historia de la redención.", references: "Salmos 19:7-11; Romanos 7:12"),
+      StudySection(title: "2. El carácter santo del Legislador", content: "La autoridad de la ley procede del carácter del Señor. Sus mandamientos expresan santidad y justicia; obedecer es responder con reverencia, no buscar superioridad.", references: "Levítico 19:1-2; Salmos 99:4"),
+      StudySection(title: "3. La ley después de la liberación de Egipto", content: "Dios dio sus mandamientos después de liberar a Israel. La obediencia no fue el precio de la liberación, sino la respuesta del pueblo rescatado.", references: "Éxodo 19:3-6; Éxodo 20:1-2"),
+      StudySection(title: "4. El pacto del Sinaí", content: "Israel recibió mandamientos como pueblo del pacto. La ley regulaba su adoración y vida comunitaria, distinguiéndolo como pueblo perteneciente al Señor.", references: "Éxodo 19:5-8; Éxodo 24:3-8"),
+      StudySection(title: "5. Las disposiciones morales, civiles y ceremoniales", content: "La ley contiene disposiciones con funciones distintas dentro de la alianza con Israel. Reconocerlas permite interpretar su contexto y cumplimiento en Cristo.", references: "Éxodo 20–23; Levítico 1–7; Hebreos 9:1-10"),
+      StudySection(title: "6. Los Diez Mandamientos", content: "Los Diez Mandamientos regulan la adoración, la familia, la verdad y el respeto al prójimo. Unen la lealtad a Dios con la responsabilidad hacia los demás.", references: "Éxodo 20:1-17; Deuteronomio 5:6-21"),
+      StudySection(title: "7. Amar a Dios con todo el ser", content: "El mandamiento principal exige lealtad integral al Señor. Jesús confirmó que este amor ocupa el primer lugar y orienta toda la vida del discípulo.", references: "Deuteronomio 6:4-5; Mateo 22:37-38"),
+      StudySection(title: "8. Amar al prójimo", content: "La ley exige tratar al prójimo con justicia y amor. Jesús unió este mandamiento al amor a Dios, mostrando que la devoción no se separa del trato digno.", references: "Levítico 19:18; Mateo 22:39-40"),
+      StudySection(title: "9. La protección de la vida", content: "La prohibición del homicidio enseña respeto por la vida. Jesús profundizó su alcance al confrontar el odio y llamar a buscar reconciliación.", references: "Éxodo 20:13; Mateo 5:21-24"),
+      StudySection(title: "10. Fidelidad y pureza", content: "La prohibición del adulterio protege la fidelidad. Jesús enseñó que la pureza también compromete las intenciones del corazón.", references: "Éxodo 20:14; Mateo 5:27-28"),
+      StudySection(title: "11. La verdad y el testimonio", content: "La prohibición del falso testimonio protege la justicia y la reputación del prójimo. El pueblo de Dios debe evitar calumnia, manipulación y engaño.", references: "Éxodo 20:16; Efesios 4:25"),
+      StudySection(title: "12. Propiedad y contentamiento", content: "Los mandamientos contra el robo y la codicia confrontan la explotación. La justicia incluye honestidad y respeto por los bienes ajenos.", references: "Éxodo 20:15,17; Efesios 4:28"),
+      StudySection(title: "13. El sábado en el pacto con Israel", content: "El sábado fue señal y ritmo de descanso dentro de la alianza mosaica, relacionado con creación y liberación. Su aplicación cristiana requiere considerar el contexto del pacto.", references: "Éxodo 20:8-11; Deuteronomio 5:12-15"),
+      StudySection(title: "14. Sacrificios y ceremonias", content: "Los sacrificios enseñaban acerca de santidad, culpa y expiación. Hebreos explica que señalaban la obra superior y definitiva de Jesucristo.", references: "Levítico 16; Hebreos 9:1-14; 10:1-14"),
+      StudySection(title: "15. Pureza ritual y transformación interior", content: "Las normas de pureza distinguían situaciones rituales en Israel. Jesús y los apóstoles explican la pureza a la luz de Cristo y de la transformación interior.", references: "Levítico 11–15; Marcos 7:14-23; Hechos 10:9-16"),
+      StudySection(title: "16. Justicia civil en Israel", content: "Las disposiciones civiles regulaban conflictos, propiedad y protección de vulnerables. Sus principios revelan preocupación por la justicia, aunque no son automáticamente el código de cada nación actual.", references: "Éxodo 21–23; Deuteronomio 16:18-20"),
+      StudySection(title: "17. Cuidado del extranjero y del vulnerable", content: "Dios prohibió aprovecharse del extranjero, la viuda, el huérfano y el pobre. La obediencia debía expresarse en justicia y protección de quienes carecían de poder.", references: "Éxodo 22:21-27; Levítico 19:9-10"),
+      StudySection(title: "18. La ley revela el pecado", content: "La ley hace visible la transgresión al nombrar lo que contradice la voluntad divina. No crea la maldad: la descubre y muestra la necesidad de redención.", references: "Romanos 3:19-20; Romanos 7:7-13"),
+      StudySection(title: "19. La incapacidad de justificarse por la ley", content: "La ley es buena, pero el pecado impide alcanzar justicia mediante esfuerzos humanos. Su función no es ofrecer méritos salvadores, sino evidenciar la necesidad de gracia.", references: "Romanos 3:20-24; Gálatas 2:16"),
+      StudySection(title: "20. La ley y la promesa a Abraham", content: "La ley no anuló la promesa anterior. La herencia depende de la promesa de Dios y se recibe por fe, no por mérito humano.", references: "Génesis 15:1-6; Gálatas 3:15-18"),
+      StudySection(title: "21. La función pedagógica de la ley", content: "Pablo presenta la ley como tutor que condujo a reconocer la necesidad de Cristo. Esta imagen explica una función histórica, no desacredita la santidad de los mandamientos.", references: "Gálatas 3:23-25; Romanos 7:12"),
+      StudySection(title: "22. Jesús cumple la ley", content: "Jesús declaró que no vino a abolir la Ley y los Profetas, sino a cumplirlos. Su vida, enseñanza y obra llevan la historia bíblica a su propósito.", references: "Mateo 5:17-20; Lucas 24:44-47"),
+      StudySection(title: "23. La autoridad de Jesús para interpretar la ley", content: "En el Sermón del Monte, Jesús expone la profundidad de los mandamientos y confronta interpretaciones superficiales, revelando su alcance en motivaciones y relaciones.", references: "Mateo 5:21-48; Mateo 7:28-29"),
+      StudySection(title: "24. El amor cumple la intención de la ley", content: "El amor no reemplaza la verdad ni vuelve opcionales los mandamientos. Quien ama al prójimo no busca dañarlo ni explotarlo.", references: "Romanos 13:8-10; Gálatas 5:13-14"),
+      StudySection(title: "25. Cristo y la maldición de la ley", content: "La maldición se relaciona con la condena que acompaña la transgresión. Cristo asumió esa carga para que la bendición llegara a las naciones y recibieran el Espíritu por fe.", references: "Gálatas 3:10-14; Deuteronomio 21:22-23"),
+      StudySection(title: "26. La justicia manifestada aparte de las obras de la ley", content: "La justicia de Dios se manifestó aparte de las obras de la ley, aunque cuenta con el testimonio de la Ley y los Profetas. Se recibe por la fe en Jesucristo.", references: "Romanos 3:21-26; Filipenses 3:9"),
+      StudySection(title: "27. La ley escrita en el corazón", content: "El nuevo pacto anuncia transformación interior: Dios escribe su ley en el corazón. No es conformidad externa, sino obediencia nacida de su obra.", references: "Jeremías 31:31-34; Ezequiel 36:26-27"),
+      StudySection(title: "28. El Espíritu capacita para obedecer", content: "La vida cristiana no depende solo de fuerza de voluntad. El Espíritu Santo obra en los creyentes para producir una vida que agrada a Dios.", references: "Romanos 8:3-4; Gálatas 5:16-25"),
+      StudySection(title: "29. La ley de Cristo y el servicio", content: "Pablo habla de la ley de Cristo al llamar a llevar las cargas de otros. La libertad no es egoísmo, sino vida guiada por el amor y el ejemplo del Señor.", references: "Gálatas 6:2; Juan 13:34-35"),
+      StudySection(title: "30. La gracia no autoriza a pecar", content: "La gracia no permite persistir en la maldad. Pablo rechaza continuar en pecado para que la gracia abunde y enseña una vida nueva.", references: "Romanos 6:1-4,12-18; Gálatas 5:13"),
+      StudySection(title: "31. Legalismo y obediencia genuina", content: "El legalismo busca mérito o superioridad mediante reglas. La obediencia cristiana nace de la fe, la gratitud y la dependencia de la gracia.", references: "Lucas 18:9-14; Gálatas 2:16; Efesios 2:8-10"),
+      StudySection(title: "32. Libertad sin desprecio de los mandamientos", content: "La libertad en Cristo no significa indiferencia moral. El creyente no se justifica por la ley, pero vive en justicia, dominio propio y amor.", references: "Romanos 6:15-18; Santiago 1:22-25"),
+      StudySection(title: "33. Días y alimentos en la comunidad cristiana", content: "El Nuevo Testamento enseña a no juzgar por disputas sobre comidas o días. La conciencia debe actuar delante del Señor, sin convertir preferencias en requisitos de salvación.", references: "Romanos 14:1-13; Colosenses 2:16-17"),
+      StudySection(title: "34. La circuncisión como señal del pacto", content: "La circuncisión fue señal del pacto con Abraham. Los apóstoles rechazaron imponerla como condición de salvación a los creyentes gentiles en Cristo.", references: "Génesis 17:9-14; Hechos 15:1-29"),
+      StudySection(title: "35. El concilio de Jerusalén", content: "La Iglesia discernió cómo recibir a los gentiles sin imponerles la ley mosaica como medio de salvación. La decisión protegió el evangelio y la comunión.", references: "Hechos 15:5-29; Gálatas 2:1-10"),
+      StudySection(title: "36. La conciencia debe formarse con la Palabra", content: "La conciencia puede dar testimonio moral, pero no es infalible ni sustituye la revelación. Debe formarse con la Escritura y no imponer convicciones humanas como mandamientos divinos.", references: "Romanos 2:14-16; Romanos 14:22-23"),
+      StudySection(title: "37. Justicia en la comunidad cristiana", content: "La imparcialidad, la verdad y el cuidado del vulnerable orientan a la Iglesia. Las comunidades deben resolver conflictos con justicia y evitar favoritismos.", references: "Santiago 2:1-9; Mateo 18:15-17"),
+      StudySection(title: "38. La ley y las autoridades civiles", content: "El Nuevo Testamento reconoce la función de las autoridades, pero no las convierte en autoridad suprema sobre la conciencia. No se debe obedecer una orden que exija desobedecer a Dios.", references: "Romanos 13:1-7; Hechos 5:29"),
+      StudySection(title: "39. La denuncia profética de la injusticia", content: "Los profetas denunciaron la religión que mantenía ceremonias mientras practicaba injusticia. El culto sin justicia y misericordia contradice la voluntad divina.", references: "Isaías 1:10-17; Miqueas 6:6-8; Amós 5:21-24"),
+      StudySection(title: "40. El resumen de la ley y los profetas", content: "Al resumir la ley en el amor a Dios y al prójimo, Jesús mostró la unidad de la voluntad divina. El resumen revela la orientación esencial de los mandamientos.", references: "Mateo 22:34-40; Lucas 10:25-28"),
+      StudySection(title: "41. La ley y la sabiduría cotidiana", content: "Los mandamientos y la literatura sapiencial enseñan prudencia, honestidad y responsabilidad. La sabiduría aplica la verdad de Dios a decisiones concretas.", references: "Proverbios 1:7-9; Salmos 119:97-105"),
+      StudySection(title: "42. La Escritura guía al discípulo", content: "El creyente debe estudiar la Escritura con atención, comprender su contexto y practicarla. La obediencia madura somete la vida a la enseñanza completa de Dios.", references: "2 Timoteo 3:16-17; Hechos 17:11; Santiago 1:22-25"),
+      StudySection(title: "43. La ley no puede justificar ni regenerar", content: "La ley señala el bien y denuncia el pecado, pero no regenera ni justifica. La salvación es obra de la gracia de Dios en Cristo y se recibe mediante la fe.", references: "Romanos 3:19-28; Gálatas 2:16; Efesios 2:8-9"),
+      StudySection(title: "44. La obediencia como fruto de la salvación", content: "Las buenas obras no son la raíz de la salvación, sino su fruto. Dios salva por gracia y crea en Cristo un pueblo dispuesto a practicar lo bueno.", references: "Efesios 2:8-10; Tito 2:11-14; Tito 3:4-8"),
+      StudySection(title: "45. La obra trinitaria en la obediencia cristiana", content: "El Padre llama a la santidad; el Hijo cumple la voluntad del Padre y es modelo de obediencia; el Espíritu transforma al creyente. Estas distinciones no dividen la obra del único Dios.", references: "Juan 6:38; Juan 14:26; Romanos 8:3-4; 1 Pedro 1:2"),
+      StudySection(title: "46. La obediencia perfecta de Jesucristo", content: "Jesucristo obedeció perfectamente al Padre y su obra constituye el fundamento de la justicia recibida por fe. El creyente depende de la obra suficiente del Hijo.", references: "Romanos 5:18-19; Filipenses 2:8; 2 Corintios 5:21"),
+      StudySection(title: "47. La ley y la santidad práctica", content: "La gracia enseña a renunciar a la impiedad y vivir con justicia. La santidad no consiste en fabricar reglas para aparentar superioridad, sino en pertenecer a Dios.", references: "Tito 2:11-14; 1 Pedro 1:14-16"),
+      StudySection(title: "48. Evitar el legalismo y el libertinaje", content: "La Iglesia debe evitar imponer la ley mosaica como requisito de justificación y usar la gracia para justificar el pecado. El evangelio une salvación gratuita y vida transformada.", references: "Gálatas 5:1-6; Romanos 6:1-14; Santiago 2:14-18"),
+      StudySection(title: "49. Vivir para agradar a Dios en el nuevo pacto", content: "La voluntad moral de Dios no es una carga arbitraria para quienes han sido reconciliados. En Cristo, el creyente sirve en novedad del Espíritu y espera la consumación de la justicia.", references: "Romanos 7:4-6; Romanos 8:1-4; Apocalipsis 21:1-4"),
+      StudySection(title: "50. La obediencia como testimonio ante el mundo", content: "Una comunidad transformada demuestra que la gracia produce fruto visible. La conducta cristiana debe adornar el evangelio y conducir a otros a glorificar al Padre.", references: "Mateo 5:14-16; Tito 2:7-10; 1 Pedro 2:12"),
+    ],
+    conclusion: "La ley de Dios revela su carácter santo y justo, ordenó la vida de Israel dentro del antiguo pacto y mostró la gravedad del pecado. Sus disposiciones ceremoniales, civiles y morales deben interpretarse respetando su contexto y la historia de la redención. Jesucristo no vino a desechar las Escrituras, sino a cumplirlas; mediante su obra redentora abrió el nuevo pacto prometido. Nadie es justificado por las obras de la ley: la salvación es un regalo de gracia recibido por la fe. Sin embargo, la gracia no conduce a la indiferencia moral. El Espíritu Santo transforma al creyente para amar a Dios, servir al prójimo y practicar la justicia. La obediencia es fruto de la salvación, no su precio. El Padre llama a su pueblo, el Hijo es el cumplimiento y modelo perfecto de obediencia, y el Espíritu capacita para andar conforme a la voluntad divina. La Iglesia debe rechazar tanto el legalismo como el libertinaje y vivir en la libertad responsable de quienes están en Cristo."
+  ),
 
-Study(
-  number: '74',
-  title: 'El diseño bíblico de la familia: matrimonio, paternidad, crianza y relaciones bajo el señorío de Dios',
-  subtitle: 'La familia es un ámbito de pacto, cuidado y formación que debe reflejar el amor, la justicia y la fidelidad de Dios.',
-  introduction:
-      'La Biblia presenta la familia como parte de la vida humana creada por Dios y como un espacio de responsabilidad, cuidado, formación y servicio. El matrimonio, la crianza, el respeto entre generaciones y la atención a los vulnerables deben comprenderse bajo el señorío de Cristo. La Escritura honra el pacto matrimonial y llama a los cónyuges a la fidelidad y al amor sacrificial; también exhorta a padres e hijos a tratarse con responsabilidad y respeto. La familia no es una institución que deba idolatrarse ni un espacio donde la autoridad justifique abuso. La Iglesia debe acompañar a hogares diversos, cuidar a quienes están solos y proteger a los vulnerables. Este estudio examina el diseño bíblico de la familia, sus responsabilidades y sus límites a la luz del evangelio.',
-  sections: [
-    StudySection(
-      title: '1. La familia dentro del propósito creador de Dios',
-      content:
-          'Génesis presenta al ser humano creado a imagen de Dios y describe la formación de relaciones familiares como parte de la vida humana. La familia es un ámbito donde se reciben y ejercen responsabilidades, se transmite la fe y se aprende a amar al prójimo. Sin embargo, no debe considerarse una fuente de salvación ni una institución perfecta por sí misma. La familia humana está afectada por el pecado y necesita la gracia de Dios. Su diseño debe evaluarse conforme a la Escritura y manifestar dignidad, fidelidad y cuidado mutuo.',
-      references: 'Génesis 1:26-28; Génesis 2:18-24; Salmos 127:1-5',
-    ),
-    StudySection(
-      title: '2. El matrimonio como pacto de fidelidad',
-      content:
-          'La Biblia presenta el matrimonio como una unión de pacto en la que un hombre y una mujer se comprometen en fidelidad. Génesis describe la unión de una sola carne, y Jesús reafirma que el matrimonio no debe tratarse con ligereza. La fidelidad matrimonial implica compromiso, honestidad, cuidado y perseverancia. No debe reducirse a un contrato utilitario ni a una ceremonia externa. La relación requiere responsabilidad continua y no puede utilizarse para justificar control, humillación o violencia. El pacto llama a ambos cónyuges a buscar el bien del otro.',
-      references: 'Génesis 2:24; Mateo 19:3-6; Malaquías 2:14-16',
-    ),
-    StudySection(
-      title: '3. La unidad de una sola carne',
-      content:
-          'La expresión «una sola carne» comunica una unión profunda que afecta la vida física, afectiva, espiritual y social de los cónyuges. No significa que pierdan su individualidad ni que uno deje de tener dignidad y responsabilidad personal. La unidad requiere lealtad, comunicación, cuidado y decisiones que consideren el bien común. El matrimonio debe proteger la confianza y rechazar la infidelidad. La enseñanza bíblica presenta esta unión como una realidad seria, por lo que no debe trivializarse ni utilizarse para imponer silencio ante situaciones de daño.',
-      references: 'Génesis 2:24; Mateo 19:4-6; 1 Corintios 7:3-5',
-    ),
-    StudySection(
-      title: '4. El amor sacrificial en el matrimonio',
-      content:
-          'Efesios exhorta a los esposos a amar a sus esposas como Cristo amó a la Iglesia y se entregó por ella. El modelo de Cristo es de entrega, servicio y búsqueda del bien del otro, no de dominio egoísta. El amor matrimonial no se limita a sentimientos cambiantes; se expresa en fidelidad, paciencia, cuidado y responsabilidad. La autoridad nunca debe utilizarse para justificar violencia o coerción. El llamado bíblico confronta el egoísmo y exige que los cónyuges se traten con dignidad, reconociendo que ambos son responsables delante del Señor.',
-      references: 'Efesios 5:21-33; Colosenses 3:19; 1 Pedro 3:7',
-    ),
-    StudySection(
-      title: '5. El respeto y la responsabilidad mutua',
-      content:
-          'La enseñanza apostólica sobre la vida familiar comienza con la reverencia a Cristo y llama a los creyentes a considerar a los demás. La sumisión cristiana no es licencia para que una persona abuse de otra ni para que se ignore la conciencia delante de Dios. Las relaciones deben caracterizarse por respeto, servicio y responsabilidad. Los esposos comparten la dignidad de ser creados por Dios y son coherederos de la gracia de la vida. El matrimonio debe ser un espacio de cuidado, no de intimidación o control.',
-      references: 'Efesios 5:21; 1 Pedro 3:1-7; Gálatas 3:28',
-    ),
-    StudySection(
-      title: '6. La crianza como responsabilidad de los padres',
-      content:
-          'La Escritura llama a los padres a enseñar diligentemente la Palabra y a formar a sus hijos en el conocimiento del Señor. Esta responsabilidad se ejerce mediante instrucción, ejemplo, conversación, oración y acompañamiento. No consiste en imponer una apariencia religiosa ni en exigir conductas sin explicar la verdad. Los padres deben reconocer que sus hijos tienen dignidad propia delante de Dios y que la formación requiere paciencia. La educación cristiana no se limita a un momento de culto familiar; debe reflejarse en decisiones y relaciones cotidianas.',
-      references: 'Deuteronomio 6:4-9; Salmos 78:1-8; Efesios 6:4',
-    ),
-    StudySection(
-      title: '7. La disciplina debe formar y no provocar daño',
-      content:
-          'La disciplina bíblica busca enseñar responsabilidad, corregir el error y formar sabiduría. Efesios advierte a los padres que no provoquen a ira a sus hijos, sino que los críen en disciplina e instrucción del Señor. Esta exhortación excluye el abuso, la humillación y el trato cruel. La corrección debe ser proporcionada, comprensible y orientada al bien del menor. La autoridad parental es una responsabilidad recibida de Dios y no un derecho ilimitado. La Iglesia debe proteger a los niños y nunca encubrir violencia bajo lenguaje religioso.',
-      references: 'Efesios 6:1-4; Colosenses 3:20-21; Hebreos 12:5-11',
-    ),
-    StudySection(
-      title: '8. Los hijos y el respeto hacia sus padres',
-      content:
-          'El mandamiento de honrar al padre y a la madre enseña que las relaciones entre generaciones deben estar marcadas por respeto y responsabilidad. Honrar no significa obedecer una orden que exige pecar ni aceptar abuso. Los hijos deben aprender a escuchar, agradecer y tratar con dignidad a sus padres, mientras los padres deben ejercer autoridad con justicia. En la vida adulta, honrar también puede incluir cuidar a los padres cuando envejecen o atraviesan necesidad. La responsabilidad familiar debe ejercerse con sabiduría y sin justificar el maltrato.',
-      references: 'Éxodo 20:12; Efesios 6:1-3; Marcos 7:9-13',
-    ),
-    StudySection(
-      title: '9. El cuidado de los vulnerables dentro de la familia',
-      content:
-          'La Biblia exige atención a quienes pueden quedar desprotegidos, incluidos niños, viudas, ancianos y personas enfermas. Pablo enseña que la familia debe asumir responsabilidades de cuidado y que la Iglesia debe atender a quienes realmente están desamparados. Esta enseñanza no debe utilizarse para cargar injustamente a una sola persona ni para ignorar situaciones de abuso o incapacidad. El cuidado debe organizarse con justicia, generosidad y apoyo comunitario. La fe verdadera se manifiesta en acciones concretas hacia quienes necesitan protección.',
-      references: '1 Timoteo 5:3-8; Santiago 1:27; Marcos 7:9-13',
-    ),
-    StudySection(
-      title: '10. La familia extensa y las responsabilidades entre generaciones',
-      content:
-          'Las relaciones familiares pueden incluir abuelos, nietos, hermanos y otros parientes que requieren apoyo y acompañamiento. La Escritura valora la transmisión de la fe entre generaciones y presenta ejemplos de cuidado familiar. Estas responsabilidades deben ejercerse con prudencia, sin convertir los vínculos de parentesco en mecanismos de manipulación. La solidaridad familiar es una expresión de amor al prójimo, pero también debe reconocer límites, recursos y necesidades reales. La Iglesia puede ayudar a las familias a organizar el cuidado y a sostener a quienes están en dificultad.',
-      references: 'Rut 1:16-17; 2 Timoteo 1:5; 2 Timoteo 3:14-15',
-    ),
-    StudySection(
-      title: '11. La soltería y la dignidad de quienes no se casan',
-      content:
-          'La Biblia no presenta el matrimonio como condición para tener una vida cristiana plena. Jesús vivió sin casarse y Pablo explica que la soltería puede ofrecer oportunidades particulares de servicio. La Iglesia debe honrar a quienes están solteros y no tratarlos como creyentes incompletos. La dignidad humana procede de ser creados por Dios y, para el creyente, de pertenecer a Cristo. La comunidad cristiana también está llamada a convertirse en familia espiritual, ofreciendo amistad, apoyo y cuidado sin imponer presiones indebidas.',
-      references: 'Mateo 19:10-12; 1 Corintios 7:7-9, 25-35; Marcos 3:31-35',
-    ),
-    StudySection(
-      title: '12. La familia espiritual de la Iglesia',
-      content:
-          'Jesús identifica como su familia a quienes hacen la voluntad de Dios, y el Nuevo Testamento llama hermanos y hermanas a los creyentes. La Iglesia debe ofrecer comunión y cuidado a quienes han perdido vínculos familiares, viven solos o atraviesan situaciones difíciles. La familia espiritual no reemplaza automáticamente toda responsabilidad doméstica, pero amplía la red de apoyo y servicio. La comunidad cristiana debe evitar el aislamiento, acompañar a los vulnerables y practicar hospitalidad. La pertenencia a Cristo crea responsabilidades que superan los lazos de sangre.',
-      references: 'Marcos 3:31-35; Romanos 12:9-13; Gálatas 6:10',
-    ),
-    StudySection(
-      title: '13. El perdón y la reconciliación en las relaciones familiares',
-      content:
-          'Las relaciones familiares también están afectadas por el pecado, los conflictos y las heridas. El evangelio llama a perdonar como Dios perdonó en Cristo y a buscar la reconciliación cuando sea posible. El perdón no significa negar el daño, eliminar límites prudentes ni impedir que se busque protección o justicia. La restauración requiere verdad, arrepentimiento y cambios responsables. Las familias cristianas deben aprender a hablar con honestidad, reconocer errores y procurar la paz sin encubrir la violencia ni obligar a una reconciliación superficial.',
-      references: 'Efesios 4:25-32; Colosenses 3:12-15; Mateo 18:15-17',
-    ),
-    StudySection(
-      title: '14. La familia como espacio de testimonio y servicio',
-      content:
-          'La vida familiar puede mostrar el carácter de Cristo mediante fidelidad, hospitalidad, justicia y amor. La enseñanza bíblica no llama a construir una imagen pública perfecta, sino a vivir con coherencia delante de Dios. Los hogares pueden servir al prójimo, recibir a otros, compartir recursos y transmitir la fe mediante palabras y ejemplo. La familia no debe convertirse en un refugio egoísta que ignore las necesidades de la comunidad. La misión cristiana incluye relaciones domésticas sanas y una disposición abierta al servicio.',
-      references: 'Josué 24:14-15; Mateo 5:14-16; 1 Pedro 4:8-10',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'El diseño bíblico de la familia se fundamenta en la creación y debe vivirse bajo el señorío de Cristo. El matrimonio llama a la fidelidad y al amor sacrificial; la crianza exige enseñanza y cuidado sin abuso; los hijos deben honrar a sus padres con discernimiento; y la comunidad debe proteger a quienes están vulnerables. La soltería no disminuye la dignidad y la Iglesia es una familia espiritual que acompaña. La gracia llama a practicar perdón, verdad y reconciliación responsable. La familia honra a Dios cuando refleja su amor, justicia y fidelidad.',
-      references: 'Efesios 5:21-33; Efesios 6:1-4; 1 Timoteo 5:3-8; Colosenses 3:12-21',
-    ),
-  ],
-  conclusion:
-      'La familia es un ámbito de pacto, cuidado y formación que debe vivirse bajo el señorío de Dios. La Escritura llama a la fidelidad matrimonial, al amor sacrificial, a la crianza responsable, al respeto entre generaciones y a la protección de los vulnerables. La autoridad nunca justifica abuso, y el perdón no exige ocultar el daño ni renunciar a la protección. La soltería conserva plena dignidad y la Iglesia está llamada a ser familia espiritual. Cuando las relaciones se ordenan conforme al evangelio, la familia se convierte en un espacio de servicio, testimonio y formación en el carácter de Cristo.',
-),
+  Study(
+    number: '83',
+    title: 'La inspiración de las Escrituras: origen divino, autores humanos y autoridad de la Palabra',
+    subtitle: 'La inspiración divina, la participación de los autores humanos y la autoridad de la Palabra para la fe y la vida cristiana.',
+    introduction: '''La Biblia ocupa un lugar fundamental en la fe cristiana porque por medio de ella Dios ha dado testimonio de su carácter, sus obras y su propósito redentor. La Iglesia no puede construir su doctrina sobre impresiones personales, costumbres cambiantes o razonamientos separados de la revelación divina.
 
-Study(
-  number: '75',
-  title: 'El estado intermedio: la condición del ser humano entre la muerte y la resurrección final',
-  subtitle: 'La esperanza cristiana descansa en estar con Cristo y aguardar la resurrección corporal y la consumación del reino.',
-  introduction:
-      'El estado intermedio se refiere a la condición de la persona entre la muerte física y la resurrección final. La Escritura enseña que la muerte es un enemigo vencido por Cristo, pero que la esperanza cristiana no termina en una existencia desencarnada: espera la resurrección del cuerpo y la renovación de todas las cosas. Los textos bíblicos utilizan distintas expresiones, como estar con Cristo, descansar y dormir, y deben interpretarse según su contexto y género. Este estudio distingue la condición intermedia de la consumación final, examina los pasajes principales y evita afirmar detalles que la revelación no explica plenamente. La doctrina tiene un propósito pastoral: consolar, fortalecer la esperanza y orientar a los creyentes a vivir fielmente mientras esperan el regreso de Jesucristo.',
-  sections: [
-    StudySection(
-      title: '1. La muerte y la esperanza cristiana',
-      content:
-          'La Biblia presenta la muerte como una realidad dolorosa que entró en la experiencia humana a causa del pecado. Sin embargo, el evangelio anuncia que Jesucristo venció la muerte mediante su resurrección y garantiza la esperanza de vida eterna. El estado intermedio no debe convertirse en el centro de la escatología, porque la esperanza culminante del creyente es la resurrección y la comunión plena con Dios. La doctrina permite hablar con sobriedad sobre la condición presente de quienes han muerto, manteniendo la mirada en la victoria final de Cristo.',
-      references: 'Romanos 5:12; 1 Corintios 15:20-26; Apocalipsis 21:1-4',
-    ),
-    StudySection(
-      title: '2. La persona humana y la muerte física',
-      content:
-          'La Escritura presenta al ser humano como una unidad creada por Dios, con dimensión corporal y vida personal. La muerte implica la separación de la vida corporal y no debe describirse como si el cuerpo careciera de valor. El cristianismo no enseña que la salvación consista en escapar para siempre de la creación material, sino que espera la redención completa de la persona. Por eso, el estado intermedio debe distinguirse de la condición resucitada, cuando Dios restaurará la vida humana conforme a su propósito.',
-      references: 'Génesis 2:7; Eclesiastés 12:7; 1 Corintios 15:42-49',
-    ),
-    StudySection(
-      title: '3. Estar con Cristo después de la muerte',
-      content:
-          'Pablo expresa su deseo de partir y estar con Cristo, lo cual considera mucho mejor que permanecer en la situación presente. En otro pasaje habla de ausentarse del cuerpo y estar presente con el Señor. Estas declaraciones han sido entendidas por la tradición cristiana como enseñanza de comunión consciente con Cristo después de la muerte. Deben leerse con cuidado, sin pretender resolver todos los detalles de la condición intermedia. Su énfasis principal es la seguridad de que la muerte no separa al creyente del Salvador.',
-      references: 'Filipenses 1:21-23; 2 Corintios 5:6-8',
-    ),
-    StudySection(
-      title: '4. La promesa de Jesús al malhechor arrepentido',
-      content:
-          'En la crucifixión, Jesús promete al malhechor arrepentido que estará con Él en el paraíso. El pasaje destaca la autoridad y misericordia de Cristo incluso en el momento de su pasión. La promesa ha sido considerada un testimonio importante acerca de la comunión con el Señor después de la muerte. No obstante, el texto no desarrolla por sí solo todos los aspectos de la escatología intermedia. Su centro es la seguridad de estar con Jesús, y debe interpretarse junto con las enseñanzas bíblicas sobre la resurrección final.',
-      references: 'Lucas 23:39-43; Juan 14:1-3; 2 Corintios 12:2-4',
-    ),
-    StudySection(
-      title: '5. El lenguaje bíblico del descanso y del sueño',
-      content:
-          'La Biblia utiliza la imagen del sueño para hablar de la muerte, especialmente al describir la condición corporal de quienes han fallecido y la expectativa de ser despertados en la resurrección. Jesús habla de Lázaro como alguien que duerme y luego explica que ha muerto. Pablo también utiliza el lenguaje del sueño para enseñar sobre la venida de Cristo. La metáfora no debe interpretarse automáticamente como inexistencia de la persona ni separarse de los pasajes que hablan de estar con el Señor. El contexto determina el énfasis de cada expresión.',
-      references: 'Juan 11:11-14; 1 Tesalonicenses 4:13-18; 1 Corintios 15:18-20',
-    ),
-    StudySection(
-      title: '6. El estado intermedio no es la resurrección final',
-      content:
-          'La condición entre la muerte y la resurrección no debe confundirse con el estado eterno. El Nuevo Testamento enseña que los muertos serán levantados y que la vida futura incluirá una existencia corporal transformada. La esperanza cristiana no se limita a que el alma continúe existiendo; espera que Dios venza plenamente la muerte y restaure su creación. Esta distinción evita presentar el estado intermedio como el destino definitivo o reducir la resurrección a una metáfora de continuidad espiritual.',
-      references: 'Juan 5:28-29; 1 Corintios 15:35-54; Filipenses 3:20-21',
-    ),
-    StudySection(
-      title: '7. La parábola del rico y Lázaro',
-      content:
-          'Lucas 16 presenta una parábola en la que Jesús contrasta la condición de un hombre rico y la de Lázaro después de la muerte. El relato enseña la seriedad de la responsabilidad moral, la inversión de las expectativas y la suficiencia del testimonio de las Escrituras. Debido a su género parabólico, no debe utilizarse como una descripción técnica de cada detalle del estado intermedio. Su propósito principal es llamar al arrepentimiento y advertir contra la indiferencia hacia el necesitado. La interpretación debe respetar el argumento de Jesús y evitar construir una geografía detallada del más allá a partir de imágenes narrativas.',
-      references: 'Lucas 16:19-31; Lucas 12:13-21; Santiago 2:14-17',
-    ),
-    StudySection(
-      title: '8. Las imágenes apocalípticas de los mártires',
-      content:
-          'Apocalipsis muestra bajo el altar las almas de quienes fueron muertos por causa de la Palabra y que claman por justicia. El pasaje utiliza lenguaje visionario y simbólico para comunicar que Dios conoce el sufrimiento de sus testigos y no ha olvidado su fidelidad. La imagen afirma la realidad de la justicia divina y la espera de su vindicación. No debe tratarse como una fotografía literal de la condición intermedia, porque el género apocalíptico comunica verdades mediante símbolos. Su mensaje pastoral es que la fidelidad no es olvidada por Dios.',
-      references: 'Apocalipsis 6:9-11; Apocalipsis 7:9-17; Apocalipsis 20:4',
-    ),
-    StudySection(
-      title: '9. La muerte no concede una nueva oportunidad de salvación',
-      content:
-          'La Escritura llama a responder a Dios durante la vida y presenta la muerte como el límite de la existencia terrenal, seguido por el juicio. Por eso, no debe enseñarse que la persona puede posponer deliberadamente el arrepentimiento esperando una oportunidad posterior. La salvación se anuncia ahora mediante el evangelio y debe recibirse por fe en Jesucristo. Esta enseñanza no autoriza a especular sobre cada caso individual ni a emitir juicios humanos sobre quienes han muerto; llama a proclamar el evangelio con seriedad y compasión.',
-      references: 'Hebreos 9:27-28; Lucas 16:26; 2 Corintios 6:1-2',
-    ),
-    StudySection(
-      title: '10. La seguridad del creyente descansa en Cristo',
-      content:
-          'La esperanza del estado intermedio no depende de la fortaleza emocional del creyente ni de su capacidad para comprender todos los detalles de la muerte. Descansa en la fidelidad de Jesucristo, quien prometió no abandonar a los suyos. Pablo afirma que ni la muerte ni la vida pueden separar a los creyentes del amor de Dios en Cristo. Esta seguridad no elimina el duelo, pero permite atravesarlo con esperanza. La Iglesia debe consolar desde las promesas bíblicas y evitar explicaciones especulativas que añadan cargas a quienes sufren.',
-      references: 'Romanos 8:31-39; Juan 10:27-30; Juan 14:1-3',
-    ),
-    StudySection(
-      title: '11. La comunión con Cristo y la ausencia de condenación',
-      content:
-          'Para quienes están unidos a Cristo, la muerte no significa quedar bajo condenación. Pablo afirma que ninguna condenación hay para los que están en Cristo Jesús y que la justificación procede de la gracia. La esperanza de estar con el Señor se fundamenta en la obra redentora del Hijo, no en méritos acumulados después de la muerte. Esto no elimina la enseñanza bíblica sobre el juicio, sino que distingue la seguridad de quienes pertenecen a Cristo de la responsabilidad universal ante Dios.',
-      references: 'Romanos 8:1; Romanos 5:1-2; 2 Corintios 5:8-10',
-    ),
-    StudySection(
-      title: '12. La resurrección corporal es la esperanza definitiva',
-      content:
-          'Pablo dedica 1 Corintios 15 a defender la resurrección de los muertos y enseña que el cuerpo resucitado será transformado. La esperanza cristiana no consiste en una existencia eterna como alma separada del cuerpo, sino en la redención completa que Dios realizará. Cristo es las primicias de quienes han muerto, y su resurrección garantiza la de los que le pertenecen. Esta doctrina honra la creación corporal y afirma que la salvación alcanza a la persona entera.',
-      references: '1 Corintios 15:20-28, 35-54; Romanos 8:22-23',
-    ),
-    StudySection(
-      title: '13. El juicio final y la consumación',
-      content:
-          'La Biblia enseña que Dios juzgará a la humanidad con justicia y que la historia llegará a su consumación bajo el señorío de Cristo. El estado intermedio no sustituye ese juicio final ni anticipa todos los aspectos del destino eterno. La resurrección y el juicio muestran que Dios toma en serio las acciones humanas y que su justicia prevalecerá. Para los creyentes, la esperanza incluye la vindicación y la vida eterna; para todos, el juicio confirma que el mal no tendrá la última palabra.',
-      references: 'Juan 5:28-29; Hechos 17:30-31; Apocalipsis 20:11-15',
-    ),
-    StudySection(
-      title: '14. El consuelo cristiano ante el duelo',
-      content:
-          'La doctrina bíblica no exige negar el dolor por la muerte de un ser querido. Jesús lloró ante la tumba de Lázaro, y Pablo enseña que los creyentes no se entristecen como quienes carecen de esperanza. La esperanza cristiana permite lamentar la separación y, al mismo tiempo, confiar en la resurrección. La Iglesia debe acompañar con presencia, escucha y cuidado, sin imponer explicaciones rápidas ni convertir el duelo en una prueba de poca fe. El consuelo verdadero se apoya en Cristo y en sus promesas.',
-      references: 'Juan 11:32-36; 1 Tesalonicenses 4:13-18; Romanos 12:15',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'El estado intermedio se refiere a la condición entre la muerte y la resurrección final. La Escritura ofrece razones para afirmar que quienes pertenecen a Cristo están con Él, aunque no revela todos los detalles de esa condición. La esperanza definitiva es la resurrección corporal, el juicio justo y la nueva creación. Esta doctrina llama a vivir preparados, anunciar el evangelio y consolar a quienes sufren pérdidas. La confianza cristiana no descansa en especulaciones sobre el más allá, sino en Jesucristo, que murió, resucitó y volverá.',
-      references: 'Filipenses 1:21-23; 1 Corintios 15:20-28; Apocalipsis 21:1-5',
-    ),
-  ],
-  conclusion:
-      'El estado intermedio describe la condición entre la muerte y la resurrección final. Los textos bíblicos señalan que el creyente está con Cristo, aunque no explican exhaustivamente todos los detalles de esa condición. El lenguaje del sueño, las imágenes parabólicas y las visiones apocalípticas deben interpretarse según su género y contexto. La esperanza definitiva no es una existencia desencarnada, sino la resurrección corporal, el juicio justo y la nueva creación. Esta doctrina consuela en el duelo, llama a responder hoy al evangelio y dirige la confianza hacia Jesucristo, vencedor de la muerte.',
-),
+La doctrina de la inspiración afirma que las Escrituras proceden de Dios y que el Espíritu Santo obró mediante autores humanos para comunicar su mensaje. Esta afirmación no elimina la historia, la personalidad, el idioma ni el estilo de los escritores. Tampoco significa que toda interpretación humana sea infalible. Es necesario distinguir entre el texto inspirado y nuestras explicaciones, traducciones y aplicaciones.
 
-Study(
-  number: '76',
-  title: 'La Cena del Señor: institución, significado del nuevo pacto, comunión y esperanza del regreso de Cristo',
-  subtitle: 'La Iglesia participa de la mesa instituida por Jesús para recordar su sacrificio, proclamar su muerte y esperar su venida.',
-  introduction:
-      'La Cena del Señor fue instituida por Jesucristo la noche en que fue entregado. El pan y la copa recuerdan su cuerpo entregado y su sangre del nuevo pacto, y la participación congregacional proclama su muerte hasta que Él venga. La Cena no es una ceremonia vacía ni un acto destinado a obtener mérito humano; es una ordenanza de Cristo que expresa memoria, fe, comunión, gratitud y esperanza. Pablo corrige los abusos que habían convertido la reunión en una ocasión de egoísmo y desprecio hacia los necesitados. Este estudio examina el contexto pascual, las palabras de institución, el significado del pan y la copa, la unidad de la Iglesia, el autoexamen y la esperanza del regreso de Jesucristo.',
-  sections: [
-    StudySection(
-      title: '1. La Cena del Señor fue instituida por Jesucristo',
-      content:
-          'Los Evangelios relatan que Jesús tomó el pan y la copa durante la última cena con sus discípulos y les dio instrucciones para continuar esa práctica en memoria de Él. Pablo transmite la misma tradición recibida acerca de la institución. La Cena no surge de una iniciativa posterior de la Iglesia, sino del mandato del Señor. Por eso, su significado debe determinarse por las palabras de Cristo y por la enseñanza apostólica, no por preferencias ceremoniales o costumbres que desplacen el evangelio.',
-      references: 'Mateo 26:26-29; Marcos 14:22-25; Lucas 22:14-20; 1 Corintios 11:23-26',
-    ),
-    StudySection(
-      title: '2. El contexto de la Pascua',
-      content:
-          'La última cena de Jesús se desarrolla en el contexto de la Pascua judía y de la memoria de la liberación de Israel de Egipto. La Pascua recordaba la intervención de Dios para rescatar a su pueblo y establecer su identidad de pacto. Jesús toma ese marco y dirige la atención hacia su propia entrega, mediante la cual realizará la redención anunciada. La Cena del Señor no borra la historia de Israel, sino que muestra el cumplimiento de la obra salvadora en Jesucristo y el establecimiento del nuevo pacto.',
-      references: 'Éxodo 12:1-14; Lucas 22:7-20; 1 Corintios 5:7-8',
-    ),
-    StudySection(
-      title: '3. El pan y el cuerpo entregado de Cristo',
-      content:
-          'Jesús toma el pan, da gracias, lo parte y lo identifica con su cuerpo entregado por los discípulos. La acción señala la realidad de su muerte y la entrega voluntaria del Hijo. El pan no debe separarse del significado que Jesús le atribuye ni convertirse en un objeto de superstición. Las tradiciones cristianas han explicado de distintas maneras la presencia de Cristo en la Cena, pero el texto exige que la comunidad recuerde la entrega del Salvador y participe con fe y reverencia. El centro es Cristo y su obra redentora.',
-      references: 'Lucas 22:19; 1 Corintios 10:16-17; 1 Corintios 11:23-24',
-    ),
-    StudySection(
-      title: '4. La copa y la sangre del nuevo pacto',
-      content:
-          'Jesús identifica la copa con el nuevo pacto en su sangre. La expresión relaciona su muerte con la promesa profética de un pacto en el que Dios perdonaría el pecado y escribiría su ley en el corazón de su pueblo. La sangre señala la entrega sacrificial de Cristo y el fundamento de la reconciliación. La copa no es un símbolo de una alianza humana, sino una proclamación de la obra que el Hijo realiza conforme al propósito del Padre. Participar de ella recuerda que el perdón procede de la gracia divina.',
-      references: 'Lucas 22:20; Jeremías 31:31-34; Hebreos 9:11-15; 1 Corintios 11:25',
-    ),
-    StudySection(
-      title: '5. La Cena como memoria de Cristo',
-      content:
-          'Jesús ordena hacer esto en memoria de Él. La memoria bíblica no es un recuerdo distraído ni una evocación sentimental; implica traer a la conciencia la obra de Cristo y responder con fe, gratitud y obediencia. La Iglesia recuerda su muerte porque de ella depende su salvación. La Cena mantiene el evangelio en el centro de la reunión y corrige toda tendencia a convertir la vida cristiana en una búsqueda de méritos propios. Recordar a Cristo significa reconocer que la comunidad existe por su entrega.',
-      references: 'Lucas 22:19; 1 Corintios 11:24-25; Gálatas 6:14',
-    ),
-    StudySection(
-      title: '6. La Cena proclama la muerte del Señor',
-      content:
-          'Pablo afirma que cada vez que la Iglesia come el pan y bebe la copa anuncia la muerte del Señor hasta que Él venga. La Cena es una proclamación visible del evangelio: Cristo murió por los pecadores y su sacrificio es el fundamento de la nueva alianza. La práctica no reemplaza la predicación verbal, sino que la acompaña mediante una señal instituida por Jesús. La comunidad no anuncia su propia virtud ni su éxito, sino la muerte redentora del Salvador y la esperanza de su regreso.',
-      references: '1 Corintios 11:26; 1 Corintios 15:1-4; Gálatas 2:20',
-    ),
-    StudySection(
-      title: '7. La comunión con Cristo',
-      content:
-          'Pablo llama a la copa y al pan participación o comunión en la sangre y el cuerpo de Cristo. La Cena expresa una relación real de fe con el Salvador y no debe reducirse a un acto individual sin dimensión espiritual. La forma precisa en que distintas tradiciones describen la presencia de Cristo ha sido objeto de debate, pero el texto destaca que la participación debe dirigirse al Señor y realizarse con fe. La comunión no es un mecanismo que pueda controlarse; depende de la gracia de Dios y de la obra de Cristo.',
-      references: '1 Corintios 10:16-17; Juan 6:35-40; 1 Corintios 11:27-29',
-    ),
-    StudySection(
-      title: '8. La Cena expresa la unidad del cuerpo de Cristo',
-      content:
-          'Pablo explica que, aunque los creyentes son muchos, participan de un solo pan y forman un solo cuerpo. La Cena no puede separarse de la manera en que la comunidad trata a sus miembros. Quienes participan de la misma mesa no deben despreciarse, crear divisiones ni excluir injustamente a los necesitados. La unidad no significa uniformidad en cada asunto secundario, pero sí una pertenencia común a Cristo. La mesa del Señor confronta el orgullo y llama a la reconciliación, la generosidad y el cuidado mutuo.',
-      references: '1 Corintios 10:17; 1 Corintios 11:17-22; Efesios 4:1-6',
-    ),
-    StudySection(
-      title: '9. El autoexamen y la participación digna',
-      content:
-          'Pablo exhorta a examinarse antes de participar. La advertencia no significa que solo puedan acercarse personas que nunca han pecado, pues entonces nadie podría participar. Llama a reconocer el significado de la Cena, abandonar la actitud egoísta y acercarse con arrepentimiento y fe. El autoexamen incluye considerar la relación con Cristo y el trato hacia los hermanos. La gracia no elimina la reverencia ni la responsabilidad; permite acercarse con humildad, confiando en la obra suficiente del Salvador.',
-      references: '1 Corintios 11:27-32; Salmos 139:23-24; 1 Juan 1:8-9',
-    ),
-    StudySection(
-      title: '10. La corrección de los abusos en Corinto',
-      content:
-          'En Corinto, algunos convertían la reunión en una ocasión de egoísmo: unos comían abundantemente mientras otros quedaban humillados. Pablo denuncia esa conducta porque desprecia a la Iglesia y contradice el significado de la mesa. La Cena no debe utilizarse para exhibir recursos, prestigio o superioridad. La comunidad debe organizarse de manera que todos sean tratados con dignidad y que la participación refleje el amor de Cristo. El apóstol corrige el abuso sin abandonar la ordenanza; llama a restaurar su sentido.',
-      references: '1 Corintios 11:17-22, 33-34; Santiago 2:1-9',
-    ),
-    StudySection(
-      title: '11. La Cena y el perdón en el nuevo pacto',
-      content:
-          'La copa recuerda que el perdón se fundamenta en la sangre de Cristo. El creyente no participa porque haya alcanzado una perfección moral propia, sino porque depende de la gracia del Salvador. Esto no convierte la Cena en una autorización para persistir deliberadamente en el pecado. La memoria de la cruz llama al arrepentimiento y a una vida coherente con el nuevo pacto. La comunidad recibe perdón y, por tanto, debe practicar el perdón, la verdad y la reconciliación con responsabilidad.',
-      references: 'Mateo 26:28; Efesios 1:7; Hebreos 10:19-22; Colosenses 3:12-13',
-    ),
-    StudySection(
-      title: '12. La Cena dentro de la adoración congregacional',
-      content:
-          'La Cena forma parte de la vida reunida de la Iglesia y debe celebrarse con reverencia, enseñanza y cuidado pastoral. No es un acto privado que cada persona redefine a su gusto ni una ceremonia que deba convertirse en espectáculo. La congregación participa como cuerpo, recordando la obra de Cristo y proclamando el evangelio. La organización práctica puede variar entre comunidades, pero debe respetar la institución del Señor, la claridad de su significado y el trato digno a todos los participantes.',
-      references: 'Hechos 2:42; Hechos 20:7; 1 Corintios 11:23-26',
-    ),
-    StudySection(
-      title: '13. La Cena y la esperanza del regreso de Cristo',
-      content:
-          'Pablo enseña que la Iglesia proclama la muerte del Señor hasta que Él venga. La Cena mira hacia atrás, recordando la cruz, y hacia adelante, esperando el regreso de Jesucristo. No es una ceremonia encerrada en el pasado. Cada celebración recuerda que la obra redentora será llevada a su consumación y que el pueblo de Dios participará del banquete del reino. Esta esperanza anima a perseverar, vivir en santidad y mantener la mirada en el Salvador que prometió volver.',
-      references: '1 Corintios 11:26; Mateo 26:29; Apocalipsis 19:6-9',
-    ),
-    StudySection(
-      title: '14. Errores que deben evitarse al enseñar la Cena',
-      content:
-          'La Iglesia debe evitar tratar la Cena como un rito mágico, como un simple recuerdo sin significado espiritual o como una ocasión para dividir a los creyentes por prestigio y poder. También debe evitar convertir la participación en un mérito que compre la salvación. Las diferencias históricas sobre la presencia de Cristo deben abordarse con precisión y respeto, sin ocultar el sentido claro del texto: Jesús instituyó la mesa, su muerte es proclamada y la comunidad participa con fe y reverencia. Toda práctica debe someterse a la Escritura.',
-      references: '1 Corintios 10:16-17; 1 Corintios 11:23-34; Gálatas 1:8-9',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'La Cena del Señor recuerda la entrega de Cristo, proclama su muerte, expresa comunión con Él y manifiesta la unidad de su Iglesia. El pan y la copa remiten al cuerpo entregado y a la sangre del nuevo pacto. La participación requiere fe, reverencia, autoexamen y consideración por los demás. La mesa no compra la salvación ni debe convertirse en un rito vacío. La Iglesia celebra con gratitud y esperanza, esperando el regreso del Señor y procurando vivir conforme al evangelio que proclama.',
-      references: 'Lucas 22:14-20; 1 Corintios 10:16-17; 1 Corintios 11:23-34',
-    ),
-  ],
-  conclusion:
-      'La Cena del Señor fue instituida por Jesucristo como señal de memoria, comunión y proclamación. El pan y la copa recuerdan su cuerpo entregado y su sangre del nuevo pacto. La Iglesia participa con fe y reverencia, examina su conducta, cuida la unidad del cuerpo y anuncia la muerte del Señor hasta que Él venga. La ordenanza no compra la salvación ni debe reducirse a un rito vacío; dirige la mirada hacia la gracia de Cristo y la esperanza de su regreso. La mesa llama a gratitud, reconciliación y fidelidad al evangelio.',
-),
+Este estudio examina la inspiración, la autoridad, la transmisión, la interpretación y el uso de las Escrituras. También considera la obra del Padre, del Hijo y del Espíritu Santo en la revelación, manteniendo la confesión de un solo Dios en tres personas.''',
+    sections: [
+      StudySection(title: '1. Origen divino', content: 'La Escritura afirma que su mensaje procede de Dios. Su autoridad no descansa solo en la antigüedad o prestigio de sus escritores, sino en Aquel que se da a conocer por medio de ella.', references: '2 Timoteo 3:16; 2 Pedro 1:20-21.'),
+      StudySection(title: '2. Significado de inspiración', content: 'Inspiración expresa que Dios es la fuente de la Escritura. No equivale a creatividad humana extraordinaria ni a entusiasmo religioso subjetivo, sino a la acción divina en la comunicación escrita de su mensaje.', references: '2 Timoteo 3:16; 2 Samuel 23:2.'),
+      StudySection(title: '3. Autores humanos', content: 'Los libros bíblicos fueron escritos por personas reales, en idiomas y circunstancias diferentes. Dios obró por medio de ellas sin borrar su personalidad, formación ni contexto histórico.', references: 'Lucas 1:1-4; Jeremías 1:1-9.'),
+      StudySection(title: '4. El Espíritu Santo y la inspiración', content: 'Pedro enseña que los hombres hablaron de parte de Dios impulsados por el Espíritu Santo. El Espíritu es presentado como persona divina que enseña y guía; su obra forma parte de la acción del único Dios trino.', references: '2 Pedro 1:20-21; Juan 14:26; 1 Corintios 2:10-13.'),
+      StudySection(title: '5. Estilo de los escritores', content: 'Los autores conservaron diferencias de vocabulario, estructura y estilo. La inspiración no exige que todos escriban igual ni que sean instrumentos mecánicos; Dios utilizó sus capacidades para comunicar su verdad.', references: 'Lucas 1:1-4; Romanos 16:22.'),
+      StudySection(title: '6. Contexto histórico', content: 'Los libros bíblicos están vinculados con acontecimientos, pueblos y lugares concretos. Conocer ese contexto ayuda a comprender el mensaje y evita separar la Escritura de la historia en que fue comunicada.', references: 'Lucas 2:1-2; Hechos 11:28.'),
+      StudySection(title: '7. Géneros literarios', content: 'La Biblia contiene narración, poesía, proverbios, profecía, evangelios, cartas y literatura apocalíptica. Cada género comunica de manera particular y debe interpretarse conforme a sus características.', references: 'Salmos 19:1-6; Proverbios 1:1-7; Apocalipsis 1:1-3.'),
+      StudySection(title: '8. Veracidad de Dios', content: 'Dios es veraz y su Palabra merece confianza. La veracidad debe entenderse según lo que cada pasaje realmente afirma, su intención y su género, sin atribuirle afirmaciones que no pretende realizar.', references: 'Números 23:19; Juan 17:17; Tito 1:2.'),
+      StudySection(title: '9. Autoridad de la Escritura', content: 'La Escritura posee autoridad porque comunica la Palabra de Dios. Ninguna preferencia, tradición o autoridad humana puede colocarse por encima de lo revelado; la enseñanza de la Iglesia debe examinarse a su luz.', references: 'Mateo 4:4,7,10; Marcos 7:6-13.'),
+      StudySection(title: '10. Suficiencia', content: 'La Biblia proporciona lo necesario para conocer el mensaje de salvación y vivir fielmente. Su suficiencia no significa que contenga todos los datos de cada disciplina, sino que cumple el propósito revelador y formativo que Dios le asignó.', references: '2 Timoteo 3:15-17; Salmos 19:7-11.'),
+      StudySection(title: '11. Claridad', content: 'El mensaje central de la salvación se comunica de manera comprensible. Esto no significa que todo pasaje sea sencillo: los textos difíciles requieren estudio, comparación y humildad.', references: 'Salmos 119:105,130; 2 Pedro 3:15-16.'),
+      StudySection(title: '12. Contexto de interpretación', content: 'Un versículo no debe separarse del párrafo, del libro ni del conjunto bíblico. El contexto permite reconocer quién habla, a quién, en qué situación y con qué propósito.', references: 'Nehemías 8:8; Lucas 24:27; Hechos 8:30-35.'),
+      StudySection(title: '13. Estudio diligente', content: 'Creer en la inspiración no autoriza una lectura superficial. El creyente debe estudiar, comparar pasajes y manejar correctamente la palabra de verdad; la diligencia honra el mensaje recibido.', references: '2 Timoteo 2:15; Hechos 17:11.'),
+      StudySection(title: '14. Iluminación del Espíritu', content: 'La iluminación es la ayuda del Espíritu Santo para comprender y recibir la verdad revelada. Debe distinguirse de la inspiración: una se relaciona con el lector y la otra con la comunicación original de la Escritura.', references: '1 Corintios 2:12-14; Efesios 1:17-18.'),
+      StudySection(title: '15. Revelación e inspiración', content: 'Revelación es el acto por el que Dios da a conocer una verdad; inspiración es su dirección para que el mensaje quede comunicado en la Escritura. Son conceptos relacionados, pero distintos.', references: 'Hebreos 1:1-2; Daniel 2:19-22; 2 Timoteo 3:16.'),
+      StudySection(title: '16. Inspiración e iluminación', content: 'No toda impresión o comprensión espiritual constituye nueva Escritura. El Espíritu ayuda a entender la Palabra, pero las opiniones personales no reciben la autoridad de los escritos inspirados.', references: '1 Corintios 2:12-13; 1 Juan 4:1.'),
+      StudySection(title: '17. Formación del canon', content: 'El canon es el conjunto de libros reconocidos como Escritura. La Iglesia recibió y reconoció los escritos proféticos y apostólicos; no les concedió inspiración por decisión humana, sino que reconoció su autoridad.', references: 'Lucas 24:44; 1 Timoteo 5:18; 2 Pedro 3:15-16.'),
+      StudySection(title: '18. Autoridad apostólica', content: 'Jesús preparó a sus apóstoles para dar testimonio de Él. Los escritos apostólicos tienen un lugar fundamental en el testimonio del nuevo pacto por su vínculo con la enseñanza y comisión de Cristo.', references: 'Juan 14:26; 15:26-27; Efesios 2:19-20.'),
+      StudySection(title: '19. Antiguo y Nuevo Testamento', content: 'El Nuevo Testamento no presenta al Antiguo como una revelación inútil. Cristo cumple las promesas y muestra su sentido dentro del propósito divino; ambos testamentos se interpretan en continuidad.', references: 'Mateo 5:17-18; Lucas 24:44-47.'),
+      StudySection(title: '20. Jesús y las Escrituras', content: 'Jesús apeló a las Escrituras, respondió a la tentación mediante ellas y corrigió interpretaciones que deformaban su sentido. Su ejemplo enseña a recibir la Palabra con obediencia y no como instrumento de intereses personales.', references: 'Mateo 4:1-11; Juan 10:35.'),
+      StudySection(title: '21. El Verbo y el texto escrito', content: 'Jesucristo es el Verbo eterno que revela a Dios; la Biblia es el testimonio escrito inspirado que comunica el propósito divino y conduce a Cristo. No debe confundirse al Hijo personal con los documentos que dan testimonio de Él.', references: 'Juan 1:1-18; Lucas 24:27; Juan 5:39.'),
+      StudySection(title: '22. La Trinidad y la comunicación bíblica', content: 'El Padre lleva adelante su propósito revelador, el Hijo es la revelación culminante y el Espíritu actuó en los autores y ayuda a comprender. Estas acciones pertenecen al único Dios y no confunden a las personas divinas.', references: 'Hebreos 1:1-2; Juan 1:18; 2 Pedro 1:21.'),
+      StudySection(title: '23. Profecía bíblica', content: 'Los profetas comunicaron mensajes divinos para situaciones concretas y, en ocasiones, anunciaron acontecimientos futuros. La profecía llama a la fidelidad y no debe convertirse en adivinación o especulación.', references: 'Deuteronomio 18:18-22; Jeremías 1:4-10.'),
+      StudySection(title: '24. Investigación y testimonios', content: 'Algunos escritores registraron testimonios, documentos y recuerdos transmitidos por testigos. La investigación responsable no contradice la inspiración; muestra que Dios comunicó su verdad mediante trabajo cuidadoso.', references: 'Lucas 1:1-4; Juan 21:24; 1 Juan 1:1-3.'),
+      StudySection(title: '25. Manuscritos y transmisión', content: 'Los textos fueron copiados y transmitidos a través de generaciones. Las variantes manuscritas requieren comparación rigurosa; no justifican concluir que el mensaje central dependa de una lectura incierta.', references: 'Jeremías 36:1-4,27-32; Colosenses 4:16.'),
+      StudySection(title: '26. Traducciones bíblicas', content: 'La traducción permite que distintos pueblos lean las Escrituras. Toda traducción implica decisiones lingüísticas, por lo que conviene comparar versiones y consultar el contexto para comunicar fielmente el sentido original.', references: 'Nehemías 8:8; Hechos 2:6-11.'),
+      StudySection(title: '27. Uso de Reina-Valera 1960', content: 'La RVR1960 es una versión ampliamente utilizada en español y puede servir como texto principal de estudio. Como toda traducción, debe leerse atendiendo a su lenguaje y compararse cuando una expresión resulte difícil.', references: 'Hechos 17:11; 2 Timoteo 2:15.'),
+      StudySection(title: '28. Dificultades aparentes', content: 'Algunos pasajes presentan detalles complementarios o dificultades interpretativas. La respuesta responsable no es ocultarlas ni declarar contradicción sin investigar: se comparan relatos, géneros, contextos y propósitos.', references: 'Proverbios 18:13; Lucas 1:1-4; 2 Pedro 3:16.'),
+      StudySection(title: '29. Unidad del mensaje', content: 'La Biblia fue escrita por diversos autores y en distintos periodos, pero desarrolla el propósito coherente de Dios. Unidad no significa uniformidad literaria; las voces particulares se integran en la historia redentora.', references: 'Lucas 24:27,44; Efesios 1:9-10.'),
+      StudySection(title: '30. Norma para evaluar doctrinas', content: 'Toda enseñanza debe examinarse, no aceptarse solo por autoridad, carisma o popularidad. La Iglesia está llamada a probar los mensajes y retener lo bueno conforme al testimonio bíblico.', references: 'Hechos 17:11; 1 Tesalonicenses 5:20-21.'),
+      StudySection(title: '31. Tradición y Escritura', content: 'La historia de la Iglesia aporta información valiosa, pero debe evaluarse a la luz de la Palabra. Jesús denunció tradiciones humanas que anulaban el mandamiento divino; la tradición sirve a la verdad, no la sustituye.', references: 'Marcos 7:6-13; Colosenses 2:8.'),
+      StudySection(title: '32. La Escritura en la predicación', content: 'La predicación debe exponer el mensaje bíblico y no usar versículos como adornos de ideas personales. Quien predica anuncia una verdad que no le pertenece y debe comunicarla con fidelidad.', references: '2 Timoteo 4:1-2; Tito 2:1.'),
+      StudySection(title: '33. Enseñanza en la Iglesia', content: 'La comunidad debe formar a sus miembros mediante enseñanza constante. La instrucción incluye explicación, corrección y preparación para toda buena obra; busca madurez en Cristo, no mera acumulación de datos.', references: 'Colosenses 3:16; Efesios 4:11-14.'),
+      StudySection(title: '34. Formación en el hogar', content: 'La Palabra debe ocupar un lugar en la formación familiar. Enseñar a niños y jóvenes requiere constancia, ejemplo y explicaciones adecuadas; la fe se comunica con instrucción y amor responsable.', references: 'Deuteronomio 6:6-9; Efesios 6:4.'),
+      StudySection(title: '35. Transformación del carácter', content: 'La Palabra confronta pensamientos, intenciones y conductas. Su propósito no es alimentar orgullo intelectual, sino conducir a una vida que agrade a Dios y se exprese en obediencia y misericordia.', references: 'Hebreos 4:12; Santiago 1:22-25.'),
+      StudySection(title: '36. Discernimiento espiritual', content: 'El discernimiento requiere conocer la verdad y examinar lo que se presenta como mensaje espiritual. No toda impresión o sueño atribuido a Dios posee autoridad divina; el Espíritu no contradice la Palabra inspirada.', references: '1 Juan 4:1-3; 1 Tesalonicenses 5:19-22.'),
+      StudySection(title: '37. Falsos maestros', content: 'La Biblia advierte que algunos distorsionan la verdad para obtener seguidores o beneficios. La respuesta combina conocimiento doctrinal, vigilancia, carácter íntegro y corrección apostólica.', references: 'Mateo 7:15-20; Hechos 20:28-30.'),
+      StudySection(title: '38. Libertad cristiana', content: 'La Palabra orienta la conciencia y distingue mandamientos divinos de reglas humanas. No debe utilizarse para imponer cargas que Dios no ordenó ni para justificar irresponsabilidad; la libertad permanece sometida al amor.', references: 'Gálatas 5:1,13-14; Colosenses 2:16-23.'),
+      StudySection(title: '39. Justicia y Palabra', content: 'La autoridad bíblica se expresa en el llamado a practicar justicia y defender al vulnerable. No se deben utilizar textos religiosos para encubrir abuso, corrupción o favoritismo; la interpretación fiel respeta el carácter justo de Dios.', references: 'Miqueas 6:8; Isaías 1:16-17; Santiago 2:1-9.'),
+      StudySection(title: '40. Consuelo en la aflicción', content: 'Las promesas bíblicas sostienen a quienes atraviesan pruebas. El consuelo no niega el dolor ni promete que todo problema desaparecerá inmediatamente; recuerda la fidelidad de Dios y orienta a perseverar.', references: 'Salmos 119:50; Romanos 15:4; 2 Corintios 1:3-4.'),
+      StudySection(title: '41. Esperanza cristiana', content: 'La Biblia anuncia el propósito redentor de Dios y la esperanza en Jesucristo. Esta esperanza descansa en promesas reveladas, no en interpretaciones sensacionalistas, y llama a vivir con sobriedad y fidelidad.', references: 'Tito 2:11-13; 1 Pedro 1:3-5.'),
+      StudySection(title: '42. Fe y obediencia', content: 'Escuchar la Palabra sin responder conduce al autoengaño. La fe recibe el mensaje y la obediencia muestra que ha sido tomado en serio; las obras no compran la gracia, sino que expresan confianza genuina.', references: 'Santiago 1:22-25; Hebreos 4:2; Juan 14:23.'),
+      StudySection(title: '43. Oración y lectura', content: 'La lectura bíblica y la oración se complementan. La Palabra orienta nuestras peticiones y corrige deseos; la oración expresa dependencia de Dios. Ninguna debe usarse como excusa para abandonar la otra.', references: 'Juan 15:7; Salmos 119:18; Colosenses 4:2.'),
+      StudySection(title: '44. Misión de la Iglesia', content: 'La Iglesia anuncia el evangelio recibido y transmite la enseñanza de Cristo a las naciones. La misión no autoriza a modificar el mensaje por conveniencia; exige fidelidad, amor, claridad y respeto.', references: 'Mateo 28:18-20; Lucas 24:46-49.'),
+      StudySection(title: '45. Responsabilidad de los maestros', content: 'Quienes enseñan tienen responsabilidad especial. Deben estudiar, explicar correctamente, evitar afirmaciones infundadas y reconocer los límites de su conocimiento; la autoridad espiritual no permite manipular.', references: 'Santiago 3:1; 2 Timoteo 2:15; 1 Pedro 5:2-3.'),
+      StudySection(title: '46. Crecimiento continuo', content: 'El creyente debe crecer en el conocimiento de la Palabra durante toda su vida. Ninguna etapa permite considerarse por encima de la corrección bíblica; la madurez requiere constancia y humildad.', references: '2 Pedro 3:18; Colosenses 1:9-10.'),
+      StudySection(title: '47. Permanencia de la Palabra', content: 'La Escritura presenta la Palabra de Dios como firme y duradera. Los poderes humanos y los cambios culturales no invalidan la fidelidad divina; la Iglesia debe conservar el mensaje sin modificarlo por conveniencia.', references: 'Isaías 40:8; Mateo 24:35; 1 Pedro 1:24-25.'),
+      StudySection(title: '48. Cristo como centro', content: 'Las Escrituras conducen a comprender la persona y obra de Jesucristo. El Antiguo Testamento prepara la promesa y el Nuevo anuncia su cumplimiento. Reconocer este centro no autoriza a convertir cada pasaje en alegoría arbitraria.', references: 'Lucas 24:25-27; Juan 5:39; Hechos 10:43.'),
+      StudySection(title: '49. Fidelidad de la Iglesia', content: 'La Iglesia está llamada a conservar, enseñar y practicar la verdad recibida. Esto exige rechazar la manipulación de los textos y el desprecio por su autoridad; la fidelidad produce una comunidad humilde y justa.', references: '1 Timoteo 3:15; Judas 3; Apocalipsis 22:18-19.'),
+      StudySection(title: '50. Lectura comunitaria', content: 'La Escritura forma también al pueblo reunido. Leerla y explicarla en comunidad permite corregir interpretaciones aisladas, aprender unos de otros y fortalecer la unidad; esto complementa, no reemplaza, el estudio personal.', references: 'Colosenses 3:16; 1 Timoteo 4:13; Hechos 2:42.'),
+    ],
+    conclusion: '''La inspiración de las Escrituras enseña que la Biblia procede de Dios y fue comunicada mediante autores humanos bajo la obra del Espíritu Santo. Su diversidad literaria e histórica no elimina la unidad de su mensaje ni su autoridad para la fe y la vida cristiana. La Iglesia debe leerla en contexto, reconocer sus géneros, comparar pasajes y distinguir el texto inspirado de las interpretaciones humanas.
 
-Study(
-  number: '77',
-  title: 'La segunda venida de Jesucristo: promesa, propósito, esperanza y preparación de la Iglesia',
-  subtitle: 'Cristo volverá para consumar su reino, resucitar a los muertos y juzgar con justicia; la Iglesia espera con fidelidad.',
-  introduction:
-      'La segunda venida de Jesucristo es la esperanza futura de la Iglesia y la consumación del propósito redentor de Dios. El Nuevo Testamento enseña que el mismo Jesús que murió y resucitó volverá conforme a la promesa del Padre. Su regreso traerá la resurrección, el juicio justo, la derrota definitiva del mal y la renovación de todas las cosas. La doctrina no fue dada para alimentar especulaciones, fijar fechas o producir temor sensacionalista, sino para consolar, llamar a la vigilancia y formar una vida santa. Este estudio examina la promesa, la naturaleza del regreso, su relación con la resurrección y el juicio, las advertencias contra el engaño y la responsabilidad de vivir preparados.',
-  sections: [
-    StudySection(
-      title: '1. La promesa de que Jesucristo volverá',
-      content:
-          'Jesús prometió a sus discípulos que volvería y que los recibiría para estar con Él. Después de la ascensión, los mensajeros celestiales declararon que el mismo Jesús que fue llevado al cielo regresaría. La esperanza cristiana no depende de una interpretación humana aislada, sino de la promesa del Señor y del testimonio apostólico. La segunda venida confirma que la historia no termina en el sufrimiento, la injusticia o la muerte. Cristo llevará a cumplimiento el propósito que inició mediante su encarnación, muerte y resurrección.',
-      references: 'Juan 14:1-3; Hechos 1:9-11; Hebreos 9:28',
-    ),
-    StudySection(
-      title: '2. El mismo Jesús regresará',
-      content:
-          'El Nuevo Testamento identifica al que volverá con el Jesús histórico que fue crucificado y resucitó. No se trata de una idea abstracta, una nueva revelación que reemplace al Hijo ni una simple metáfora del progreso moral de la humanidad. Hechos afirma que el mismo Jesús regresará, y las cartas apostólicas mantienen la identidad entre el Señor resucitado y quien aparecerá en gloria. Esta continuidad sostiene la esperanza: el Salvador que conoce a su pueblo y entregó su vida es quien consumará su obra.',
-      references: 'Hechos 1:9-11; 1 Tesalonicenses 4:16-17; Apocalipsis 1:7',
-    ),
-    StudySection(
-      title: '3. La venida será manifiesta y gloriosa',
-      content:
-          'Los textos bíblicos describen el regreso de Cristo como una manifestación real y decisiva. Jesús habla de su venida con poder y gloria, y el Nuevo Testamento enseña que su aparición será reconocida. El lenguaje apocalíptico utiliza imágenes para comunicar la majestad del acontecimiento, por lo que cada símbolo debe interpretarse según su género. La doctrina central es clara: Cristo no permanecerá oculto ni su señorío dependerá de la aceptación humana. Su regreso revelará públicamente la autoridad que ya le pertenece.',
-      references: 'Mateo 24:27-31; Mateo 25:31-32; Apocalipsis 1:7',
-    ),
-    StudySection(
-      title: '4. El tiempo de la venida no ha sido revelado',
-      content:
-          'Jesús enseñó que nadie conoce el día ni la hora, y llamó a sus discípulos a estar preparados. La ignorancia del calendario no es una falla que deba corregirse mediante cálculos secretos; forma parte del límite que el Señor estableció para la Iglesia. La historia cristiana ha conocido repetidas predicciones fallidas, que han causado confusión y daño. La respuesta bíblica es rechazar la fijación de fechas y vivir con fidelidad constante. La esperanza no depende de descifrar un cronograma, sino de confiar en la promesa de Cristo.',
-      references: 'Mateo 24:36, 42-44; Hechos 1:7; 1 Tesalonicenses 5:1-2',
-    ),
-    StudySection(
-      title: '5. Las señales y la necesidad de discernimiento',
-      content:
-          'Jesús habló de guerras, conflictos, falsos mesías, persecución y dificultades como realidades que sus discípulos debían enfrentar sin dejarse engañar. También advirtió que esos acontecimientos no autorizan a declarar que el fin ha llegado de inmediato. Las señales llaman a la vigilancia, pero no proporcionan un método infalible para calcular fechas. La Iglesia debe discernir los tiempos con sobriedad, permanecer fiel al evangelio y evitar que el miedo o la especulación desplacen la misión de hacer discípulos.',
-      references: 'Mateo 24:4-14; Marcos 13:5-13; Lucas 21:8-19',
-    ),
-    StudySection(
-      title: '6. La resurrección de los muertos',
-      content:
-          'La segunda venida está relacionada con la resurrección. Pablo enseña que los muertos en Cristo resucitarán y que los creyentes vivos serán reunidos con el Señor. Primera de Corintios 15 explica que el cuerpo será transformado y que la muerte perderá su dominio. La esperanza no consiste en que la persona permanezca para siempre en una condición incompleta, sino en la restauración que Dios realizará. La resurrección confirma la dignidad de la creación corporal y la victoria de Cristo sobre el último enemigo.',
-      references: '1 Tesalonicenses 4:13-18; 1 Corintios 15:20-28, 51-57; Juan 5:28-29',
-    ),
-    StudySection(
-      title: '7. El juicio justo de Jesucristo',
-      content:
-          'El Nuevo Testamento enseña que Cristo juzgará a vivos y muertos. El juicio manifestará la justicia de Dios y pondrá en evidencia las obras y motivaciones humanas. La salvación sigue siendo por gracia mediante la fe, pero la gracia no convierte la conducta en algo irrelevante. Las obras muestran la realidad de la fe y serán evaluadas por el Señor. La doctrina del juicio debe producir reverencia y responsabilidad, no especulación sobre el destino de personas concretas ni condenas pronunciadas sin autoridad.',
-      references: 'Mateo 25:31-46; Hechos 17:30-31; 2 Corintios 5:10; 2 Timoteo 4:1',
-    ),
-    StudySection(
-      title: '8. La derrota definitiva del mal',
-      content:
-          'La venida de Cristo llevará a término la victoria sobre los poderes que se oponen a Dios. Pablo enseña que Cristo destruirá todo dominio y autoridad contrarios y que el último enemigo en ser destruido será la muerte. Apocalipsis utiliza imágenes de juicio para mostrar que Satanás, la muerte y el mal no permanecerán eternamente. La esperanza cristiana no es una lucha equilibrada entre fuerzas equivalentes, porque Dios es soberano y el Cordero vencerá. Esta promesa fortalece a la Iglesia para perseverar sin rendirse ante la injusticia.',
-      references: '1 Corintios 15:24-28; 1 Corintios 15:54-57; Apocalipsis 20:10-14',
-    ),
-    StudySection(
-      title: '9. La consumación del reino de Dios',
-      content:
-          'Jesús anunció el reino y enseñó a sus discípulos a orar por su venida. La consumación mostrará plenamente el gobierno de Dios y pondrá fin a toda oposición. Las Escrituras describen un reino de justicia, paz y comunión con el Señor. Las distintas tradiciones cristianas han debatido el orden de algunos acontecimientos escatológicos, pero la confesión central permanece: Cristo reinará, juzgará con rectitud y llevará a cumplimiento el propósito del Padre. La Iglesia debe distinguir las afirmaciones explícitas de la Biblia de los esquemas interpretativos discutidos.',
-      references: 'Mateo 6:9-10; 1 Corintios 15:24-28; Apocalipsis 11:15',
-    ),
-    StudySection(
-      title: '10. La esperanza de la nueva creación',
-      content:
-          'La esperanza final no es solamente escapar del mundo presente, sino que Dios renueve su creación. Apocalipsis describe cielos nuevos y tierra nueva, donde Dios habitará con su pueblo y no habrá muerte, llanto ni dolor. Pedro llama a esperar esa promesa viviendo en santidad. La nueva creación no debe confundirse con una simple mejora política o tecnológica; es la obra de Dios que restaura y lleva a plenitud su propósito. La Iglesia espera esa realidad y procura anticipar sus valores mediante justicia, misericordia y fidelidad.',
-      references: '2 Pedro 3:10-13; Apocalipsis 21:1-5; Romanos 8:18-25',
-    ),
-    StudySection(
-      title: '11. La segunda venida y el consuelo de la Iglesia',
-      content:
-          'Pablo enseña la venida del Señor para consolar a los creyentes que sufrían por la muerte de sus hermanos. La esperanza escatológica no fue dada para alimentar curiosidad, sino para sostener a la comunidad ante la pérdida y la persecución. Cristo reunirá a los suyos y la muerte no tendrá la última palabra. Por eso, la Iglesia debe acompañar a quienes sufren con palabras verdaderas y compasión, sin imponer cronogramas ni utilizar la profecía para aumentar el miedo.',
-      references: '1 Tesalonicenses 4:13-18; 2 Tesalonicenses 1:5-10; Juan 14:1-3',
-    ),
-    StudySection(
-      title: '12. Vigilancia y preparación espiritual',
-      content:
-          'Jesús llama a velar porque sus discípulos no conocen el momento de su regreso. La vigilancia no consiste en abandonar las responsabilidades ordinarias ni vivir buscando señales en cada noticia. Significa permanecer fieles, orar, servir, amar y obedecer la Palabra. Las parábolas de Jesús presentan servidores responsables que cumplen su tarea mientras esperan al señor de la casa. La preparación cristiana es una forma de vida constante, no una reacción de último momento provocada por temor.',
-      references: 'Mateo 24:42-51; Mateo 25:1-13; Lucas 12:35-40',
-    ),
-    StudySection(
-      title: '13. La esperanza futura produce santidad presente',
-      content:
-          'Juan enseña que quien tiene esperanza en Cristo se purifica porque Él es puro. Pedro relaciona la esperanza de la gracia futura con una vida sobria y santa. La doctrina del regreso no debe utilizarse para justificar pasividad, fanatismo o desprecio por el mundo. Al contrario, impulsa a trabajar con fidelidad, practicar justicia y anunciar el evangelio. Esperar a Cristo significa vivir de manera coherente con el reino que Él traerá plenamente.',
-      references: '1 Juan 3:2-3; Tito 2:11-14; 2 Pedro 3:11-14',
-    ),
-    StudySection(
-      title: '14. Advertencias contra los falsos anuncios y la especulación',
-      content:
-          'Jesús advirtió que surgirían falsos cristos y falsos profetas que intentarían engañar. Pablo también corrigió enseñanzas que afirmaban que el día del Señor ya había llegado. La Iglesia debe rechazar predicciones que fijan fechas, mensajes que contradicen el evangelio y sistemas que dependen de interpretaciones sensacionalistas. El discernimiento requiere examinar las Escrituras, reconocer los límites del conocimiento y mantener la esperanza sin manipular a los creyentes. Ningún maestro tiene autoridad para corregir la declaración de Jesús de que el día y la hora no son conocidos.',
-      references: 'Mateo 24:23-27; 2 Tesalonicenses 2:1-3; 1 Juan 4:1-3',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'Jesucristo volverá para consumar su reino, resucitar a los muertos, juzgar con justicia y renovar la creación. La Iglesia no conoce la fecha de ese acontecimiento y no debe aceptar predicciones humanas. La esperanza del regreso consuela a quienes sufren, fortalece la perseverancia y llama a una vida santa. Mientras espera, la comunidad debe anunciar el evangelio, servir al prójimo y permanecer fiel a la enseñanza apostólica. La certeza no está en los cálculos humanos, sino en la promesa del Señor que murió, resucitó y volverá.',
-      references: 'Hechos 1:9-11; 1 Tesalonicenses 4:13-18; Apocalipsis 22:12, 20',
-    ),
-  ],
-  conclusion:
-      'La segunda venida de Jesucristo es la esperanza segura de la Iglesia. El mismo Señor que murió y resucitó volverá para reunir a su pueblo, resucitar a los muertos, juzgar con justicia, derrotar definitivamente el mal y renovar la creación. La Escritura no revela el día ni la hora, por lo que la Iglesia debe rechazar la fijación de fechas y los anuncios sensacionalistas. La esperanza del regreso llama al consuelo, la vigilancia, la santidad, el servicio y la fidelidad al evangelio hasta que Cristo venga.',
-),
+Jesucristo es la revelación culminante del Padre y el centro del testimonio bíblico; el Espíritu Santo actuó en la comunicación de la Palabra y ayuda a comprenderla, sin conducir a enseñanzas contrarias a ella. Recibir la Biblia exige fe, discernimiento, obediencia, justicia y amor. La comunidad honra a Dios cuando conserva el mensaje recibido, lo enseña con fidelidad y permite que transforme su conducta.''',
+  ),
+  Study(
+    number: '84',
+    title: "La evangelización cristiana: el anuncio del evangelio, el llamado al arrepentimiento y el testimonio de la Iglesia",
+    subtitle: 'El mandato de anunciar a Jesucristo, llamar a la fe y formar discípulos con fidelidad y compasión.',
+    introduction: "La evangelización es el anuncio de las buenas noticias de Dios acerca de Jesucristo. La Iglesia proclama que el Hijo vino, murió por los pecados, resucitó y reina; por medio de Él se ofrece reconciliación con Dios y se llama a todas las personas al arrepentimiento y a la fe.\n\nLa misión cristiana no consiste en imponer una cultura, manipular emociones, prometer prosperidad ni aumentar cifras institucionales. Consiste en comunicar fielmente el evangelio, vivir de manera coherente con él, escuchar con respeto y acompañar a quienes comienzan a seguir a Cristo. La proclamación debe estar unida al discipulado, la comunión de la Iglesia y el servicio al prójimo.\n\nEste estudio examina el fundamento bíblico de la evangelización, su contenido, sus formas de comunicación, la obra del Dios trino, la responsabilidad del mensajero y el alcance mundial de la misión.",
+    sections: [
+      StudySection(title: "1. El significado bíblico de evangelizar", content: "Evangelizar es anunciar buenas noticias. En el Nuevo Testamento el centro del anuncio es Jesucristo: su identidad, su muerte, su resurrección y el llamado a responder con fe.", references: "Marcos 1:14-15; 1 Corintios 15:1-4"),
+      StudySection(title: "2. El reino de Dios como contenido del anuncio", content: "Jesús anunció que el reino de Dios se había acercado. La Iglesia proclama el gobierno salvador de Dios inaugurado en Cristo y espera su manifestación plena.", references: "Marcos 1:14-15; Lucas 8:1"),
+      StudySection(title: "3. Jesucristo como centro del mensaje", content: "La proclamación cristiana no puede separarse de la persona y obra del Hijo. Un mensaje de espiritualidad que omite a Cristo no comunica el evangelio apostólico en su centro.", references: "Hechos 4:10-12; 1 Corintios 2:1-2"),
+      StudySection(title: "4. La cruz en la proclamación", content: "La muerte de Cristo no es un detalle secundario: es el sacrificio redentor anunciado por los apóstoles. La evangelización explica su significado sin convertirlo en una fórmula vacía.", references: "1 Corintios 1:18-24; 1 Pedro 2:24"),
+      StudySection(title: "5. La resurrección como fundamento de esperanza", content: "El anuncio apostólico afirma que Jesús resucitó. La resurrección confirma la victoria de Cristo y sostiene la esperanza y la fe de la Iglesia.", references: "1 Corintios 15:3-8,17-20; Hechos 2:24"),
+      StudySection(title: "6. La realidad del pecado", content: "El evangelio explica por qué necesitamos reconciliación con Dios: todos han pecado y no pueden justificarse por sus propios méritos. Esta verdad debe comunicarse sin humillar ni manipular.", references: "Romanos 3:9-23; Efesios 2:1-5"),
+      StudySection(title: "7. El llamado al arrepentimiento", content: "Arrepentirse implica reconocer el pecado y volverse a Dios. No es solo remordimiento ni una promesa de perfección inmediata, sino una respuesta sincera que produce frutos coherentes.", references: "Marcos 1:15; Hechos 3:19; 2 Corintios 7:10"),
+      StudySection(title: "8. La fe en Jesucristo", content: "La respuesta al evangelio incluye confiar en la persona y obra de Cristo. La fe no es mera aceptación intelectual, sino confianza que recibe la promesa de Dios y conduce al seguimiento.", references: "Juan 3:16-18; Hechos 16:30-31"),
+      StudySection(title: "9. La salvación como regalo de gracia", content: "La salvación no se compra con obras, donaciones ni adhesión institucional. La Iglesia debe anunciar que Dios salva por gracia y que las buenas obras son fruto, no precio, de esa salvación.", references: "Efesios 2:8-10; Tito 3:4-7"),
+      StudySection(title: "10. La invitación a todas las personas", content: "El mensaje debe anunciarse sin discriminación por origen, condición económica o pasado. La invitación del evangelio alcanza a personas de todas las naciones.", references: "Mateo 28:18-20; Hechos 17:30-31"),
+      StudySection(title: "11. La comisión de Jesucristo", content: "Jesús envió a sus discípulos a hacer discípulos de todas las naciones. La misión incluye proclamar, bautizar y enseñar a obedecer lo que Él mandó.", references: "Mateo 28:18-20; Juan 20:21"),
+      StudySection(title: "12. El poder del Espíritu Santo para testificar", content: "El Espíritu capacita a los creyentes para dar testimonio de Cristo. La misión requiere valentía y dependencia de Dios, sin usar la espiritualidad como excusa para la pasividad.", references: "Juan 15:26-27; Hechos 1:8"),
+      StudySection(title: "13. El propósito del Padre en la misión", content: "El Padre envió al Hijo por amor y llama a las personas a la vida en Cristo. La misión nace de la iniciativa salvadora de Dios, no de la ambición de una organización.", references: "Juan 3:16-17; Juan 6:44"),
+      StudySection(title: "14. La obra misionera del Hijo", content: "Jesús vino a buscar y salvar lo que se había perdido y entregó su vida en rescate. La Iglesia anuncia su obra suficiente y su autoridad, sin sustituirlo por líderes humanos.", references: "Marcos 10:45; Lucas 19:10"),
+      StudySection(title: "15. La obra trinitaria en la evangelización", content: "El Padre envía, el Hijo realiza la redención y comisiona a sus discípulos, y el Espíritu capacita el testimonio. Es la obra armoniosa del único Dios en la salvación.", references: "Mateo 28:19-20; Hechos 1:8; 1 Pedro 1:2"),
+      StudySection(title: "16. El modelo de la predicación apostólica", content: "Los apóstoles anunciaron a Jesús desde las Escrituras, explicaron su muerte y resurrección y llamaron a responder. Su ejemplo une fidelidad al mensaje y atención a la audiencia.", references: "Hechos 2:14-41; Hechos 13:16-41"),
+      StudySection(title: "17. La conversación evangelística personal", content: "El encuentro personal permite escuchar preguntas y explicar el evangelio con claridad. Como Felipe con el funcionario etíope, el creyente puede partir de las inquietudes reales de quien escucha.", references: "Hechos 8:26-35; Colosenses 4:5-6"),
+      StudySection(title: "18. La proclamación en espacios públicos", content: "La proclamación pública permite comunicar el mensaje a muchas personas. Debe realizarse con respeto, claridad y prudencia, sin intimidación ni interrupciones abusivas.", references: "Hechos 2:14-36; Hechos 17:16-17"),
+      StudySection(title: "19. El testimonio dentro de la familia", content: "Compartir la fe en el hogar requiere paciencia, coherencia y amor. La enseñanza cotidiana puede hablar de Dios, pero nadie debe ser controlado o amenazado para producir una respuesta religiosa.", references: "Deuteronomio 6:6-9; Marcos 5:19"),
+      StudySection(title: "20. La misión entre culturas y pueblos", content: "El evangelio se dirige a todas las naciones. El mensajero debe escuchar y comprender el contexto, evitando confundir costumbres propias con requisitos bíblicos.", references: "Hechos 10:34-35; 1 Corintios 9:19-23"),
+      StudySection(title: "21. La claridad para distintas audiencias", content: "La comunicación debe explicar términos y evitar lenguaje innecesariamente técnico. Adaptar la forma de hablar ayuda a comprender, pero no autoriza a cambiar el contenido del evangelio.", references: "Hechos 17:22-23; 1 Corintios 14:8-9"),
+      StudySection(title: "22. La compasión por quienes escuchan", content: "Las personas no son cifras ni objetivos. La compasión de Jesús enseña a escuchar, respetar la dignidad humana y comunicar la verdad sin desprecio.", references: "Mateo 9:35-38; Marcos 6:34"),
+      StudySection(title: "23. La coherencia de la conducta cristiana", content: "La conducta puede confirmar o desacreditar el anuncio. La integridad y el amor no reemplazan la predicación, pero muestran el fruto de una vida transformada por Cristo.", references: "Mateo 5:14-16; 1 Pedro 2:12"),
+      StudySection(title: "24. La defensa razonada de la esperanza", content: "El creyente puede explicar las razones de su esperanza con mansedumbre. La apologética sirve al testimonio, pero no debe convertirse en competencia para humillar.", references: "Hechos 17:16-34; 1 Pedro 3:15-16"),
+      StudySection(title: "25. La escucha de objeciones y preguntas", content: "Las preguntas deben escucharse antes de responder. Algunas nacen de dudas intelectuales y otras de experiencias dolorosas; una respuesta fiel reconoce límites y evita caricaturizar al interlocutor.", references: "Proverbios 18:13; Colosenses 4:6"),
+      StudySection(title: "26. La verdad y la honestidad del mensaje", content: "No se deben prometer riqueza, ausencia de problemas ni resultados que Dios no ha garantizado. El evangelio debe comunicarse sin engaño, exageración ni manipulación.", references: "2 Corintios 4:1-2; 1 Tesalonicenses 2:3-5"),
+      StudySection(title: "27. La libertad de quien escucha", content: "La Iglesia presenta la verdad y llama a responder, pero no debe manipular mediante amenazas humanas o presión emocional. La respuesta debe ser responsable delante de Dios.", references: "Hechos 17:32-34; Filemón 8-9"),
+      StudySection(title: "28. La paciencia en la evangelización", content: "No todos comprenden ni responden al mismo tiempo. El creyente anuncia y persevera, dejando a Dios el crecimiento y evitando controlar los resultados.", references: "Marcos 4:26-29; 1 Corintios 3:5-7"),
+      StudySection(title: "29. La oración por oportunidades y valentía", content: "La Iglesia ora para que Dios abra puertas y dé valor para hablar claramente. La oración sostiene la misión y reconoce la dependencia de la gracia divina.", references: "Colosenses 4:2-4; Efesios 6:18-20"),
+      StudySection(title: "30. La preparación de quienes anuncian", content: "La formación incluye conocimiento bíblico, carácter, capacidad de escuchar y disposición para servir. No basta dominar técnicas de persuasión; el mensajero debe comprender el evangelio.", references: "2 Timoteo 2:2; Tito 2:1-8"),
+      StudySection(title: "31. El discipulado después de recibir el mensaje", content: "La misión no termina con una profesión inicial de fe. Jesús mandó formar discípulos que aprendan a obedecer; el acompañamiento ayuda a crecer y perseverar.", references: "Mateo 28:19-20; Colosenses 1:28"),
+      StudySection(title: "32. La comunión de la iglesia local", content: "La fe cristiana no está diseñada como aislamiento. Los nuevos creyentes necesitan enseñanza, comunión, oración y servicio dentro de una comunidad responsable.", references: "Hechos 2:41-47; Hebreos 10:24-25"),
+      StudySection(title: "33. El bautismo como confesión pública", content: "El bautismo acompaña la incorporación del discípulo a la comunidad cristiana y expresa su identificación con Cristo. No debe sustituir la fe ni utilizarse como herramienta de presión.", references: "Mateo 28:19; Romanos 6:3-4"),
+      StudySection(title: "34. La misericordia como expresión de la misión", content: "La Iglesia anuncia y sirve al prójimo. Las obras de misericordia no compran salvación ni reemplazan el evangelio, pero expresan el amor recibido en Cristo.", references: "Mateo 5:16; Gálatas 6:9-10"),
+      StudySection(title: "35. La justicia como parte del testimonio", content: "No se puede anunciar reconciliación mientras se tolera deliberadamente la explotación y la corrupción. La vida cristiana debe reflejar justicia y cuidado del prójimo.", references: "Miqueas 6:8; Santiago 2:1-9"),
+      StudySection(title: "36. La evangelización sin favoritismo", content: "El evangelio no autoriza despreciar por procedencia, riqueza o pasado. La Iglesia debe anunciar con igual dignidad a todas las personas.", references: "Hechos 10:34-35; Santiago 2:1-4"),
+      StudySection(title: "37. La protección de personas vulnerables", content: "La actividad evangelística debe proteger la dignidad y seguridad de quienes participan. Nunca debe utilizarse la religión para obtener favores, dinero, silencio o acceso indebido.", references: "Mateo 18:5-6; 1 Tesalonicenses 2:7-8"),
+      StudySection(title: "38. La integridad económica de la misión", content: "El evangelio no es un negocio. El apoyo legítimo a quienes sirven requiere transparencia y nunca debe manipularse la fe para enriquecerse o vender bendiciones.", references: "Mateo 10:8; Hechos 20:33-35; 2 Corintios 8:20-21"),
+      StudySection(title: "39. La cooperación entre congregaciones", content: "La cooperación misionera requiere respeto, verdad y acuerdos claros. Las diferencias secundarias no deben destruir el trabajo común, pero tampoco se deben ocultar desacuerdos esenciales.", references: "Juan 17:20-23; Filipenses 1:15-18"),
+      StudySection(title: "40. La oposición y la respuesta cristiana", content: "La oposición no justifica violencia ni venganza. Los creyentes perseveran, hablan con mansedumbre y actúan con prudencia, aun cuando no todos acepten el mensaje.", references: "Mateo 5:11-12; 1 Pedro 3:14-16"),
+      StudySection(title: "41. La prudencia del mensajero", content: "El celo debe acompañarse de sabiduría. Hay momentos para hablar, escuchar, retirarse o buscar ayuda; la prudencia protege al mensajero y a quienes reciben el mensaje.", references: "Mateo 10:16,23; Colosenses 4:5-6"),
+      StudySection(title: "42. La contextualización sin cambiar el evangelio", content: "Pablo adaptó su acercamiento a distintas audiencias sin abandonar la fidelidad a Cristo. La contextualización cambia formas de comunicación, no el contenido esencial de la cruz y la resurrección.", references: "1 Corintios 9:19-23; Gálatas 1:8-9"),
+      StudySection(title: "43. El discernimiento ante falsos evangelios", content: "Deben rechazarse mensajes que sustituyen a Cristo por prosperidad garantizada, méritos humanos o líderes incuestionables. El evangelio apostólico no puede modificarse para ganar popularidad.", references: "Gálatas 1:6-9; Colosenses 2:8"),
+      StudySection(title: "44. La esperanza en medio del sufrimiento", content: "El evangelio ofrece esperanza, pero no promete que toda dificultad desaparecerá de inmediato. El mensajero debe escuchar con compasión y anunciar con honestidad la esperanza en Cristo.", references: "Romanos 8:18-25; 2 Corintios 1:3-7"),
+      StudySection(title: "45. La perseverancia sin medir solo cifras", content: "La fidelidad no se mide únicamente por resultados visibles. El creyente anuncia y sirve, confiando en Dios y evitando la competencia, la manipulación y el desaliento.", references: "Isaías 55:10-11; Gálatas 6:9"),
+      StudySection(title: "46. La responsabilidad misionera de la congregación", content: "La misión pertenece a toda la comunidad mediante oración, formación, hospitalidad, servicio y proclamación. No es tarea exclusiva de una persona ni un evento aislado.", references: "Hechos 13:1-3; 1 Pedro 2:9"),
+      StudySection(title: "47. El alcance mundial del evangelio", content: "La Iglesia debe mantener una visión que supere su localidad y apoyar la proclamación entre los pueblos. La diversidad de naciones forma parte del propósito redentor de Dios.", references: "Mateo 24:14; Apocalipsis 7:9-10"),
+      StudySection(title: "48. La esperanza de la consumación de la misión", content: "La misión continuará hasta el cumplimiento del propósito de Dios. La esperanza futura impulsa la fidelidad presente y recuerda que la historia está bajo el señorío de Cristo.", references: "Mateo 24:14; Apocalipsis 5:9-10"),
+      StudySection(title: "49. La evangelización como amor al prójimo", content: "Anunciar a Cristo comparte la noticia de la reconciliación. El amor no obliga ni manipula: busca el bien del otro y comunica la verdad con paciencia.", references: "Mateo 22:37-39; Romanos 10:13-15"),
+      StudySection(title: "50. El testimonio cotidiano de cada creyente", content: "Cada cristiano puede dar razón de su esperanza según sus capacidades y oportunidades. Todos están llamados a vivir con coherencia y hablar con verdad cuando corresponda.", references: "1 Pedro 3:15-16; Colosenses 4:6"),
+    ],
+    conclusion: "La evangelización cristiana anuncia a Jesucristo crucificado y resucitado, llama al arrepentimiento y a la fe, y conduce a formar discípulos que aprenden a obedecer al Señor. Su fundamento está en la autoridad de Cristo y en la obra del único Dios: el Padre envía y llama, el Hijo realiza la redención y comisiona a su Iglesia, y el Espíritu Santo capacita el testimonio.\n\nLa fidelidad evangelística exige comunicar el mensaje completo sin manipulación, discriminación, engaño ni intereses económicos. También demanda escuchar, responder con mansedumbre, proteger a las personas vulnerables, servir al prójimo y acompañar a quienes reciben el evangelio.\n\nLa Iglesia debe perseverar en la misión, formar a sus miembros, colaborar con prudencia y mirar hacia todas las naciones, confiando en que Dios da el crecimiento. El propósito final no es la fama del mensajero ni el prestigio de una institución, sino que las personas conozcan a Jesucristo y glorifiquen a Dios.",
+  ),
+  Study(
+    number: '85',
+    title: "El discipulado cristiano: seguir, aprender y obedecer a Jesucristo",
+    subtitle: 'La formación integral de quienes responden al llamado de Jesús y viven bajo su señorío.',
+    introduction: "La evangelización anuncia las buenas noticias de Jesucristo y llama a responder con arrepentimiento y fe; el discipulado desarrolla esa respuesta en una vida de seguimiento, aprendizaje y obediencia. Ser discípulo no consiste únicamente en asistir a reuniones, acumular información o adoptar una identidad religiosa. Significa pertenecer a Cristo, escuchar su Palabra, imitar su ejemplo y crecer en comunión con Dios y con su Iglesia.\n\nEste estudio aborda el fundamento bíblico del discipulado, la gracia que lo sostiene, el llamado de Jesús, la obra del Padre, del Hijo y del Espíritu Santo, la formación del carácter, las disciplinas espirituales, las relaciones, el servicio, la perseverancia y la misión. También distingue el acompañamiento cristiano del control abusivo y la obediencia bíblica del legalismo. Su propósito es comprender cómo una persona que ha recibido el evangelio aprende a vivir cada día como discípulo de Jesucristo.",
+    sections: [
+      StudySection(title: "1. El significado de ser discípulo", content: "Un discípulo aprende de Jesús, confía en Él y ordena su vida bajo su enseñanza. No consiste solo en asistir a reuniones o conocer información religiosa: implica seguir al Señor y permitir que su verdad transforme decisiones y conducta.", references: "Mt 4:19; Lc 6:40"),
+      StudySection(title: "2. El llamado personal de Jesús", content: "Jesús llamó a personas concretas a seguirlo. Su invitación demanda una respuesta consciente: escuchar su voz, reconocer su autoridad y comenzar a caminar bajo su dirección.", references: "Mr 1:16-20; Jn 1:43"),
+      StudySection(title: "3. Cristo como Señor y Maestro", content: "El discipulado tiene a Jesucristo como autoridad suprema. Sus enseñanzas no son consejos opcionales para admiradores, sino la dirección del Señor para quienes dicen pertenecerle.", references: "Jn 13:13-15; Lc 6:46"),
+      StudySection(title: "4. La gracia como fundamento del seguimiento", content: "Nadie se convierte en discípulo para comprar la salvación. El seguimiento responde a la gracia recibida; la obediencia es fruto de la fe, no el precio de la aceptación divina.", references: "Ef 2:8-10; Tit 2:11-14"),
+      StudySection(title: "5. Arrepentimiento y vida nueva", content: "Seguir a Cristo incluye volverse de los caminos contrarios a Dios. El arrepentimiento no es solo tristeza, sino un cambio de dirección que reconoce el pecado y busca vivir conforme a la voluntad del Señor.", references: "Mr 1:15; Hch 3:19"),
+      StudySection(title: "6. La fe que persevera", content: "La fe recibe a Cristo y continúa confiando en Él. No significa ausencia de preguntas o dificultades, sino dependencia perseverante de la fidelidad de Dios y de la obra suficiente del Salvador.", references: "Col 2:6-7; Heb 10:38-39"),
+      StudySection(title: "7. Negarse a sí mismo", content: "Jesús enseñó que el discípulo no debe colocar sus deseos por encima de la voluntad de Dios. Negarse a sí mismo significa renunciar al egoísmo y someter las decisiones al señorío de Cristo.", references: "Lc 9:23-24; Gá 2:20"),
+      StudySection(title: "8. Tomar la cruz y seguir a Jesús", content: "Tomar la cruz expresa la disposición a permanecer fiel a Cristo aun cuando el seguimiento tenga un costo. No es buscar sufrimiento, sino no abandonar la obediencia por temor a la oposición.", references: "Mt 16:24-26; 1 P 2:21"),
+      StudySection(title: "9. Contar el costo del discipulado", content: "Jesús llamó a considerar seriamente lo que implica seguirlo. El entusiasmo inicial debe convertirse en compromiso reflexivo, sin prometer una vida libre de dificultades ni exigir decisiones impulsivas.", references: "Lc 14:25-33; Jn 15:18-20"),
+      StudySection(title: "10. Amar a Dios sobre todas las cosas", content: "El primer mandamiento orienta todo el discipulado: Dios debe ocupar el lugar supremo en el corazón y las prioridades. Ese amor se expresa en fidelidad y obediencia, no solamente en palabras.", references: "Mt 22:37-38; Dt 6:4-6"),
+      StudySection(title: "11. Amar al prójimo como Cristo enseñó", content: "El seguimiento se evidencia en el trato hacia otras personas. El discípulo busca el bien del prójimo, rechaza el favoritismo y practica un amor que actúa con justicia y misericordia.", references: "Mt 22:39; Jn 13:34-35"),
+      StudySection(title: "12. Permanecer en la Palabra de Cristo", content: "Permanecer en la Palabra implica estudiar la enseñanza de Jesús en contexto, creerla y permitir que corrija pensamientos y prácticas. El discípulo necesita escucharla de manera constante.", references: "Jn 8:31-32; Col 3:16"),
+      StudySection(title: "13. Aprender a obedecer", content: "La obediencia es una respuesta concreta al señorío de Cristo. No basta admirar sus enseñanzas; el discípulo procura ponerlas en práctica en la familia, la congregación y la vida cotidiana.", references: "Mt 7:24-27; Jn 14:21"),
+      StudySection(title: "14. La oración en la vida del discípulo", content: "Jesús enseñó a orar con confianza, reverencia y dependencia del Padre. La oración no controla a Dios; expresa comunión, petición, gratitud y sometimiento a su voluntad.", references: "Mt 6:5-13; Lc 11:1-4"),
+      StudySection(title: "15. La comunión con el Padre por medio del Hijo", content: "El discípulo se acerca al Padre por medio de Jesucristo. La oración cristiana reconoce la mediación del Hijo y la relación filial que Dios concede a quienes creen.", references: "Jn 14:6; Ef 2:18"),
+      StudySection(title: "16. La obra del Espíritu Santo en el crecimiento", content: "El Espíritu Santo obra en el creyente, produciendo transformación y capacitando para obedecer. El crecimiento espiritual no es autosuperación independiente, sino fruto de la gracia y de la obra divina.", references: "Ro 8:9-14; Gá 5:16-25"),
+      StudySection(title: "17. El discipulado y la Trinidad", content: "La vida del discípulo se desarrolla en la obra del único Dios: el Padre llama y adopta, el Hijo redime y enseña, y el Espíritu regenera, habita y transforma. Las personas divinas actúan en perfecta unidad.", references: "Mt 28:19; Ef 1:3-14; 1 P 1:2"),
+      StudySection(title: "18. La formación del carácter cristiano", content: "El aprendizaje de Cristo produce humildad, paciencia, dominio propio, bondad y fidelidad. El carácter no se forma por apariencia religiosa, sino mediante la verdad y la dependencia del Espíritu.", references: "Col 3:12-17; Gá 5:22-23"),
+      StudySection(title: "19. La santidad como fruto del seguimiento", content: "El discípulo es llamado a apartarse del pecado y vivir para Dios. La santidad no es superioridad sobre otras personas, sino una vida consagrada que refleja el carácter del Señor.", references: "1 P 1:14-16; 1 Ts 4:3-7"),
+      StudySection(title: "20. La renovación de la mente", content: "La Palabra transforma la manera de pensar para discernir la voluntad de Dios. El discípulo examina ideas, costumbres y deseos a la luz de la verdad.", references: "Ro 12:1-2; Ef 4:20-24"),
+      StudySection(title: "21. La humildad para aprender y corregirse", content: "Ningún discípulo alcanza conocimiento completo en esta vida. La humildad permite recibir enseñanza, reconocer errores y corregirse sin convertir la crítica en rivalidad.", references: "Pr 9:9; Stg 4:6; 1 P 5:5"),
+      StudySection(title: "22. La disciplina espiritual sin legalismo", content: "La lectura bíblica, la oración, la congregación y el servicio ayudan al crecimiento. Son medios de formación, no mecanismos para ganar el amor de Dios ni motivos para juzgar a otros.", references: "1 Ti 4:7-8; Heb 10:24-25"),
+      StudySection(title: "23. El ejemplo de Jesús en el servicio", content: "Jesús mostró que la grandeza en su reino se expresa sirviendo. El discípulo no utiliza cargos para dominar, sino que procura el bien de otros con responsabilidad.", references: "Mr 10:42-45; Jn 13:12-17"),
+      StudySection(title: "24. El servicio según los dones recibidos", content: "Cada creyente puede contribuir a la edificación de la comunidad conforme a las capacidades recibidas. El servicio no es competencia por reconocimiento, sino colaboración para el bien común.", references: "Ro 12:4-8; 1 P 4:10-11"),
+      StudySection(title: "25. La vida del discípulo en la iglesia local", content: "El crecimiento cristiano ocurre en comunión con otros creyentes. La congregación ofrece enseñanza, acompañamiento, corrección, adoración y oportunidades para servir.", references: "Hch 2:42-47; Ef 4:11-16"),
+      StudySection(title: "26. La responsabilidad de enseñar a otros", content: "Quien aprende de Cristo también transmite fielmente la enseñanza recibida. Formar nuevos discípulos requiere paciencia, ejemplo y fidelidad a la Escritura.", references: "Mt 28:19-20; 2 Ti 2:2"),
+      StudySection(title: "27. El discipulado en el hogar", content: "La fe se expresa en relaciones familiares marcadas por respeto, cuidado, verdad y servicio. La enseñanza en el hogar se comunica con palabras y ejemplo, sin autoritarismo.", references: "Dt 6:6-9; Ef 5:21; 6:1-4"),
+      StudySection(title: "28. El testimonio en el trabajo y la sociedad", content: "El discípulo honra a Cristo mediante honestidad, responsabilidad y justicia en sus actividades. La conducta diaria puede dar credibilidad al evangelio y debe evitar la hipocresía.", references: "Col 3:17,23-24; 1 Ts 4:11-12"),
+      StudySection(title: "29. La administración del tiempo y las prioridades", content: "Seguir a Cristo implica revisar cómo se utilizan el tiempo y las capacidades. El discípulo ordena sus responsabilidades sin descuidar la familia ni su relación con Dios.", references: "Ef 5:15-17; Sal 90:12"),
+      StudySection(title: "30. El uso responsable de los recursos", content: "Los bienes materiales deben administrarse con gratitud, generosidad y justicia. El discípulo evita que el dinero gobierne su corazón y aprende a compartir sin buscar reconocimiento.", references: "Mt 6:19-24; 1 Ti 6:17-19"),
+      StudySection(title: "31. El cuidado del cuerpo y la vida", content: "La vida humana es don de Dios y debe tratarse con responsabilidad. El discípulo procura decisiones prudentes que honren al Señor en su manera de vivir.", references: "1 Co 6:19-20; Ro 12:1"),
+      StudySection(title: "32. La verdad y la integridad del habla", content: "El discípulo rechaza la mentira, el chisme y la manipulación. Sus palabras deben ser confiables, oportunas y edificantes, reflejando la verdad recibida de Cristo.", references: "Ef 4:25,29; Stg 3:1-12"),
+      StudySection(title: "33. El perdón y la reconciliación", content: "Quien ha recibido misericordia aprende a perdonar y buscar la paz cuando es posible. Perdonar no significa aprobar el mal ni ignorar la justicia, sino renunciar a la venganza.", references: "Mt 6:14-15; Ef 4:31-32; Ro 12:18-21"),
+      StudySection(title: "34. La corrección fraterna con amor", content: "La comunidad cristiana corrige con mansedumbre y propósito restaurador. La corrección no autoriza humillación, control abusivo ni condenas precipitadas; requiere verdad y cuidado.", references: "Mt 18:15-17; Gá 6:1-2"),
+      StudySection(title: "35. La sabiduría para escoger amistades", content: "Las relaciones influyen en convicciones y decisiones. El discípulo busca amistades que favorezcan la verdad y procura ser también una influencia respetuosa y constructiva.", references: "Pr 13:20; 1 Co 15:33"),
+      StudySection(title: "36. La libertad cristiana y la conciencia", content: "La libertad en Cristo no es permiso para pecar ni despreciar la conciencia ajena. El discípulo usa su libertad para amar y edificar, distinguiendo mandamientos bíblicos de preferencias personales.", references: "Gá 5:13; Ro 14:13-19"),
+      StudySection(title: "37. La resistencia ante la tentación", content: "El discípulo reconoce sus debilidades y busca la ayuda de Dios para no ceder al pecado. La vigilancia, la oración y decisiones prudentes forman parte de una vida dependiente del Señor.", references: "Mt 26:41; 1 Co 10:12-13"),
+      StudySection(title: "38. El manejo bíblico de las pruebas", content: "Las dificultades pueden probar la fe y formar perseverancia. El discípulo no interpreta todo sufrimiento como castigo personal ni niega el dolor; busca a Dios y recibe apoyo.", references: "Stg 1:2-4; Ro 5:3-5"),
+      StudySection(title: "39. La perseverancia ante el desánimo", content: "El cansancio espiritual debe afrontarse con oración, acompañamiento y renovación en la verdad. Perseverar no significa ocultar las luchas, sino buscar ayuda y continuar confiando en Dios.", references: "Gá 6:9; Heb 12:1-3"),
+      StudySection(title: "40. La fidelidad en medio de la oposición", content: "Seguir a Cristo puede generar rechazo, pero el discípulo responde sin venganza ni violencia. Mantiene la verdad con mansedumbre y prudencia, confiando en el Señor.", references: "Jn 15:18-20; 1 P 3:14-16"),
+      StudySection(title: "41. El discernimiento frente a enseñanzas engañosas", content: "El discípulo examina toda enseñanza mediante la Escritura y no entrega su conciencia a líderes incuestionables. La fidelidad requiere comparar, preguntar y retener el evangelio apostólico.", references: "Hch 17:11; 1 Jn 4:1; Gá 1:8-9"),
+      StudySection(title: "42. La relación entre conocimiento y amor", content: "El conocimiento bíblico debe producir amor y servicio. Cuando se utiliza para sentirse superior o despreciar a otros, se ha perdido su propósito formativo.", references: "1 Co 8:1-3; 1 Co 13:1-7"),
+      StudySection(title: "43. La paciencia en el crecimiento espiritual", content: "El crecimiento suele desarrollarse progresivamente. El discípulo reconoce avances y áreas que necesitan madurar, evita compararse y confía en la obra continua de Dios.", references: "Fil 1:6; 2 P 3:18"),
+      StudySection(title: "44. Acompañar a nuevos creyentes", content: "El acompañamiento ayuda a comprender la Biblia, integrarse a la iglesia y desarrollar hábitos de fe. Debe promover madurez y dependencia de Cristo, no control humano.", references: "1 Ts 2:7-12; Col 1:28"),
+      StudySection(title: "45. La misión que nace del discipulado", content: "El discípulo participa en la misión de Cristo anunciando el evangelio con palabras y conducta. La misión busca que las personas conozcan a Jesús y aprendan a vivir según su enseñanza.", references: "Mt 5:14-16; Mt 28:19-20"),
+      StudySection(title: "46. Formar discípulos en todas las naciones", content: "La orden de Jesús tiene alcance universal. La Iglesia enseña a guardar todo lo que Él mandó, respetando las culturas sin alterar el mensaje bíblico.", references: "Mt 28:18-20; Hch 1:8"),
+      StudySection(title: "47. La esperanza futura del discípulo", content: "El discípulo vive con esperanza del regreso de Cristo y la consumación de su reino. Esa esperanza impulsa fidelidad, pureza y servicio en el presente.", references: "Tit 2:11-14; 1 Jn 3:2-3"),
+      StudySection(title: "48. Evaluar una vida de seguimiento", content: "La madurez no se mide solo por cargos, popularidad o conocimiento acumulado. Se observa en fe, amor, obediencia, fruto del Espíritu y perseverancia.", references: "Jn 15:8; Gá 5:22-25; Stg 2:17-18"),
+      StudySection(title: "49. El gozo de pertenecer a Cristo", content: "El discipulado incluye gozo y gratitud porque el creyente pertenece al Señor. Ese gozo puede coexistir con pruebas y nace de la comunión con Cristo.", references: "Jn 15:9-11; Fil 4:4-7"),
+      StudySection(title: "50. Una vida entera bajo el señorío de Jesús", content: "El seguimiento de Cristo abarca todas las áreas de la existencia. El discípulo busca honrar al Señor con pensamiento, relaciones, trabajo, servicio y esperanza.", references: "Col 3:17; Ro 14:7-9"),
+    ],
+    conclusion: "El discipulado cristiano es una vida entera de seguimiento a Jesucristo. Comienza por la gracia de Dios, se recibe mediante la fe y se expresa en arrepentimiento, obediencia, amor, santidad, servicio y perseverancia. El Padre llama y adopta, el Hijo redime y enseña, y el Espíritu Santo habita y transforma al creyente; el único Dios obra para formar un pueblo que refleje el carácter de Cristo.\n\nLa madurez no se demuestra por títulos, popularidad o conocimiento aislado, sino por una fe que actúa mediante el amor y permanece fiel a la Palabra. La Iglesia tiene la responsabilidad de enseñar, acompañar y formar discípulos sin manipulación ni dominio humano. Cada creyente está llamado a crecer y ayudar a otros a conocer y obedecer a Jesús. Así, el discipulado une la doctrina con la vida y convierte el evangelio recibido en testimonio cotidiano para la gloria de Dios.",
+  ),
+  Study(
+    number: '86',
+    title: "La iluminación del Espíritu Santo: comprensión, recepción y aplicación de las Escrituras",
+    subtitle: 'La obra del Espíritu Santo para comprender, recibir y vivir conforme a la verdad revelada en la Palabra de Dios.',
+    introduction: "La inspiración de las Escrituras, estudiada anteriormente, trata de la obra divina por la que la Palabra fue comunicada mediante autores humanos. Este estudio aborda una cuestión relacionada, pero distinta: cómo el Espíritu Santo ayuda a las personas a comprender y recibir esa Palabra. La Biblia enseña que el ser humano necesita la acción de Dios para discernir las verdades espirituales, y también manda leer, examinar, comparar y obedecer las Escrituras con responsabilidad.\\n\\nLa iluminación no convierte las impresiones privadas en nueva revelación normativa, no reemplaza el estudio cuidadoso y no concede infalibilidad a ningún intérprete. El Espíritu glorifica a Jesucristo, conduce a la verdad y aplica la Palabra al corazón. Desde una perspectiva trinitaria, veremos la obra del Padre que concede sabiduría, del Hijo que revela al Padre y del Espíritu Santo que enseña y transforma, sin confundir sus personas ni dividir la esencia del único Dios.",
+    sections: [
+      StudySection(title: "1. La diferencia entre inspiración e iluminación", content: "La inspiración se refiere a la obra por la que Dios guio a los autores humanos para comunicar su Palabra. La iluminación describe la obra del Espíritu Santo al ayudar a los lectores a comprender y recibir correctamente esa Palabra. Son doctrinas relacionadas, pero no idénticas.", references: "2 Ti 3:16; 2 P 1:20-21; 1 Co 2:12-14"),
+      StudySection(title: "2. La Palabra inspirada sigue siendo la autoridad", content: "La iluminación no añade nuevos libros a la Biblia ni convierte las impresiones personales en Escritura. El Espíritu ayuda a comprender el texto que Dios ya ha dado; por eso, toda enseñanza debe someterse a la autoridad bíblica.", references: "2 Ti 3:16-17; Sal 119:160"),
+      StudySection(title: "3. El Espíritu Santo es el maestro divino", content: "Jesús prometió que el Espíritu enseñaría y recordaría a sus discípulos lo que Él había dicho. Esta promesa se relaciona de manera especial con el testimonio apostólico y muestra que el Espíritu no dirige a una verdad contraria a Cristo.", references: "Jn 14:26; Jn 16:13-14"),
+      StudySection(title: "4. El propósito cristocéntrico de la iluminación", content: "El Espíritu glorifica al Hijo y conduce a comprender su enseñanza. Una supuesta revelación que desplaza a Jesucristo, contradice su evangelio o niega la Palabra no puede atribuirse al Espíritu de verdad.", references: "Jn 15:26; Jn 16:14"),
+      StudySection(title: "5. La necesidad humana de comprender", content: "La dificultad para recibir la verdad no se resuelve solo con capacidad intelectual. El pecado afecta el entendimiento y las inclinaciones humanas; por eso necesitamos que Dios obre en nosotros para recibir con humildad lo que comunica.", references: "1 Co 2:14; Ef 4:17-18"),
+      StudySection(title: "6. El Espíritu y la mente renovada", content: "La obra del Espíritu no anula la mente, sino que transforma la manera de pensar. El creyente aprende a evaluar sus ideas, deseos y decisiones a la luz de la voluntad revelada de Dios.", references: "Ro 12:2; Ef 4:23"),
+      StudySection(title: "7. El Padre concede sabiduría", content: "La Escritura presenta al Padre como aquel a quien se pide sabiduría y conocimiento espiritual. La iluminación ocurre dentro de la obra del único Dios: el Padre concede, el Hijo revela y el Espíritu enseña y aplica la verdad.", references: "Ef 1:17-18; Stg 1:5"),
+      StudySection(title: "8. El Hijo revela al Padre", content: "Jesucristo es la revelación culminante de Dios. Leer la Biblia correctamente requiere atender a la manera en que toda la historia de la redención encuentra su cumplimiento en la persona y obra del Hijo.", references: "Mt 11:27; Lc 24:27; Heb 1:1-3"),
+      StudySection(title: "9. El Espíritu escudriña las profundidades de Dios", content: "Pablo enseña que el Espíritu conoce las cosas profundas de Dios y que los creyentes reciben el Espíritu para conocer lo que Dios ha concedido. Esto no significa que el ser humano alcance omnisciencia, sino que depende de la revelación divina.", references: "1 Co 2:10-12"),
+      StudySection(title: "10. Iluminación y lectura responsable", content: "La dependencia del Espíritu no justifica leer versículos aislados ni ignorar el contexto. La oración debe acompañar el estudio cuidadoso de las palabras, el argumento, el género literario y el lugar del pasaje en el conjunto bíblico.", references: "Neh 8:8; Lc 24:32; Hch 17:11"),
+      StudySection(title: "11. El contexto histórico y literario", content: "Comprender quién habla, a quién se dirige, qué situación enfrenta y qué tipo de texto se está leyendo ayuda a evitar interpretaciones arbitrarias. El Espíritu no necesita que descuidemos los medios razonables de estudio.", references: "Lc 1:1-4; 1 Co 10:11"),
+      StudySection(title: "12. La unidad de toda la Escritura", content: "Los pasajes deben interpretarse considerando el testimonio completo de la Biblia. Ninguna interpretación válida puede hacer que un texto contradiga la verdad enseñada claramente en otros pasajes.", references: "Sal 119:160; 2 P 1:20"),
+      StudySection(title: "13. La oración antes y durante el estudio", content: "El creyente puede pedir que Dios abra su entendimiento, le conceda humildad y le permita obedecer lo aprendido. La oración no sustituye la lectura; expresa dependencia del Señor mientras se estudia.", references: "Sal 119:18; Ef 1:16-19"),
+      StudySection(title: "14. El Espíritu y la memoria de la enseñanza de Cristo", content: "El Espíritu recordó a los apóstoles las palabras de Jesús conforme a la promesa del Señor. La Iglesia recibe ese testimonio apostólico en las Escrituras y vuelve continuamente a él para aprender de Cristo.", references: "Jn 14:26; 1 Jn 1:1-4"),
+      StudySection(title: "15. Iluminación no significa nuevas doctrinas", content: "Ninguna experiencia privada tiene autoridad para corregir, completar o reemplazar la enseñanza bíblica. Las impresiones deben examinarse y nunca imponerse a otros como si tuvieran el mismo rango que la Escritura.", references: "Gá 1:8; 1 Co 4:6"),
+      StudySection(title: "16. El discernimiento de las enseñanzas", content: "La Iglesia debe examinar lo que escucha, comparar las afirmaciones con la Palabra y retener lo que es bueno. La sinceridad de quien enseña no garantiza que su interpretación sea correcta.", references: "Hch 17:11; 1 Ts 5:21; 1 Jn 4:1"),
+      StudySection(title: "17. La iluminación y la humildad", content: "El conocimiento bíblico no debe alimentar orgullo ni desprecio. Quien reconoce que depende de la gracia de Dios escucha, aprende, acepta corrección y evita presentarse como dueño infalible de la verdad.", references: "1 Co 8:1-2; Stg 1:19-21"),
+      StudySection(title: "18. El Espíritu produce obediencia", content: "Comprender la Escritura no es acumular datos. La verdad recibida debe conducir a obedecer a Dios, abandonar el pecado y practicar la justicia, el amor y la misericordia.", references: "Jn 14:21; Stg 1:22-25"),
+      StudySection(title: "19. La iluminación y la santificación", content: "El Espíritu usa la verdad de Dios para apartar al creyente para Él y formar un carácter semejante al de Cristo. La transformación cristiana no se separa de la Palabra que el Señor ha dado.", references: "Jn 17:17; 2 Co 3:18"),
+      StudySection(title: "20. La comprensión del evangelio", content: "El Espíritu convence de pecado y dirige hacia la verdad acerca de Jesucristo. La comprensión salvadora del evangelio no es motivo de superioridad, sino razón para agradecer la misericordia de Dios.", references: "Jn 16:8-11; 1 Co 12:3"),
+      StudySection(title: "21. La iluminación y la lectura comunitaria", content: "Dios también edifica a su pueblo mediante la enseñanza, la exhortación y el intercambio responsable entre creyentes. La comunidad no reemplaza la Escritura, sino que aprende junta bajo su autoridad.", references: "Col 3:16; Ef 4:11-16"),
+      StudySection(title: "22. La función de quienes enseñan", content: "Los maestros de la Iglesia deben explicar fielmente el texto y formar a otros para manejar correctamente la Palabra. Su autoridad es ministerial y está limitada por la verdad bíblica.", references: "2 Ti 2:15; Tit 2:1"),
+      StudySection(title: "23. La responsabilidad de cada creyente", content: "La dependencia del Espíritu no exime a nadie de leer y aprender. Cada creyente debe crecer en conocimiento, comprobar lo que recibe y estar preparado para dar razón de su esperanza con respeto.", references: "1 P 3:15; Heb 5:12-14"),
+      StudySection(title: "24. La iluminación y los pasajes difíciles", content: "Algunos textos requieren estudio paciente, comparación y reconocimiento de los límites propios. No se debe fabricar una explicación segura cuando la información disponible no permite afirmarla.", references: "2 P 3:15-16; Pr 18:13"),
+      StudySection(title: "25. El peligro de sacar textos de contexto", content: "Usar una frase bíblica para justificar una idea previa puede distorsionar el mensaje. La interpretación responsable busca lo que el pasaje comunica en su contexto, no lo que el lector desea encontrar.", references: "Mt 4:5-7; 2 Co 4:2"),
+      StudySection(title: "26. El Espíritu no contradice la Escritura", content: "El Espíritu Santo es el autor divino de la Escritura y no puede guiar a una conclusión que niegue su propio testimonio. Por ello, las supuestas direcciones espirituales deben evaluarse a la luz de la Palabra.", references: "2 P 1:21; Jn 17:17"),
+      StudySection(title: "27. La iluminación y la Trinidad", content: "El Padre concede sabiduría y abre el entendimiento; el Hijo es la verdad revelada y el centro del mensaje; el Espíritu Santo enseña, recuerda y aplica esa verdad. No son tres dioses ni tres modos de una sola persona, sino las tres personas del único Dios obrando inseparablemente según su relación personal.", references: "Ef 1:17-18; Jn 14:26; Jn 16:13-14"),
+      StudySection(title: "28. La diferencia entre convicción y preferencia personal", content: "Una idea puede parecernos intensa o convincente sin proceder de Dios. La convicción cristiana debe estar formada por la verdad bíblica, la conciencia instruida y una evaluación humilde, no solo por emociones o deseos.", references: "Jer 17:9; Sal 19:12-14"),
+      StudySection(title: "29. La iluminación y la libertad cristiana", content: "En asuntos donde la Escritura no establece un mandato específico, el creyente debe aplicar principios bíblicos con conciencia responsable, amor y sabiduría, sin convertir preferencias personales en reglas universales.", references: "Ro 14:1-13; 1 Co 10:23-24"),
+      StudySection(title: "30. La Palabra como lámpara para el camino", content: "La Escritura guía las decisiones y muestra el camino de fidelidad. La iluminación permite reconocer y aplicar sus principios, pero no promete conocer anticipadamente cada detalle del futuro.", references: "Sal 119:105; 2 P 1:19"),
+      StudySection(title: "31. Perseverar en el aprendizaje", content: "El crecimiento en comprensión es progresivo. El creyente debe continuar en la enseñanza apostólica, corregir errores y crecer en la gracia y el conocimiento de Jesucristo.", references: "2 P 3:18; Col 1:9-10"),
+      StudySection(title: "32. La finalidad: conocer y glorificar a Dios", content: "El propósito de la iluminación no es la fama del intérprete ni la discusión interminable, sino conocer mejor a Dios, amarle, obedecerle y edificar a la Iglesia mediante la verdad.", references: "Ef 1:17-19; Col 1:9-12; 1 Co 10:31")
+    ],
+    conclusion: "La iluminación del Espíritu Santo es la ayuda divina por la cual los creyentes comprenden y reciben la verdad de las Escrituras. No agrega autoridad a la Biblia ni permite contradecirla; impulsa a leer con atención, interpretar en contexto, examinar toda enseñanza y obedecer lo que Dios ha revelado. La dependencia del Espíritu y el estudio responsable no compiten: se complementan.\\n\\nEsta obra pertenece al único Dios trino: el Padre concede sabiduría y abre el entendimiento, el Hijo es la revelación culminante y el centro del mensaje, y el Espíritu Santo enseña, recuerda y aplica la verdad. El resultado esperado es una fe más firme, un carácter transformado, amor por Cristo y edificación de la Iglesia para la gloria de Dios."
+  ),
+  Study(
+    number: '87',
+    title: "La regeneración espiritual: el nuevo nacimiento y la obra vivificadora del Espíritu Santo",
+    subtitle: 'La vida nueva que Dios concede por su gracia mediante Jesucristo y por la obra del Espíritu Santo.',
+    introduction: "La regeneración espiritual es la obra de Dios por la que una persona recibe vida nueva. Jesús enseñó que es necesario nacer de nuevo para ver el reino de Dios. Esta necesidad no se resuelve con religión externa, tradición familiar, conocimiento intelectual ni esfuerzo moral: el ser humano necesita que Dios renueve su interior.\\n\\nEste estudio distingue la regeneración de otros aspectos de la salvación ya tratados en el catálogo. La justificación habla del veredicto de Dios; la adopción, de la nueva condición filial; la conversión, de la respuesta de arrepentimiento y fe; la santificación, del crecimiento en santidad. La regeneración se concentra en el nuevo nacimiento y la vida espiritual que Dios concede. Desde la doctrina trinitaria, examinaremos la obra unida del Padre, del Hijo y del Espíritu Santo, sin confundir sus personas ni dividir la única esencia divina.",
+    sections: [
+      StudySection(title: "1. El significado bíblico de la regeneración", content: "Regenerar significa dar nueva vida. En el lenguaje de Jesús, esta realidad se expresa como nacer de nuevo o nacer de arriba: una obra de Dios por la que la persona recibe vida espiritual y entra en una nueva relación con Él.", references: "Jn 3:3-8; Tit 3:5"),
+      StudySection(title: "2. La necesidad del nuevo nacimiento", content: "Jesús enseñó que nadie puede ver el reino de Dios sin nacer de nuevo. La necesidad no se limita a corregir hábitos externos; el ser humano necesita una renovación profunda que no puede producir por sus propias fuerzas.", references: "Jn 3:3; Ef 2:1-5"),
+      StudySection(title: "3. La condición humana sin la gracia", content: "La Escritura describe al ser humano afectado por el pecado y necesitado de vida procedente de Dios. Esta condición explica por qué la regeneración es una obra divina y no un logro moral o religioso.", references: "Ef 2:1-3; Ro 3:9-18"),
+      StudySection(title: "4. El nuevo nacimiento procede de Dios", content: "Los hijos de Dios no nacen espiritualmente por voluntad humana, ascendencia, tradición ni capacidad personal. La vida nueva tiene su origen en la misericordia y el poder de Dios.", references: "Jn 1:12-13; Stg 1:18"),
+      StudySection(title: "5. La obra del Espíritu Santo", content: "Jesús relaciona el nuevo nacimiento con el Espíritu. La regeneración no es una simple emoción ni una reforma superficial: es una obra del Espíritu que da vida y produce una nueva disposición hacia Dios.", references: "Jn 3:5-8; Tit 3:5-6"),
+      StudySection(title: "6. Agua y Espíritu en Juan 3", content: "La referencia al agua y al Espíritu recuerda la promesa profética de limpieza y renovación interior. Jesús llama a Nicodemo a comprender que la entrada al reino requiere la transformación prometida por Dios, no solo conocimiento religioso.", references: "Jn 3:5; Ez 36:25-27"),
+      StudySection(title: "7. La promesa de un corazón nuevo", content: "Por medio de los profetas, Dios prometió limpiar a su pueblo, quitar el corazón de piedra y dar un corazón nuevo. La regeneración se comprende dentro de esta promesa de restauración interior.", references: "Ez 11:19-20; Ez 36:26-27"),
+      StudySection(title: "8. La acción vivificadora del Padre", content: "La Escritura presenta al Padre como fuente de misericordia y autor del propósito salvador. Él da vida conforme a su voluntad y hace nacer a sus hijos por su Palabra de verdad.", references: "Ef 2:4-5; Stg 1:17-18"),
+      StudySection(title: "9. La vida nueva por medio del Hijo", content: "Jesucristo es la vida y quien cree en Él recibe vida eterna. La regeneración no puede separarse de la persona y obra del Hijo, porque la vida que Dios concede está unida a Cristo.", references: "Jn 1:4; Jn 5:21; 1 Jn 5:11-12"),
+      StudySection(title: "10. La regeneración y la Trinidad", content: "El Padre concede vida conforme a su misericordia, el Hijo es la vida manifestada y el fundamento de la salvación, y el Espíritu Santo realiza la renovación interior. Las tres personas obran en perfecta unidad divina, sin confundirse entre sí.", references: "Jn 3:5-8; Jn 5:21; Tit 3:4-6; 1 P 1:3"),
+      StudySection(title: "11. Nacer de nuevo no es reencarnación", content: "La expresión bíblica del nuevo nacimiento no enseña que el alma regrese a otro cuerpo ni que una persona tenga varias vidas terrenales. Describe una transformación espiritual que ocurre por la gracia de Dios.", references: "Jn 3:3-8; Heb 9:27"),
+      StudySection(title: "12. No es una segunda naturaleza divina", content: "La regeneración no convierte al creyente en Dios ni lo hace partícipe de la esencia divina. La persona sigue siendo criatura, pero recibe vida espiritual y participa de las promesas de Dios por gracia.", references: "2 P 1:3-4; 1 Co 8:6"),
+      StudySection(title: "13. La relación entre regeneración y conversión", content: "La regeneración es la obra vivificadora de Dios; la conversión describe la respuesta humana de arrepentimiento y fe. Son realidades estrechamente relacionadas, pero no significan exactamente lo mismo.", references: "Hch 3:19; Jn 3:3-8; Ef 2:8-10"),
+      StudySection(title: "14. La fe y la vida nueva", content: "La fe recibe a Jesucristo y confía en Él. La regeneración no debe presentarse como mérito humano, sino como gracia divina que produce una respuesta real de confianza en el Salvador.", references: "Jn 1:12-13; Ef 2:8-9"),
+      StudySection(title: "15. El arrepentimiento y el nuevo nacimiento", content: "La vida nueva no hace innecesario el arrepentimiento. Quien vuelve a Dios reconoce el pecado, abandona su camino y busca vivir bajo el señorío de Jesucristo.", references: "Hch 2:37-38; Hch 3:19"),
+      StudySection(title: "16. La Palabra como instrumento de vida", content: "Dios hace nacer por la palabra de verdad y la semilla incorruptible de su Palabra. El mensaje del evangelio anuncia a Cristo y es usado por Dios para llamar a las personas a la fe.", references: "Stg 1:18; 1 P 1:23-25"),
+      StudySection(title: "17. La regeneración y la justificación", content: "La justificación se refiere al veredicto de Dios que declara justo al que cree en Cristo; la regeneración se refiere a la nueva vida interior. No deben confundirse, aunque ambas pertenecen a la obra salvadora de Dios.", references: "Ro 3:24-26; Tit 3:5-7"),
+      StudySection(title: "18. La regeneración y la adopción", content: "La nueva vida se relaciona con la entrada en la familia de Dios, pero la regeneración y la adopción destacan aspectos distintos: vida espiritual concedida y nueva condición filial recibida por gracia.", references: "Jn 1:12-13; Ro 8:15-16"),
+      StudySection(title: "19. Una nueva creación", content: "En Cristo, el creyente es hecho nueva creación. Esta expresión señala que la gracia de Dios inaugura una existencia renovada, orientada hacia la reconciliación y las buenas obras.", references: "2 Co 5:17-18; Ef 2:10"),
+      StudySection(title: "20. La transformación de los deseos", content: "El nuevo nacimiento cambia la orientación del corazón. El creyente comienza a amar lo que agrada a Dios y a rechazar el pecado, aunque todavía necesita crecer y luchar contra sus inclinaciones pecaminosas.", references: "Ez 36:26-27; Gá 5:16-17"),
+      StudySection(title: "21. La regeneración no significa perfección inmediata", content: "La vida nueva no implica que el creyente alcance de inmediato una conducta impecable. La Escritura llama a crecer, confesar los pecados y caminar diariamente en obediencia por la gracia de Dios.", references: "1 Jn 1:8-9; Fil 3:12-14"),
+      StudySection(title: "22. El fruto visible de la vida nueva", content: "La regeneración se manifiesta progresivamente en amor, justicia, obediencia y una relación diferente con el pecado. Las obras no compran la vida nueva; evidencian la transformación que Dios produce.", references: "1 Jn 2:29; 1 Jn 3:9-10; Gá 5:22-23"),
+      StudySection(title: "23. Amor a los hermanos", content: "El amor fraternal es una señal importante de la vida procedente de Dios. No se limita a palabras, sino que se expresa en servicio, compasión, perdón y cuidado sincero.", references: "1 Jn 4:7-12; 1 Jn 3:14-18"),
+      StudySection(title: "24. La victoria sobre el dominio del pecado", content: "El creyente ya no debe vivir sometido al pecado como señor. La gracia lo llama a considerarse unido a Cristo y a presentar su vida al servicio de la justicia.", references: "Ro 6:4-14; Ro 8:1-4"),
+      StudySection(title: "25. La obra continua de santificación", content: "La regeneración inaugura la vida nueva; la santificación describe el crecimiento en semejanza a Cristo. El Espíritu continúa formando al creyente mediante la Palabra, la comunión y la obediencia.", references: "2 Co 3:18; 1 Ts 4:3; 1 P 1:2"),
+      StudySection(title: "26. La seguridad y la evidencia de la vida nueva", content: "La confianza cristiana descansa en las promesas de Dios y en la obra de Cristo. El fruto espiritual ofrece evidencia para examinar la vida, pero no debe convertirse en una búsqueda obsesiva de perfección ni en motivo de orgullo.", references: "Jn 10:27-29; 1 Jn 5:11-13; 2 P 1:5-10"),
+      StudySection(title: "27. La regeneración y la perseverancia", content: "Quien ha recibido vida de Dios es llamado a permanecer en Cristo y continuar en la fe. La perseverancia no es autosuficiencia, sino dependencia de la gracia y fidelidad de Dios.", references: "Col 1:21-23; Fil 1:6; 1 P 1:5"),
+      StudySection(title: "28. La diferencia entre emoción y regeneración", content: "Una experiencia intensa, una decisión pública o una emoción religiosa no demuestran por sí solas el nuevo nacimiento. La evaluación debe considerar la confianza en Cristo y el fruto de una vida transformada conforme a la Escritura.", references: "Mt 7:21-23; Jn 3:3; 1 Jn 2:3-6"),
+      StudySection(title: "29. La regeneración y la vida de la Iglesia", content: "Quienes han recibido vida en Cristo son incorporados a un pueblo que aprende, sirve y se edifica mutuamente. La comunidad cristiana debe acompañar el crecimiento sin sustituir la obra que solo Dios puede realizar en el corazón.", references: "Hch 2:41-47; 1 Co 12:12-13"),
+      StudySection(title: "30. El testimonio del nuevo nacimiento", content: "La vida regenerada debe dar testimonio de la gracia de Dios mediante palabras y conducta. El creyente anuncia a Cristo sin atribuirse el poder de producir la regeneración en otros.", references: "Mt 5:14-16; 1 P 2:9-12"),
+      StudySection(title: "31. La esperanza de la vida eterna", content: "La regeneración está vinculada con la esperanza que Dios concede por medio de Jesucristo. La vida nueva comienza ahora y mira hacia la herencia eterna que será plenamente manifestada.", references: "Tit 3:5-7; 1 P 1:3-5"),
+      StudySection(title: "32. Vivir conforme a la nueva vida", content: "La respuesta apropiada es caminar en novedad de vida: confiar en Cristo, depender del Espíritu, amar a los hermanos, obedecer la Palabra y dar gloria al Padre. La regeneración es gracia que transforma la existencia entera.", references: "Ro 6:4; Gá 5:25; Col 3:1-17")
+    ],
+    conclusion: "La regeneración es la obra misericordiosa de Dios que concede vida espiritual al ser humano. No es reencarnación, reforma superficial ni logro humano. El nuevo nacimiento procede de Dios, está inseparablemente relacionado con Jesucristo y es realizado por el Espíritu Santo. Sus efectos se manifiestan en una nueva orientación del corazón, fe en Cristo, amor a los hermanos, rechazo del pecado y crecimiento en santidad.\\n\\nLa regeneración debe distinguirse de la justificación, la adopción, la conversión y la santificación, aunque todas estas verdades pertenecen a la salvación. En la obra del único Dios trino, el Padre concede vida conforme a su misericordia, el Hijo es nuestra vida y salvación, y el Espíritu renueva el interior. Por tanto, toda gloria pertenece a Dios, y quien ha recibido vida nueva es llamado a caminar en obediencia, esperanza y amor."
+  ),
+  Study(
+    number: '88',
+    title: "La unión con Cristo: fundamento de la identidad y de los beneficios de la salvación",
+    subtitle: "La relación salvadora con Jesucristo: pertenencia, vida nueva y participación por gracia en sus beneficios.",
+    introduction: "La Biblia describe repetidamente a los creyentes como personas que están «en Cristo». Esta expresión reúne una verdad central del evangelio: quienes confían en Jesús pertenecen a Él, reciben los beneficios de su obra y son llamados a vivir bajo su señorío. La unión con Cristo no es una fusión de identidades ni convierte al creyente en Dios; es una relación espiritual establecida por la gracia divina.\\n\\nEste estudio aborda la unión con Cristo como una dimensión propia de la salvación, distinta aunque estrechamente relacionada con la justificación, la adopción, la regeneración y la santificación ya estudiadas. También examina la obra del Padre, del Hijo y del Espíritu Santo: el Padre concede las bendiciones en su Hijo, Jesucristo realiza la redención y el Espíritu Santo aplica la obra divina y habita en el creyente. Las tres personas son distintas y obran en perfecta unidad como el único Dios.",
+    sections: [
+      StudySection(title: "1. El significado de estar en Cristo", content: "La expresión «en Cristo» describe una relación espiritual real con Jesucristo: el creyente pertenece a Él, recibe los beneficios de su obra y vive bajo su señorío. No significa que la persona pierda su identidad ni que se convierta en parte de la esencia divina.", references: "Ro 8:1; 2 Co 5:17; Ef 1:3-4"),
+      StudySection(title: "2. Una realidad central del evangelio", content: "La unión con Cristo no es un detalle secundario, sino una manera bíblica de explicar cómo la salvación llega a las personas. Dios no solo concede beneficios aislados: incorpora al creyente a una relación viva con su Hijo.", references: "Jn 15:4-5; Ef 1:3-7; Col 2:9-10"),
+      StudySection(title: "3. El fundamento está en la gracia de Dios", content: "Esta unión tiene su origen en el propósito misericordioso de Dios, no en una iniciativa humana que obligue al Señor. La salvación nace de la gracia y conduce a una vida de gratitud y obediencia.", references: "Ef 1:4-6; 2:4-10; 2 Ti 1:9"),
+      StudySection(title: "4. La obra del Padre", content: "El Padre llama, elige conforme a su propósito y concede al creyente toda bendición espiritual en Cristo. La relación con el Hijo no elimina la distinción personal entre el Padre y el Hijo.", references: "Jn 6:37-40; Ef 1:3-6; 1 P 1:2"),
+      StudySection(title: "5. La obra del Hijo", content: "Jesucristo es el mediador y fundamento de esta unión. Por su encarnación, muerte y resurrección, abre el camino de reconciliación y vida para quienes creen en Él.", references: "Ro 5:8-11; Ef 2:13-18; Col 1:19-22"),
+      StudySection(title: "6. La obra del Espíritu Santo", content: "El Espíritu Santo hace efectiva la obra de Dios en el creyente, lo incorpora al cuerpo de Cristo y habita en él. Su presencia no es la de una fuerza impersonal, sino la del Espíritu divino que glorifica a Cristo.", references: "Jn 14:16-17; 1 Co 12:13; Ef 1:13-14"),
+      StudySection(title: "7. La unión con Cristo y la Trinidad", content: "La salvación procede del único Dios trino: el Padre establece su propósito, el Hijo realiza la redención y el Espíritu aplica sus beneficios. Las personas actúan inseparablemente en la única obra divina, sin confundirse entre sí.", references: "Ef 1:3-14; 1 P 1:2; 2 Co 13:14"),
+      StudySection(title: "8. La unión no confunde al creyente con Cristo", content: "Estar unido a Cristo no significa que el creyente se vuelva Jesucristo, que comparta su identidad personal o que se convierta en Dios. La relación es por gracia: Cristo sigue siendo el Señor y el creyente permanece criatura redimida.", references: "Jn 17:20-23; 1 Co 6:17; 2 P 1:4"),
+      StudySection(title: "9. La imagen de la vid y los pámpanos", content: "Jesús compara la relación con Él con una vid y sus ramas. La rama depende de la vid para dar fruto; de igual manera, el discípulo necesita permanecer en Cristo y depender de su palabra y gracia.", references: "Jn 15:1-8"),
+      StudySection(title: "10. Permanecer en Cristo", content: "Permanecer en Cristo implica continuar confiando en Él, guardar su palabra y vivir en comunión con Él. No es una experiencia momentánea ni una fórmula verbal, sino una relación perseverante que se expresa en obediencia y amor.", references: "Jn 8:31; 15:4-10; 1 Jn 2:24-28"),
+      StudySection(title: "11. Participación en su muerte", content: "La Escritura enseña que el creyente ha sido unido a Cristo en la semejanza de su muerte. Esto significa que la obra de la cruz determina su nueva relación con el pecado y con la antigua manera de vivir.", references: "Ro 6:3-6; Gá 2:20"),
+      StudySection(title: "12. Participación en su resurrección", content: "Así como Cristo resucitó, quienes están en Él reciben una vida nueva y esperan la resurrección final. La unión con Cristo conecta la existencia presente del creyente con la victoria futura del Señor.", references: "Ro 6:4-11; Ef 2:4-6; Col 3:1-4"),
+      StudySection(title: "13. La unión y la justificación", content: "La justificación es el veredicto por el cual Dios declara justo al que cree en Cristo. La unión explica la relación con el Hijo en quien se recibe esa justicia; ambos conceptos se relacionan, pero no son sinónimos.", references: "Ro 3:21-26; 5:1; 8:1"),
+      StudySection(title: "14. La unión y la adopción", content: "Por medio de Jesucristo, los creyentes reciben condición de hijos de Dios. Cristo es el Hijo por naturaleza; los creyentes son adoptados por gracia y reciben el Espíritu de adopción.", references: "Jn 1:12-13; Gá 4:4-7; Ef 1:5"),
+      StudySection(title: "15. La unión y la regeneración", content: "La regeneración destaca el nuevo nacimiento que Dios concede. La unión con Cristo destaca la relación con el Salvador en quien se recibe vida nueva. Son aspectos relacionados de la salvación, no doctrinas intercambiables.", references: "Jn 3:3-8; 2 Co 5:17; Ef 2:5-6"),
+      StudySection(title: "16. La unión y la santificación", content: "La santificación describe la consagración y el crecimiento en santidad. La unión con Cristo es fundamento de esa transformación: el creyente aprende a vivir de acuerdo con la nueva identidad que ha recibido en Él.", references: "1 Co 1:2; 6:11; Heb 10:10; 1 Ts 4:3"),
+      StudySection(title: "17. Una nueva identidad", content: "La identidad cristiana no depende principalmente de logros, posición social o pasado, sino de pertenecer a Cristo. Esta verdad produce humildad, seguridad y responsabilidad para vivir de manera coherente con el evangelio.", references: "Gá 3:26-29; Col 3:1-4; 1 P 2:9-10"),
+      StudySection(title: "18. Libertad del dominio del pecado", content: "La unión con Cristo cambia la relación del creyente con el pecado: ya no debe obedecerlo como señor. Esta libertad no significa ausencia inmediata de lucha, sino una nueva pertenencia que llama a vivir para Dios.", references: "Ro 6:6-14; Gá 5:1"),
+      StudySection(title: "19. Cristo vive en el creyente", content: "Pablo habla de Cristo viviendo en él. Esta expresión describe la presencia y dirección de Cristo en la vida del creyente por el Espíritu, sin borrar la personalidad humana ni convertir al cristiano en una persona divina.", references: "Gá 2:20; Ef 3:16-17; Col 1:27"),
+      StudySection(title: "20. La fe como medio de recepción", content: "La unión con Cristo se recibe por la fe, que descansa en la persona y obra de Jesús. La fe no compra la salvación ni constituye un mérito; recibe lo que Dios concede por gracia.", references: "Jn 1:12; Gá 2:16; Ef 2:8-9"),
+      StudySection(title: "21. La unión y la obediencia", content: "La obediencia no es el precio para entrar en Cristo, sino fruto de pertenecerle. Quien confiesa a Jesús como Señor está llamado a someter sus decisiones, palabras y acciones a su enseñanza.", references: "Jn 14:15; Ro 6:17-18; 1 Jn 2:3-6"),
+      StudySection(title: "22. El amor como fruto de la unión", content: "La comunión con Cristo produce amor hacia Dios y hacia los demás. El amor cristiano no se reduce a sentimiento: se expresa en servicio, verdad, perdón y cuidado concreto del prójimo.", references: "Jn 13:34-35; 15:9-13; 1 Jn 4:7-12"),
+      StudySection(title: "23. La unión y la oración", content: "La relación con Cristo da confianza para acercarse al Padre. La oración cristiana se dirige al Padre, por medio del Hijo y en la ayuda del Espíritu, respetando la distinción personal que enseña la Escritura.", references: "Jn 16:23-27; Ef 2:18; Ro 8:26-27"),
+      StudySection(title: "24. La unión y la Iglesia", content: "Quienes pertenecen a Cristo forman un solo cuerpo con diversidad de miembros. La unión con el Señor no fomenta aislamiento individualista, sino comunión, servicio mutuo y edificación de la Iglesia.", references: "Ro 12:4-5; 1 Co 12:12-27; Ef 4:15-16"),
+      StudySection(title: "25. Unidad sin uniformidad", content: "La unidad de los creyentes no exige que todos tengan la misma función, personalidad o capacidad. En Cristo hay diversidad de dones y responsabilidades que deben contribuir al bien común.", references: "Ro 12:6-8; 1 Co 12:4-7; Ef 4:1-6"),
+      StudySection(title: "26. La Cena del Señor y la comunión", content: "La Cena anuncia la muerte de Cristo y expresa la comunión del pueblo redimido con Él. No debe confundirse el signo sacramental con una repetición del sacrificio único de Jesús.", references: "1 Co 10:16-17; 11:23-26; Heb 10:10-14"),
+      StudySection(title: "27. La unión y el sufrimiento", content: "Estar unido a Cristo no garantiza ausencia de dificultades. El creyente puede sufrir por causa de la fe, pero encuentra consuelo en la presencia del Señor y esperanza en la gloria que será revelada.", references: "Ro 8:17-18; Fil 1:29; 1 P 4:13"),
+      StudySection(title: "28. Seguridad y perseverancia", content: "La confianza del creyente descansa en la fidelidad de Dios y en la suficiencia de Cristo. Esta seguridad llama a permanecer en la fe y no debe utilizarse como excusa para vivir deliberadamente en desobediencia.", references: "Jn 10:27-30; Ro 8:31-39; Col 1:21-23"),
+      StudySection(title: "29. La esperanza de estar con Cristo", content: "La unión con Cristo no termina en la vida presente. La esperanza cristiana incluye estar con el Señor y participar de la resurrección y gloria que Él ha prometido a los suyos.", references: "Jn 14:1-3; Fil 3:20-21; 1 Ts 4:16-17"),
+      StudySection(title: "30. Vivir cada día en Cristo", content: "La doctrina debe conducir a una vida concreta: depender de Cristo, escuchar su palabra, andar por el Espíritu, amar a la Iglesia y dar gloria al Padre. La unión con Cristo es fundamento de identidad, comunión, servicio y esperanza.", references: "Col 2:6-7; 3:12-17; Gá 5:16, 22-25")
+    ],
+    conclusion: "La unión con Cristo describe la relación por gracia mediante la cual el creyente pertenece al Salvador y recibe en Él vida, identidad, comunión y esperanza. No significa que el cristiano se convierta en Cristo ni que participe de la esencia divina. Cristo permanece como el Hijo eterno y Señor; el creyente permanece como criatura redimida que depende de Él.\\n\\nEsta verdad se relaciona con la justificación, adopción, regeneración y santificación, pero no las reemplaza ni las confunde. El Padre nos bendice en su Hijo, Jesucristo realizó la obra redentora y el Espíritu Santo nos incorpora al cuerpo de Cristo y produce fruto en nosotros. Por tanto, estar en Cristo llama a permanecer en su palabra, andar en obediencia, amar a los hermanos, servir a la Iglesia y esperar su venida. Toda la gloria pertenece al único Dios: Padre, Hijo y Espíritu Santo.",
+  ),
+  Study(
+    number: '89',
+    title: "El Reino de Dios: su naturaleza, manifestación y consumación en Jesucristo",
+    subtitle: "El gobierno soberano de Dios anunciado por los profetas, inaugurado en Jesucristo y esperado en su consumación final.",
+    introduction: "El Reino de Dios es una de las grandes líneas que atraviesan toda la Biblia. Desde el testimonio de que Dios reina eternamente hasta la promesa de que su dominio será reconocido plenamente, las Escrituras presentan al Señor como Rey soberano. Los profetas anunciaron un reinado de justicia y paz, y Jesucristo proclamó que el Reino se había acercado.\\n\\nEste estudio no repite la lección sobre la ascensión y exaltación de Cristo, que aborda su autoridad y ministerio celestial, ni los estudios sobre la segunda venida, el juicio final y la nueva creación. Aquí se examina el Reino como tema bíblico integral: su significado, promesas, manifestación en el ministerio de Jesús, relación con la Iglesia y consumación futura. Desde la fe trinitaria, reconocemos que el Padre cumple su propósito, el Hijo es el Rey mesiánico y el Espíritu obra en la manifestación del Reino, sin confundir a las personas del único Dios.",
+    sections: [
+      StudySection(title: "1. El significado del Reino de Dios", content: "El Reino de Dios expresa el gobierno soberano de Dios y el ejercicio de su autoridad. En la Biblia no se reduce a un territorio geográfico ni a una organización humana: señala el reinado de Dios que se manifiesta en sus obras y alcanza su expresión decisiva en Jesucristo.", references: "Sal 103:19; Dn 4:34-35; Mt 6:10"),
+      StudySection(title: "2. Dios es Rey desde la eternidad", content: "La autoridad divina no comienza cuando aparece el mundo ni depende del reconocimiento humano. Dios reina eternamente, y toda criatura existe bajo su autoridad, aunque no todas se sometan voluntariamente a ella.", references: "Sal 10:16; 29:10; 145:13; 1 Ti 1:17"),
+      StudySection(title: "3. El Reino en la historia de Israel", content: "La historia de Israel presenta a Dios como Rey y libertador de su pueblo. El éxodo, el pacto y la conducción divina muestran que el Señor gobierna, rescata y llama a su pueblo a vivir bajo su palabra.", references: "Ex 15:18; Dt 33:5; 1 S 8:7; Sal 47:6-8"),
+      StudySection(title: "4. La promesa del Rey descendiente de David", content: "Dios prometió a David una descendencia y un reino cuya estabilidad dependería de la fidelidad divina. Esta promesa alimenta la esperanza mesiánica y encuentra su cumplimiento definitivo en Jesucristo.", references: "2 S 7:12-16; Sal 89:3-4; Is 9:6-7"),
+      StudySection(title: "5. La esperanza profética del reinado de Dios", content: "Los profetas anunciaron que Dios intervendría para juzgar la maldad, restaurar a su pueblo y establecer su justicia. La esperanza del Reino incluye paz, rectitud y el reconocimiento universal del Señor.", references: "Is 2:2-4; 11:1-10; Miq 4:1-4; Zac 14:9"),
+      StudySection(title: "6. El Reino en la visión de Daniel", content: "Daniel contempla el dominio de Dios sobre los imperios humanos y anuncia un reino que no será destruido. La visión orienta la esperanza hacia el gobierno definitivo de Dios y la autoridad concedida al Hijo del Hombre.", references: "Dn 2:44; 7:13-14, 27"),
+      StudySection(title: "7. El Padre y el propósito del Reino", content: "Jesús habla del Reino como el Reino del Padre y enseña a sus discípulos a pedir que venga y que se haga su voluntad. El Padre es presentado como quien gobierna y lleva adelante su propósito santo.", references: "Mt 6:9-10, 32-33; Lc 12:32"),
+      StudySection(title: "8. Jesucristo anuncia que el Reino se ha acercado", content: "El ministerio público de Jesús comienza con el anuncio de que el Reino de Dios se ha acercado. Su llegada exige arrepentimiento y fe porque en la persona y obra del Mesías Dios está actuando de manera decisiva.", references: "Mr 1:14-15; Mt 4:17"),
+      StudySection(title: "9. Jesucristo, el Rey prometido", content: "Jesús es presentado como el Hijo de David y el Mesías esperado. Su realeza no depende de propaganda ni de poder militar: se revela en su identidad, sus palabras, sus obras y su obediencia al Padre.", references: "Mt 1:1; 21:1-9; Jn 18:36-37"),
+      StudySection(title: "10. El Reino y la persona del Hijo", content: "El Reino no puede separarse de Jesucristo. Él es el centro de su anuncio, el Rey prometido y quien revela con autoridad el carácter del gobierno de Dios.", references: "Lc 4:16-21; Col 1:13-20; Heb 1:8"),
+      StudySection(title: "11. El Espíritu Santo y el Reino", content: "Jesús relaciona su ministerio con la obra del Espíritu y declara que expulsa demonios por el Espíritu de Dios, señal de que el Reino ha llegado. El Espíritu no es una fuerza independiente: es la persona divina que obra conforme al propósito del único Dios.", references: "Mt 12:28; Lc 4:18; Ro 14:17"),
+      StudySection(title: "12. El Reino y la Trinidad", content: "El Reino pertenece al único Dios trino. El Padre gobierna y cumple su propósito, el Hijo es el Rey mesiánico que inaugura el Reino y el Espíritu manifiesta su poder y transforma a quienes participan de él. Las personas no se confunden ni se dividen en tres reinos.", references: "Mt 3:16-17; 12:28; 28:18-19; Ef 5:5"),
+      StudySection(title: "13. El Reino y el nuevo nacimiento", content: "Jesús enseña que es necesario nacer de nuevo para ver y entrar en el Reino de Dios. La entrada no se obtiene por linaje, prestigio o esfuerzo religioso, sino por la obra renovadora de Dios.", references: "Jn 3:3-8"),
+      StudySection(title: "14. El Reino y el arrepentimiento", content: "La cercanía del Reino llama a abandonar el pecado y volver a Dios. El arrepentimiento no compra el favor divino; es la respuesta apropiada ante el anuncio del gobierno salvador de Dios.", references: "Mr 1:15; Hch 2:37-38; 3:19"),
+      StudySection(title: "15. El Reino y la fe", content: "La persona recibe con fe el mensaje del Reino y confía en Jesucristo. La fe reconoce la autoridad del Rey y descansa en la gracia de Dios, no en méritos humanos.", references: "Mr 1:15; Jn 3:16-18; Hch 8:12"),
+      StudySection(title: "16. Las parábolas del Reino", content: "Jesús utiliza parábolas para revelar aspectos del Reino: su crecimiento, valor, alcance, oposición y separación final entre lo verdadero y lo falso. Cada parábola debe interpretarse en su contexto y no convertirse en una alegoría arbitraria.", references: "Mt 13:1-52; Mr 4:26-32"),
+      StudySection(title: "17. El Reino comienza de manera humilde", content: "La semilla de mostaza y la levadura ilustran un comienzo aparentemente pequeño cuyo resultado supera las expectativas. El Reino no siempre se manifiesta mediante grandeza visible, pero su avance depende del poder y propósito de Dios.", references: "Mt 13:31-33; Mr 4:30-32"),
+      StudySection(title: "18. El valor incomparable del Reino", content: "Jesús compara el Reino con un tesoro y una perla de gran precio. Quien comprende su valor reconoce que ninguna posesión terrenal debe ocupar el lugar de Dios.", references: "Mt 13:44-46; 6:19-21"),
+      StudySection(title: "19. El Reino y la justicia de Dios", content: "La justicia del Reino supera la apariencia religiosa y transforma las motivaciones, las relaciones y las acciones. Jesús llama a buscar primero el Reino y la justicia de Dios.", references: "Mt 5:6, 20; 6:33"),
+      StudySection(title: "20. El carácter de quienes pertenecen al Reino", content: "Las bienaventuranzas describen la vida de quienes reciben el Reino: humildad, misericordia, pureza de corazón, hambre de justicia y disposición a procurar la paz. No son un método para comprar la entrada, sino el retrato de una vida bajo el gobierno de Dios.", references: "Mt 5:1-12"),
+      StudySection(title: "21. El Reino y la misericordia", content: "El gobierno de Dios se manifiesta en la compasión de Jesús hacia los necesitados, marginados y quebrantados. La misericordia no niega la justicia; refleja el carácter del Rey y llama a sus discípulos a actuar de igual manera.", references: "Mt 9:35-36; 12:7; Lc 10:25-37"),
+      StudySection(title: "22. Los milagros como señales del Reino", content: "Las sanidades y liberaciones realizadas por Jesús muestran la autoridad del Mesías y anticipan la restauración prometida. Son señales del Reino, no un espectáculo ni una garantía de que todo sufrimiento desaparecerá ahora.", references: "Mt 11:2-6; 12:22-28; Lc 7:18-23"),
+      StudySection(title: "23. El Reino no es un proyecto de dominio humano", content: "Jesús rechazó la comprensión de su misión como una conquista política basada en la violencia o en la ambición de poder. Su Reino no procede de este mundo, aunque su autoridad tiene consecuencias para toda la vida humana.", references: "Jn 6:15; 18:36; Mt 20:25-28"),
+      StudySection(title: "24. El servicio como expresión de la autoridad del Rey", content: "En el Reino, la grandeza se expresa en servicio y no en opresión. Jesús, el Señor, dio ejemplo de humildad y enseñó a sus discípulos a servir en lugar de buscar superioridad.", references: "Mr 10:42-45; Jn 13:12-17"),
+      StudySection(title: "25. El Reino y la Iglesia", content: "La Iglesia anuncia el Reino, vive bajo la autoridad de Cristo y sirve como comunidad de discípulos. Sin embargo, la Iglesia no es idéntica a la totalidad del Reino: Dios reina sobre todo y llevará su propósito a plenitud más allá de las limitaciones presentes de la comunidad visible.", references: "Mt 16:18-19; Hch 8:12; Col 1:13, 18"),
+      StudySection(title: "26. El Reino y la misión a las naciones", content: "El evangelio del Reino debe anunciarse a todas las naciones. La misión cristiana llama a hacer discípulos de Jesucristo, enseñándoles a guardar sus mandamientos, sin imponer la fe mediante coerción humana.", references: "Mt 24:14; 28:18-20; Hch 1:8"),
+      StudySection(title: "27. El Reino y la vida cotidiana", content: "Vivir bajo el Reino implica reconocer el señorío de Dios en las decisiones, el trabajo, la familia, el uso de los recursos y el trato al prójimo. La fe no queda limitada a reuniones religiosas, sino que orienta toda la existencia.", references: "Ro 12:1-2; 14:17-19; Col 3:17"),
+      StudySection(title: "28. La oposición al Reino", content: "El anuncio del Reino encuentra rechazo, tentación y oposición. Jesús advierte que la palabra puede ser recibida superficialmente o ahogada por preocupaciones y deseos; por eso se requiere perseverancia y fidelidad.", references: "Mt 13:18-23; Jn 15:18-20; 2 Ti 3:12"),
+      StudySection(title: "29. El Reino ya está presente y todavía espera su plenitud", content: "El Nuevo Testamento presenta el Reino como una realidad inaugurada por la venida de Jesús y, al mismo tiempo, como una esperanza futura que aguarda su consumación. Esta tensión evita afirmar que todo se ha cumplido ya o que nada del Reino está presente.", references: "Mt 12:28; Lc 17:20-21; 1 Co 15:24-25"),
+      StudySection(title: "30. La herencia del Reino", content: "Dios llama a su pueblo a recibir una herencia que no se reduce a bienes materiales ni a prosperidad terrenal. La herencia del Reino está ligada a la vida eterna y a la fidelidad de Dios.", references: "Mt 25:34; Stg 2:5; 1 P 1:3-5"),
+      StudySection(title: "31. La venida del Reino en plenitud", content: "Jesús enseñó a orar por la venida del Reino y anunció su manifestación futura. La Iglesia vive entre la inauguración del Reino y la espera de su cumplimiento completo cuando Cristo vuelva.", references: "Mt 6:10; Lc 21:31; Ap 11:15"),
+      StudySection(title: "32. El juicio y la consumación del Reino", content: "Al final, Dios juzgará con justicia y el reinado de Cristo será manifestado sin oposición. Esta consumación está relacionada con la segunda venida, el juicio final y la nueva creación, temas que se estudian de manera específica en otras lecciones.", references: "Mt 13:40-43; 25:31-34; 1 Co 15:24-28; Ap 21:1-4")
+    ],
+    conclusion: "El Reino de Dios es su gobierno soberano, anunciado en las Escrituras, manifestado decisivamente en Jesucristo y esperado en su plenitud. Jesús es el Rey prometido: su enseñanza, autoridad, servicio, muerte y resurrección revelan el carácter del Reino. El Espíritu Santo obra en quienes reciben el evangelio, y el Padre conduce su propósito hasta el cumplimiento.\\n\\nEl Reino no debe confundirse con una institución humana, un proyecto político ni la Iglesia considerada en todos sus límites visibles. La Iglesia pertenece a Cristo, anuncia el evangelio y vive como comunidad bajo su señorío. El Reino ya ha sido inaugurado por la venida del Hijo, pero su consumación aguarda el regreso de Cristo. Por eso los discípulos oran, sirven, practican la justicia, anuncian el evangelio y perseveran con esperanza, dando gloria al Padre, al Hijo y al Espíritu Santo.",
+  ),
 
-Study(
-  number: '78',
-  title: 'La persecución de la Iglesia: sufrimiento, fidelidad y testimonio cristiano en medio de la oposición',
-  subtitle: 'La Iglesia responde a la oposición con fidelidad a Cristo, amor, discernimiento y esperanza en la justicia de Dios.',
-  introduction:
-      'La persecución de la Iglesia aparece en las enseñanzas de Jesús y en la experiencia de las primeras comunidades cristianas. Los discípulos pueden enfrentar rechazo, amenazas, pérdida de oportunidades y sufrimiento por su fidelidad al evangelio. La Escritura no llama a buscar el sufrimiento ni a considerar toda crítica como persecución; enseña a discernir las causas de la oposición y a responder con verdad, amor y perseverancia. Cristo promete estar con los suyos y el Espíritu fortalece su testimonio. La Iglesia debe cuidar a quienes padecen, orar por sus perseguidores y mantener la esperanza en la justicia final de Dios.',
-  sections: [
-    StudySection(
-      title: '1. Jesús advirtió que sus discípulos enfrentarían oposición',
-      content:
-          'Jesús preparó a sus discípulos para la posibilidad de rechazo y persecución. Les explicó que el mundo podía odiarlos por causa de su relación con Él y que debían permanecer fieles. Esta advertencia no fue dada para producir miedo, sino para evitar que la oposición los sorprendiera y los apartara del evangelio. El discipulado implica seguir a Cristo aun cuando esa fidelidad tenga un costo. La Iglesia debe enseñar esta realidad con sobriedad y acompañar a quienes atraviesan situaciones difíciles.',
-      references: 'Juan 15:18-21; Mateo 10:16-23; Juan 16:1-4',
-    ),
-    StudySection(
-      title: '2. La persecución ocurre por causa de la fidelidad a Cristo',
-      content:
-          'El Nuevo Testamento relaciona la persecución con la identificación pública con Jesús y la proclamación de su evangelio. No toda consecuencia negativa de una decisión personal constituye persecución religiosa. Pedro distingue entre sufrir por hacer el bien y sufrir por una conducta incorrecta. La Iglesia debe examinar con honestidad las causas de cada conflicto y no utilizar el lenguaje de persecución para evitar correcciones legítimas. La fidelidad cristiana se demuestra mediante una conducta íntegra y una confesión clara de Cristo.',
-      references: 'Mateo 5:10-12; 1 Pedro 2:19-20; 1 Pedro 4:14-16',
-    ),
-    StudySection(
-      title: '3. La diferencia entre persecución y consecuencias de una mala conducta',
-      content:
-          'Pedro enseña que no hay honra en sufrir por ser ladrón, malhechor o entrometido, pero sí existe una forma de testimonio cuando alguien padece por hacer el bien. Esta distinción protege a la Iglesia del autoengaño y de la manipulación. Una persona no puede justificar acciones dañinas llamándolas persecución por su fe. El testimonio cristiano requiere honestidad, respeto a los demás y disposición a corregir errores. La oposición injusta debe enfrentarse con valentía, pero la responsabilidad personal no debe evadirse.',
-      references: '1 Pedro 2:19-23; 1 Pedro 4:15-16; Romanos 13:1-4',
-    ),
-    StudySection(
-      title: '4. La experiencia de persecución en la Iglesia apostólica',
-      content:
-          'Hechos relata amenazas y oposición contra los apóstoles cuando anunciaban la resurrección de Jesús. Las comunidades respondieron buscando a Dios en oración y pidiendo valentía para continuar proclamando la Palabra. La narración muestra que la Iglesia no dependía de la aprobación de las autoridades para confesar a Cristo, pero tampoco actuaba por venganza. Su respuesta estaba centrada en la misión y en la confianza en el Señor. Estos relatos ofrecen un modelo de fidelidad comunitaria en medio de la presión.',
-      references: 'Hechos 4:1-31; Hechos 5:17-42; Hechos 8:1-4',
-    ),
-    StudySection(
-      title: '5. El Espíritu Santo fortalece el testimonio',
-      content:
-          'Jesús prometió que el Espíritu Santo daría poder a sus discípulos para ser testigos. En Hechos, el Espíritu fortalece a la comunidad para hablar con valentía y permanecer fiel bajo oposición. Esta obra no elimina la responsabilidad humana ni garantiza que todo creyente experimente las mismas circunstancias. El Espíritu dirige a Cristo, produce carácter santo y capacita para anunciar la verdad. La valentía cristiana no consiste en agresividad, sino en hablar con fidelidad, respeto y confianza en Dios.',
-      references: 'Hechos 1:8; Hechos 4:29-31; Mateo 10:19-20',
-    ),
-    StudySection(
-      title: '6. Amar y orar por quienes persiguen',
-      content:
-          'Jesús ordena amar a los enemigos y orar por quienes persiguen a sus discípulos. Esta enseñanza distingue la respuesta cristiana de la venganza. Orar por quienes hacen mal no significa aprobar sus acciones, renunciar a la protección legítima ni impedir que se busque justicia. Significa rechazar el odio como principio rector y confiar el juicio final a Dios. La Iglesia debe proteger a las personas vulnerables y, al mismo tiempo, mantener una disposición de misericordia hacia quienes se oponen al evangelio.',
-      references: 'Mateo 5:43-48; Lucas 6:27-36; Romanos 12:14-21',
-    ),
-    StudySection(
-      title: '7. El sufrimiento no debe romantizarse',
-      content:
-          'La Biblia reconoce que la persecución produce dolor, cansancio y aflicción. Jesús lloró, Pablo expresó angustia y los salmos contienen lamentos sinceros. La esperanza cristiana no exige fingir que el sufrimiento es agradable ni prohíbe buscar ayuda. La Iglesia debe escuchar, acompañar y ofrecer apoyo práctico a quienes padecen. El gozo en medio de la prueba procede de la esperanza en Cristo, no de negar la realidad del daño. La fidelidad no requiere permanecer sin protección en situaciones de abuso.',
-      references: 'Juan 16:20-22; 2 Corintios 1:3-7; Romanos 12:15; 1 Pedro 1:6-7',
-    ),
-    StudySection(
-      title: '8. No se debe buscar la persecución ni provocarla innecesariamente',
-      content:
-          'El llamado a ser fiel no significa provocar conflictos para demostrar valentía o exponerse imprudentemente a un daño evitable. Jesús instruyó a sus discípulos a ser prudentes y sencillos, y Pablo utilizó medios legítimos para continuar su misión. La Iglesia debe hablar con claridad, actuar con sabiduría y evitar provocaciones inútiles. Cuando la fidelidad exige permanecer firmes, el creyente no debe negar a Cristo; cuando existe una vía legítima para proteger la vida y continuar el servicio, puede utilizarla sin vergüenza.',
-      references: 'Mateo 10:16; Hechos 9:23-25; Hechos 22:25-29',
-    ),
-    StudySection(
-      title: '9. La relación con las autoridades civiles',
-      content:
-          'La Escritura llama a respetar las autoridades y cumplir las responsabilidades civiles, pero también muestra que la obediencia a Dios tiene prioridad cuando una orden humana exige desobedecer al Señor. Los apóstoles explican que deben obedecer a Dios antes que a los hombres cuando se les prohíbe anunciar a Cristo. Esta enseñanza no autoriza la rebelión caprichosa ni la violencia; establece un límite moral frente a mandatos injustos. La respuesta cristiana debe ser firme, respetuosa y dispuesta a asumir las consecuencias de la fidelidad.',
-      references: 'Romanos 13:1-7; Hechos 4:18-20; Hechos 5:27-32; 1 Pedro 2:13-17',
-    ),
-    StudySection(
-      title: '10. La Iglesia debe sostener a quienes padecen',
-      content:
-          'La persecución no es solamente un asunto individual. Cuando un miembro sufre, toda la comunidad está llamada a mostrar solidaridad. Pablo agradece la ayuda de iglesias que participaron en sus necesidades y exhorta a compartir las cargas. El cuidado puede incluir oración, apoyo material, acompañamiento, defensa de la dignidad y atención a las familias afectadas. La Iglesia debe evitar dejar solos a quienes atraviesan oposición. La comunión cristiana se demuestra mediante acciones concretas y no solo mediante declaraciones de simpatía.',
-      references: '1 Corintios 12:26; Gálatas 6:2; Hebreos 13:3; Filipenses 4:14-18',
-    ),
-    StudySection(
-      title: '11. Las falsas acusaciones y el testimonio íntegro',
-      content:
-          'Jesús advirtió que sus discípulos podrían recibir acusaciones falsas. La respuesta cristiana debe mantener una conducta honesta para que las acusaciones no encuentren fundamento en prácticas corruptas. Pedro exhorta a conservar una buena conciencia y una conducta respetuosa, de modo que quienes calumnian sean confrontados por el testimonio de vida. Esto no significa que toda acusación será retirada ni que el creyente controle la opinión ajena. Significa que la Iglesia debe evitar dar motivos reales de reproche y responder a la falsedad con verdad.',
-      references: 'Mateo 5:11-12; 1 Pedro 3:14-17; Tito 2:7-8',
-    ),
-    StudySection(
-      title: '12. La perseverancia y la fidelidad hasta el fin',
-      content:
-          'El Nuevo Testamento exhorta a permanecer firmes en la fe y a no abandonar a Cristo por temor a la oposición. La perseverancia no es autosuficiencia ni una demostración de fuerza humana; depende de la gracia de Dios y se expresa en una confianza continua. Las iglesias deben animarse mutuamente, recordar las promesas y ayudar a quienes se sienten débiles. La fidelidad puede incluir buscar refugio, recibir apoyo y tomar decisiones prudentes. El objetivo es perseverar en Cristo, no demostrar resistencia sin necesidad.',
-      references: 'Mateo 24:13; Hebreos 10:32-39; Apocalipsis 2:10',
-    ),
-    StudySection(
-      title: '13. El testimonio de los mártires y el valor de la fidelidad',
-      content:
-          'La Escritura honra a quienes permanecieron fieles a Cristo aun cuando su testimonio les costó la vida. Apocalipsis presenta a los testigos como personas cuya fidelidad es conocida por Dios y cuya vindicación llegará. Este testimonio no debe convertirse en glorificación del sufrimiento ni en invitación a buscar la muerte. La enseñanza es que Cristo merece fidelidad por encima de cualquier presión y que Dios no olvida a quienes sufren por su nombre. La Iglesia debe honrar su memoria con sobriedad y cuidar a quienes siguen enfrentando oposición.',
-      references: 'Hechos 7:54-60; Apocalipsis 6:9-11; Apocalipsis 12:11',
-    ),
-    StudySection(
-      title: '14. La justicia final de Dios',
-      content:
-          'La esperanza cristiana afirma que Dios juzgará con rectitud y pondrá fin a la injusticia. Los creyentes no necesitan tomar venganza personal porque el Señor conoce lo ocurrido y actuará con justicia. Esta confianza no prohíbe denunciar delitos ni buscar protección mediante medios legítimos. Significa que la última palabra no pertenece a quienes persiguen, sino al Dios que resucitó a Jesucristo. La justicia final consuela a quienes han sido tratados injustamente y llama a todos a vivir con responsabilidad delante del Señor.',
-      references: 'Romanos 12:19; 2 Tesalonicenses 1:5-10; Apocalipsis 20:11-15',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación pastoral',
-      content:
-          'La persecución forma parte de la experiencia de la Iglesia en un mundo que puede rechazar el evangelio. La respuesta cristiana debe unir fidelidad a Cristo, conducta íntegra, amor a los enemigos, discernimiento y cuidado comunitario. No debe confundirse la persecución con las consecuencias de una mala conducta ni romantizarse el sufrimiento. La Iglesia debe proteger a los vulnerables, acompañar a quienes padecen y mantener la esperanza en la justicia de Dios. El testimonio se sostiene por el Espíritu Santo y mira hacia la victoria final de Jesucristo.',
-      references: 'Juan 15:18-21; Hechos 4:29-31; 1 Pedro 4:12-16; Apocalipsis 21:1-5',
-    ),
-  ],
-  conclusion:
-      'La persecución de la Iglesia es una realidad anunciada por Jesús y experimentada por los primeros creyentes. La Escritura llama a responder con fidelidad, verdad, amor y perseverancia, sin buscar el sufrimiento ni confundirlo con las consecuencias de una conducta incorrecta. El Espíritu fortalece el testimonio, la comunidad sostiene a quienes padecen y la esperanza descansa en la justicia final de Dios. La Iglesia debe proteger a los vulnerables, orar por quienes se oponen y continuar anunciando el evangelio hasta la venida de Cristo.',
-),
-
-Study(
-  number: '79',
-  title: 'Satanás y los demonios: identidad, límites, oposición y victoria de Cristo',
-  subtitle: 'La oposición espiritual es real, pero está limitada bajo la soberanía de Dios y vencida decisivamente por Jesucristo.',
-  introduction:
-      'La Biblia enseña la existencia de Satanás y de seres espirituales rebeldes que se oponen a los propósitos de Dios. Satanás es presentado como adversario, tentador, acusador y engañador; los demonios aparecen como seres espirituales que participan en la oposición al reino de Dios. Sin embargo, no son poderes eternos equivalentes al Señor ni poseen atributos divinos. Su actividad está limitada bajo la soberanía de Dios, y la victoria decisiva pertenece a Jesucristo mediante su muerte y resurrección. La enseñanza bíblica evita tanto negar la realidad de la oposición espiritual como desarrollar una fascinación sensacionalista por ella. Este estudio examina la identidad y los límites del adversario, la obra de Cristo, la responsabilidad humana y la armadura espiritual que Dios concede a su Iglesia.',
-  sections: [
-    StudySection(
-      title: '1. La existencia de Satanás en el testimonio bíblico',
-      content:
-          'La Escritura presenta a Satanás como un adversario real que se opone a Dios y busca engañar a la humanidad. Aparece en el relato de la tentación, en las escenas de acusación y en las advertencias apostólicas. No debe reducirse automáticamente a una metáfora del mal humano, aunque su actividad también se manifiesta mediante la mentira, la injusticia y la tentación. La doctrina debe afirmarse por el testimonio bíblico y no por relatos populares que añaden detalles no revelados.',
-      references: 'Génesis 3:1-5; Job 1:6-12; 1 Pedro 5:8-9',
-    ),
-    StudySection(
-      title: '2. Satanás es criatura y no un poder igual a Dios',
-      content:
-          'La Biblia enseña que Dios es el único Creador y que todos los demás seres pertenecen al orden creado. Satanás no es eterno, omnipotente ni omnipresente. Su oposición no representa una lucha entre dos dioses equivalentes. El Señor conserva autoridad sobre toda criatura y puede limitar la actividad del adversario. Esta verdad impide atribuir al diablo un poder que compita con el de Dios y protege la confesión cristiana de la soberanía divina.',
-      references: 'Colosenses 1:16; Job 1:12; Lucas 22:31-32',
-    ),
-    StudySection(
-      title: '3. La rebelión espiritual y los límites de lo revelado',
-      content:
-          'Algunos pasajes hablan de ángeles que no conservaron su posición y de seres espirituales reservados para juicio. La Biblia no ofrece una narración completa y cronológica de todos los acontecimientos relacionados con la caída de Satanás. Por ello, las explicaciones deben distinguir entre lo que el texto afirma y las reconstrucciones teológicas posteriores. Lo central es que la rebelión es real, el mal no procede de la santidad de Dios y los seres rebeldes permanecen bajo juicio y autoridad divina.',
-      references: '2 Pedro 2:4; Judas 6; Apocalipsis 12:7-9',
-    ),
-    StudySection(
-      title: '4. Los nombres y funciones atribuidos a Satanás',
-      content:
-          'La Escritura utiliza nombres y títulos que describen la actividad del adversario: Satanás como opositor, diablo como acusador o calumniador, tentador y engañador. Jesús lo llama padre de mentira en un contexto donde denuncia el rechazo de la verdad. Estos títulos no describen dioses distintos, sino aspectos de la oposición espiritual. El propósito de reconocerlos es discernir sus estrategias y permanecer en la verdad, no construir una clasificación especulativa de poderes.',
-      references: 'Juan 8:44; Mateo 4:3; Apocalipsis 12:9-10',
-    ),
-    StudySection(
-      title: '5. Satanás como tentador',
-      content:
-          'En la tentación de Jesús, el adversario procura apartarlo de la obediencia al Padre y utiliza de manera distorsionada el lenguaje de las Escrituras. Jesús responde con la Palabra interpretada fielmente y permanece obediente. El relato muestra que la tentación puede presentarse mediante deseos legítimos utilizados fuera de la voluntad de Dios, promesas de poder o interpretaciones engañosas. El creyente debe resistir la tentación mediante la verdad, la oración y la obediencia, sin atribuir automáticamente toda decisión pecaminosa a una acción demoníaca directa.',
-      references: 'Mateo 4:1-11; Lucas 4:1-13; Santiago 1:13-15',
-    ),
-    StudySection(
-      title: '6. Satanás como acusador y engañador',
-      content:
-          'Job y Zacarías presentan escenas en las que Satanás acusa, mientras Apocalipsis lo describe como acusador de los hermanos. El evangelio responde a la acusación mediante la obra de Cristo: el creyente no descansa en su propia perfección, sino en la justificación y mediación del Salvador. La acusación también puede operar mediante mentira y distorsión, por lo que la Iglesia debe mantener una conciencia formada por la verdad y rechazar la condenación manipuladora. El adversario no tiene autoridad para anular la gracia de Dios.',
-      references: 'Job 1:6-12; Zacarías 3:1-5; Apocalipsis 12:10-11; Romanos 8:33-34',
-    ),
-    StudySection(
-      title: '7. Los demonios como seres espirituales rebeldes',
-      content:
-          'Los Evangelios y las cartas apostólicas mencionan demonios como seres espirituales que se oponen a Dios y perjudican a las personas. La Escritura los distingue de los seres humanos y los presenta sometidos a la autoridad de Cristo. No debe confundirse toda enfermedad, dificultad emocional o conducta humana con actividad demoníaca. Los relatos bíblicos describen casos concretos, pero no autorizan diagnósticos indiscriminados. La Iglesia debe actuar con discernimiento, compasión y atención responsable a las necesidades físicas y emocionales.',
-      references: 'Marcos 1:23-27; Lucas 8:26-39; Efesios 6:12',
-    ),
-    StudySection(
-      title: '8. La autoridad de Jesucristo sobre los espíritus malignos',
-      content:
-          'Los Evangelios muestran que Jesús ordena a los espíritus malignos y estos deben obedecerle. Su autoridad no procede de una fórmula mágica ni de una técnica humana, sino de su identidad y misión. Las liberaciones realizadas por Jesús anuncian la llegada del reino de Dios y demuestran que el adversario no puede resistir al Hijo. La Iglesia debe mantener a Cristo en el centro y evitar convertir las prácticas de liberación en espectáculos o medios para obtener prestigio.',
-      references: 'Marcos 1:21-27; Lucas 4:31-37; Lucas 11:20',
-    ),
-    StudySection(
-      title: '9. La cruz y la resurrección aseguran la victoria de Cristo',
-      content:
-          'El Nuevo Testamento enseña que mediante la cruz y la resurrección Cristo despojó a los poderes y principados y triunfó sobre ellos. La victoria decisiva ya ha sido obtenida, aunque la oposición espiritual continúa hasta la consumación. Esta tensión entre victoria presente y cumplimiento futuro impide tanto el triunfalismo como el temor. El creyente no lucha para descubrir si Cristo vencerá, sino desde la certeza de que el Señor ya ha vencido y llevará a término su reino.',
-      references: 'Colosenses 2:13-15; Hebreos 2:14-15; 1 Juan 3:8',
-    ),
-    StudySection(
-      title: '10. La lucha espiritual no es contra personas',
-      content:
-          'Pablo enseña que la lucha cristiana no se dirige contra sangre y carne, sino contra poderes espirituales de maldad. Esto no autoriza a tratar a personas como enemigos demoníacos ni a justificar agresiones. La Iglesia debe reconocer la dimensión espiritual del conflicto y, al mismo tiempo, amar al prójimo, buscar justicia y proteger a los vulnerables. La oposición espiritual no elimina la responsabilidad humana ni convierte las diferencias personales en una guerra religiosa.',
-      references: 'Efesios 6:10-12; 2 Corintios 10:3-5; Mateo 5:44',
-    ),
-    StudySection(
-      title: '11. La armadura de Dios y la resistencia del creyente',
-      content:
-          'Efesios 6 describe la armadura de Dios mediante imágenes de verdad, justicia, evangelio de paz, fe, salvación, Palabra y oración. La resistencia espiritual no depende de objetos, fórmulas ni palabras repetidas mecánicamente. Se expresa en permanecer en la verdad, vivir con rectitud, confiar en Cristo, anunciar el evangelio y perseverar en oración. La armadura es provisión de Dios para una vida fiel, no una técnica que permita controlar el mundo espiritual.',
-      references: 'Efesios 6:13-18; 1 Tesalonicenses 5:8; Romanos 13:12-14',
-    ),
-    StudySection(
-      title: '12. Resistir al diablo y someterse a Dios',
-      content:
-          'Santiago relaciona la resistencia al diablo con someterse primero a Dios, acercarse a Él y abandonar el pecado. Pedro llama a resistir firmes en la fe, recordando que otros creyentes también atraviesan pruebas. Estos pasajes no promueven una confrontación obsesiva con el adversario; orientan al creyente hacia la humildad, la sobriedad y la confianza en el Señor. La resistencia incluye decisiones concretas de obediencia, búsqueda de ayuda y rechazo de prácticas que contradicen la Palabra.',
-      references: 'Santiago 4:7-10; 1 Pedro 5:8-10; 1 Juan 5:18-19',
-    ),
-    StudySection(
-      title: '13. Rechazar la superstición y las prácticas ocultistas',
-      content:
-          'La Escritura prohíbe buscar conocimiento o poder mediante prácticas ocultistas y llama a confiar en Dios. La fascinación por rituales, objetos supuestamente protectores o fórmulas secretas desplaza la fe hacia mecanismos de control. La Iglesia no debe promover miedo, superstición ni dependencia de supuestos especialistas espirituales. El creyente pertenece a Cristo y debe buscar dirección en la Palabra, la oración y la comunión responsable. La libertad cristiana no consiste en experimentar con prácticas prohibidas, sino en vivir bajo el señorío del Salvador.',
-      references: 'Deuteronomio 18:9-14; Hechos 19:18-20; Colosenses 2:8',
-    ),
-    StudySection(
-      title: '14. El juicio final de Satanás y los poderes rebeldes',
-      content:
-          'Apocalipsis presenta el juicio definitivo del diablo y de los poderes que se oponen a Dios. La imagen del lago de fuego comunica la certeza de que el mal no permanecerá para siempre. El adversario no es un soberano eterno de un reino equivalente al de Dios; su destino está bajo el juicio del Creador. Esta promesa fortalece la perseverancia y evita que la Iglesia viva dominada por el temor. La última palabra pertenece al Señor y a su reino de justicia.',
-      references: 'Mateo 25:41; Apocalipsis 20:10-15; Romanos 16:20',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'Satanás y los demonios son criaturas rebeldes que se oponen a Dios, pero no poseen atributos divinos ni poder equivalente al del Creador. Su actividad es real y limitada, y la victoria decisiva pertenece a Jesucristo. La Iglesia debe resistir mediante la verdad, la justicia, la fe, la Palabra y la oración, sin caer en superstición ni convertir a otras personas en enemigos espirituales. La esperanza cristiana descansa en Cristo, quien venció y juzgará definitivamente al mal. La respuesta adecuada es sobriedad, obediencia y confianza en el Dios trino.',
-      references: 'Colosenses 1:13-18; Efesios 6:10-18; 1 Juan 3:8; Apocalipsis 20:10',
-    ),
-  ],
-  conclusion:
-      'La Biblia presenta a Satanás y a los demonios como criaturas rebeldes que se oponen a Dios, engañan y tientan, pero permanecen limitados bajo la soberanía del Creador. Jesucristo es superior a todos los poderes y obtuvo la victoria decisiva mediante su muerte y resurrección. La Iglesia resiste mediante la verdad, la justicia, la fe, la Palabra y la oración, sin recurrir a supersticiones ni a la fascinación sensacionalista. El destino final del mal está asegurado por el juicio de Dios. Por eso, el creyente vive con sobriedad y confianza en Cristo.',
-),
-
-Study(
-  number: '80',
-  title: 'El juicio final de Dios: justicia, responsabilidad humana y destino eterno',
-  subtitle: 'Dios juzgará con justicia por medio de Jesucristo, manifestará la verdad y pondrá fin definitivo al mal.',
-  introduction:
-      'La Biblia enseña que la historia humana culminará en el juicio justo de Dios. Todas las personas comparecerán delante del Señor y sus vidas serán evaluadas conforme a su verdad y justicia. El Nuevo Testamento presenta a Jesucristo como juez designado por el Padre y relaciona el juicio con la resurrección, la responsabilidad moral y la consumación del reino. La salvación es por gracia mediante la fe, pero esa gracia no vuelve irrelevantes las obras, que manifiestan la realidad de la respuesta humana a Dios. El juicio final ofrece esperanza a quienes sufren injusticia y advierte contra la indiferencia y el pecado. Este estudio examina su fundamento, el papel de Cristo, la imparcialidad divina, la evidencia de las obras, la seriedad del destino eterno y la esperanza de la nueva creación.',
-  sections: [
-    StudySection(
-      title: '1. Dios ha establecido un día de juicio',
-      content:
-          'La Escritura afirma que Dios juzgará al mundo con justicia y que la historia no continuará indefinidamente bajo el dominio del pecado. El juicio no es una reacción improvisada ante acontecimientos que sorprenden al Señor, sino parte de su gobierno santo. Pablo anuncia en Atenas que Dios ha establecido un día en el cual juzgará al mundo por medio del hombre que designó y cuya resurrección confirmó. La doctrina llama a tomar en serio la responsabilidad moral y a vivir delante de Dios con reverencia.',
-      references: 'Hechos 17:30-31; Eclesiastés 12:13-14; Romanos 2:5-6',
-    ),
-    StudySection(
-      title: '2. Jesucristo es el juez designado',
-      content:
-          'El Nuevo Testamento enseña que el Padre ha confiado el juicio al Hijo. Jesús no es solamente un maestro que ofrece consejos morales; es el Señor resucitado que posee autoridad para juzgar. Esta verdad mantiene la unidad de la obra divina y distingue a las personas: el Padre envía y el Hijo ejecuta el juicio conforme a la voluntad divina. El juez es el mismo Salvador que se entregó por los pecadores, por lo que su autoridad es justa y su conocimiento perfecto.',
-      references: 'Juan 5:22-29; Hechos 10:42; 2 Timoteo 4:1',
-    ),
-    StudySection(
-      title: '3. La resurrección precede a la manifestación final del juicio',
-      content:
-          'Jesús enseña que llegará la hora en que quienes están en los sepulcros oirán su voz y saldrán, unos para vida y otros para condenación. La esperanza bíblica incluye una resurrección real y no se limita a la continuidad de una existencia desencarnada. Dios hará comparecer a la humanidad y manifestará su justicia. Primera de Corintios 15 explica que Cristo es las primicias de la resurrección y que su victoria sobre la muerte sostiene la esperanza de los que le pertenecen.',
-      references: 'Juan 5:28-29; Hechos 24:15; 1 Corintios 15:20-26',
-    ),
-    StudySection(
-      title: '4. Todas las personas son responsables delante de Dios',
-      content:
-          'La Escritura presenta a Dios como juez de todos y enseña que nadie puede colocarse fuera de su autoridad. La posición social, el conocimiento, la riqueza o el prestigio no eliminan la responsabilidad moral. Romanos explica que Dios juzga sin favoritismo y que cada persona debe responder por sus acciones. Esta verdad no autoriza a los seres humanos a emitir sentencias definitivas sobre el destino eterno de otros; llama a reconocer que el juicio último pertenece al Señor, cuyo conocimiento es perfecto.',
-      references: 'Romanos 2:6-11; Romanos 14:10-12; 2 Corintios 5:10',
-    ),
-    StudySection(
-      title: '5. El juicio de Dios es imparcial y verdadero',
-      content:
-          'Los juicios humanos pueden estar limitados por información incompleta, prejuicios o corrupción. Dios, en cambio, conoce las acciones y motivaciones y juzga con perfecta justicia. No se deja comprar, intimidar ni engañar por apariencias religiosas. La imparcialidad divina no significa que ignore las diferencias de conocimiento y responsabilidad que la Escritura reconoce, sino que no muestra favoritismo injusto. Esta doctrina consuela a quienes han sufrido decisiones corruptas y advierte a quienes creen poder ocultar su conducta.',
-      references: 'Deuteronomio 10:17; Romanos 2:11-16; 1 Pedro 1:17',
-    ),
-    StudySection(
-      title: '6. Las obras manifiestan la realidad de la vida humana',
-      content:
-          'El Nuevo Testamento enseña que las obras serán consideradas en el juicio. Esto no significa que la salvación se compre mediante méritos, porque la justificación es por gracia. Las obras manifiestan la dirección de la vida y la autenticidad de la fe. Santiago advierte que una fe sin obras está muerta, y Pablo enseña que quienes han sido salvados por gracia fueron creados en Cristo para buenas obras. La relación correcta es que la gracia salva y transforma, y la vida transformada produce fruto.',
-      references: 'Romanos 2:6-8; Efesios 2:8-10; Santiago 2:14-18',
-    ),
-    StudySection(
-      title: '7. La salvación por gracia y la certeza del juicio',
-      content:
-          'La doctrina del juicio no contradice la salvación por gracia. Quienes están en Cristo reciben justificación por medio de la fe y no por una acumulación de obras. Sin embargo, la gracia no es permiso para vivir deliberadamente en el pecado. El creyente comparece delante de Dios confiando en la obra de Cristo y mostrando mediante su vida el fruto de esa gracia. La seguridad cristiana no descansa en la perfección propia, sino en el Salvador que justifica y transforma.',
-      references: 'Romanos 3:21-28; Romanos 8:1; Tito 2:11-14',
-    ),
-    StudySection(
-      title: '8. El juicio revela la verdad de las obras y motivaciones',
-      content:
-          'Jesús enseña que lo oculto será manifestado y que las palabras y acciones tienen importancia delante de Dios. El juicio final revelará la verdad completa, incluso aquello que los seres humanos han escondido o tergiversado. Esta enseñanza no debe alimentar una obsesión temerosa, sino una vida de integridad. El creyente está llamado a vivir con transparencia, arrepentirse cuando falla y evitar la hipocresía. Dios conoce el corazón y no puede ser manipulado por apariencias religiosas.',
-      references: 'Mateo 12:36-37; Lucas 12:2-3; 1 Corintios 4:5',
-    ),
-    StudySection(
-      title: '9. Los libros abiertos en la visión de Apocalipsis',
-      content:
-          'Apocalipsis describe una visión del juicio en la que se abren libros y los muertos son juzgados conforme a sus obras. La imagen comunica que la justicia divina es completa y que nada queda fuera de su conocimiento. El libro de la vida aparece en el mismo contexto como señal de pertenencia y destino. Por tratarse de literatura apocalíptica, los símbolos deben interpretarse según el propósito de la visión y no convertirse en una descripción administrativa literal de archivos celestiales. El mensaje central es la certeza del juicio de Dios.',
-      references: 'Apocalipsis 20:11-15; Daniel 7:9-10; Filipenses 4:3',
-    ),
-    StudySection(
-      title: '10. Dios hará justicia a quienes han sufrido injustamente',
-      content:
-          'El juicio final ofrece esperanza a quienes han padecido opresión, violencia o engaño sin recibir justicia humana. Dios conoce el sufrimiento y no permitirá que la maldad tenga la última palabra. Esta esperanza no prohíbe denunciar delitos, buscar protección o utilizar medios legales; impide que la venganza personal se convierta en el principio rector. La Iglesia debe acompañar a quienes sufren y trabajar por la justicia en el presente, confiando en que el Señor juzgará con rectitud.',
-      references: 'Lucas 18:1-8; Romanos 12:19; 2 Tesalonicenses 1:5-10',
-    ),
-    StudySection(
-      title: '11. La seriedad del destino eterno',
-      content:
-          'Jesús y los apóstoles advierten que el juicio tiene consecuencias eternas. La Biblia presenta la vida eterna como comunión con Dios y describe la exclusión final del reino para quienes permanecen en rebelión. Los detalles del lenguaje bíblico deben tratarse con reverencia y fidelidad, sin añadir imágenes sensacionalistas ni minimizar la gravedad de la advertencia. La doctrina llama al arrepentimiento, a recibir el evangelio y a proclamar la salvación con urgencia y compasión.',
-      references: 'Mateo 25:31-46; Juan 3:16-18; 2 Tesalonicenses 1:8-10',
-    ),
-    StudySection(
-      title: '12. El juicio y la derrota definitiva del mal',
-      content:
-          'El juicio final no se limita a evaluar acciones individuales; también manifiesta la victoria de Dios sobre los poderes que se oponen a su reino. Apocalipsis presenta el fin del diablo, de la muerte y de todo aquello que destruye la creación. La justicia divina pone término a la rebelión y establece un orden en el que la maldad no volverá a dominar. La Iglesia puede perseverar porque el futuro no pertenece a la injusticia, sino al Señor que reina.',
-      references: '1 Corintios 15:24-28; Apocalipsis 20:10-14; Apocalipsis 21:1-4',
-    ),
-    StudySection(
-      title: '13. La esperanza de quienes están en Cristo',
-      content:
-          'Para los creyentes, la esperanza ante el juicio se encuentra en Jesucristo, quien murió y resucitó por ellos. El Nuevo Testamento afirma que quienes están en Cristo no están bajo condenación y que el Salvador intercede por su pueblo. Esta seguridad no produce arrogancia ni indiferencia moral; conduce a gratitud, santidad y perseverancia. La confianza descansa en la suficiencia de la obra de Cristo, no en la pretensión de que el creyente nunca necesita arrepentirse o crecer.',
-      references: 'Romanos 8:1, 31-39; 1 Juan 2:1-2; Hebreos 7:24-25',
-    ),
-    StudySection(
-      title: '14. Vivir preparados para comparecer delante de Dios',
-      content:
-          'La enseñanza del juicio llama a vivir con sabiduría y responsabilidad. Jesús exhorta a estar preparados, y Pablo anima a procurar agradar al Señor. La preparación no consiste en calcular fechas ni en intentar comprar el favor divino mediante actos religiosos. Consiste en confiar en Cristo, arrepentirse del pecado, practicar justicia y servir con fidelidad. La doctrina debe transformar decisiones cotidianas y recordar que la vida pertenece a Dios.',
-      references: 'Eclesiastés 12:13-14; 2 Corintios 5:9-10; Mateo 24:42-44',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'El juicio final afirma que Dios hará justicia, que Jesucristo juzgará a vivos y muertos y que todas las personas son responsables delante del Creador. La salvación es por gracia mediante la fe, y las obras manifiestan la realidad de la respuesta humana al evangelio. El juicio consuela a quienes sufren injusticia, advierte contra la hipocresía y anuncia la derrota definitiva del mal. La Iglesia debe proclamar la salvación con compasión, vivir con integridad y mantener la esperanza en la nueva creación.',
-      references: 'Hechos 17:30-31; Romanos 2:6-11; Apocalipsis 20:11-15; Apocalipsis 21:1-5',
-    ),
-  ],
-  conclusion:
-      'El juicio final es la manifestación de la justicia perfecta de Dios por medio de Jesucristo. Todas las personas comparecerán delante del Señor y sus obras serán evaluadas con verdad e imparcialidad. La salvación sigue siendo por gracia mediante la fe, y las obras evidencian la respuesta al evangelio. El juicio traerá vindicación a quienes han sufrido injusticia y pondrá fin definitivo al mal. La Iglesia debe vivir preparada, anunciar a Cristo con compasión y esperar la nueva creación, confiando en el Juez que también es el Salvador.',
-),
-
-Study(
-  number: '81',
-  title: 'La nueva creación y el estado eterno: cielos nuevos, tierra nueva y la morada de Dios con su pueblo',
-  subtitle: 'La esperanza final es la renovación de la creación y la comunión plena con Dios por medio del Cordero.',
-  introduction:
-      'La esperanza cristiana culmina en la nueva creación, cuando Dios llevará a plenitud su propósito y habitará con su pueblo. La Escritura habla de cielos nuevos y tierra nueva, de la derrota de la muerte y de la desaparición del dolor y la maldición. Esta esperanza no consiste en escapar para siempre de la existencia corporal ni en convertirse en parte de la esencia divina; anuncia la restauración de la creación y la vida eterna bajo el reinado de Dios. Apocalipsis utiliza imágenes de ciudad, río, árbol de vida y luz para comunicar la plenitud de la presencia divina. Este estudio examina la promesa profética, la renovación, la resurrección, la comunión con Dios, la justicia final y la aplicación pastoral de la esperanza futura.',
-  sections: [
-    StudySection(
-      title: '1. La promesa bíblica de cielos nuevos y tierra nueva',
-      content:
-          'La Escritura anuncia que Dios hará nuevas todas las cosas y que la historia culminará en una creación restaurada. Isaías presenta la promesa de cielos nuevos y tierra nueva, y Pedro la retoma al llamar a esperar un mundo donde habite la justicia. Esta esperanza no es una fantasía humana ni una simple metáfora del progreso social. Es la promesa de Dios de llevar su obra a cumplimiento y eliminar definitivamente aquello que destruye su creación. La Iglesia vive en el presente sostenida por esa promesa.',
-      references: 'Isaías 65:17-25; Isaías 66:22; 2 Pedro 3:13',
-    ),
-    StudySection(
-      title: '2. La nueva creación como renovación de la obra de Dios',
-      content:
-          'La Biblia relaciona el futuro con la renovación de la creación, aunque el modo exacto en que se relacionan continuidad y transformación ha sido objeto de reflexión teológica. Lo central es que Dios no abandona su propósito creador: vence la corrupción y establece una realidad plenamente conforme a su justicia. La esperanza no debe reducirse a la destrucción sin propósito del mundo material ni confundirse con una simple mejora de las estructuras actuales. El Señor hará nuevas todas las cosas y su obra será completa.',
-      references: 'Romanos 8:18-25; 2 Pedro 3:10-13; Apocalipsis 21:1-5',
-    ),
-    StudySection(
-      title: '3. Dios habitará con su pueblo',
-      content:
-          'Apocalipsis presenta la nueva creación como el lugar donde Dios habita con los seres humanos. La comunión que el pecado había quebrantado llegará a su plenitud: Dios será su Dios y ellos serán su pueblo. Esta promesa retoma el lenguaje del pacto y muestra que la meta de la salvación no es solamente escapar del juicio, sino vivir en la presencia del Señor. La comunión futura será un don de gracia y no una fusión de las criaturas con la esencia divina.',
-      references: 'Apocalipsis 21:3; Ezequiel 37:26-28; 2 Corintios 6:16-18',
-    ),
-    StudySection(
-      title: '4. La muerte, el dolor y el llanto serán quitados',
-      content:
-          'La promesa de la nueva creación incluye el fin de la muerte, el llanto, el clamor y el dolor. Apocalipsis no minimiza el sufrimiento presente; anuncia que Dios mismo enjugará las lágrimas y que las realidades que hieren a la humanidad no permanecerán para siempre. Esta esperanza consuela a quienes atraviesan duelo, enfermedad o injusticia. No debe utilizarse para exigir que las personas oculten su dolor en el presente. La promesa futura permite lamentar con esperanza y confiar en que Dios restaurará plenamente a su pueblo.',
-      references: 'Apocalipsis 21:4; Isaías 25:7-9; 1 Corintios 15:54-57',
-    ),
-    StudySection(
-      title: '5. La justicia habitará en la nueva creación',
-      content:
-          'Pedro describe la esperanza futura como un mundo en el que habita la justicia. La nueva creación no será simplemente un lugar sin dificultades externas; estará plenamente ordenada conforme al carácter santo de Dios. La mentira, la explotación y la violencia no tendrán lugar en el reino consumado. Esta promesa debe influir en la conducta presente: quienes esperan la justicia futura están llamados a practicar la verdad, la misericordia y la rectitud desde ahora. La esperanza no produce indiferencia frente al mal, sino fidelidad mientras se espera la intervención definitiva del Señor.',
-      references: '2 Pedro 3:13-14; Isaías 32:16-18; Apocalipsis 21:27',
-    ),
-    StudySection(
-      title: '6. La nueva Jerusalén y la comunión del pueblo redimido',
-      content:
-          'Apocalipsis describe la nueva Jerusalén como una ciudad que desciende del cielo y está preparada como una esposa para su marido. La imagen comunica la belleza, seguridad y comunión del pueblo redimido en la presencia de Dios. Los detalles arquitectónicos de la visión deben leerse dentro del género apocalíptico y de su función simbólica. El propósito no es satisfacer curiosidad sobre medidas o materiales, sino mostrar que la salvación culmina en una comunidad santa, reunida y plenamente segura bajo el gobierno del Cordero.',
-      references: 'Apocalipsis 21:2, 9-27; Hebreos 12:22-24; Gálatas 4:26',
-    ),
-    StudySection(
-      title: '7. La presencia de Dios y del Cordero como luz',
-      content:
-          'Apocalipsis afirma que la ciudad no necesita sol ni luna como fuente de luz, porque la gloria de Dios la ilumina y el Cordero es su lumbrera. La imagen expresa que la presencia divina será la fuente de vida, seguridad y conocimiento. No debe convertirse en una explicación física especulativa sobre el funcionamiento del universo futuro. Su mensaje teológico es que nada podrá oscurecer la comunión con Dios y que Cristo permanecerá en el centro de la adoración y del reino.',
-      references: 'Apocalipsis 21:22-25; Apocalipsis 22:5; Isaías 60:19-20',
-    ),
-    StudySection(
-      title: '8. El río de agua de vida y el árbol de la vida',
-      content:
-          'La visión final de Apocalipsis presenta un río de agua de vida que procede del trono de Dios y del Cordero, junto con el árbol de la vida cuyas hojas sirven para la sanidad de las naciones. Las imágenes retoman el jardín de Génesis y anuncian la restauración de la vida bajo la presencia divina. No deben interpretarse como una invitación a buscar poderes mágicos en objetos o elementos naturales. Comunican que la vida eterna procede de Dios y que la maldición ya no dominará a la creación.',
-      references: 'Génesis 2:8-10; Génesis 3:22-24; Apocalipsis 22:1-3',
-    ),
-    StudySection(
-      title: '9. La maldición será quitada',
-      content:
-          'Apocalipsis declara que ya no habrá maldición. La promesa responde al relato de Génesis, donde el pecado afecta la relación humana con Dios, la vida y la creación. La nueva creación no será una repetición de la historia caída; el Señor habrá eliminado definitivamente el dominio del pecado y sus consecuencias. Esta esperanza no significa que la vida presente carezca de valor. Al contrario, llama a cuidar la creación, practicar justicia y vivir conforme al propósito del Creador mientras se espera la restauración final.',
-      references: 'Génesis 3:14-19; Apocalipsis 22:3-5; Romanos 8:19-23',
-    ),
-    StudySection(
-      title: '10. La resurrección corporal y la vida eterna',
-      content:
-          'La esperanza futura incluye la resurrección del cuerpo. Pablo enseña que lo corruptible será revestido de incorruptibilidad y que los creyentes serán transformados conforme a la victoria de Cristo. La vida eterna no consiste en abandonar para siempre la humanidad creada, sino en recibir una existencia renovada por el poder de Dios. La resurrección honra la creación corporal y confirma que la salvación alcanza a la persona entera. La Iglesia debe mantener esta esperanza junto a la comunión con Cristo después de la muerte.',
-      references: '1 Corintios 15:42-54; Filipenses 3:20-21; Romanos 8:23',
-    ),
-    StudySection(
-      title: '11. Las naciones y la sanidad de la creación',
-      content:
-          'Apocalipsis describe a las naciones caminando a la luz de la ciudad y presenta el árbol de la vida como señal de sanidad. La visión comunica que la obra redentora de Dios alcanza una dimensión comunitaria y universal, reuniendo a personas de distintos pueblos en la adoración del Cordero. No significa que toda diferencia cultural desaparezca ni que las naciones se conviertan en una sola identidad política. La unidad futura está fundada en la presencia de Dios y en la reconciliación que Cristo ha realizado.',
-      references: 'Apocalipsis 21:24-26; Apocalipsis 22:2; Apocalipsis 7:9-10',
-    ),
-    StudySection(
-      title: '12. La santidad y el acceso a la nueva creación',
-      content:
-          'Apocalipsis afirma que nada inmundo entrará en la ciudad, sino quienes están inscritos en el libro de la vida del Cordero. La santidad futura no se alcanza por méritos humanos, sino por la obra redentora de Cristo que limpia y transforma a su pueblo. La advertencia confronta la idea de que la gracia permite vivir sin arrepentimiento. Quienes esperan la nueva creación están llamados a abandonar el pecado y a caminar en la luz, confiando en la misericordia de Dios y en la obra suficiente del Salvador.',
-      references: 'Apocalipsis 21:27; Apocalipsis 22:14-15; Efesios 5:25-27',
-    ),
-    StudySection(
-      title: '13. La nueva creación y el reinado de Dios',
-      content:
-          'La visión final presenta el trono de Dios y del Cordero como centro del reino. Los siervos le servirán, verán su rostro y reinarán por los siglos. Esta promesa no significa que los redimidos se conviertan en dioses ni que compartan la esencia divina. Expresa la dignidad y comunión que Dios concede a su pueblo por gracia. El gobierno final será justo y estable, y la adoración estará libre de idolatría, corrupción y oposición.',
-      references: 'Apocalipsis 22:3-5; Daniel 7:13-14, 27; 2 Timoteo 2:11-12',
-    ),
-    StudySection(
-      title: '14. La esperanza futura consuela en el sufrimiento presente',
-      content:
-          'La promesa de la nueva creación fortalece a quienes viven en un mundo marcado por la enfermedad, la pérdida y la injusticia. Pablo enseña que los sufrimientos presentes no se comparan con la gloria venidera, y que la creación espera su liberación. Esta esperanza no exige negar el dolor ni permanecer pasivos ante el mal. La Iglesia acompaña, sirve y busca justicia mientras espera la restauración completa. La certeza futura permite perseverar sin colocar la esperanza última en soluciones humanas limitadas.',
-      references: 'Romanos 8:18-25; 2 Corintios 4:16-18; Apocalipsis 21:4',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'La nueva creación es la consumación del propósito de Dios: una realidad renovada donde el Señor habita con su pueblo, la muerte y el dolor han sido quitados y la justicia permanece. La esperanza incluye la resurrección corporal y la comunión eterna con Dios por medio del Cordero. No se trata de escapar de la creación ni de convertirse en divinidad, sino de recibir la restauración prometida. Esta esperanza llama a vivir en santidad, cuidar la creación, consolar al que sufre y perseverar en la fidelidad a Cristo.',
-      references: '2 Pedro 3:13; Apocalipsis 21:1-5; Apocalipsis 22:1-5; 1 Corintios 15:20-28',
-    ),
-  ],
-  conclusion:
-      'La nueva creación y el estado eterno constituyen la esperanza final del pueblo de Dios. El Señor renovará su obra, habitará con los redimidos y quitará la muerte, el dolor y la maldición. La vida futura incluye resurrección corporal, justicia plena y comunión con Dios por medio del Cordero. Las imágenes de Apocalipsis comunican la plenitud de esa promesa y deben interpretarse conforme a su género. Esta esperanza no desprecia la creación ni el sufrimiento presente; impulsa a vivir en santidad, servir al prójimo y confiar en que Dios hará nuevas todas las cosas.',
-),
-
-Study(
-  number: '82',
-  title: 'La ley de Dios: propósito, cumplimiento en Cristo y vida bajo la gracia',
-  subtitle: 'La ley revela la santidad de Dios y nuestra necesidad de gracia; Cristo la cumple y el Espíritu forma obediencia en el creyente.',
-  introduction:
-      'La ley de Dios revela su voluntad moral y expresa la santidad y justicia de su carácter. En el Antiguo Testamento fue dada a Israel dentro del pacto del Sinaí, después de la liberación de Egipto, y reguló su adoración y vida comunitaria. La ley es buena, pero no fue dada como un medio por el cual los pecadores pudieran comprar la salvación. Expone el pecado, dirige al pueblo hacia la justicia y prepara el marco para comprender la obra de Cristo. Jesús no vino a abolir la revelación divina, sino a cumplirla. Bajo el nuevo pacto, los creyentes no viven para obtener justificación mediante la ley, sino que reciben gracia y son capacitados por el Espíritu para obedecer. Este estudio examina el propósito, las funciones, el cumplimiento y la aplicación de la ley en la vida cristiana.',
-  sections: [
-    StudySection(
-      title: '1. La ley revela la voluntad moral de Dios',
-      content:
-          'La ley comunica lo que el Señor considera justo y bueno. Sus mandamientos no son caprichos arbitrarios, sino expresiones de su carácter santo. Los salmos celebran la perfección de la ley porque instruye, corrige y orienta al ser humano. Sin embargo, debe interpretarse dentro de la historia del pacto y de la redención. La ley no es una escalera mediante la cual el pecador pueda obligar a Dios a aceptarlo; revela la voluntad divina y muestra la necesidad de una relación restaurada por gracia.',
-      references: 'Salmos 19:7-11; Romanos 7:12; Deuteronomio 10:12-13',
-    ),
-    StudySection(
-      title: '2. El carácter santo del Legislador',
-      content:
-          'La autoridad de la ley procede del Señor que la da. Levítico relaciona los mandamientos con la santidad de Dios y llama al pueblo a reflejar su carácter. La obediencia no consiste en buscar superioridad religiosa, sino en responder con reverencia al Dios del pacto. Cuando una persona separa la ley del carácter de Dios, puede convertirla en formalismo o instrumento de control. La Escritura presenta los mandamientos como guía para una vida de justicia, fidelidad y amor delante del Señor.',
-      references: 'Levítico 19:1-2; Salmos 99:4; Deuteronomio 6:4-6',
-    ),
-    StudySection(
-      title: '3. La ley fue dada después de la liberación de Egipto',
-      content:
-          'En Éxodo, Dios libera primero a Israel de la esclavitud y después entrega los mandamientos en el marco del pacto. La secuencia es teológicamente importante: la obediencia no compra la liberación, sino que responde a la gracia ya manifestada. El pueblo es llamado a vivir como propiedad especial del Señor y a reflejar su justicia entre las naciones. Este orden ayuda a comprender la relación entre gracia y obediencia en toda la Biblia. Dios salva y llama a una vida que corresponda a su pacto.',
-      references: 'Éxodo 19:3-6; Éxodo 20:1-2; Deuteronomio 7:6-8',
-    ),
-    StudySection(
-      title: '4. El pacto del Sinaí y la vida de Israel',
-      content:
-          'La ley fue entregada a Israel como pueblo del pacto y reguló su adoración, organización comunitaria y relaciones sociales. Éxodo 24 describe la ratificación del pacto y la respuesta del pueblo. La ley debe leerse en ese marco histórico, sin trasladar automáticamente cada disposición nacional a las sociedades actuales. El Nuevo Testamento enseña que Cristo inaugura el nuevo pacto y que los creyentes de todas las naciones son incorporados al pueblo de Dios por la fe. El contexto del Sinaí es indispensable para comprender la función original de los mandamientos.',
-      references: 'Éxodo 19:5-8; Éxodo 24:3-8; Jeremías 31:31-34',
-    ),
-    StudySection(
-      title: '5. Las distintas funciones de las disposiciones legales',
-      content:
-          'La ley contiene mandamientos relacionados con la moral, la vida civil de Israel, el culto y los sacrificios. Las categorías moral, civil y ceremonial son herramientas teológicas para describir funciones diferentes, aunque la Escritura no siempre presenta una división formal con esos nombres. Reconocer las funciones ayuda a interpretar el contexto y el cumplimiento en Cristo. No debe utilizarse una clasificación simplista para ignorar pasajes difíciles. Cada disposición debe estudiarse en su marco literario, histórico y dentro del desarrollo del pacto bíblico.',
-      references: 'Éxodo 20–23; Levítico 1–7; Hebreos 9:1-10',
-    ),
-    StudySection(
-      title: '6. Los Diez Mandamientos y la relación con Dios y el prójimo',
-      content:
-          'Los Diez Mandamientos reúnen deberes hacia Dios y responsabilidades hacia el prójimo. Prohíben la idolatría, el uso irreverente del nombre divino y la infidelidad, y protegen la vida, el matrimonio, la propiedad y la verdad. Su estructura muestra que la adoración no puede separarse de la conducta social. Jesús profundiza su significado y confronta tanto las acciones externas como las intenciones del corazón. Los mandamientos deben leerse a la luz de Cristo y de la enseñanza completa del Nuevo Testamento.',
-      references: 'Éxodo 20:1-17; Deuteronomio 5:6-21; Mateo 5:17-48',
-    ),
-    StudySection(
-      title: '7. Amar a Dios con todo el ser',
-      content:
-          'El mandamiento principal exige amar al Señor con todo el corazón, alma y fuerzas. Jesús lo identifica como el primero y mayor mandamiento. El amor a Dios no es una emoción separada de la obediencia; implica lealtad, adoración, confianza y disposición a guardar su palabra. La idolatría contradice ese amor porque atribuye a una criatura la confianza y honra que pertenecen al Creador. La ley orienta al pueblo hacia una relación integral con Dios, no hacia un cumplimiento mecánico de reglas.',
-      references: 'Deuteronomio 6:4-5; Mateo 22:34-38; Juan 14:15',
-    ),
-    StudySection(
-      title: '8. Amar al prójimo como cumplimiento de la ley',
-      content:
-          'Jesús une el amor al prójimo con el amor a Dios y afirma que de estos mandamientos depende la ley y los profetas. Pablo enseña que el amor no hace mal al prójimo y, por eso, cumple la ley. El amor bíblico no es permisividad ni aprobación de toda conducta; busca el bien verdadero del otro conforme a la verdad. La justicia, la honestidad, la fidelidad y la misericordia son expresiones concretas de ese amor. La ley y el evangelio no se oponen cuando se comprende que la obediencia nace de la gracia.',
-      references: 'Levítico 19:18; Mateo 22:39-40; Romanos 13:8-10; Gálatas 5:14',
-    ),
-    StudySection(
-      title: '9. La ley expone el pecado',
-      content:
-          'Pablo explica que por medio de la ley viene el conocimiento del pecado. El mandamiento identifica la transgresión y muestra que el problema humano no se resuelve mediante una apariencia externa de obediencia. La ley es santa, pero el pecado utiliza el mandamiento para revelar la rebelión del corazón. Esta función diagnóstica no convierte la ley en mala; demuestra que el ser humano necesita más que instrucciones: necesita perdón y transformación. La ley conduce a reconocer la necesidad de la gracia de Dios.',
-      references: 'Romanos 3:19-20; Romanos 7:7-13; Gálatas 3:19-24',
-    ),
-    StudySection(
-      title: '10. La ley no puede justificar al pecador',
-      content:
-          'La justificación no se obtiene por las obras de la ley, porque ningún ser humano cumple perfectamente la justicia que Dios exige. Pablo afirma que la persona es justificada por la fe en Jesucristo y no por las obras de la ley. Esto no significa que la ley carezca de valor, sino que no fue diseñada para ser un medio de mérito salvador para pecadores. La salvación procede de la gracia y se recibe por fe; la obediencia es fruto de esa nueva relación, no su precio.',
-      references: 'Romanos 3:20-28; Gálatas 2:16; Efesios 2:8-10',
-    ),
-    StudySection(
-      title: '11. Jesucristo cumple la ley',
-      content:
-          'Jesús declara que no vino a abolir la ley y los profetas, sino a cumplirlos. Su vida manifiesta obediencia perfecta y su obra lleva a cumplimiento las promesas y el propósito redentor de las Escrituras. El cumplimiento no significa que cada disposición del pacto nacional de Israel se aplique sin distinción a la Iglesia. Significa que la ley encuentra su lugar dentro del plan de Dios y debe interpretarse a la luz del Mesías. Cristo es el centro y la meta hacia la cual apunta la revelación.',
-      references: 'Mateo 5:17-20; Romanos 10:4; Gálatas 4:4-5',
-    ),
-    StudySection(
-      title: '12. Los sacrificios y las sombras encuentran cumplimiento en Cristo',
-      content:
-          'Hebreos explica que los sacrificios y las disposiciones del santuario eran figuras que señalaban una obra mayor. La muerte de Cristo ofrece el sacrificio suficiente y definitivo, por lo que el creyente no necesita repetir los ritos del antiguo sistema para obtener perdón. Las sombras no eran inútiles; preparaban y anunciaban la realidad que llega en el Hijo. La Iglesia debe leer esos pasajes con respeto por su función original y reconocer su cumplimiento en la obra redentora de Jesucristo.',
-      references: 'Hebreos 8:1-6; Hebreos 9:11-15; Hebreos 10:1-14; Colosenses 2:16-17',
-    ),
-    StudySection(
-      title: '13. El nuevo pacto y la ley escrita en el corazón',
-      content:
-          'Jeremías anuncia un nuevo pacto en el que Dios escribiría su ley en el corazón de su pueblo. Hebreos aplica esa promesa a la obra de Cristo y a la nueva relación que Él establece. La obediencia ya no se define por pertenecer al sistema nacional del Sinaí, sino por la vida renovada que Dios produce en quienes reciben su gracia. La promesa no significa que el creyente se vuelve incapaz de pecar, sino que recibe una nueva orientación y una relación transformada con la voluntad de Dios.',
-      references: 'Jeremías 31:31-34; Ezequiel 36:26-27; Hebreos 8:6-13',
-    ),
-    StudySection(
-      title: '14. El Espíritu Santo capacita para obedecer',
-      content:
-          'La vida cristiana no depende de la fuerza humana para cumplir la voluntad de Dios. El Espíritu Santo produce fruto, guía al creyente y capacita para vivir conforme al carácter de Cristo. Pablo contrasta las obras de la carne con el fruto del Espíritu y enseña que quienes son guiados por el Espíritu no están bajo condenación. La gracia no conduce a la indiferencia moral; crea una nueva vida en la que la obediencia nace de la obra divina. El creyente debe caminar por el Espíritu y cultivar una conducta coherente con el evangelio.',
-      references: 'Romanos 8:1-14; Gálatas 5:16-25; Ezequiel 36:26-27',
-    ),
-    StudySection(
-      title: '15. Vivir bajo la gracia y obedecer la ley de Cristo',
-      content:
-          'Estar bajo la gracia no significa vivir sin autoridad moral. Pablo habla de la ley de Cristo y llama a llevar las cargas unos de otros. El creyente obedece no para obtener justificación, sino porque pertenece al Señor y ha recibido el Espíritu. La enseñanza apostólica recoge el propósito moral de la ley y lo aplica a la vida de la nueva comunidad. La obediencia debe expresarse en amor, justicia, pureza, verdad y servicio. La gracia libera del intento de salvarse por méritos y capacita para vivir en fidelidad.',
-      references: 'Romanos 6:14-18; 1 Corintios 9:20-21; Gálatas 6:2; Santiago 2:8-12',
-    ),
-  ],
-  conclusion:
-      'La ley de Dios revela su santidad y justicia, reguló la vida de Israel dentro del pacto y expone el pecado humano. No puede justificar al pecador, porque la salvación es por gracia mediante la fe. Jesucristo cumple la ley y lleva a plenitud las promesas del antiguo pacto; el Espíritu escribe la voluntad de Dios en el corazón y capacita para obedecer. El creyente no vive en legalismo ni en anarquía moral, sino bajo la gracia y la ley de Cristo. La respuesta correcta es amar a Dios, amar al prójimo y caminar en santidad.',
-),
-
-Study(
-  number: '83',
-  title: 'La inspiración de las Escrituras: origen divino, autores humanos y autoridad de la Palabra',
-  subtitle: 'Dios es la fuente de la Escritura y habló por medio de autores humanos guiados por el Espíritu Santo.',
-  introduction:
-      'La inspiración de las Escrituras enseña que la Biblia procede de Dios y que los autores humanos comunicaron fielmente el mensaje que Él quiso dar. La acción divina no convirtió a los escritores en máquinas ni eliminó sus idiomas, estilos, contextos y personalidades. El Espíritu Santo los guio para que las Escrituras fueran verdaderamente Palabra de Dios y, al mismo tiempo, escritos humanos situados en la historia. Esta doctrina fundamenta la autoridad bíblica, la confianza en su mensaje y la responsabilidad de interpretarlo con atención al contexto, al género literario y al propósito de cada libro. La inspiración debe distinguirse de la iluminación que el Espíritu concede a los lectores y de la transmisión manuscrita posterior. Este estudio examina el origen divino, la participación humana, la veracidad, la unidad y la suficiencia de la Palabra, manteniendo a Jesucristo como centro de la revelación redentora.',
-  sections: [
-    StudySection(
-      title: '1. El origen divino de las Escrituras',
-      content:
-          'La Biblia afirma que su mensaje procede de Dios. Segunda de Timoteo declara que toda Escritura es inspirada por Dios y relaciona esa procedencia con su utilidad para enseñar, redargüir, corregir e instruir en justicia. La autoridad bíblica no descansa solamente en la antigüedad, la influencia cultural o el prestigio de sus escritores, sino en Dios como fuente de la revelación. Esto no significa que cada frase deba sacarse de su contexto ni que todos los pasajes tengan el mismo género. Significa que la Escritura debe recibirse con reverencia y estudiarse responsablemente como Palabra dada por Dios.',
-      references: '2 Timoteo 3:14-17; 2 Pedro 1:20-21',
-    ),
-    StudySection(
-      title: '2. El significado de la inspiración',
-      content:
-          'La expresión «inspirada por Dios» comunica que la Escritura tiene su origen en la acción divina. No describe simplemente creatividad religiosa, intuición extraordinaria o entusiasmo espiritual de los autores. Tampoco obliga a imaginar que Dios dictó mecánicamente cada palabra de todos los libros. La Biblia misma muestra diversidad de formas literarias y procesos de investigación, memoria y composición. La inspiración afirma que, mediante esos procesos humanos, Dios aseguró que se comunicara el mensaje que quiso revelar. La doctrina debe formularse a partir de los textos bíblicos y no de teorías que contradigan la evidencia de los propios libros.',
-      references: '2 Timoteo 3:16-17; Lucas 1:1-4; 2 Pedro 1:20-21',
-    ),
-    StudySection(
-      title: '3. La participación real de los autores humanos',
-      content:
-          'Los libros bíblicos fueron escritos por personas reales, en épocas, idiomas y circunstancias diferentes. Lucas explica que investigó cuidadosamente los acontecimientos y organizó su relato; Jeremías describe su llamado profético y las palabras que debía comunicar. Los escritores conservaron vocabulario, estilo, estructura y énfasis propios. La inspiración no elimina esas características, sino que obra por medio de ellas. Por eso, conocer el contexto histórico y literario no debilita la autoridad bíblica: ayuda a comprender cómo Dios comunicó su mensaje a través de autores humanos concretos.',
-      references: 'Lucas 1:1-4; Jeremías 1:4-9; Romanos 16:22',
-    ),
-    StudySection(
-      title: '4. El Espíritu Santo y la profecía bíblica',
-      content:
-          'Pedro enseña que la profecía no tuvo su origen en la voluntad humana, sino que hombres hablaron de parte de Dios impulsados por el Espíritu Santo. La afirmación subraya la iniciativa divina sin convertir a los profetas en seres sin voluntad o personalidad. En el Nuevo Testamento, Jesús promete que el Espíritu enseñaría y recordaría a los discípulos lo que Él había dicho. Estos pasajes muestran la actividad personal del Espíritu en la comunicación y preservación del testimonio acerca de Cristo. Deben interpretarse según su contexto y no utilizarse para atribuir autoridad bíblica automática a cualquier afirmación religiosa contemporánea.',
-      references: '2 Pedro 1:20-21; Juan 14:26; Juan 15:26',
-    ),
-    StudySection(
-      title: '5. La inspiración no equivale a dictado mecánico',
-      content:
-          'La diversidad de estilos y procedimientos de los libros bíblicos impide reducir la inspiración a un único mecanismo de dictado. Lucas menciona fuentes y una investigación ordenada; los salmos contienen poesía y oración; las cartas apostólicas responden a situaciones concretas de las iglesias. En todos esos casos, la acción divina no borra la participación humana. Esto tampoco significa que los autores pudieran modificar libremente el mensaje hasta hacerlo contradictorio. La inspiración sostiene la procedencia divina de la Escritura precisamente a través de la actividad real de sus autores.',
-      references: 'Lucas 1:1-4; Salmos 51:1-19; 1 Corintios 1:1-10',
-    ),
-    StudySection(
-      title: '6. Los contextos históricos y literarios deben respetarse',
-      content:
-          'Cada libro bíblico se relaciona con personas, lugares, acontecimientos y circunstancias históricas. Lucas sitúa su relato en el marco de acontecimientos públicos, mientras que los profetas se dirigen a pueblos que enfrentaban crisis espirituales, políticas y sociales. Ignorar esos contextos puede llevar a aplicar una promesa a quien no corresponde, convertir una poesía en una descripción técnica o separar una exhortación de su propósito original. La inspiración no elimina la necesidad de estudiar; la hace más importante, porque el lector busca comprender con fidelidad lo que Dios comunicó mediante cada autor.',
-      references: 'Lucas 2:1-2; Hechos 11:27-30; Nehemías 8:8',
-    ),
-    StudySection(
-      title: '7. Los géneros literarios y la interpretación fiel',
-      content:
-          'La Biblia contiene narración, poesía, proverbios, profecía, evangelios, cartas y literatura apocalíptica. Cada género comunica de una manera particular. La poesía utiliza imágenes y paralelismos; los proverbios expresan principios generales de sabiduría; las cartas desarrollan argumentos dirigidos a comunidades concretas; la literatura apocalíptica utiliza símbolos que deben interpretarse en relación con su contexto. Reconocer el género no relativiza la verdad, sino que evita exigir al texto algo que no pretende comunicar. Una interpretación responsable identifica el tipo de discurso antes de formular conclusiones doctrinales o aplicaciones.',
-      references: 'Salmos 19:1-6; Proverbios 1:1-7; Apocalipsis 1:1-3',
-    ),
-    StudySection(
-      title: '8. La veracidad de Dios y la confiabilidad de su Palabra',
-      content:
-          'Dios es veraz y no miente; por eso, su revelación merece confianza. La veracidad de la Escritura debe comprenderse según lo que cada pasaje realmente afirma, su género, intención y contexto. Una parábola no se interpreta como crónica de un acontecimiento, y una figura poética no se convierte en una afirmación científica literal. La doctrina de la verdad bíblica no permite ignorar dificultades textuales o históricas, pero tampoco autoriza a declarar contradictorio un pasaje sin examinarlo. La respuesta adecuada es estudiar con honestidad, comparar los textos y evitar conclusiones precipitadas.',
-      references: 'Números 23:19; Juan 17:17; Tito 1:2; Salmos 119:160',
-    ),
-    StudySection(
-      title: '9. La autoridad de la Escritura',
-      content:
-          'La Escritura posee autoridad porque comunica la Palabra de Dios. Jesús respondió a la tentación citando lo que está escrito y confrontó tradiciones humanas que invalidaban el mandamiento divino. La autoridad bíblica no depende de que una cultura, institución o dirigente la apruebe. Tampoco debe utilizarse para respaldar interpretaciones privadas que no respetan el contexto. La Iglesia está llamada a someter sus doctrinas y prácticas al testimonio de las Escrituras, reconociendo que ninguna tradición humana puede ocupar el lugar de la revelación divina.',
-      references: 'Mateo 4:1-11; Marcos 7:6-13; 2 Timoteo 3:16-17',
-    ),
-    StudySection(
-      title: '10. La suficiencia de las Escrituras',
-      content:
-          'La suficiencia bíblica significa que la Escritura proporciona todo lo necesario para conocer el mensaje de salvación y vivir fielmente delante de Dios. No significa que contenga todos los datos posibles sobre ciencia, historia, medicina o cada decisión cotidiana. Significa que no necesitamos una revelación adicional que corrija el evangelio apostólico o añada requisitos para ser aceptados por Dios. La Biblia equipa al creyente para toda buena obra y ofrece el marco doctrinal y moral necesario para la vida cristiana. Las preguntas particulares deben tratarse con sabiduría, conciencia y aplicación responsable de los principios bíblicos.',
-      references: '2 Timoteo 3:15-17; Salmos 19:7-11; Judas 3',
-    ),
-    StudySection(
-      title: '11. La unidad de las Escrituras y su centro en Cristo',
-      content:
-          'Aunque la Biblia fue escrita por numerosos autores y en distintos períodos, sus libros forman un testimonio coherente de la obra de Dios. Jesús enseñó que las Escrituras dan testimonio de Él y explicó a sus discípulos cómo la Ley, los Profetas y los Salmos se relacionaban con su sufrimiento y resurrección. Esta unidad no significa que todos los pasajes digan exactamente lo mismo ni que deban ignorarse sus diferencias históricas. Significa que el conjunto conduce al cumplimiento del propósito redentor de Dios en Jesucristo. La interpretación cristiana debe respetar cada contexto y reconocer esa dirección canónica.',
-      references: 'Lucas 24:25-27, 44-47; Juan 5:39; Hebreos 1:1-3',
-    ),
-    StudySection(
-      title: '12. Inspiración, canon y reconocimiento de los libros bíblicos',
-      content:
-          'La inspiración se refiere al origen divino de la Escritura; el canon se relaciona con los libros reconocidos como parte de la Biblia. No deben confundirse ambos conceptos. La Iglesia no hizo que un escrito se volviera inspirado por una decisión institucional, sino que recibió y reconoció los libros que daban testimonio autorizado de la revelación de Dios. El proceso histórico de reconocimiento requiere estudiar el testimonio de las comunidades, la recepción de los escritos y su relación con la fe apostólica. La autoridad última pertenece a Dios y no a una institución que pretenda crear revelación.',
-      references: 'Lucas 24:44; 1 Tesalonicenses 2:13; 2 Pedro 3:15-16',
-    ),
-    StudySection(
-      title: '13. La transmisión manuscrita y las traducciones',
-      content:
-          'Los textos bíblicos fueron copiados y transmitidos a lo largo de generaciones. La existencia de variantes manuscritas exige trabajo textual cuidadoso, comparación de testigos y decisiones editoriales transparentes. Reconocer variantes no equivale a negar la inspiración de los escritos originales; significa distinguir entre el acto de inspiración y la historia posterior de transmisión. Las traducciones también implican decisiones lingüísticas, por lo que conviene identificar la versión utilizada y comparar cuando una cuestión exegética lo requiere. La confianza en la Escritura debe acompañarse de honestidad académica, no de ocultamiento de datos textuales.',
-      references: 'Jeremías 36:1-4; Lucas 1:1-4; 2 Timoteo 2:15',
-    ),
-    StudySection(
-      title: '14. La perspectiva trinitaria de la revelación',
-      content:
-          'La revelación bíblica muestra la obra del Padre, del Hijo y del Espíritu Santo sin dividir al único Dios. El Padre envía y da testimonio del Hijo; el Hijo revela al Padre y es la Palabra hecha carne; el Espíritu Santo inspira, enseña y guía al testimonio verdadero acerca de Cristo. Las misiones personales no significan que existan tres fuentes divinas independientes ni que una persona sea inferior en naturaleza. La doctrina de la inspiración debe integrarse en el conjunto de la revelación trinitaria y mantener la distinción entre las personas y la unidad de la esencia divina.',
-      references: 'Mateo 3:16-17; Mateo 28:19; Juan 14:16-17, 26; Juan 15:26; 2 Pedro 1:20-21',
-    ),
-    StudySection(
-      title: '15. La responsabilidad de estudiar y obedecer la Palabra',
-      content:
-          'La inspiración no fue dada para alimentar curiosidad sin obediencia, sino para que el pueblo de Dios conozca la verdad y viva conforme a ella. Pablo exhorta a manejar correctamente la palabra de verdad; Jesús relaciona el amor hacia Él con guardar sus mandamientos. La Iglesia debe leer, enseñar y examinar las Escrituras con diligencia, evitando tanto el desprecio como el uso manipulador de los textos. La autoridad bíblica llama a corregir errores, formar discípulos y practicar la justicia, la misericordia y la fidelidad. La respuesta adecuada a la Palabra inspirada es fe, discernimiento y obediencia.',
-      references: '2 Timoteo 2:15; Santiago 1:22-25; Juan 14:15; Hechos 17:11',
-    ),
-  ],
-  conclusion:
-      'La inspiración de las Escrituras afirma que Dios es su fuente y que el Espíritu Santo obró por medio de autores humanos reales. Sus estilos, contextos y géneros forman parte del modo en que el mensaje fue comunicado. Por eso, la Biblia debe leerse con reverencia, atención histórica y responsabilidad exegética. Su autoridad no depende de la aprobación humana; su suficiencia orienta a la Iglesia en el evangelio y en la vida de obediencia. El conjunto de la revelación conduce a Jesucristo y da testimonio del único Dios: Padre, Hijo y Espíritu Santo. La respuesta del creyente debe ser estudiar, discernir y obedecer fielmente la Palabra.',
-),
-
-Study(
-  number: '84',
-  title: 'La evangelización cristiana: el anuncio del evangelio, el llamado al arrepentimiento y el testimonio de la Iglesia',
-  subtitle: 'La Iglesia anuncia a Jesucristo crucificado y resucitado, dependiendo del Espíritu Santo y llamando a todas las personas a la fe.',
-  introduction:
-      'La evangelización es la proclamación de las buenas noticias de Dios acerca de Jesucristo y de la salvación que Él ofrece por gracia. Su contenido no es una espiritualidad genérica ni un mensaje de prosperidad, sino la identidad del Hijo, su muerte por los pecadores, su resurrección y su señorío. El anuncio llama al arrepentimiento y a la fe, y conduce al discipulado dentro de la comunidad cristiana. La Iglesia evangeliza con palabras y obras coherentes, dependiendo del poder del Espíritu Santo y respetando la dignidad de quienes escuchan. Este estudio examina el contenido del evangelio, el llamado a responder, la misión de la Iglesia, la contextualización, la apologética y el testimonio perseverante.',
-  sections: [
-    StudySection(
-      title: '1. El significado bíblico de evangelizar',
-      content:
-          'Evangelizar significa anunciar buenas noticias. En el Nuevo Testamento, el centro de ese anuncio es Jesucristo: quién es, qué hizo mediante su muerte y resurrección y qué significa su señorío para la humanidad. La evangelización no se reduce a invitar a una actividad religiosa, transmitir valores generales o prometer bienestar material. Proclama la acción salvadora de Dios y llama a responder con arrepentimiento y fe. La Iglesia debe mantener ese contenido central y no sustituirlo por mensajes diseñados únicamente para agradar a la audiencia.',
-      references: 'Marcos 1:14-15; Romanos 1:1-4; 1 Corintios 15:1-4',
-    ),
-    StudySection(
-      title: '2. El reino de Dios como contenido del anuncio',
-      content:
-          'Jesús anunció que el reino de Dios se había acercado y llamó a las personas a arrepentirse y creer en el evangelio. El reino expresa el gobierno salvador de Dios que irrumpe en la historia mediante la persona y obra del Hijo. La evangelización anuncia tanto la gracia presente como la esperanza de la consumación futura. No debe confundirse el reino con un proyecto político o con la promesa de éxito económico. La Iglesia proclama el señorío de Cristo y llama a vivir bajo la voluntad del Padre.',
-      references: 'Marcos 1:14-15; Lucas 4:16-21; Mateo 6:9-10',
-    ),
-    StudySection(
-      title: '3. Jesucristo es el centro del mensaje',
-      content:
-          'La proclamación cristiana no puede separarse de la persona del Hijo. Los apóstoles anunciaron que Jesús es el Mesías, el Señor y el Salvador resucitado. Un mensaje que habla de espiritualidad pero omite a Cristo no comunica el evangelio apostólico. La evangelización debe presentar su identidad divina, su verdadera humanidad, su obediencia al Padre y su obra redentora. El Espíritu Santo glorifica al Hijo y conduce a las personas a reconocerlo, por lo que la misión cristiana debe mantenerlo en el centro.',
-      references: 'Hechos 2:22-36; Juan 1:1-14; Juan 16:13-14; Colosenses 1:15-20',
-    ),
-    StudySection(
-      title: '4. La cruz y el perdón de los pecados',
-      content:
-          'La muerte de Cristo es parte esencial del evangelio. Pablo recuerda que Jesús murió por nuestros pecados conforme a las Escrituras y que su entrega no fue una tragedia sin propósito. La cruz manifiesta la gravedad del pecado, la justicia de Dios y su amor hacia los pecadores. Evangelizar exige explicar por qué la humanidad necesita reconciliación y cómo Dios la concede por medio del Hijo. No basta con presentar a Jesús como ejemplo moral; debe anunciarse su sacrificio redentor y el perdón que se recibe por gracia.',
-      references: 'Isaías 53:4-12; Romanos 3:21-26; 1 Corintios 15:3; 1 Pedro 2:24',
-    ),
-    StudySection(
-      title: '5. La resurrección como fundamento de la esperanza',
-      content:
-          'El anuncio apostólico afirma que Jesús resucitó al tercer día y fue visto por testigos. La resurrección confirma la identidad del Hijo, la eficacia de su obra y la esperanza de la vida futura. Sin ella, la proclamación cristiana quedaría vacía, como Pablo explica en 1 Corintios 15. Evangelizar no es invitar a seguir a un maestro muerto, sino anunciar al Señor vivo que reina y volverá. La Iglesia debe presentar la resurrección como una afirmación central del testimonio cristiano y no como un detalle opcional.',
-      references: 'Lucas 24:1-12; Hechos 2:32-36; 1 Corintios 15:12-20',
-    ),
-    StudySection(
-      title: '6. El llamado al arrepentimiento y a la fe',
-      content:
-          'La respuesta al evangelio incluye arrepentimiento y fe. Arrepentirse significa reconocer el pecado y volverse a Dios; creer significa confiar en Jesucristo y recibir el mensaje acerca de Él. No son méritos que compren la salvación, sino la respuesta que la gracia produce mediante la proclamación. La evangelización no debe limitarse a provocar una emoción momentánea ni a obtener una decisión sin comprensión. Debe explicar el contenido del evangelio e invitar a una respuesta consciente que se manifieste en una vida nueva.',
-      references: 'Marcos 1:15; Hechos 2:37-41; Hechos 20:20-21; Efesios 2:8-10',
-    ),
-    StudySection(
-      title: '7. La salvación es por gracia, no por coerción',
-      content:
-          'La salvación procede de la gracia de Dios y no puede producirse mediante presión psicológica, amenazas humanas o manipulación emocional. La Iglesia debe presentar con claridad la seriedad del pecado y la urgencia del evangelio, pero respetando la dignidad de quienes escuchan. La fe no puede imponerse por fuerza. Pablo describe su ministerio como una proclamación de la verdad delante de Dios y de la conciencia humana. La evangelización fiel confía en la obra del Espíritu y rechaza métodos que utilizan el miedo o la vergüenza para controlar a las personas.',
-      references: 'Efesios 2:8-10; 2 Corintios 4:1-6; 1 Pedro 3:15-16',
-    ),
-    StudySection(
-      title: '8. El Espíritu Santo capacita para el testimonio',
-      content:
-          'Jesús prometió que el Espíritu Santo daría poder a sus discípulos para ser testigos hasta lo último de la tierra. La misión no depende únicamente de la elocuencia, la estrategia o los recursos humanos. El Espíritu convence de pecado, da testimonio de Cristo y fortalece a la Iglesia para anunciar la verdad. Esta dependencia no elimina la preparación ni el trabajo responsable; enseña que el resultado espiritual pertenece a Dios. La Iglesia debe orar, estudiar, servir y proclamar con confianza en la obra del Espíritu.',
-      references: 'Hechos 1:8; Juan 15:26-27; Juan 16:8-11; 1 Corintios 2:1-5',
-    ),
-    StudySection(
-      title: '9. La Iglesia como comunidad evangelizadora',
-      content:
-          'La evangelización es una responsabilidad de toda la Iglesia y no solamente de quienes ocupan un cargo público. Cada creyente puede dar testimonio mediante sus palabras, conducta y servicio, mientras la congregación organiza y sostiene la misión común. La comunidad debe formar discípulos, enseñar las Escrituras y acompañar a quienes reciben el evangelio. La misión no termina con una primera respuesta; continúa en la incorporación a la vida de la Iglesia y en el crecimiento hacia la madurez en Cristo.',
-      references: 'Mateo 28:18-20; Hechos 2:41-47; Efesios 4:11-16',
-    ),
-    StudySection(
-      title: '10. Palabras y obras coherentes con el evangelio',
-      content:
-          'La proclamación verbal debe acompañarse de una conducta que refleje el carácter de Cristo. Jesús enseñó que las buenas obras pueden conducir a otros a glorificar al Padre, y Santiago advierte contra una fe que no responde a las necesidades reales. Las obras no sustituyen el anuncio de la cruz ni compran la salvación, pero dan testimonio de la transformación que produce el evangelio. La Iglesia debe servir con justicia, misericordia y honestidad, evitando utilizar la ayuda material como condición para obtener una decisión religiosa.',
-      references: 'Mateo 5:14-16; Santiago 2:14-17; 1 Juan 3:16-18',
-    ),
-    StudySection(
-      title: '11. Contextualizar sin alterar el mensaje',
-      content:
-          'Pablo muestra disposición para comprender a distintos grupos y comunicar el evangelio de manera que puedan escucharlo, sin abandonar la ley de Cristo. La contextualización considera idioma, cultura, preguntas y circunstancias de la audiencia. No significa modificar el contenido para evitar toda confrontación ni aceptar prácticas contrarias a la Escritura. La Iglesia debe comunicar con claridad y sensibilidad, distinguiendo el mensaje inmutable de las formas culturales que pueden variar. La fidelidad y la comprensión deben mantenerse juntas.',
-      references: '1 Corintios 9:19-23; Hechos 17:22-31; Colosenses 4:5-6',
-    ),
-    StudySection(
-      title: '12. La apologética y la respuesta a las preguntas',
-      content:
-          'La evangelización puede incluir respuestas razonadas a objeciones y preguntas acerca de la fe. Pedro llama a estar preparados para presentar defensa de la esperanza con mansedumbre y reverencia. La apologética no debe convertirse en una competencia para humillar al interlocutor; su propósito es explicar la verdad y quitar obstáculos intelectuales cuando sea posible. La Iglesia debe reconocer los límites de su conocimiento, estudiar con honestidad y evitar argumentos falsos. La defensa cristiana debe reflejar el carácter de Cristo y permanecer subordinada al evangelio.',
-      references: '1 Pedro 3:15-16; Hechos 17:16-34; 2 Corintios 10:3-5',
-    ),
-    StudySection(
-      title: '13. La evangelización en medio de oposición',
-      content:
-          'La proclamación puede enfrentar rechazo, burlas o persecución. Jesús preparó a sus discípulos para esa posibilidad y les enseñó a responder con fidelidad. La Iglesia no debe medir el éxito exclusivamente por el número de respuestas inmediatas ni abandonar el mensaje para conseguir aceptación. Tampoco debe provocar conflictos innecesarios. La perseverancia requiere oración, apoyo comunitario y una conducta respetuosa. El resultado pertenece a Dios, y la responsabilidad del mensajero es anunciar fielmente a Cristo.',
-      references: 'Mateo 10:16-23; Hechos 4:29-31; 2 Timoteo 4:1-5',
-    ),
-    StudySection(
-      title: '14. La evangelización y la misión a todas las naciones',
-      content:
-          'La comisión de Jesús dirige la misión hacia todas las naciones. El evangelio no pertenece a una sola cultura, idioma o grupo étnico. La Iglesia está llamada a cruzar fronteras, traducir las Escrituras, formar comunidades y enseñar a guardar los mandamientos de Cristo. La misión mundial debe respetar a las personas y rechazar la coerción, el desprecio cultural y la explotación. La visión de Apocalipsis presenta una multitud de toda nación y lengua adorando al Cordero, mostrando el alcance universal de la redención.',
-      references: 'Mateo 28:18-20; Hechos 1:8; Apocalipsis 7:9-10',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'La evangelización anuncia a Jesucristo crucificado y resucitado, llama al arrepentimiento y a la fe y conduce al discipulado. La Iglesia depende del Espíritu Santo, comunica el mensaje con claridad y acompaña la proclamación con una vida de justicia, misericordia y servicio. Debe contextualizar sin alterar el evangelio, responder preguntas con mansedumbre y perseverar ante la oposición. La misión no busca prestigio ni manipula decisiones; procura que personas de todas las naciones conozcan al Hijo, reciban la gracia del Padre y vivan por el Espíritu.',
-      references: 'Mateo 28:18-20; Hechos 1:8; 1 Corintios 15:1-4; 1 Pedro 3:15-16',
-    ),
-  ],
-  conclusion:
-      'La evangelización cristiana es el anuncio de las buenas noticias de Jesucristo, su muerte redentora y su resurrección. Llama al arrepentimiento y a la fe, y conduce al discipulado dentro de la Iglesia. El Espíritu Santo capacita el testimonio y el Padre reúne un pueblo por medio del Hijo. La proclamación debe acompañarse de una conducta coherente, contextualizarse sin alterar el mensaje y responder a las preguntas con mansedumbre. La Iglesia persevera en la misión sin coerción ni sensacionalismo, confiando en que Dios salva por gracia.',
-),
-
-Study(
-  number: '85',
-  title: 'El discipulado cristiano: seguir, aprender y obedecer a Jesucristo',
-  subtitle: 'El discípulo recibe la gracia de Cristo, aprende su Palabra y ordena toda su vida bajo su señorío.',
-  introduction:
-      'El discipulado cristiano consiste en seguir a Jesucristo, aprender de su enseñanza y vivir en obediencia a Él. No se reduce a asistir a reuniones, acumular información bíblica o pertenecer a una organización; implica una relación de fe con el Hijo que transforma la identidad, las prioridades y la conducta. La salvación es por gracia y no se compra mediante el seguimiento, pero la gracia llama a una vida nueva. El discipulado se desarrolla en la comunidad de la Iglesia, bajo la enseñanza de las Escrituras y la obra del Espíritu Santo. Este estudio examina el llamado de Jesús, la fe, el arrepentimiento, la obediencia, el costo del seguimiento, la formación espiritual, la misión y la perseverancia.',
-  sections: [
-    StudySection(
-      title: '1. El significado bíblico de ser discípulo',
-      content:
-          'Un discípulo es alguien que aprende de un maestro y ordena su vida conforme a su enseñanza. En el Nuevo Testamento, el discípulo de Jesús no es solamente un admirador, sino una persona que confía en Él, reconoce su autoridad y le sigue. El aprendizaje incluye conocimiento, obediencia, carácter y participación en la misión. La identidad del discípulo no se mide por la cantidad de actividades religiosas, sino por una vida que permanece unida a Cristo y muestra el fruto de su enseñanza.',
-      references: 'Mateo 4:18-22; Lucas 6:40; Juan 8:31-32',
-    ),
-    StudySection(
-      title: '2. El llamado personal de Jesucristo',
-      content:
-          'Jesús llamó a personas concretas a seguirlo y les dio una misión. Sus invitaciones demandaban una respuesta consciente: dejar antiguas lealtades, aprender de Él y participar en la proclamación del reino. El llamado no era una invitación a admirar desde lejos, sino a entrar en una relación de obediencia. Los relatos muestran diversidad de circunstancias, pero un mismo centro: Cristo tiene autoridad para llamar y el discípulo responde con fe. La Iglesia continúa anunciando ese llamado mediante el evangelio.',
-      references: 'Marcos 1:16-20; Lucas 5:1-11; Juan 1:35-43',
-    ),
-    StudySection(
-      title: '3. La gracia como fundamento del seguimiento',
-      content:
-          'Nadie se convierte en discípulo para comprar la salvación. La gracia de Dios precede y hace posible la respuesta de fe. Efesios enseña que la salvación es un regalo y que las buenas obras son el propósito para el cual los creyentes han sido creados en Cristo. Esta relación protege contra dos errores: pensar que la obediencia gana el favor divino o afirmar que la gracia permite vivir sin transformación. El discipulado es fruto de la salvación, no su precio.',
-      references: 'Efesios 2:8-10; Tito 2:11-14; Juan 15:16',
-    ),
-    StudySection(
-      title: '4. Arrepentimiento y fe en el evangelio',
-      content:
-          'Seguir a Cristo incluye arrepentirse y creer en el evangelio. El arrepentimiento no es solamente tristeza por las consecuencias del pecado; implica reconocer la rebelión y volverse a Dios. La fe confía en Jesucristo y en su obra redentora. Ambas respuestas se expresan en una vida que comienza a cambiar, aunque el crecimiento sea progresivo y requiera corrección. El discipulado no se construye sobre perfección inmediata, sino sobre una relación real con el Salvador que transforma al creyente.',
-      references: 'Marcos 1:14-15; Hechos 2:37-41; Hechos 20:20-21',
-    ),
-    StudySection(
-      title: '5. Aprender y permanecer en la Palabra de Cristo',
-      content:
-          'Jesús enseña que sus discípulos permanecen en su palabra y así conocen la verdad. La formación cristiana requiere lectura, estudio, interpretación responsable y obediencia a las Escrituras. No basta con repetir frases aisladas ni depender exclusivamente de la enseñanza de una persona. El discípulo aprende a examinar el contexto, reconocer el mensaje del pasaje y aplicar la verdad con sabiduría. La Palabra corrige, consuela y forma la mente para que la vida sea cada vez más conforme a Cristo.',
-      references: 'Juan 8:31-32; 2 Timoteo 3:14-17; Colosenses 3:16',
-    ),
-    StudySection(
-      title: '6. La obediencia como expresión del amor a Cristo',
-      content:
-          'Jesús relaciona el amor hacia Él con guardar sus mandamientos. La obediencia no es una forma de ganar aceptación, sino la respuesta de quien ha recibido su gracia y reconoce su autoridad. El discípulo no selecciona únicamente las enseñanzas que le resultan cómodas; aprende a someter sus decisiones a la Palabra. La obediencia debe crecer en amor, justicia, verdad y servicio. Cuando el creyente falla, está llamado a arrepentirse y volver al Señor, no a justificar el pecado.',
-      references: 'Juan 14:15, 21; Juan 15:9-14; 1 Juan 2:3-6',
-    ),
-    StudySection(
-      title: '7. Negarse a sí mismo y tomar la cruz',
-      content:
-          'Jesús enseña que quien desea seguirlo debe negarse a sí mismo, tomar su cruz y seguirlo. La expresión señala la renuncia a colocar el propio deseo por encima del señorío de Cristo. No significa buscar daño ni glorificar el sufrimiento; significa aceptar el costo de obedecer cuando la fidelidad entra en conflicto con el egoísmo o la presión social. El discípulo aprende a vivir para Cristo y no para la autosatisfacción. Esta entrega debe comprenderse a la luz de la gracia y de la esperanza de la resurrección.',
-      references: 'Marcos 8:34-38; Lucas 9:23-26; Gálatas 2:20',
-    ),
-    StudySection(
-      title: '8. Cristo tiene prioridad sobre toda lealtad',
-      content:
-          'Jesús exige una lealtad suprema que reordena las relaciones y prioridades humanas. Las expresiones fuertes de los Evangelios muestran que ninguna relación familiar, posesión o proyecto puede ocupar el lugar del Señor. Esto no autoriza a despreciar a la familia ni a abandonar responsabilidades; enseña que toda relación debe vivirse bajo la autoridad de Cristo. El discipulado requiere discernir cuándo una presión humana intenta desplazar la obediencia a Dios y responder con fidelidad y amor.',
-      references: 'Lucas 14:25-33; Mateo 10:37-39; Colosenses 3:17',
-    ),
-    StudySection(
-      title: '9. Una nueva identidad en Cristo',
-      content:
-          'El creyente recibe una nueva identidad al estar unido a Cristo. Pablo enseña que quien está en Él es nueva criatura y que la vida anterior ya no define su destino. Esta transformación no elimina la historia personal ni las responsabilidades, pero cambia el fundamento de la identidad y la dirección de la vida. El discípulo deja de buscar valor en el prestigio, el pecado o la aprobación humana y aprende a vivir como alguien que pertenece al Señor. La nueva identidad se expresa en una conducta renovada.',
-      references: '2 Corintios 5:17; Gálatas 3:26-29; Colosenses 3:1-11',
-    ),
-    StudySection(
-      title: '10. El Espíritu Santo forma el carácter del discípulo',
-      content:
-          'El discipulado no depende únicamente de disciplina humana. El Espíritu Santo habita en los creyentes y produce fruto que refleja el carácter de Cristo. Amor, gozo, paz, paciencia, benignidad, bondad, fe, mansedumbre y dominio propio son señales de una vida guiada por Él. Los dones y capacidades deben acompañarse de este fruto. La formación cristiana implica cooperar con la obra del Espíritu, abandonar las obras de la carne y crecer en obediencia. La transformación es progresiva y depende de la gracia de Dios.',
-      references: 'Gálatas 5:16-25; Romanos 8:12-14; 2 Corintios 3:17-18',
-    ),
-    StudySection(
-      title: '11. El discipulado se desarrolla en comunidad',
-      content:
-          'Jesús formó discípulos en una comunidad y los envió a vivir y servir juntos. La Iglesia es el espacio donde se enseña, se corrige, se anima y se acompaña el crecimiento. El discipulado no debe reducirse a una relación de dependencia absoluta hacia un líder; debe conducir a la madurez en Cristo y a la capacidad de servir a otros. La comunidad necesita humildad, paciencia, verdad y amor para que sus miembros crezcan. Cada creyente recibe dones para contribuir al bien común.',
-      references: 'Hechos 2:42-47; Efesios 4:11-16; Colosenses 3:12-16',
-    ),
-    StudySection(
-      title: '12. La enseñanza y el acompañamiento de nuevos discípulos',
-      content:
-          'La gran comisión une el bautismo con la enseñanza de guardar todo lo que Jesús mandó. Hacer discípulos implica acompañar a las personas en el aprendizaje y la práctica de la fe, no limitarse a obtener una decisión inicial. Pablo instruyó a Timoteo para confiar la enseñanza a personas fieles capaces de enseñar a otros. La formación debe ser bíblica, paciente y orientada a la madurez. Quien acompaña no debe crear dependencia personal, sino ayudar al discípulo a conocer y seguir a Cristo.',
-      references: 'Mateo 28:19-20; 2 Timoteo 2:1-2; Colosenses 1:28-29',
-    ),
-    StudySection(
-      title: '13. El discipulado incluye la misión',
-      content:
-          'Jesús forma discípulos para enviarlos como testigos. La vida cristiana no se limita al crecimiento personal; incluye anunciar el evangelio, servir al prójimo y hacer discípulos de todas las naciones. Cada creyente puede dar testimonio mediante palabras y acciones coherentes. La misión no debe convertirse en búsqueda de prestigio o manipulación de resultados. El discípulo sirve porque pertenece a Cristo y desea que otros conozcan la gracia del Padre. La Iglesia acompaña esa misión mediante enseñanza, oración y servicio.',
-      references: 'Mateo 28:18-20; Hechos 1:8; 1 Pedro 3:15-16',
-    ),
-    StudySection(
-      title: '14. Perseverar en medio de pruebas y corrección',
-      content:
-          'El discipulado incluye pruebas, corrección y momentos de dificultad. Jesús advierte que seguirlo puede provocar oposición, y las cartas apostólicas llaman a perseverar en la fe. La perseverancia no significa negar el sufrimiento ni rechazar ayuda; consiste en permanecer confiando en Cristo y obedeciendo su Palabra. La Iglesia debe sostener a quienes están débiles y corregir con mansedumbre. El crecimiento no es una línea sin tropiezos, sino una vida que vuelve continuamente al Señor y aprende de su gracia.',
-      references: 'Juan 15:18-21; Hebreos 12:1-11; Santiago 1:2-4; Gálatas 6:1-2',
-    ),
-    StudySection(
-      title: '15. La meta del discipulado: conformidad con Cristo',
-      content:
-          'La meta del discipulado es que el creyente crezca hacia la semejanza de Cristo. Pablo enseña que Dios obra para conformar a su pueblo a la imagen del Hijo y que los ministros equipan a la Iglesia hasta alcanzar madurez. La formación no se mide únicamente por conocimiento, actividad o reconocimiento público, sino por amor, verdad, santidad, servicio y perseverancia. La obra será completada por Dios, pero el discípulo está llamado a responder con fe y obediencia cada día.',
-      references: 'Romanos 8:28-30; Efesios 4:13-15; Filipenses 1:6',
-    ),
-  ],
-  conclusion:
-      'El discipulado cristiano es seguir a Jesucristo, aprender su Palabra y vivir bajo su señorío. Nace de la gracia y se expresa en arrepentimiento, fe, obediencia y una identidad renovada. El Espíritu Santo forma el carácter del creyente, mientras la Iglesia acompaña, enseña y envía a la misión. El discípulo acepta el costo de la fidelidad sin buscar el sufrimiento, persevera en medio de pruebas y sirve al prójimo. La meta es crecer en semejanza a Cristo y participar fielmente en la misión que Él confió a su pueblo.',
-),
-
-Study(
-  number: '86',
-  title: 'La iluminación del Espíritu Santo: comprensión, recepción y aplicación de las Escrituras',
-  subtitle: 'El Espíritu ilumina al creyente para comprender y obedecer la Palabra inspirada, sin añadir otra autoridad a la Escritura.',
-  introduction:
-      'La iluminación del Espíritu Santo es su obra en los creyentes para que comprendan, reciban y apliquen correctamente la Palabra de Dios. Debe distinguirse de la inspiración, por la cual Dios guio a los autores humanos al comunicar las Escrituras. La iluminación no produce nuevos libros bíblicos ni convierte las impresiones privadas en revelación con autoridad igual a la Biblia. El Espíritu enseña, recuerda las palabras de Cristo, convence de pecado y transforma la mente para obedecer la verdad. Esta obra no anula el estudio responsable: requiere atender al contexto, al género literario y al conjunto de la revelación. Este estudio examina la función del Espíritu, la necesidad humana, la centralidad de Cristo, la lectura comunitaria, la oración, el discernimiento y el fruto práctico de la comprensión bíblica.',
-  sections: [
-    StudySection(
-      title: '1. La diferencia entre inspiración e iluminación',
-      content:
-          'La inspiración se refiere a la obra por la que Dios guio a los autores humanos para comunicar su Palabra. La iluminación describe la obra del Espíritu Santo al ayudar a los lectores a comprender y recibir correctamente esa Palabra. Son doctrinas relacionadas, pero no idénticas. La inspiración pertenece al origen de las Escrituras; la iluminación se refiere a la comprensión y aplicación por parte de quienes las leen. Confundirlas puede llevar a atribuir autoridad bíblica a opiniones personales o a pensar que la Biblia necesita ser completada por nuevas revelaciones.',
-      references: '2 Timoteo 3:16-17; 2 Pedro 1:20-21; 1 Corintios 2:12-14',
-    ),
-    StudySection(
-      title: '2. La Palabra inspirada sigue siendo la autoridad',
-      content:
-          'La iluminación no añade nuevos libros a la Biblia ni convierte las impresiones personales en Escritura. El Espíritu ayuda a comprender el texto que Dios ya ha dado; por eso, toda enseñanza debe someterse a la autoridad bíblica. La Iglesia no debe aceptar una afirmación como infalible solo porque alguien diga haberla recibido espiritualmente. La verdad revelada permanece como norma para evaluar interpretaciones, experiencias y decisiones. La dependencia del Espíritu conduce a una mayor fidelidad a la Palabra, no a desplazarla.',
-      references: '2 Timoteo 3:16-17; Salmos 119:160; Gálatas 1:8-9',
-    ),
-    StudySection(
-      title: '3. El Espíritu Santo es el maestro divino',
-      content:
-          'Jesús prometió que el Espíritu enseñaría y recordaría a sus discípulos lo que Él había dicho. Esta promesa se relaciona de manera especial con el testimonio apostólico y muestra que el Espíritu no dirige a una verdad contraria a Cristo. El Espíritu es una persona divina que enseña, guía y da testimonio del Hijo. Su ministerio no debe reducirse a una sensación emocional ni a una fuerza impersonal. La iluminación es parte de su obra de llevar al pueblo de Dios a comprender y obedecer la revelación recibida.',
-      references: 'Juan 14:26; Juan 15:26; Juan 16:13-14',
-    ),
-    StudySection(
-      title: '4. El propósito cristocéntrico de la iluminación',
-      content:
-          'El Espíritu glorifica al Hijo y conduce a comprender su enseñanza. Una supuesta revelación que desplaza a Jesucristo, contradice su evangelio o niega la Palabra no puede atribuirse al Espíritu de verdad. Jesús enseñó que las Escrituras dan testimonio de Él y que su obra cumple el propósito redentor de Dios. La iluminación ayuda a reconocer esa unidad y a comprender cómo cada pasaje se relaciona con la historia de la salvación. El resultado es una fe centrada en Cristo, no la exaltación del intérprete.',
-      references: 'Juan 5:39; Juan 16:14; Lucas 24:27, 44-47',
-    ),
-    StudySection(
-      title: '5. La necesidad humana de comprender',
-      content:
-          'La dificultad para recibir la verdad no se resuelve solo con capacidad intelectual. El pecado afecta el entendimiento y las inclinaciones humanas; por eso necesitamos que Dios obre en nosotros para recibir con humildad lo que comunica. Pablo distingue entre la sabiduría humana y la verdad revelada por el Espíritu. Esto no significa que el creyente deje de pensar, estudiar o razonar, sino que reconoce su dependencia de Dios. La iluminación corrige el orgullo y dispone al lector a escuchar la Palabra con fe y obediencia.',
-      references: '1 Corintios 2:12-14; Efesios 4:17-18; 2 Corintios 4:3-6',
-    ),
-    StudySection(
-      title: '6. El Espíritu renueva la mente',
-      content:
-          'La obra del Espíritu no anula la mente, sino que transforma la manera de pensar. Pablo llama a no conformarse a este siglo, sino a ser transformados mediante la renovación del entendimiento para comprobar la voluntad de Dios. La iluminación ayuda a evaluar ideas, deseos y decisiones a la luz de la verdad revelada. La renovación es progresiva y se manifiesta en una vida que discierne lo bueno y abandona patrones contrarios al carácter de Cristo. El conocimiento bíblico debe producir humildad y obediencia.',
-      references: 'Romanos 12:1-2; Efesios 4:20-24; Colosenses 3:9-10',
-    ),
-    StudySection(
-      title: '7. El Padre concede sabiduría y entendimiento',
-      content:
-          'La Escritura presenta al Padre como aquel a quien se pide sabiduría y conocimiento espiritual. Pablo ora para que los creyentes reciban espíritu de sabiduría y revelación en el conocimiento de Dios y para que sean alumbrados los ojos de su entendimiento. La oración reconoce que comprender la verdad es un don de gracia. El creyente puede estudiar con diligencia y, al mismo tiempo, pedir que Dios le conceda humildad, claridad y disposición para obedecer lo aprendido.',
-      references: 'Efesios 1:17-18; Santiago 1:5; Colosenses 1:9-10',
-    ),
-    StudySection(
-      title: '8. El Hijo revela al Padre',
-      content:
-          'Jesucristo es la revelación culminante de Dios. El Hijo da a conocer al Padre y es la Palabra hecha carne. Leer la Biblia correctamente requiere atender a la manera en que la historia de la redención encuentra su cumplimiento en la persona y obra de Cristo. Esto no significa forzar cada versículo para que mencione directamente a Jesús, sino interpretar cada pasaje dentro del conjunto de la revelación. La iluminación permite comprender la centralidad del Hijo y reconocer la coherencia del propósito divino.',
-      references: 'Mateo 11:27; Lucas 24:27; Hebreos 1:1-3; Juan 1:14-18',
-    ),
-    StudySection(
-      title: '9. El Espíritu conoce las profundidades de Dios',
-      content:
-          'Pablo enseña que el Espíritu escudriña las profundidades de Dios y que los creyentes reciben el Espíritu para conocer lo que Dios ha concedido. Esto no significa que el ser humano alcance omnisciencia ni que pueda conocer todos los secretos divinos. Significa que la comprensión espiritual depende de la revelación que Dios concede. El Espíritu conoce plenamente a Dios porque es divino; el creyente recibe conocimiento de manera limitada y por gracia. Esta distinción debe producir reverencia y evitar afirmaciones exageradas sobre experiencias personales.',
-      references: '1 Corintios 2:10-12; Romanos 11:33-36; Deuteronomio 29:29',
-    ),
-    StudySection(
-      title: '10. La iluminación requiere lectura responsable',
-      content:
-          'La dependencia del Espíritu no justifica leer versículos aislados ni ignorar el contexto. La oración debe acompañar el estudio cuidadoso de las palabras, el argumento, el género literario y el lugar del pasaje en el conjunto bíblico. Nehemías describe a los maestros explicando el sentido para que el pueblo comprendiera la lectura. El Espíritu no necesita que descuidemos los medios razonables de interpretación. La diligencia exegética y la dependencia espiritual se complementan, porque el propósito es entender con fidelidad lo que Dios comunicó.',
-      references: 'Nehemías 8:8; Lucas 1:1-4; Hechos 17:11; 2 Timoteo 2:15',
-    ),
-    StudySection(
-      title: '11. El contexto histórico y literario',
-      content:
-          'Comprender quién habla, a quién se dirige, qué situación enfrenta y qué tipo de texto se está leyendo ayuda a evitar interpretaciones arbitrarias. La narración, la poesía, la profecía, la carta y la literatura apocalíptica comunican de maneras distintas. El lector debe identificar el género y respetar el propósito del autor. La iluminación no reemplaza la investigación histórica ni convierte las preferencias personales en sentido del texto. Una interpretación responsable procura descubrir lo que el pasaje comunicaba en su contexto antes de formular aplicaciones actuales.',
-      references: 'Lucas 1:1-4; 1 Corintios 10:11; 2 Pedro 3:15-16',
-    ),
-    StudySection(
-      title: '12. La unidad de toda la Escritura',
-      content:
-          'Los pasajes deben interpretarse considerando el testimonio completo de la Biblia. Ninguna interpretación válida puede hacer que un texto contradiga la verdad enseñada claramente en otros pasajes. La unidad no elimina la diversidad de autores y géneros, sino que reconoce el propósito coherente de Dios a través de la historia de la redención. La iluminación ayuda a comparar las Escrituras, reconocer conexiones y evitar doctrinas basadas en frases aisladas. La Iglesia debe corregir interpretaciones que contradigan el evangelio apostólico.',
-      references: 'Salmos 119:160; Lucas 24:44-47; 2 Pedro 1:20-21',
-    ),
-    StudySection(
-      title: '13. La oración antes y durante el estudio',
-      content:
-          'El creyente puede pedir que Dios abra su entendimiento, le conceda humildad y le permita obedecer lo aprendido. El salmista pide que el Señor abra sus ojos para contemplar las maravillas de su ley. La oración no sustituye la lectura ni garantiza que cada impresión sea correcta; expresa dependencia del Señor mientras se estudia. La oración bíblica incluye disposición para ser corregido y para aplicar la verdad. El estudio sin humildad puede alimentar orgullo, mientras que la oración unida a la diligencia promueve una comprensión reverente.',
-      references: 'Salmos 119:18; Efesios 1:16-19; Santiago 1:5-6',
-    ),
-    StudySection(
-      title: '14. La iluminación produce obediencia y santificación',
-      content:
-          'Comprender la Escritura no es acumular datos. La verdad recibida debe conducir a obedecer a Dios, abandonar el pecado y practicar justicia, amor y misericordia. Jesús relaciona el amor hacia Él con guardar sus mandamientos, y Santiago advierte contra escuchar la Palabra sin ponerla por obra. El Espíritu utiliza la verdad para santificar al creyente y formar un carácter semejante al de Cristo. La iluminación auténtica se reconoce por su fruto, no por la pretensión de poseer conocimientos secretos.',
-      references: 'Juan 14:21; Juan 17:17; Santiago 1:22-25; 2 Corintios 3:18',
-    ),
-    StudySection(
-      title: '15. Discernimiento, humildad y vida comunitaria',
-      content:
-          'La Iglesia debe examinar lo que escucha, comparar las afirmaciones con la Palabra y retener lo que es bueno. La sinceridad de quien enseña no garantiza que su interpretación sea correcta. El creyente debe reconocer sus límites, aceptar corrección y evitar presentarse como dueño infalible de la verdad. El Espíritu también edifica a la comunidad mediante maestros y exhortación mutua, pero toda enseñanza permanece bajo la autoridad de las Escrituras. La finalidad es conocer y glorificar a Dios, obedecer a Cristo y edificar a la Iglesia.',
-      references: 'Hechos 17:11; 1 Tesalonicenses 5:19-22; 1 Juan 4:1-3; Efesios 4:11-16',
-    ),
-  ],
-  conclusion:
-      'La iluminación del Espíritu Santo es su obra para que los creyentes comprendan, reciban y apliquen la Palabra inspirada. No añade nuevas doctrinas con autoridad bíblica ni reemplaza el estudio responsable. El Espíritu glorifica a Cristo, renueva la mente, concede sabiduría y produce obediencia. La lectura fiel requiere oración, atención al contexto, comparación de las Escrituras y disposición para ser corregidos. La iluminación auténtica conduce a humildad, santidad y edificación de la Iglesia bajo la autoridad de la Palabra de Dios.',
-),
-
-Study(
-  number: '87',
-  title: 'La regeneración espiritual: el nuevo nacimiento y la obra vivificadora del Espíritu Santo',
-  subtitle: 'Dios concede vida nueva por medio de Cristo y por la obra del Espíritu, formando una nueva disposición hacia la verdad y la santidad.',
-  introduction:
-      'La regeneración espiritual es la obra de Dios por la que una persona recibe vida nueva y es renovada interiormente. Jesús la describe como nacer de nuevo o nacer de arriba, y relaciona esta realidad con la entrada al reino de Dios. La regeneración no es una reforma superficial, una emoción pasajera, una herencia religiosa ni un logro moral. Procede de la misericordia del Padre, está unida a la vida que se encuentra en el Hijo y es realizada por el Espíritu Santo. La Escritura también la relaciona con la limpieza prometida en el nuevo pacto y con la Palabra de verdad. Este estudio examina la necesidad del nuevo nacimiento, su fundamento trinitario, su relación con la fe y el arrepentimiento, sus frutos y la seguridad que produce en la vida del creyente.',
-  sections: [
-    StudySection(
-      title: '1. El significado bíblico de la regeneración',
-      content:
-          'Regenerar significa dar nueva vida. En el lenguaje de Jesús, esta realidad se expresa como nacer de nuevo o nacer de arriba: una obra de Dios por la que la persona recibe vida espiritual y entra en una nueva relación con Él. No se trata de repetir físicamente el nacimiento ni de adoptar solamente una conducta religiosa. La regeneración cambia la condición interior y da una nueva orientación hacia Dios. El lenguaje bíblico debe interpretarse en su contexto y no convertirse en una fórmula emocional sin contenido doctrinal.',
-      references: 'Juan 3:3-8; Tito 3:5; 1 Pedro 1:3',
-    ),
-    StudySection(
-      title: '2. La necesidad del nuevo nacimiento',
-      content:
-          'Jesús enseñó a Nicodemo que nadie puede ver el reino de Dios sin nacer de nuevo. La necesidad no se limita a corregir hábitos externos; el ser humano necesita una renovación profunda que no puede producir por sus propios recursos. La educación, la tradición religiosa y la disciplina moral pueden influir en la conducta, pero no sustituyen la obra vivificadora de Dios. La regeneración responde al problema radical del pecado y permite que la persona entre en la vida del reino por gracia.',
-      references: 'Juan 3:1-8; Efesios 2:1-5; Romanos 3:9-18',
-    ),
-    StudySection(
-      title: '3. La condición humana sin la gracia',
-      content:
-          'La Escritura describe al ser humano afectado por el pecado y necesitado de vida procedente de Dios. Efesios afirma que las personas estaban muertas en delitos y pecados, siguiendo patrones contrarios a la voluntad divina. Esta descripción no niega que los seres humanos puedan realizar actos de bondad civil, sino que señala su incapacidad para reconciliarse con Dios por sus propios méritos. La regeneración es necesaria porque el problema no es solamente externo: el corazón necesita ser renovado por la gracia.',
-      references: 'Efesios 2:1-3; Romanos 3:9-18; Jeremías 17:9',
-    ),
-    StudySection(
-      title: '4. El nuevo nacimiento procede de Dios',
-      content:
-          'Juan enseña que los hijos de Dios no nacen espiritualmente por voluntad humana, ascendencia, tradición ni capacidad personal, sino de Dios. Santiago también afirma que el Señor nos hizo nacer por la palabra de verdad. La regeneración tiene su origen en la misericordia y el poder divinos. Esta verdad excluye la jactancia y evita que una persona atribuya su nueva vida a una decisión autónoma que la haga superior a otros. La respuesta correcta es gratitud, humildad y dependencia del Señor.',
-      references: 'Juan 1:12-13; Santiago 1:17-18; 1 Pedro 1:23',
-    ),
-    StudySection(
-      title: '5. La obra del Espíritu Santo',
-      content:
-          'Jesús relaciona el nuevo nacimiento con el Espíritu y utiliza la imagen del viento para mostrar que su obra es real aunque no pueda controlarse. Tito enseña que Dios salva mediante el lavamiento de la regeneración y la renovación del Espíritu Santo. La regeneración no es una simple emoción ni una reforma superficial: es una obra divina que da vida y produce una nueva disposición hacia Dios. El Espíritu no es una fuerza impersonal, sino la persona divina que aplica la salvación y transforma al creyente.',
-      references: 'Juan 3:5-8; Tito 3:4-6; Ezequiel 36:26-27',
-    ),
-    StudySection(
-      title: '6. Agua y Espíritu en Juan 3',
-      content:
-          'La referencia al agua y al Espíritu recuerda la promesa profética de limpieza y renovación interior. Ezequiel anuncia que Dios limpiaría a su pueblo, quitaría el corazón de piedra y pondría un corazón nuevo y un espíritu nuevo. Jesús llama a Nicodemo a comprender que la entrada al reino requiere la transformación prometida por Dios. El pasaje no debe separarse de su trasfondo profético ni utilizarse para construir una explicación que ignore el énfasis en la obra soberana del Espíritu.',
-      references: 'Juan 3:5; Ezequiel 36:25-27; Ezequiel 11:19-20',
-    ),
-    StudySection(
-      title: '7. La promesa de un corazón nuevo',
-      content:
-          'Por medio de los profetas, Dios prometió limpiar a su pueblo, quitar el corazón de piedra y dar un corazón nuevo. La regeneración se comprende dentro de esta promesa de restauración interior. El corazón en el lenguaje bíblico representa el centro de la voluntad, el pensamiento y los deseos. La obra de Dios no se limita a modificar acciones externas; transforma la disposición para amar y obedecer al Señor. La promesa del nuevo pacto muestra que la renovación es iniciativa divina y no un logro humano.',
-      references: 'Ezequiel 11:19-20; Ezequiel 36:26-27; Jeremías 31:31-34',
-    ),
-    StudySection(
-      title: '8. La acción vivificadora del Padre',
-      content:
-          'La Escritura presenta al Padre como fuente de misericordia y autor del propósito salvador. Efesios declara que Dios, siendo rico en misericordia, dio vida a quienes estaban muertos en sus pecados. La regeneración procede de su voluntad bondadosa y no de una deuda que el ser humano pueda exigir. El Padre llama y adopta a su pueblo por medio del Hijo y concede el Espíritu. La obra de salvación es una expresión de su gracia y conduce a la alabanza de su gloria.',
-      references: 'Efesios 2:4-5; Santiago 1:17-18; Efesios 1:3-6',
-    ),
-    StudySection(
-      title: '9. La vida nueva por medio del Hijo',
-      content:
-          'Jesucristo es la vida y quien cree en Él recibe vida eterna. La regeneración no puede separarse de la persona y obra del Hijo, porque la vida que Dios concede está unida a Cristo. El Evangelio de Juan presenta al Verbo como fuente de vida y al Hijo como quien da vida a los que quiere. La nueva vida no se obtiene mediante una técnica espiritual, sino por la unión con el Salvador que murió y resucitó. La fe mira a Cristo y recibe de Él la vida que no puede producir por sí misma.',
-      references: 'Juan 1:4; Juan 5:21-26; 1 Juan 5:11-12',
-    ),
-    StudySection(
-      title: '10. La regeneración y la Trinidad',
-      content:
-          'La regeneración es una obra del único Dios y se comprende dentro de la revelación trinitaria. El Padre concede vida conforme a su misericordia, el Hijo es la vida manifestada y el fundamento de la salvación, y el Espíritu Santo realiza la renovación interior. No son tres dioses ni tres acciones independientes; las tres personas distintas obran en perfecta unidad divina. Esta doctrina protege la confesión de un solo Dios y reconoce la obra personal del Padre, del Hijo y del Espíritu en la salvación.',
-      references: 'Juan 3:5-8; Juan 5:21; Tito 3:4-6; 1 Pedro 1:2-3',
-    ),
-    StudySection(
-      title: '11. El nuevo nacimiento no es reencarnación ni reforma superficial',
-      content:
-          'La expresión bíblica del nuevo nacimiento no enseña que el alma regrese a otro cuerpo ni que una persona tenga varias vidas terrenales. Describe una transformación espiritual que ocurre por la gracia de Dios. Tampoco significa adoptar solamente hábitos externos o pertenecer a una tradición religiosa. La regeneración cambia la relación con Dios y produce una nueva orientación moral. La esperanza cristiana se centra en la resurrección y la vida eterna en Cristo, no en ciclos de reencarnación.',
-      references: 'Juan 3:3-8; Hebreos 9:27; 1 Corintios 15:42-49',
-    ),
-    StudySection(
-      title: '12. La regeneración no convierte a la criatura en Dios',
-      content:
-          'La regeneración no convierte al creyente en Dios ni lo hace partícipe de la esencia divina. La persona sigue siendo criatura, pero recibe vida espiritual y participa de las promesas de Dios por gracia. La expresión bíblica de participar de la naturaleza divina debe entenderse en relación con las promesas y la transformación moral, no como una fusión de esencia. La distinción entre Creador y criatura permanece. La nueva vida conduce a reflejar el carácter de Cristo, no a reclamar atributos que pertenecen exclusivamente al Señor.',
-      references: '2 Pedro 1:3-4; 1 Corintios 8:6; Romanos 8:14-17',
-    ),
-    StudySection(
-      title: '13. La relación entre regeneración, fe y arrepentimiento',
-      content:
-          'La Biblia llama a arrepentirse y creer en Jesucristo, y enseña que la nueva vida procede de la gracia. Las tradiciones cristianas han discutido el orden lógico entre regeneración y fe, pero coinciden en que la salvación no se obtiene por mérito humano y que la respuesta al evangelio es necesaria. El estudio debe evitar presentar una secuencia técnica como si cada detalle estuviera explicado en un solo versículo. Lo central es que Dios da vida, el evangelio es anunciado y la persona es llamada a confiar en Cristo y volverse a Dios.',
-      references: 'Marcos 1:14-15; Juan 1:12-13; Efesios 2:8-10; Hechos 20:20-21',
-    ),
-    StudySection(
-      title: '14. Los frutos que acompañan a la vida nueva',
-      content:
-          'La regeneración produce una nueva dirección de vida. El creyente comienza a amar la verdad, rechazar el pecado, practicar justicia y amar a los hermanos. Estos frutos no significan perfección inmediata, pero sí una transformación real que se manifiesta progresivamente. Juan relaciona el nuevo nacimiento con la práctica de la justicia y el amor, mientras Pablo describe el fruto del Espíritu. La ausencia absoluta de transformación debe llevar a examinar la autenticidad de la profesión de fe, siempre con humildad y sin usurpar el juicio final de Dios.',
-      references: '1 Juan 2:29; 1 Juan 3:9-18; Gálatas 5:22-25; 2 Corintios 5:17',
-    ),
-    StudySection(
-      title: '15. Síntesis doctrinal y aplicación',
-      content:
-          'La regeneración es la obra por la que Dios concede vida nueva al pecador y lo introduce en una relación transformada con Él. Procede de la misericordia del Padre, está unida a la vida del Hijo y es realizada por el Espíritu Santo. No es reencarnación, reforma superficial ni participación en la esencia divina. La nueva vida se recibe por gracia y se manifiesta en fe, arrepentimiento, amor, santidad y obediencia progresiva. La Iglesia debe anunciar el nuevo nacimiento con claridad y acompañar a quienes comienzan a seguir a Cristo.',
-      references: 'Juan 3:3-8; Tito 3:4-7; Efesios 2:1-10; 1 Pedro 1:3, 23',
-    ),
-  ],
-  conclusion:
-      'La regeneración espiritual es la obra vivificadora de Dios por la que el ser humano recibe vida nueva. El Padre concede misericordia, el Hijo es la fuente y el fundamento de la vida, y el Espíritu Santo realiza la renovación interior. El nuevo nacimiento no es una reforma superficial, reencarnación ni transformación de la criatura en divinidad. La gracia produce una nueva disposición que se manifiesta en fe, arrepentimiento, amor y obediencia. La Iglesia debe proclamar esta necesidad y dirigir a todos hacia Jesucristo, quien da vida eterna.',
-),
-
-Study(
-  number: '88',
-  title: 'La unión con Cristo: fundamento de la identidad y de los beneficios de la salvación',
-  subtitle: 'Por gracia, el creyente pertenece a Cristo y recibe en Él perdón, adopción, santificación, vida nueva y esperanza.',
-  introduction:
-      'La unión con Cristo es una manera central en que el Nuevo Testamento describe la salvación. El creyente pertenece al Hijo, participa de los beneficios de su obra y vive bajo su señorío. Esta unión no significa que la persona se convierta en Cristo ni que se funda con la esencia divina; es una relación real de gracia por la que Dios incorpora a los creyentes a su Hijo. El Padre establece el propósito salvador, el Hijo realiza la redención y el Espíritu Santo aplica sus beneficios. De esta unión proceden la justificación, la adopción, la santificación, la perseverancia y la esperanza de glorificación. Este estudio examina las imágenes bíblicas de la unión, su fundamento trinitario y sus consecuencias para la vida personal y comunitaria.',
-  sections: [
-    StudySection(
-      title: '1. El significado de estar en Cristo',
-      content:
-          'La expresión «en Cristo» describe una relación espiritual real con Jesucristo: el creyente pertenece a Él, recibe los beneficios de su obra y vive bajo su señorío. No significa que la persona pierda su identidad o se convierta en el Hijo, sino que queda unida a Él por gracia mediante la fe. Pablo utiliza esta expresión para hablar de la nueva condición del creyente, de las bendiciones recibidas y de la vida transformada. La unión con Cristo es más que una metáfora de admiración; expresa pertenencia y participación en la salvación que Él realizó.',
-      references: 'Romanos 8:1; 2 Corintios 5:17; Efesios 1:3-4',
-    ),
-    StudySection(
-      title: '2. Una realidad central del evangelio',
-      content:
-          'La unión con Cristo no es un detalle secundario, sino una manera bíblica de explicar cómo la salvación llega a las personas. Dios no solo concede beneficios aislados: incorpora al creyente a su Hijo y desde esa relación comunica perdón, vida y esperanza. Jesús utiliza la imagen de la vid y los pámpanos para mostrar la dependencia continua de sus discípulos. La vida cristiana no puede separarse del Salvador; todo fruto procede de permanecer en Él. Esta relación sostiene tanto la identidad como la práctica de la fe.',
-      references: 'Juan 15:1-8; Efesios 1:3-7; Colosenses 2:9-10',
-    ),
-    StudySection(
-      title: '3. El fundamento está en la gracia de Dios',
-      content:
-          'La unión con Cristo tiene su origen en el propósito misericordioso de Dios, no en una iniciativa humana que obligue al Señor. Efesios enseña que el Padre bendijo a su pueblo en Cristo y lo escogió conforme a su propósito de gracia. La salvación no comienza con el mérito o la superioridad de una persona, sino con la bondad divina. Esta verdad elimina la jactancia y conduce a gratitud. El creyente recibe su identidad en Cristo como un regalo que debe producir humildad y servicio.',
-      references: 'Efesios 1:3-6; Efesios 2:4-10; 2 Timoteo 1:9',
-    ),
-    StudySection(
-      title: '4. La obra del Padre en la unión con el Hijo',
-      content:
-          'El Padre llama y concede al creyente toda bendición espiritual en Cristo. Jesús enseña que quienes el Padre le da vienen a Él y que su misión incluye guardar a los que creen. La obra del Padre no elimina la distinción personal entre Él y el Hijo; muestra una relación real dentro del propósito redentor. La elección y el llamamiento deben conducir a adoración y seguridad, no a orgullo ni desprecio hacia otros. La unión con Cristo tiene su fuente en el amor y la voluntad del Padre.',
-      references: 'Juan 6:37-40; Efesios 1:3-6; 1 Pedro 1:2',
-    ),
-    StudySection(
-      title: '5. La obra del Hijo como fundamento de la unión',
-      content:
-          'Jesucristo es el mediador y fundamento de esta unión. Por su encarnación, muerte y resurrección abre el camino de reconciliación y vida para quienes creen en Él. La unión no se produce por una experiencia mística separada del evangelio, sino por la obra histórica del Hijo. Pablo enseña que los creyentes fueron reconciliados por la sangre de Cristo y que su nueva vida procede de la resurrección. El Hijo permanece distinto de los creyentes, pero los incorpora a los beneficios de su victoria.',
-      references: 'Romanos 5:8-11; Efesios 2:13-18; Colosenses 1:19-22',
-    ),
-    StudySection(
-      title: '6. La obra del Espíritu Santo aplica la salvación',
-      content:
-          'El Espíritu Santo hace efectiva la obra de Dios en el creyente, lo incorpora al cuerpo de Cristo y habita en él. Pablo enseña que por un solo Espíritu todos fuimos bautizados en un cuerpo y que el Espíritu es sello de la herencia prometida. Su presencia no es la de una fuerza impersonal, sino la del Espíritu divino que une a los creyentes con Cristo y produce vida nueva. La aplicación de la salvación es una obra del único Dios trino, en la que las personas actúan conforme a sus misiones sin dividir la esencia divina.',
-      references: 'Juan 14:16-17; 1 Corintios 12:13; Efesios 1:13-14',
-    ),
-    StudySection(
-      title: '7. La unión con Cristo y la Trinidad',
-      content:
-          'La salvación procede del único Dios trino: el Padre establece su propósito, el Hijo realiza la redención y el Espíritu aplica sus beneficios. Las personas actúan inseparablemente en la obra divina, sin confundirse entre sí ni dividir a Dios en tres seres. La unión con Cristo no es una relación aislada del Padre y del Espíritu; introduce al creyente en la comunión que Dios concede por gracia. La distinción personal permanece y la criatura nunca se convierte en parte de la esencia divina.',
-      references: 'Efesios 1:3-14; 1 Pedro 1:2; 2 Corintios 13:14',
-    ),
-    StudySection(
-      title: '8. La unión no confunde al creyente con Cristo',
-      content:
-          'Estar unido a Cristo no significa que el creyente se vuelva Jesús, que comparta su identidad personal o que se convierta en Dios. La relación es por gracia: Cristo sigue siendo el Hijo eterno y el creyente permanece criatura redimida. Las expresiones de participación y comunión deben interpretarse sin borrar la diferencia entre Creador y criatura. El propósito es que el creyente reciba vida y refleje el carácter del Salvador, no que adquiera atributos divinos por naturaleza.',
-      references: 'Juan 17:20-23; 1 Corintios 6:17; 2 Pedro 1:3-4',
-    ),
-    StudySection(
-      title: '9. La imagen de la vid y los pámpanos',
-      content:
-          'Jesús compara la relación con Él con una vid y sus ramas. La rama depende de la vid para dar fruto; de igual manera, el discípulo necesita permanecer en Cristo y depender de su palabra. La imagen no describe una unión física ni una fusión de identidades, sino una dependencia vital y continua. Permanecer implica confianza, obediencia y comunión. Separados de Cristo, los discípulos no pueden producir el fruto espiritual que Dios desea. La vida cristiana es fruto de una relación sostenida por el Señor.',
-      references: 'Juan 15:1-8',
-    ),
-    StudySection(
-      title: '10. Morir y resucitar con Cristo',
-      content:
-          'Pablo enseña que los creyentes han sido unidos a Cristo en su muerte y resurrección. Esta participación significa que la antigua vida dominada por el pecado ha perdido su autoridad definitiva y que el creyente está llamado a andar en vida nueva. No se trata de repetir físicamente la muerte de Jesús, sino de recibir los beneficios de su obra y vivir conforme a ellos. La unión con Cristo fundamenta una nueva identidad y una nueva manera de responder al pecado.',
-      references: 'Romanos 6:3-11; Colosenses 2:12-13; Gálatas 2:20',
-    ),
-    StudySection(
-      title: '11. La justificación y el perdón en Cristo',
-      content:
-          'La unión con Cristo está relacionada con la justificación y el perdón. El creyente recibe una nueva condición delante de Dios por la obra del Hijo, no por sus méritos. Pablo declara que no hay condenación para quienes están en Cristo Jesús y que la justificación se recibe por fe. Esta seguridad no significa que el creyente nunca necesite arrepentirse; significa que su aceptación descansa en Cristo y que puede acudir a Dios confiando en la suficiencia de su Salvador.',
-      references: 'Romanos 3:21-28; Romanos 8:1; Efesios 1:7',
-    ),
-    StudySection(
-      title: '12. La adopción y la pertenencia a la familia de Dios',
-      content:
-          'Quienes están unidos a Cristo reciben adopción como hijos de Dios. Pablo enseña que el Espíritu da testimonio de que pertenecemos al Padre y nos permite clamar con confianza filial. La adopción no elimina la distinción entre el Hijo eterno y los creyentes adoptados; el Hijo es único por naturaleza y los creyentes reciben filiación por gracia. Esta identidad produce seguridad, responsabilidad y una nueva relación con los hermanos en la fe.',
-      references: 'Romanos 8:14-17; Gálatas 4:4-7; Efesios 1:5',
-    ),
-    StudySection(
-      title: '13. La santificación como fruto de la unión',
-      content:
-          'La unión con Cristo produce una vida que crece en santidad. Jesús enseña que el pámpano que permanece en la vid da fruto, y Pablo llama a considerar al creyente muerto al pecado y vivo para Dios. La santificación no es una condición para comprar la unión, sino el fruto de la vida recibida. El Espíritu transforma los deseos, la conducta y las relaciones. El creyente debe cooperar con esa obra mediante obediencia, oración, comunión y atención a la Palabra.',
-      references: 'Juan 15:4-8; Romanos 6:11-14; Gálatas 5:16-25',
-    ),
-    StudySection(
-      title: '14. La unión con Cristo y la Iglesia',
-      content:
-          'La unión con Cristo también incorpora al creyente a su cuerpo, la Iglesia. No existe una relación saludable con el Señor que desprecie sistemáticamente a su pueblo. Los miembros reciben dones distintos y son llamados a servirse mutuamente bajo la autoridad de la cabeza, que es Cristo. La comunión no elimina diferencias personales, pero establece una pertenencia común y una responsabilidad de amor. La Iglesia debe reflejar esa unidad mediante enseñanza fiel, cuidado y servicio.',
-      references: '1 Corintios 12:12-27; Efesios 1:22-23; Efesios 4:15-16',
-    ),
-    StudySection(
-      title: '15. La perseverancia y la esperanza de glorificación',
-      content:
-          'La unión con Cristo sostiene la perseverancia y la esperanza futura. Pablo enseña que nada puede separar al creyente del amor de Dios en Cristo y que el propósito divino incluye conformar a su pueblo a la imagen del Hijo. La vida presente todavía incluye lucha y crecimiento, pero el destino final es la glorificación. La seguridad no descansa en la fuerza humana, sino en la fidelidad de Dios. Esta esperanza llama a permanecer en Cristo y a vivir con gratitud y obediencia.',
-      references: 'Romanos 8:28-39; Filipenses 1:6; Colosenses 3:1-4',
-    ),
-  ],
-  conclusion:
-      'La unión con Cristo es el fundamento de la identidad y de los beneficios de la salvación. Por gracia, el creyente pertenece al Hijo y recibe perdón, justificación, adopción, santificación y esperanza. El Padre establece el propósito, el Hijo realiza la redención y el Espíritu aplica sus beneficios. Esta unión no confunde al creyente con Cristo ni lo convierte en divinidad; produce una vida nueva y lo incorpora al cuerpo de la Iglesia. La respuesta es permanecer en el Salvador, obedecer su Palabra y vivir en la esperanza de la glorificación.',
-),
-
-Study(
-  number: '89',
-  title: 'El Reino de Dios: su naturaleza, manifestación y consumación en Jesucristo',
-  subtitle: 'El gobierno soberano del Padre se ha acercado en el Hijo, se manifiesta por el Espíritu y será consumado plenamente.',
-  introduction:
-      'El Reino de Dios expresa el gobierno soberano del Señor y el ejercicio de su autoridad sobre toda la creación. No se reduce a un territorio geográfico, una institución humana o un proyecto político. La Escritura presenta a Dios como Rey desde la eternidad, anuncia por medio de los profetas un reino de justicia y señala a Jesucristo como el Mesías que inaugura su manifestación decisiva. El Reino está presente en la persona y obra del Hijo, pero espera su consumación futura cuando el mal sea juzgado y la creación renovada. El Padre establece el propósito, el Hijo reina como Mesías y el Espíritu capacita a la Iglesia para vivir como pueblo del Reino. Este estudio examina la naturaleza del Reino, su historia bíblica, su relación con Cristo, la ética de sus ciudadanos y su esperanza final.',
-  sections: [
-    StudySection(
-      title: '1. El significado bíblico del Reino de Dios',
-      content:
-          'El Reino de Dios expresa el gobierno soberano de Dios y el ejercicio de su autoridad. En la Biblia no se reduce a un territorio geográfico ni a una organización humana: se refiere al reinado del Señor y a la manifestación de su voluntad. Cuando Jesús anuncia que el Reino se ha acercado, declara que la acción salvadora de Dios irrumpe en la historia por medio de su ministerio. El Reino incluye tanto la autoridad eterna del Creador como la manifestación histórica de su gobierno redentor.',
-      references: 'Salmos 103:19; Daniel 4:34-35; Mateo 6:10',
-    ),
-    StudySection(
-      title: '2. Dios es Rey desde la eternidad',
-      content:
-          'La autoridad divina no comienza cuando aparece el mundo ni depende del reconocimiento humano. Dios reina eternamente, y toda criatura existe bajo su autoridad, aunque no siempre se someta voluntariamente a ella. Los salmos proclaman su trono y su dominio sobre las naciones. Esta verdad impide identificar el Reino con el poder de una institución particular o con un gobierno humano. La Iglesia anuncia el reinado de Dios, pero no ocupa su lugar ni puede apropiarse de su autoridad soberana.',
-      references: 'Salmos 10:16; Salmos 29:10; Salmos 145:13; 1 Timoteo 1:17',
-    ),
-    StudySection(
-      title: '3. El Reino en la historia de Israel',
-      content:
-          'La historia de Israel presenta a Dios como Rey y libertador de su pueblo. El éxodo, el pacto y la conducción divina muestran que el Señor gobierna, rescata y llama a su pueblo a vivir bajo su voluntad. La monarquía humana nunca reemplazó el reinado de Dios; los reyes debían gobernar con justicia y obedecer al Señor. Cuando Israel exigió un rey como las otras naciones, Samuel advirtió que el problema podía ser el rechazo del gobierno divino. El Reino pertenece al Señor y los gobernantes humanos son responsables delante de Él.',
-      references: 'Éxodo 15:18; Deuteronomio 33:5; 1 Samuel 8:7; Salmos 47:6-8',
-    ),
-    StudySection(
-      title: '4. La promesa del Rey descendiente de David',
-      content:
-          'Dios prometió a David una descendencia y un reino cuya estabilidad dependería de la fidelidad divina. La promesa alimentó la esperanza de un rey justo que gobernaría conforme al propósito del Señor. Los profetas relacionaron esa esperanza con un descendiente de David que traería justicia y paz. El Nuevo Testamento identifica a Jesús como el Hijo de David y el Mesías prometido. Su reino no se sostiene en la fuerza militar ni en la propaganda, sino en la autoridad y la obra salvadora del Hijo.',
-      references: '2 Samuel 7:12-16; Salmos 89:3-4; Isaías 9:6-7; Lucas 1:32-33',
-    ),
-    StudySection(
-      title: '5. La esperanza profética del reinado de Dios',
-      content:
-          'Los profetas anunciaron que Dios intervendría para juzgar la maldad, restaurar a su pueblo y establecer su justicia. La esperanza del Reino incluye paz, rectitud y el conocimiento del Señor extendido a las naciones. Estas promesas no deben reducirse a una prosperidad política inmediata ni separarse de la santidad. El gobierno de Dios confronta la idolatría y la injusticia, y promete una restauración que supera las capacidades humanas. La Iglesia lee estas promesas a la luz de Cristo y espera su cumplimiento pleno.',
-      references: 'Isaías 2:2-4; Isaías 11:1-10; Miqueas 4:1-4; Zacarías 14:9',
-    ),
-    StudySection(
-      title: '6. El Reino en la visión de Daniel',
-      content:
-          'Daniel contempla el dominio de Dios sobre los imperios humanos y anuncia un reino que no será destruido. La visión del Hijo del Hombre que recibe dominio eterno prepara el lenguaje que Jesús utiliza para hablar de su autoridad. Los reinos humanos son temporales y están sujetos al juicio divino; el Reino de Dios permanece. La visión fortalece a los creyentes que viven bajo poderes que parecen invencibles y recuerda que la historia no pertenece definitivamente a los imperios, sino al Señor.',
-      references: 'Daniel 2:44; Daniel 7:13-14, 27',
-    ),
-    StudySection(
-      title: '7. El Padre y el propósito del Reino',
-      content:
-          'Jesús habla del Reino como el Reino del Padre y enseña a sus discípulos a pedir que venga y que se haga su voluntad. El Padre es presentado como quien gobierna y lleva a cumplimiento el propósito salvador. La oración del Señor no solicita que Dios adquiera una autoridad que todavía no posee, sino que su gobierno sea reconocido y manifestado plenamente. El Padre da el Reino a su pueblo por gracia y llama a buscar primero su justicia, confiando en su cuidado.',
-      references: 'Mateo 6:9-10, 32-33; Lucas 12:32',
-    ),
-    StudySection(
-      title: '8. Jesucristo anuncia que el Reino se ha acercado',
-      content:
-          'El ministerio público de Jesús comienza con el anuncio de que el Reino de Dios se ha acercado. Su llegada exige arrepentimiento y fe porque en la persona y obra del Mesías Dios actúa de manera decisiva. Jesús no presenta el Reino como una teoría abstracta; sus enseñanzas, señales y autoridad muestran la presencia del gobierno salvador. El anuncio exige una respuesta: escuchar al Hijo, abandonar el pecado y confiar en el evangelio. La Iglesia continúa esa proclamación mientras espera la consumación.',
-      references: 'Marcos 1:14-15; Mateo 4:17; Lucas 4:16-21',
-    ),
-    StudySection(
-      title: '9. Jesucristo es el Rey prometido',
-      content:
-          'Los Evangelios presentan a Jesús como el Hijo de David y el Mesías esperado. Su entrada en Jerusalén cumple el testimonio profético y revela una realeza distinta de la dominación humana. Ante Pilato, Jesús declara que su Reino no procede de este mundo, lo cual no significa que carezca de autoridad sobre la creación, sino que su origen y modo de gobierno no dependen de los sistemas caídos. Cristo reina mediante la verdad, la justicia y la entrega redentora, y su autoridad será manifestada plenamente.',
-      references: 'Mateo 1:1; Mateo 21:1-9; Juan 18:36-37; Apocalipsis 19:11-16',
-    ),
-    StudySection(
-      title: '10. Las señales muestran la presencia del Reino',
-      content:
-          'Jesús relaciona sus obras de liberación y sanidad con la llegada del Reino de Dios. Cuando expulsa demonios por el Espíritu de Dios, declara que el Reino ha llegado a sus oyentes. Las señales no son espectáculos para obtener fama ni promesas de que todo sufrimiento desaparecerá inmediatamente. Son testimonios de la autoridad del Mesías y anticipaciones de la restauración futura. La Iglesia debe anunciar el Reino con compasión, oración y servicio, manteniendo a Cristo como centro y evitando manipular las necesidades humanas.',
-      references: 'Mateo 12:22-29; Lucas 7:18-23; Lucas 11:20',
-    ),
-    StudySection(
-      title: '11. El Reino está presente y espera su consumación',
-      content:
-          'El Nuevo Testamento presenta una tensión entre la presencia actual del Reino y su cumplimiento futuro. Cristo ya reina y su obra ha inaugurado la nueva era, pero todavía esperamos la derrota definitiva del mal y la renovación de todas las cosas. Esta realidad se describe como el «ya» y el «todavía no». La Iglesia vive bajo el señorío presente de Cristo, pero no debe afirmar que todas las promesas se han consumado ni atribuir a una comunidad humana la perfección del Reino.',
-      references: 'Lucas 17:20-21; Colosenses 1:13-14; 1 Corintios 15:24-28',
-    ),
-    StudySection(
-      title: '12. La ética de los ciudadanos del Reino',
-      content:
-          'Jesús describe en el Sermón del Monte el carácter de quienes pertenecen al Reino: humildad, misericordia, pureza, justicia, reconciliación y amor a los enemigos. Estas cualidades no compran la entrada al Reino; muestran la transformación que produce la gracia. Los ciudadanos del Reino deben vivir de manera distinta a los valores de orgullo, venganza y codicia. La obediencia cristiana es una respuesta al gobierno de Dios y debe manifestarse en relaciones, trabajo, palabras y decisiones cotidianas.',
-      references: 'Mateo 5:1-16; Mateo 5:21-48; Mateo 6:33',
-    ),
-    StudySection(
-      title: '13. El Espíritu Santo y la vida del Reino',
-      content:
-          'Pablo describe el Reino de Dios como justicia, paz y gozo en el Espíritu Santo. El Espíritu capacita a los creyentes para vivir bajo el señorío de Cristo y producir un carácter coherente con el evangelio. La vida del Reino no se reduce a prácticas externas ni a disputas sobre asuntos secundarios; busca edificación, amor y servicio. El Espíritu glorifica al Hijo y forma una comunidad que refleja la justicia y la paz del gobierno divino.',
-      references: 'Romanos 14:17-19; Gálatas 5:22-25; 1 Corintios 4:20',
-    ),
-    StudySection(
-      title: '14. La misión de la Iglesia y el anuncio del Reino',
-      content:
-          'La Iglesia anuncia el Reino y hace discípulos de todas las naciones bajo la autoridad de Cristo. Su misión incluye proclamar el evangelio, enseñar la Palabra y servir al prójimo, pero no consiste en imponer por fuerza un sistema político o utilizar la religión para dominar. La comunidad cristiana es testigo del Reino y anticipa sus valores, aunque no es la consumación misma. La misión debe realizarse con verdad, justicia, misericordia y dependencia del Espíritu Santo.',
-      references: 'Mateo 28:18-20; Hechos 1:8; Hechos 8:12; 1 Pedro 2:9-12',
-    ),
-    StudySection(
-      title: '15. La consumación futura del Reino',
-      content:
-          'La esperanza bíblica anuncia que Cristo entregará el Reino al Padre después de derrotar todo dominio contrario y que Dios será todo en todos. Apocalipsis describe el reinado eterno de Dios y del Cordero, la derrota del mal y la nueva creación. La consumación no depende de la capacidad humana para construir una sociedad perfecta, sino de la intervención soberana del Señor. Esta esperanza anima a perseverar, practicar justicia y anunciar el evangelio mientras se espera la venida de Cristo.',
-      references: '1 Corintios 15:24-28; Apocalipsis 11:15; Apocalipsis 21:1-5; Apocalipsis 22:1-5',
-    ),
-  ],
-  conclusion:
-      'El Reino de Dios es el gobierno soberano del Señor, anunciado por los profetas y manifestado de manera decisiva en Jesucristo. El Padre establece el propósito, el Hijo reina como Mesías y el Espíritu capacita a la Iglesia para vivir conforme a ese gobierno. El Reino está presente en la obra de Cristo, pero espera su consumación cuando el mal sea juzgado y la creación renovada. Sus ciudadanos son llamados a vivir en justicia, misericordia, paz y santidad. La Iglesia proclama el evangelio sin imponer dominio humano y espera con fidelidad el reinado pleno del Señor.',
-),
-
-Study(
-  number: '90',
-  title: 'El pacto de Dios con Abraham: promesas, descendencia y cumplimiento en Jesucristo',
-  subtitle: 'Dios inicia un pacto de gracia con Abraham y dirige la promesa hacia la bendición de las naciones por medio de Cristo.',
-  introduction:
-      'El pacto de Dios con Abraham ocupa un lugar central en la historia bíblica de la redención. Después de narrar la dispersión de la humanidad, Génesis presenta el llamado de Abram y la promesa de una tierra, una descendencia y bendición para todas las familias de la tierra. La iniciativa pertenece a Dios, quien establece su compromiso y llama a Abraham a responder con fe y obediencia. La promesa se confirma mediante el pacto, la señal de la circuncisión y el nacimiento de Isaac. El Nuevo Testamento explica cómo la bendición prometida alcanza a las naciones por medio de Jesucristo y cómo Abraham es padre de quienes creen. Este estudio respeta el contexto histórico de Génesis y examina el desarrollo de la promesa sin reducirla a una fórmula de prosperidad ni borrar su lugar en la historia de Israel.',
-  sections: [
-    StudySection(
-      title: '1. El contexto de Génesis y el llamado de Abraham',
-      content:
-          'Génesis presenta a la humanidad dispersa y marcada por el pecado antes de narrar el llamado de Abram. En Génesis 12, Dios inicia una etapa particular de su propósito: llama a Abram a salir de su tierra y de su parentela hacia el lugar que le mostrará. La promesa se introduce en un mundo de idolatría y fragilidad humana. El llamado no surge de una iniciativa religiosa de Abram, sino de la palabra soberana del Señor. La historia de Abraham debe leerse dentro del desarrollo del plan redentor que posteriormente se extiende a Israel y a las naciones.',
-      references: 'Génesis 11:27-32; Génesis 12:1-3; Hebreos 11:8',
-    ),
-    StudySection(
-      title: '2. Dios toma la iniciativa del pacto',
-      content:
-          'La promesa comienza con Dios hablando y comprometiéndose. Abram debe responder con obediencia, pero la iniciativa y el fundamento descansan en el Señor. Génesis muestra que Dios llama, promete y dirige el futuro antes de que Abraham posea evidencia visible de su cumplimiento. Esto impide interpretar el pacto como un contrato entre partes que aportan méritos equivalentes. La relación se sostiene en la fidelidad divina y llama a una respuesta de confianza. La gracia no elimina la obediencia, sino que la hace posible como respuesta al llamado de Dios.',
-      references: 'Génesis 12:1-3; Génesis 15:1-6; Nehemías 9:7-8',
-    ),
-    StudySection(
-      title: '3. La promesa de una tierra',
-      content:
-          'Dios promete a Abram una tierra para su descendencia. En el contexto inmediato, esta promesa se relaciona con Canaán y con la historia concreta de Israel. El texto no debe reducirse a una metáfora ni convertirse automáticamente en una afirmación política moderna sin atender a su marco histórico y al desarrollo posterior de la revelación. Génesis muestra que Abraham recibe la promesa y vive como extranjero, esperando su cumplimiento. Hebreos destaca que su esperanza se orientaba más allá de la posesión inmediata hacia la ciudad cuyo arquitecto y constructor es Dios.',
-      references: 'Génesis 12:5-7; Génesis 13:14-17; Génesis 17:8; Hebreos 11:9-10, 13-16',
-    ),
-    StudySection(
-      title: '4. La promesa de una descendencia numerosa',
-      content:
-          'Abram no tenía hijo cuando recibió la promesa, y su edad hacía humanamente improbable su cumplimiento. Dios promete una descendencia que no dependerá de la capacidad natural de Abram, sino de la fidelidad divina. La imagen de las estrellas expresa la magnitud de lo que el Señor realizará. La promesa avanza a través de la historia de Isaac y de las generaciones posteriores. La imposibilidad humana no limita al Creador; el relato llama a confiar en quien puede cumplir lo que ha dicho.',
-      references: 'Génesis 15:2-6; Génesis 17:15-19; Génesis 18:10-14',
-    ),
-    StudySection(
-      title: '5. La bendición para todas las familias de la tierra',
-      content:
-          'La promesa no se limita al bienestar privado de Abraham ni al futuro de una sola familia. Dios anuncia que en él serán benditas todas las familias de la tierra. Desde el inicio, la elección de Abraham tiene una orientación misionera y universal: por medio de su descendencia, el propósito de Dios alcanzará a los pueblos. El Nuevo Testamento relaciona esta promesa con el evangelio y con la bendición que llega a las naciones por medio de Jesucristo. La elección no es motivo de orgullo étnico, sino parte del plan de gracia del Señor.',
-      references: 'Génesis 12:3; Génesis 18:18; Génesis 22:18; Hechos 3:25-26',
-    ),
-    StudySection(
-      title: '6. La respuesta de Abraham: fe y obediencia',
-      content:
-          'Abraham cree a Dios y esa fe le es contada por justicia. La obediencia posterior demuestra la realidad de su confianza, pero no reemplaza la promesa ni convierte sus obras en la causa del favor divino. Pablo utiliza el ejemplo de Abraham para enseñar que la justificación procede de la fe y no de una acumulación de méritos. Santiago, por su parte, muestra que la fe genuina se expresa en acciones concretas. Ambos testimonios se complementan: la fe recibe la promesa y produce obediencia.',
-      references: 'Génesis 15:6; Génesis 22:1-18; Romanos 4:1-5; Santiago 2:21-23',
-    ),
-    StudySection(
-      title: '7. El significado de Génesis 15',
-      content:
-          'En Génesis 15, Abram pregunta cómo sabrá que heredará la tierra. Dios responde mediante una ceremonia de pacto en la que los animales son preparados conforme a una práctica conocida en el mundo antiguo. El relato no presenta a Abraham como quien obliga a Dios a comprometerse; el Señor es quien garantiza la promesa. La escena incluye una revelación acerca del futuro de la descendencia y muestra que el cumplimiento tendrá lugar conforme al tiempo y propósito divinos. La promesa es segura porque Dios es fiel.',
-      references: 'Génesis 15:7-21; Jeremías 34:18-20',
-    ),
-    StudySection(
-      title: '8. La ceremonia del pacto y la fidelidad de Dios',
-      content:
-          'El horno humeando y la antorcha de fuego pasan entre las piezas, mientras Abram permanece en un estado de profundo sueño. El relato presenta al Señor como quien garantiza el pacto. La imagen comunica solemnidad y compromiso, pero no debe convertirse en una descripción de un rito que el lector deba reproducir. La iniciativa divina es central: Dios se compromete a cumplir su palabra y dirige la historia hacia el propósito anunciado. La seguridad de la promesa descansa en el carácter del Señor y no en la fuerza de Abraham.',
-      references: 'Génesis 15:12-18; Hebreos 6:13-18',
-    ),
-    StudySection(
-      title: '9. El pacto confirmado en Génesis 17',
-      content:
-          'Dios se revela a Abram como el Dios Todopoderoso y confirma su pacto. El cambio de nombre de Abram a Abraham señala su nueva identidad vinculada con la promesa de ser padre de muchedumbre de gentes. La confirmación incluye responsabilidades y la señal de la circuncisión. El pacto no es una simple idea interior: establece una relación histórica con una familia y un pueblo. La señal visible recuerda la promesa y la pertenencia, aunque no sustituye la fe ni garantiza por sí misma una relación salvadora con Dios.',
-      references: 'Génesis 17:1-14; Romanos 4:11-12',
-    ),
-    StudySection(
-      title: '10. La señal de la circuncisión',
-      content:
-          'La circuncisión era una señal visible del pacto establecido con Abraham. Debe distinguirse la señal de la realidad de la fe y no trasladarse mecánicamente a la Iglesia como si el Nuevo Testamento exigiera el mismo rito para pertenecer al pueblo de Dios. Pablo explica que Abraham recibió la señal como sello de la justicia que ya había recibido por la fe. El pasaje ayuda a comprender la relación entre promesa, señal y confianza. La señal apunta al pacto, pero no reemplaza la respuesta del corazón.',
-      references: 'Génesis 17:9-14; Génesis 15:6; Romanos 4:9-12',
-    ),
-    StudySection(
-      title: '11. Sara y el nacimiento del hijo prometido',
-      content:
-          'La promesa incluye a Sara, y Dios declara que ella dará a luz a Isaac. El nacimiento no será el resultado de una capacidad humana suficiente, sino de la intervención fiel de Dios. Sara ríe al escuchar la promesa, y el Señor responde que nada es demasiado difícil para Él. Isaac es el hijo por medio del cual continuará la línea específica del pacto. La narración muestra que el cumplimiento depende de la palabra divina y que la incredulidad humana no puede anular la fidelidad del Señor.',
-      references: 'Génesis 17:15-21; Génesis 18:9-15; Génesis 21:1-7',
-    ),
-    StudySection(
-      title: '12. Ismael y la distinción entre bendición y línea del pacto',
-      content:
-          'Dios promete bendecir a Ismael y hacer de él una gran nación, pero establece que el pacto de la promesa continuará por Isaac. El texto distingue la bondad de Dios hacia Ismael de la línea específica por la que se desarrollará la promesa del pacto. No debe utilizarse para despreciar a Ismael ni para negar la dignidad de sus descendientes. La narración enseña que Dios es libre en sus propósitos y que su elección no elimina su compasión hacia otras personas.',
-      references: 'Génesis 17:18-21; Génesis 21:12-13, 17-20',
-    ),
-    StudySection(
-      title: '13. La prueba de Abraham en Génesis 22',
-      content:
-          'La orden de ofrecer a Isaac constituye una prueba que revela la confianza de Abraham. El relato termina cuando Dios detiene la acción y provee un carnero. El pasaje no presenta aprobación del sacrificio humano; muestra que el Señor provee y que Abraham debe confiar en su palabra. Hebreos interpreta la fe de Abraham a la luz de su confianza en el poder de Dios para levantar a los muertos. La narración también anticipa el tema de la provisión divina que encuentra su plenitud en la obra redentora de Cristo.',
-      references: 'Génesis 22:1-14; Hebreos 11:17-19',
-    ),
-    StudySection(
-      title: '14. El juramento divino y la promesa a las naciones',
-      content:
-          'Después de la prueba, Dios confirma su promesa con juramento y vuelve a declarar que la descendencia de Abraham será numerosa y que en ella serán benditas las naciones. Hebreos utiliza el juramento para mostrar la firmeza del propósito divino y el consuelo que ofrece a quienes esperan sus promesas. La repetición no significa que Dios hubiera olvidado su palabra; fortalece la certeza del pacto. El plan redentor avanza hacia la bendición universal que el Nuevo Testamento relaciona con Jesucristo.',
-      references: 'Génesis 22:15-18; Hebreos 6:13-18; Gálatas 3:8',
-    ),
-    StudySection(
-      title: '15. Cumplimiento en Cristo y aplicación para la Iglesia',
-      content:
-          'Pablo identifica a Cristo como la descendencia en quien culmina la promesa de bendición para las naciones. Quienes pertenecen a Cristo por la fe son contados como descendencia de Abraham y herederos conforme a la promesa. Esto no autoriza a borrar el contexto histórico de Israel ni a convertir cada detalle del pacto en una aplicación directa sin interpretación. Enseña que la salvación llega a los pueblos por medio del Mesías y que la fe de Abraham sirve como modelo de confianza en la palabra de Dios. La Iglesia recibe la promesa con gratitud y participa en la misión de anunciar a Cristo.',
-      references: 'Gálatas 3:6-18, 26-29; Romanos 4:9-17; Hechos 3:25-26',
-    ),
-  ],
-  conclusion:
-      'El pacto con Abraham nace de la iniciativa y fidelidad de Dios. El Señor promete tierra, descendencia y bendición para todas las familias de la tierra, y confirma su palabra mediante el pacto y sus señales. Abraham responde con fe y obediencia, pero la promesa descansa en la gracia divina. El Nuevo Testamento muestra que la bendición alcanza a las naciones por medio de Jesucristo y que quienes creen participan de la promesa. La Iglesia debe leer el pacto en su contexto histórico y reconocer su cumplimiento redentor en el Hijo.',
-),
-
-Study(
+  Study(
+    number: '90',
+    title: "El pacto de Dios con Abraham: promesas, descendencia y cumplimiento en Jesucristo",
+    subtitle: "La promesa divina a Abraham, su desarrollo en la historia bíblica y su cumplimiento en Cristo para bendición de las naciones.",
+    introduction: "El pacto de Dios con Abraham ocupa un lugar decisivo en la historia de la redención. Dios llamó a un hombre, le hizo promesas y estableció con él un compromiso basado en su propia fidelidad. La tierra, la descendencia y la bendición para todas las familias de la tierra forman parte de una promesa que atraviesa el Antiguo y el Nuevo Testamento.\n\nEste estudio se distingue del dedicado al nuevo pacto: no vuelve a explicar su institución en la Cena del Señor ni sus beneficios, sino que examina el pacto abrahámico en su contexto histórico y bíblico, desde Génesis hasta su cumplimiento en Jesucristo. También distingue la promesa hecha a Abraham de la ley dada siglos después por medio de Moisés, y explica cómo Pablo relaciona la descendencia prometida con Cristo y con quienes pertenecen a Él por la fe. Desde la perspectiva trinitaria, el Padre es quien llama y promete, el Hijo es la descendencia en quien culmina la promesa y el Espíritu Santo aplica la bendición prometida, sin confundir a las tres personas ni dividir la esencia del único Dios.",
+    sections: [
+      StudySection(title: "1. El contexto de Génesis y el llamado de Abraham", content: "Génesis presenta a la humanidad dispersa y marcada por el pecado antes de narrar el llamado de Abram. En Génesis 12, Dios inicia una etapa particular de su propósito: llama a Abram a salir de su tierra y confiar en una palabra que todavía no podía ver cumplida. El llamado no nace de una iniciativa humana, sino de la gracia y voluntad de Dios.", references: "Gn 11:27-32; 12:1-3; Heb 11:8"),
+      StudySection(title: "2. Dios toma la iniciativa del pacto", content: "La promesa comienza con Dios hablando y comprometiéndose. Abram debe responder con obediencia, pero la iniciativa y el fundamento descansan en el Señor. Esto impide interpretar el pacto como un contrato entre partes con poder equivalente: Dios es el soberano que llama y promete.", references: "Gn 12:1-3; 15:1-6; Neh 9:7-8"),
+      StudySection(title: "3. La promesa de una tierra", content: "Dios promete a Abram una tierra para su descendencia. En el contexto inmediato, esta promesa se relaciona con Canaán y con la historia concreta de Israel. El texto no debe reducirse a una metáfora, aunque el resto de la Escritura amplía la esperanza hacia la herencia que Dios concede a su pueblo.", references: "Gn 12:5-7; 13:14-17; 17:8; Heb 11:9-10, 13-16"),
+      StudySection(title: "4. La promesa de una descendencia numerosa", content: "Abram no tenía hijo cuando recibió la promesa, y su edad hacía humanamente improbable su cumplimiento. Dios promete una descendencia que no dependerá de la capacidad natural de Abram, sino de la fidelidad y el poder divinos. La esterilidad de Sarai forma parte del contexto que resalta el carácter extraordinario de la promesa.", references: "Gn 15:2-6; 17:15-19; 18:10-14"),
+      StudySection(title: "5. La bendición para todas las familias de la tierra", content: "La promesa no se limita al bienestar privado de Abraham ni al futuro de una sola familia. Dios anuncia que en él serán benditas todas las familias de la tierra. Desde el inicio, la elección de Abraham tiene una dimensión que alcanza a las naciones.", references: "Gn 12:3; 18:18; 22:18; Hch 3:25-26"),
+      StudySection(title: "6. La respuesta de Abraham: fe y obediencia", content: "Abraham cree a Dios y esa fe es contada por justicia. La obediencia posterior demuestra la realidad de su confianza, pero no reemplaza la promesa ni convierte sus obras en la causa del favor divino. Génesis 15 y Génesis 22 deben leerse juntos: la fe confía en la palabra y produce obediencia.", references: "Gn 15:6; 22:1-18; Ro 4:1-5; Stg 2:21-23"),
+      StudySection(title: "7. El significado de Génesis 15", content: "En Génesis 15, Abram pregunta cómo sabrá que heredará la tierra. Dios responde mediante una ceremonia de pacto en la que los animales son preparados conforme a una práctica conocida en el mundo antiguo. La escena subraya la seriedad del compromiso divino y que el cumplimiento depende decisivamente de Dios.", references: "Gn 15:7-21; Jer 34:18-20"),
+      StudySection(title: "8. La ceremonia del pacto y la fidelidad de Dios", content: "El horno humeando y la antorcha de fuego pasan entre las piezas, mientras Abram permanece en un estado de profundo sueño. El relato presenta a Dios como quien garantiza la promesa. No se debe convertir cada elemento en una identificación doctrinal no explicada por el pasaje; el énfasis narrativo recae en el compromiso de Dios.", references: "Gn 15:12-18"),
+      StudySection(title: "9. El pacto confirmado en Génesis 17", content: "Dios se revela a Abram como el Dios Todopoderoso y confirma su pacto. El cambio de nombre de Abram a Abraham señala su nueva identidad vinculada con la promesa de ser padre de muchedumbre de gentes. La señal del pacto es la circuncisión, que identifica a los varones pertenecientes a la casa de Abraham dentro de aquella administración histórica.", references: "Gn 17:1-14; Ro 4:11-12"),
+      StudySection(title: "10. La señal de la circuncisión", content: "La circuncisión era una señal visible del pacto establecido con Abraham. No debe confundirse la señal con la realidad de la fe ni trasladarse mecánicamente a la Iglesia como si el Nuevo Testamento exigiera esa práctica para la salvación. Pablo explica que Abraham fue contado justo antes de recibir la señal, por lo que la circuncisión no fue la causa de su justificación.", references: "Gn 17:9-14; 15:6; Ro 4:9-12"),
+      StudySection(title: "11. Sara y el nacimiento del hijo prometido", content: "La promesa incluye a Sara, y Dios declara que ella dará a luz a Isaac. El nacimiento no será el resultado de una capacidad humana suficiente, sino de la intervención fiel de Dios. Isaac es el hijo de la promesa dentro de la historia patriarcal, y su nacimiento confirma que Dios cumple lo que anuncia.", references: "Gn 17:15-21; 18:9-15; 21:1-7"),
+      StudySection(title: "12. Isaac, el hijo de la promesa", content: "Isaac no es presentado como un logro de Abraham, sino como el cumplimiento de lo que Dios había dicho. La línea de la promesa continúa por Isaac y no por Ismael, según la elección expresada por Dios en el relato. Esto no autoriza despreciar a Ismael: Génesis también registra que Dios lo oye y lo bendice.", references: "Gn 17:18-21; 21:8-21; 26:1-5"),
+      StudySection(title: "13. Ismael y la distinción entre bendición y línea del pacto", content: "Dios promete bendecir a Ismael y hacer de él una gran nación, pero establece que el pacto de la promesa continuará por Isaac. El texto distingue la bondad de Dios hacia Ismael de la línea específica por la que avanzará la promesa abrahámica. No hay contradicción: se trata de declaraciones con alcances distintos.", references: "Gn 17:18-21; 21:12-13, 17-20"),
+      StudySection(title: "14. La prueba de Abraham en Génesis 22", content: "La orden de ofrecer a Isaac constituye una prueba que revela la confianza de Abraham. El relato termina cuando Dios detiene la acción y provee un carnero. El pasaje no presenta aprobación del sacrificio humano; por el contrario, muestra que Dios provee la ofrenda y preserva al hijo de la promesa.", references: "Gn 22:1-14; Heb 11:17-19"),
+      StudySection(title: "15. El juramento divino y la promesa a las naciones", content: "Después de la prueba, Dios confirma su promesa con juramento y vuelve a declarar que la descendencia de Abraham será numerosa y que en ella serán benditas las naciones. La repetición fortalece la certeza del cumplimiento: la esperanza descansa en la palabra fiel de Dios.", references: "Gn 22:15-18; Heb 6:13-18"),
+      StudySection(title: "16. La continuidad del pacto en Isaac y Jacob", content: "La promesa no termina con Abraham. Dios la confirma a Isaac y luego a Jacob, mostrando continuidad en la historia de los patriarcas. La tierra, la descendencia y la bendición siguen siendo los elementos centrales, mientras Dios dirige la historia de la familia escogida.", references: "Gn 26:2-5, 24; 28:10-15; 35:9-12"),
+      StudySection(title: "17. La promesa y la historia de Israel", content: "La descendencia de Abraham llega a formar el pueblo de Israel. La historia del éxodo y la entrada en Canaán se relacionan con la fidelidad de Dios a lo prometido a los patriarcas. La posesión de la tierra no debe aislarse del llamado del pueblo a obedecer al Señor.", references: "Ex 2:23-25; 3:6-8; Dt 7:6-9; Jos 21:43-45"),
+      StudySection(title: "18. La promesa no depende de la perfección de los patriarcas", content: "Génesis registra fallas y decisiones equivocadas de Abraham, Isaac y Jacob. Esos relatos no borran la responsabilidad moral de los patriarcas, pero muestran que el cumplimiento del pacto descansa en la fidelidad de Dios y no en la impecabilidad humana. La gracia no convierte el pecado en algo aceptable; sostiene el propósito divino a pesar de la debilidad humana.", references: "Gn 12:10-20; 20:1-18; 26:6-11; 32:24-30"),
+      StudySection(title: "19. La ley de Moisés y la promesa anterior", content: "La promesa a Abraham precede en siglos a la entrega de la ley por medio de Moisés. Por eso la ley no puede anular retroactivamente el compromiso que Dios confirmó. Pablo utiliza esta secuencia para explicar que la herencia prometida se recibe conforme a la promesa y no como salario por cumplir la ley.", references: "Gn 12; 15; Ex 19-20; Gá 3:15-18"),
+      StudySection(title: "20. La descendencia: un pueblo y una culminación en Cristo", content: "En el desarrollo del Antiguo Testamento, la descendencia de Abraham puede referirse a sus descendientes históricos. Pablo, al explicar la promesa, señala su culminación en Cristo, la descendencia en quien las promesas alcanzan su centro. No se niega la historia de Israel; se muestra el cumplimiento mesiánico hacia el que apuntaba.", references: "Gn 12:7; 17:7; Gá 3:16"),
+      StudySection(title: "21. Cristo, descendencia de Abraham", content: "Pablo identifica a Cristo como la descendencia a quien se dirigía la promesa. Jesucristo, verdadero Hijo de David y descendiente de Abraham según la carne, es el Mesías en quien la bendición prometida llega a las naciones. La genealogía de Mateo confirma que la historia de Abraham conduce al nacimiento del Mesías.", references: "Mt 1:1; Ro 1:3; Gá 3:16"),
+      StudySection(title: "22. Los que pertenecen a Cristo y la descendencia de Abraham", content: "Quienes pertenecen a Cristo por la fe son considerados descendencia de Abraham y herederos conforme a la promesa. Esto no significa que cada creyente se convierta en descendiente físico de Abraham, sino que participa de la herencia prometida por estar unido al Mesías.", references: "Gá 3:26-29; Ro 4:11-17"),
+      StudySection(title: "23. La justificación de Abraham y la justificación por la fe", content: "Pablo cita Génesis 15:6 para enseñar que Abraham fue contado justo por creer a Dios. Su argumento combate la idea de que la justicia delante de Dios se obtiene por obras meritorias. La fe no es una obra que compra salvación: es confianza en la promesa de Dios.", references: "Gn 15:6; Ro 4:1-8; Gá 3:6-9"),
+      StudySection(title: "24. Santiago y las obras de la fe", content: "Santiago cita la disposición de Abraham a ofrecer a Isaac para mostrar que la fe verdadera no permanece estéril. Pablo responde a la confianza en méritos como base de justificación; Santiago confronta una afirmación de fe vacía que no produce obediencia. Los dos pasajes se complementan porque distinguen la raíz de la fe de su fruto visible.", references: "Gn 22:1-18; Ro 4:1-5; Stg 2:14-24"),
+      StudySection(title: "25. La bendición de Abraham llega a los gentiles", content: "Gálatas enseña que la bendición de Abraham alcanza a los gentiles en Cristo. La promesa universal de Génesis 12 encuentra así una aplicación explícita en la misión del evangelio: personas de las naciones reciben por la fe la bendición anunciada, sin tener que convertirse primero en israelitas por descendencia física.", references: "Gn 12:3; Hch 3:25-26; Gá 3:8-14"),
+      StudySection(title: "26. El Espíritu Santo y la promesa recibida por la fe", content: "Pablo relaciona la bendición de Abraham con la recepción del Espíritu por la fe. El Espíritu Santo aplica la obra salvadora de Cristo y hace participar a los creyentes de lo prometido. El texto distingue al Espíritu como quien es recibido y a Cristo como aquel en quien la bendición se cumple.", references: "Gá 3:2, 5, 14; Ef 1:13-14"),
+      StudySection(title: "27. La perspectiva trinitaria de la promesa", content: "La Escritura permite reconocer la obra del único Dios trino en la historia de la promesa: el Padre llama y sostiene su propósito, el Hijo es el Mesías y descendencia en quien la promesa culmina, y el Espíritu Santo comunica la bendición a quienes creen. Esta síntesis respeta los pasajes sin afirmar que Génesis 12 nombre explícitamente a las tres personas.", references: "Gn 12:1-3; Mt 1:1; Gá 3:14-16; Ef 1:3-14"),
+      StudySection(title: "28. ¿La promesa a Abraham contradice la salvación por gracia?", content: "No existe contradicción entre la promesa y la gracia. Abraham recibe una palabra que no puede producir por sus propios recursos, cree a Dios y camina en obediencia. La obediencia es consecuencia de la fe y evidencia de confianza, no el precio con el que Abraham compra la promesa.", references: "Gn 15:6; 17:1-8; Ro 4:13-16; Heb 11:8-10"),
+      StudySection(title: "29. ¿La ley anuló el pacto con Abraham?", content: "Pablo responde negativamente: la ley, llegada después, no anula el pacto previamente confirmado por Dios. La ley cumple un papel distinto en la historia de la redención y no sustituye la promesa. La herencia se relaciona con la promesa divina y se recibe por la fe.", references: "Gá 3:17-22; Ro 4:13-16"),
+      StudySection(title: "30. ¿Todos los descendientes físicos son herederos de la promesa?", content: "La descendencia física por sí sola no debe confundirse con la participación salvadora en la promesa. Pablo distingue entre descendencia según la carne y los hijos de la promesa, y enseña que la pertenencia a Cristo define quiénes son herederos conforme a la promesa. Esto no borra la historia de Israel ni autoriza desprecio hacia el pueblo judío.", references: "Ro 9:6-8; Gá 3:26-29; 4:28"),
+      StudySection(title: "31. La fidelidad de Dios a través de las generaciones", content: "La historia bíblica muestra que Dios no olvidó lo prometido a Abraham. Aunque hubo esperas, conflictos y exilio, el Señor condujo la historia hacia el Mesías. La fidelidad divina no significa que cada generación vea inmediatamente el cumplimiento completo, sino que Dios sostiene su palabra a través del tiempo.", references: "Ex 2:24; Sal 105:8-11; Lc 1:54-55, 72-73; Heb 6:13-18"),
+      StudySection(title: "32. La esperanza final y la herencia prometida", content: "Hebreos muestra que Abraham vivió como extranjero y esperó una ciudad cuyo arquitecto y constructor es Dios. La promesa de la tierra se comprende dentro de una esperanza más amplia: la herencia definitiva que Dios prepara para su pueblo. Esta perspectiva no elimina el sentido histórico de Canaán, sino que presenta la consumación de la esperanza en la fidelidad divina.", references: "Gn 23:3-4; Heb 11:8-16; 12:22-24; Ap 21:1-3"),
+      StudySection(title: "33. Aplicación: vivir confiando en la promesa", content: "La vida de Abraham enseña a escuchar la palabra de Dios, confiar en su fidelidad y obedecer incluso cuando el cumplimiento no es inmediato. La fe bíblica no es presunción ni una garantía de prosperidad material; es confianza perseverante en el Dios que ha hablado y que cumplió sus promesas en Jesucristo.", references: "Ro 4:18-22; Heb 11:8-12; 10:23"),
+      StudySection(title: "34. Preguntas y respuestas desde la enseñanza bíblica", content: "¿El pacto con Abraham es idéntico al nuevo pacto? No: están relacionados dentro de la historia de la redención, pero poseen contextos y señales diferentes. ¿La circuncisión salva? No: Abraham fue contado justo por la fe antes de recibir esa señal. ¿La promesa era solo para Israel? La historia comienza con Abraham e Israel, pero Génesis anuncia bendición para todas las familias y el Nuevo Testamento explica su alcance en Cristo. ¿La descendencia prometida se limita a una genealogía? La descendencia histórica es real, y la promesa alcanza su culminación mesiánica en Cristo, en quien los creyentes son herederos por la fe.", references: "Gn 12:1-3; 15:6; 17:9-14; Ro 4:9-12; Gá 3:8, 16, 26-29"),
+      StudySection(title: "35. Síntesis doctrinal: promesa, Cristo y bendición", content: "El pacto abrahámico muestra la iniciativa y fidelidad de Dios, la respuesta de fe de Abraham, la continuidad de la promesa en la historia de Israel y su culminación en Jesucristo. La bendición alcanza a las naciones por medio del Mesías y es recibida por la fe. El Padre, el Hijo y el Espíritu Santo obran en perfecta unidad, manteniendo la distinción personal revelada en las Escrituras.", references: "Gn 12:1-3; 15:1-6; 17:1-8; Mt 1:1; Gá 3:14-29; Ef 1:3-14"),
+    ],
+    conclusion: "El pacto de Dios con Abraham no es un episodio aislado ni una promesa desconectada del evangelio. Es una etapa fundamental de la historia de la redención: Dios llamó, prometió, confirmó su palabra y condujo la historia hasta Jesucristo. En Él la bendición anunciada a Abraham alcanza a las naciones, y quienes pertenecen al Hijo por la fe participan de la herencia prometida. La respuesta apropiada es confiar en la fidelidad de Dios, vivir en obediencia y dar gloria al Padre, al Hijo y al Espíritu Santo.",
+  ),
+  Study(
     number: '91',
     title: "El pacto de Dios con Noé: preservación de la creación y compromiso divino",
     subtitle: "El pacto noético, el diluvio, la señal del arcoíris y la preservación del orden creado.",
@@ -19550,13 +19688,13 @@ La caída de Samaria y Jerusalén mostró que la identidad nacional y las instit
 La restauración no significa que el pueblo pudiera ignorar su pecado. La esperanza se fundamenta en la fidelidad de Dios, quien llama al arrepentimiento y promete transformar a su pueblo.''', references: "Isaías 10:20-23; Jeremías 31:31-34; Ezequiel 36:22-28; Miqueas 4:1-5."),
       StudySection(title: "7. Cómo reconocer al verdadero profeta", content: '''Deuteronomio 13 advierte que una señal extraordinaria no legitima un mensaje que conduce a otros dioses. Deuteronomio 18 enseña que el mensaje falso queda expuesto cuando no se cumple lo anunciado en el nombre del Señor. La fidelidad al Dios del pacto es criterio fundamental.
 
-La evaluación bíblica no se reduce a una predicción aislada. Debe examinarse si el mensaje concuerda con la revelación divina, si conduce a la obediencia al Señor y si el mensajero habla con veracidad. La Biblia prohíbe usar el nombre de Dios para manipular, intimidar o obtener prestigio.''', references: "Deuteronomio 13:1-5; Deuteronomio 18:20-22; Jeremías 23:16-32."),
+La evaluación bíblica no se reduce a una predicción aislada. Debe examinarse si el mensaje concuerda con la revelación divina, si conduce a la obediencia al Señor y si el mensajero habla con veracidad. La Biblia prohíbe usar el nombre de Dios para manipular, intimidar o obtener prestigio.''', references: "Deuteronomio 13:1-5; 18:20-22; Jeremías 23:16-32."),
       StudySection(title: "8. Jesucristo y el testimonio profético", content: '''Jesús reconoce el testimonio de la Ley y los Profetas y anuncia que las Escrituras dan testimonio de Él. Es presentado como el profeta semejante a Moisés esperado por Israel, pero el Nuevo Testamento también lo identifica como Hijo, Señor y revelación plena del Padre.
 
-Hebreos 1:1-3 afirma que Dios habló antiguamente por los profetas y que en estos últimos días ha hablado por el Hijo. Esto no desprecia a los profetas anteriores; muestra la culminación de la revelación en Jesucristo.''', references: "Deuteronomio 18:15; Lucas 24:25-27; Lucas 24:44-47; Juan 5:39; Hechos 3:19-23; Hebreos 1:1-3."),
+Hebreos 1:1-3 afirma que Dios habló antiguamente por los profetas y que en estos últimos días ha hablado por el Hijo. Esto no desprecia a los profetas anteriores; muestra la culminación de la revelación en Jesucristo.''', references: "Deuteronomio 18:15; Lucas 24:25-27, 44-47; Juan 5:39; Hechos 3:19-23; Hebreos 1:1-3."),
       StudySection(title: "9. Perspectiva trinitaria y preguntas difíciles", content: '''El Padre envía y habla por medio de sus mensajeros; el Hijo es la Palabra encarnada y la revelación culminante; el Espíritu Santo inspira y capacita el testimonio profético. El Nuevo Testamento enseña que los profetas hablaron siendo impulsados por el Espíritu, y que el Espíritu da testimonio de Cristo. La distinción de las personas no divide al único Dios.
 
-¿Todo creyente que habla con convicción es profeta? No. ¿Una señal basta para validar un mensaje? No; debe concordar con la revelación de Dios. ¿Los profetas del Antiguo Testamento y los ministros actuales tienen idéntica función? No se debe asumir; cada ministerio debe evaluarse según la enseñanza del Nuevo Testamento.''', references: "Juan 1:1-14; Juan 14:26; Juan 15:26; 2 Pedro 1:20-21; 1 Corintios 12:4-11."),
+¿Todo creyente que habla con convicción es profeta? No. ¿Una señal basta para validar un mensaje? No; debe concordar con la revelación de Dios. ¿Los profetas del Antiguo Testamento y los ministros actuales tienen idéntica función? No se debe asumir; cada ministerio debe evaluarse según la enseñanza del Nuevo Testamento.''', references: "Juan 1:1-14; 14:26; 15:26; 2 Pedro 1:20-21; 1 Corintios 12:4-11."),
       StudySection(title: "10. Aplicación y responsabilidad de la Iglesia", content: '''La Iglesia debe leer a los profetas en su contexto histórico, reconocer la denuncia bíblica de la idolatría y la injusticia, y recibir la esperanza que encuentra cumplimiento en Cristo. También debe examinar con cuidado cualquier afirmación que pretenda tener autoridad divina.
 
 El ministerio de la palabra exige fidelidad, humildad y responsabilidad. Nadie debe usar el nombre del Señor para controlar conciencias o evitar la evaluación bíblica. La voz profética de las Escrituras sigue llamando al arrepentimiento, a la justicia y a la esperanza en la fidelidad de Dios.''', references: "Miqueas 6:8; Lucas 24:44-47; Hechos 17:11; 2 Timoteo 3:16-17.")
@@ -19579,22 +19717,22 @@ La interpretación requiere identificar el género, el destinatario, el contexto
 El juicio profético se vincula con la justicia y la santidad de Dios. Las naciones y el propio Israel son responsables de sus actos, y la posición religiosa no protege a quienes persisten en la rebelión.''', references: "Isaías 13:1-13; Joel 2:1-11; Amós 5:18-20; Sofonías 1:14-18."),
       StudySection(title: "3. La denuncia del pacto quebrantado", content: '''Los profetas recuerdan las obligaciones del pacto y denuncian la idolatría, la injusticia y la confianza falsa en el templo o en alianzas políticas. Jeremías 7 muestra que el pueblo no podía utilizar el templo como amuleto mientras persistía en robar, oprimir y seguir otros dioses.
 
-Oseas describe la infidelidad de Israel mediante imágenes matrimoniales; Amós denuncia el culto sin justicia. Estas figuras deben leerse según el propósito del profeta y no usarse para justificar violencia o desprecio hacia personas actuales.''', references: "Jeremías 7:1-15; Oseas 1:1–3:5; Amós 2:6-8; Amós 5:21-24."),
+Oseas describe la infidelidad de Israel mediante imágenes matrimoniales; Amós denuncia el culto sin justicia. Estas figuras deben leerse según el propósito del profeta y no usarse para justificar violencia o desprecio hacia personas actuales.''', references: "Jeremías 7:1-15; Oseas 1–3; Amós 2:6-8; 5:21-24."),
       StudySection(title: "4. El exilio y la esperanza de retorno", content: '''El exilio fue un acontecimiento histórico que marcó la memoria de Israel y Judá. Los profetas explican la catástrofe desde la perspectiva del pacto, pero también anuncian que Dios no abandonaría definitivamente a su pueblo. Jeremías 29 exhorta a los exiliados a buscar el bienestar de la ciudad donde viven, mientras esperan la intervención divina.
 
-Ezequiel 36 promete limpieza, corazón nuevo y Espíritu nuevo. La restauración no consiste solamente en volver a una tierra, sino en una renovación espiritual que permita al pueblo obedecer a Dios.''', references: "2 Reyes 17:5-23; 2 Reyes 25:1-21; Jeremías 29:1-14; Ezequiel 36:22-28."),
+Ezequiel 36 promete limpieza, corazón nuevo y Espíritu nuevo. La restauración no consiste solamente en volver a una tierra, sino en una renovación espiritual que permita al pueblo obedecer a Dios.''', references: "2 Reyes 17:5-23; 25:1-21; Jeremías 29:1-14; Ezequiel 36:22-28."),
       StudySection(title: "5. El nuevo pacto y la renovación interior", content: '''Jeremías 31:31-34 anuncia un nuevo pacto en el que la ley de Dios sería escrita en el corazón y el pueblo conocería al Señor. La promesa responde a la infidelidad del pacto anterior y destaca la iniciativa divina en el perdón y la transformación.
 
 Ezequiel 36:25-27 amplía la imagen con agua limpia, corazón nuevo y Espíritu de Dios. Estos textos se relacionan con el Nuevo Testamento, que presenta a Jesús como mediador del nuevo pacto y al Espíritu como quien transforma la vida de los creyentes.''', references: "Jeremías 31:31-34; Ezequiel 36:25-27; Lucas 22:20; Hebreos 8:6-13."),
       StudySection(title: "6. La esperanza mesiánica en los profetas", content: '''Los profetas anuncian un rey justo de la línea de David, un siervo que sufre, un gobernante de paz y una restauración bajo el reinado de Dios. Estos pasajes poseen contextos propios y no deben mezclarse como si todos describieran exactamente la misma escena sin matices.
 
-El Nuevo Testamento relaciona las promesas mesiánicas con Jesucristo. La interpretación cristiana debe mostrar las conexiones que los apóstoles establecen y respetar el sentido original de cada oráculo.''', references: "Isaías 7:14; Isaías 9:1-7; Isaías 11:1-10; Isaías 42:1-9; Isaías 52:13–53:12; Miqueas 5:2-5."),
+El Nuevo Testamento relaciona las promesas mesiánicas con Jesucristo. La interpretación cristiana debe mostrar las conexiones que los apóstoles establecen y respetar el sentido original de cada oráculo.''', references: "Isaías 7:14; 9:1-7; 11:1-10; 42:1-9; 52:13–53:12; Miqueas 5:2-5."),
       StudySection(title: "7. El día del Señor y la consumación", content: '''La expresión día del Señor aparece en mensajes de juicio y esperanza. Puede referirse a intervenciones históricas de Dios contra pueblos y poderes, y también forma parte del horizonte bíblico de juicio y consumación. El contexto determina el alcance de cada pasaje.
 
 El Nuevo Testamento desarrolla la esperanza del regreso de Cristo y del juicio final. No es correcto fijar fechas ni convertir imágenes proféticas en calendarios especulativos. La enseñanza busca llamar a la vigilancia, la fidelidad y la perseverancia.''', references: "Joel 2:28-32; Amós 5:18-20; Sofonías 1:14-18; 1 Tesalonicenses 5:1-11; 2 Pedro 3:8-14."),
       StudySection(title: "8. Cumplimiento en Cristo y lectura apostólica", content: '''Jesús y los apóstoles citan a los profetas para explicar la identidad y misión del Mesías, la inclusión de las naciones y la esperanza de restauración. Lucas 4 presenta a Jesús leyendo Isaías y aplicando el texto a su ministerio. Hechos 2 interpreta el derramamiento del Espíritu a la luz de Joel.
 
-No toda profecía tiene un único cumplimiento simplista. Algunos textos tuvieron una referencia histórica cercana y una proyección más amplia en el plan de Dios. La lectura responsable identifica cómo el Nuevo Testamento utiliza el pasaje antes de formular conclusiones doctrinales.''', references: "Lucas 4:16-21; Hechos 2:14-21; Hechos 13:32-39; Romanos 15:8-12; 2 Corintios 1:20."),
+No toda profecía tiene un único cumplimiento simplista. Algunos textos tuvieron una referencia histórica cercana y una proyección más amplia en el plan de Dios. La lectura responsable identifica cómo el Nuevo Testamento utiliza el pasaje antes de formular conclusiones doctrinales.''', references: "Lucas 4:16-21; Hechos 2:14-21; 13:32-39; Romanos 15:8-12; 2 Corintios 1:20."),
       StudySection(title: "9. Perspectiva trinitaria y dificultades interpretativas", content: '''El Padre anuncia y ejecuta su propósito; el Hijo cumple las promesas mesiánicas y revela al Padre; el Espíritu inspira a los profetas y es prometido para la renovación del pueblo. El Nuevo Testamento distingue estas personas y confiesa al único Dios. No se debe forzar cada pasaje profético para que mencione explícitamente a las tres personas.
 
 ¿Todo lenguaje cósmico es literal? No necesariamente; debe examinarse el género. ¿Toda promesa a Israel se aplica sin distinción a la Iglesia? Debe estudiarse cada pacto y el uso apostólico del texto. ¿Puede fijarse la fecha del día del Señor? No; Jesús prohíbe la especulación sobre el tiempo exacto.''', references: "Mateo 24:36; Lucas 24:44-47; Juan 14:16-17; 2 Pedro 1:20-21."),
@@ -19620,25 +19758,25 @@ Una figura o tipo conserva su realidad histórica. El éxodo fue una liberación
 La interpretación debe evitar llamar tipo a cualquier detalle que parezca similar a otro texto. La conexión necesita apoyo bíblico, un patrón reconocible o una explicación explícita en el Nuevo Testamento. La imaginación del intérprete no puede crear doctrina.''', references: "Gálatas 4:21-31; Colosenses 2:16-17; Hebreos 9:8-9; 1 Pedro 3:20-21."),
       StudySection(title: "3. Adán como figura y Cristo como último Adán", content: '''Romanos 5:12-21 compara a Adán y Cristo: por un hombre entró el pecado y la muerte, mientras que por la obediencia de uno viene la justificación y la vida. La comparación no significa que Adán y Cristo sean iguales en poder o resultado; Pablo destaca el contraste entre la desobediencia y la obediencia.
 
-1 Corintios 15:45-49 llama a Cristo último Adán y segundo hombre. La tipología conserva la historia de la creación y la caída, pero muestra que la obra de Cristo inaugura una humanidad renovada.''', references: "Génesis 2:7; Génesis 3:1-19; Romanos 5:12-21; 1 Corintios 15:21-22; 1 Corintios 15:45-49."),
+1 Corintios 15:45-49 llama a Cristo último Adán y segundo hombre. La tipología conserva la historia de la creación y la caída, pero muestra que la obra de Cristo inaugura una humanidad renovada.''', references: "Génesis 2:7; 3:1-19; Romanos 5:12-21; 1 Corintios 15:21-22, 45-49."),
       StudySection(title: "4. El éxodo y la redención", content: '''El éxodo fue la liberación histórica de Israel de la esclavitud en Egipto. Pablo utiliza el paso por el mar y la experiencia del pueblo en el desierto como advertencia para la Iglesia: los acontecimientos antiguos sirven de ejemplo y enseñanza, pero no garantizan fidelidad automática.
 
-La Pascua y la liberación permiten comprender el lenguaje de redención aplicado a Cristo. Pablo llama a Jesús nuestra Pascua, pero la relación debe apoyarse en el argumento apostólico y no en asociaciones arbitrarias de cada detalle del relato de Éxodo.''', references: "Éxodo 12:1–14:31; 1 Corintios 5:7-8; 1 Corintios 10:1-11; 1 Pedro 1:18-19."),
+La Pascua y la liberación permiten comprender el lenguaje de redención aplicado a Cristo. Pablo llama a Jesús nuestra Pascua, pero la relación debe apoyarse en el argumento apostólico y no en asociaciones arbitrarias de cada detalle del relato de Éxodo.''', references: "Éxodo 12–14; 1 Corintios 5:7-8; 10:1-11; 1 Pedro 1:18-19."),
       StudySection(title: "5. El tabernáculo y el sacerdocio como figuras", content: '''El tabernáculo fue el lugar de culto de Israel y estaba organizado según instrucciones divinas. Hebreos 8:5 lo describe como figura y sombra de las cosas celestiales. El texto no afirma que el tabernáculo careciera de realidad, sino que su servicio señalaba una realidad superior.
 
-El sacerdocio levítico y sus sacrificios tenían una función dentro del pacto antiguo, pero Hebreos los compara con el sacerdocio y la ofrenda superiores de Cristo. La tipología debe respetar tanto la función histórica del santuario como los límites que el Nuevo Testamento identifica.''', references: "Éxodo 25:8-9; Éxodo 40:34-38; Levítico 16:1-34; Hebreos 8:1-6; Hebreos 9:1-14."),
+El sacerdocio levítico y sus sacrificios tenían una función dentro del pacto antiguo, pero Hebreos los compara con el sacerdocio y la ofrenda superiores de Cristo. La tipología debe respetar tanto la función histórica del santuario como los límites que el Nuevo Testamento identifica.''', references: "Éxodo 25:8-9; 40:34-38; Levítico 16; Hebreos 8:1-6; 9:1-14."),
       StudySection(title: "6. Jonás y otros patrones de la Escritura", content: '''Jesús menciona la señal de Jonás al hablar de su muerte y resurrección. La conexión se centra en el patrón de Jonás y en la señal que Jesús anuncia a su generación. No es necesario convertir cada elemento del relato del profeta en un código oculto para entender la enseñanza.
 
-Otros patrones, como el rey davídico, el éxodo y el siervo sufriente, se relacionan con la esperanza mesiánica. Cada caso debe examinarse de acuerdo con la forma en que la Escritura lo desarrolla.''', references: "Jonás 1:17; Jonás 2:1-10; Mateo 12:38-41; 2 Samuel 7:12-16; Isaías 52:13–53:12."),
+Otros patrones, como el rey davídico, el éxodo y el siervo sufriente, se relacionan con la esperanza mesiánica. Cada caso debe examinarse de acuerdo con la forma en que la Escritura lo desarrolla.''', references: "Jonás 1:17; 2:1-10; Mateo 12:38-41; 2 Samuel 7:12-16; Isaías 52:13–53:12."),
       StudySection(title: "7. Reglas para reconocer una tipología legítima", content: '''Una tipología sólida respeta el contexto original, identifica una correspondencia significativa y cuenta con apoyo en el desarrollo bíblico. Las conexiones explícitas del Nuevo Testamento tienen prioridad. Cuando la relación es una inferencia, debe presentarse con cautela y no como certeza doctrinal.
 
-No todo número, color, objeto o personaje tiene un significado profético escondido. Convertir detalles incidentales en códigos produce interpretaciones que no pueden verificarse y desvía la atención del mensaje del pasaje. La tipología debe iluminar el texto, no reemplazarlo.''', references: "Romanos 5:14; 1 Corintios 10:6; 1 Corintios 10:11; Hebreos 8:5; Hebreos 10:1."),
+No todo número, color, objeto o personaje tiene un significado profético escondido. Convertir detalles incidentales en códigos produce interpretaciones que no pueden verificarse y desvía la atención del mensaje del pasaje. La tipología debe iluminar el texto, no reemplazarlo.''', references: "Romanos 5:14; 1 Corintios 10:6, 11; Hebreos 8:5; 10:1."),
       StudySection(title: "8. La tipología y el cumplimiento en Cristo", content: '''El Nuevo Testamento identifica a Cristo como cumplimiento de promesas, patrones e instituciones: es descendiente de David, verdadero Cordero pascual, sumo sacerdote y mediador del nuevo pacto. Estas conexiones se establecen mediante argumentos apostólicos concretos.
 
-El cumplimiento no significa que cada figura se repita de manera idéntica. Cristo lleva a su plenitud lo que las figuras señalaban y, al mismo tiempo, supera las limitaciones de las instituciones antiguas. El intérprete debe distinguir continuidad, contraste y consumación.''', references: "Mateo 1:1; Juan 1:29; 1 Corintios 5:7; Hebreos 7:22-28; Hebreos 9:11-15."),
+El cumplimiento no significa que cada figura se repita de manera idéntica. Cristo lleva a su plenitud lo que las figuras señalaban y, al mismo tiempo, supera las limitaciones de las instituciones antiguas. El intérprete debe distinguir continuidad, contraste y consumación.''', references: "Mateo 1:1; Juan 1:29; 1 Corintios 5:7; Hebreos 7:22-28; 9:11-15."),
       StudySection(title: "9. Perspectiva trinitaria y preguntas difíciles", content: '''La tipología pertenece al desarrollo del plan del único Dios. El Padre establece y promete la redención; el Hijo cumple las figuras y promesas; el Espíritu inspira las Escrituras y aplica la obra de Cristo. No se debe atribuir a cada tipo una representación separada de cada persona divina si el texto no lo enseña.
 
-¿Cada personaje bíblico es tipo de Cristo? No. ¿Todo detalle del tabernáculo tiene un significado oculto? No; deben seguirse las conexiones bíblicas. ¿Una tipología puede contradecir el sentido histórico? No; depende de él y lo desarrolla. ¿La figura tiene el mismo valor que el cumplimiento? No; Hebreos destaca la superioridad de Cristo.''', references: "Lucas 24:25-27; Juan 5:39; 1 Pedro 1:10-12; Hebreos 8:5-6; Hebreos 10:1."),
+¿Cada personaje bíblico es tipo de Cristo? No. ¿Todo detalle del tabernáculo tiene un significado oculto? No; deben seguirse las conexiones bíblicas. ¿Una tipología puede contradecir el sentido histórico? No; depende de él y lo desarrolla. ¿La figura tiene el mismo valor que el cumplimiento? No; Hebreos destaca la superioridad de Cristo.''', references: "Lucas 24:25-27; Juan 5:39; 1 Pedro 1:10-12; Hebreos 8:5-6; 10:1."),
       StudySection(title: "10. Aplicación hermenéutica y síntesis", content: '''La tipología ayuda a reconocer la unidad de la Biblia y la centralidad de Cristo, siempre que se practique con disciplina. El estudiante debe comenzar por el sentido histórico y literario, examinar las conexiones explícitas y distinguir entre afirmación bíblica e inferencia.
 
 La Iglesia anuncia a Cristo como cumplimiento del plan de Dios sin convertir la Escritura en un conjunto de acertijos. La tipología bien aplicada fortalece la lectura canónica, protege contra interpretaciones arbitrarias y muestra que la redención avanza hacia su consumación en Jesús.''', references: "Lucas 24:44-47; Romanos 15:4; 1 Corintios 10:11; 2 Timoteo 3:16-17.")
@@ -19655,19 +19793,19 @@ Reconocer el género no reduce la autoridad de la Escritura; ayuda a comprender 
     sections: [
       StudySection(title: "1. Qué son los géneros literarios bíblicos", content: '''La Biblia contiene narración, ley, poesía, sabiduría, profecía, evangelio, parábola, carta y literatura apocalíptica. Cada género comunica de manera particular y requiere preguntas de interpretación adecuadas. Leer poesía como si fuera un informe técnico o una parábola como si fuera una crónica puede producir conclusiones equivocadas.
 
-Reconocer el género no reduce la autoridad de la Escritura; ayuda a comprender cómo el autor comunica el mensaje. La interpretación busca el sentido del texto en su contexto, no imponerle una forma de lectura ajena.''', references: "Lucas 1:1-4; Salmos 19:1-14; Proverbios 1:1-7; Apocalipsis 1:1-3."),
+Reconocer el género no reduce la autoridad de la Escritura; ayuda a comprender cómo el autor comunica el mensaje. La interpretación busca el sentido del texto en su contexto, no imponerle una forma de lectura ajena.''', references: "Lucas 1:1-4; Salmo 19; Proverbios 1:1-7; Apocalipsis 1:1-3."),
       StudySection(title: "2. Narración histórica y relatos bíblicos", content: '''La narración presenta personajes, acontecimientos, diálogos, conflictos y consecuencias. Para interpretarla se examinan el contexto, la secuencia, la voz del narrador y el propósito teológico. No toda acción narrada es aprobada por Dios; los relatos pueden mostrar pecados y errores sin convertirlos en modelos a imitar.
 
-Los libros históricos cuentan la obra de Dios en la vida de Israel y de la Iglesia. La lectura debe distinguir entre descripción y mandato: que un personaje haya hecho algo no significa que el lector deba repetirlo.''', references: "Génesis 12:1-22:24; 2 Samuel 11:1-27; 2 Samuel 12:1-25; Hechos 5:1-11; 1 Corintios 10:6-11."),
+Los libros históricos cuentan la obra de Dios en la vida de Israel y de la Iglesia. La lectura debe distinguir entre descripción y mandato: que un personaje haya hecho algo no significa que el lector deba repetirlo.''', references: "Génesis 12–22; 2 Samuel 11–12; Hechos 5:1-11; 1 Corintios 10:6-11."),
       StudySection(title: "3. Ley y literatura legal", content: '''La ley contiene mandatos, prohibiciones, regulaciones de culto, normas civiles y principios morales dentro del pacto con Israel. Para interpretarla es necesario identificar a quién fue dada, qué situación regula y cómo el Nuevo Testamento explica su relación con el nuevo pacto.
 
-No todos los mandatos tienen idéntica función ni se aplican sin mediación a la Iglesia. La ley revela la santidad de Dios y la necesidad de obediencia, mientras que el Nuevo Testamento muestra el cumplimiento de la redención en Cristo y la vida guiada por el Espíritu.''', references: "Éxodo 20:1-17; Levítico 19:1-37; Deuteronomio 6:1-9; Mateo 5:17-20; Gálatas 3:19-25."),
+No todos los mandatos tienen idéntica función ni se aplican sin mediación a la Iglesia. La ley revela la santidad de Dios y la necesidad de obediencia, mientras que el Nuevo Testamento muestra el cumplimiento de la redención en Cristo y la vida guiada por el Espíritu.''', references: "Éxodo 20:1-17; Levítico 19; Deuteronomio 6:1-9; Mateo 5:17-20; Gálatas 3:19-25."),
       StudySection(title: "4. Poesía hebrea y paralelismo", content: '''La poesía hebrea utiliza paralelismo, imágenes, repetición, contraste y lenguaje figurado. En muchos salmos, una línea complementa, amplía o contrasta con otra. La interpretación debe atender a la estructura poética y al movimiento emocional del poema.
 
-El lenguaje figurado no es falso por no ser literal. Decir que Dios es roca o pastor comunica estabilidad y cuidado mediante imágenes. El lector debe reconocer el recurso y preguntar qué verdad expresa en el contexto.''', references: "Salmos 1:1-6; Salmos 23:1-6; Salmos 42:1-11; Salmos 103:1-22; Isaías 55:10-13."),
+El lenguaje figurado no es falso por no ser literal. Decir que Dios es roca o pastor comunica estabilidad y cuidado mediante imágenes. El lector debe reconocer el recurso y preguntar qué verdad expresa en el contexto.''', references: "Salmos 1; 23; 42; 103; Isaías 55:10-13."),
       StudySection(title: "5. Literatura sapiencial y proverbios", content: '''Los libros sapienciales utilizan máximas, diálogos, poemas y reflexiones para enseñar discernimiento. Un proverbio suele describir un patrón general, no una promesa sin excepciones para cada situación. Job y Eclesiastés amplían la perspectiva al mostrar los límites de las fórmulas simplistas.
 
-La sabiduría debe interpretarse como formación para vivir delante de Dios. La pregunta no es solamente qué regla contiene una frase, sino qué tipo de carácter y conducta busca producir.''', references: "Job 1:1-42:17; Proverbios 1:1-7; Eclesiastés 12:9-14."),
+La sabiduría debe interpretarse como formación para vivir delante de Dios. La pregunta no es solamente qué regla contiene una frase, sino qué tipo de carácter y conducta busca producir.''', references: "Job 1–42; Proverbios 1:1-7; Eclesiastés 12:9-14."),
       StudySection(title: "6. Profecía y oráculos", content: '''La profecía comunica la palabra de Dios mediante denuncia, exhortación, juicio, consuelo y esperanza. Los oráculos pueden emplear poesía, imágenes cósmicas y acciones simbólicas. El intérprete debe identificar el destinatario original y los acontecimientos históricos relacionados.
 
 No toda profecía es una predicción distante. Muchas advertencias se dirigían a decisiones presentes del pueblo. La lectura cristiana examina además cómo Jesús y los apóstoles utilizan esos textos, sin borrar el contexto original.''', references: "Isaías 1:1-20; Jeremías 1:1-10; Amós 5:18-24; Lucas 4:16-21."),
@@ -19676,13 +19814,13 @@ No toda profecía es una predicción distante. Muchas advertencias se dirigían 
 Las cartas apostólicas responden a situaciones concretas de iglesias y personas. Deben leerse atendiendo al argumento completo, al destinatario, a las preguntas que resuelven y a la relación entre enseñanza doctrinal y aplicación práctica.''', references: "Mateo 13:1-23; Marcos 4:1-20; Lucas 1:1-4; Romanos 1:1-7; 1 Corintios 1:1-10."),
       StudySection(title: "8. Literatura apocalíptica y simbolismo", content: '''La literatura apocalíptica utiliza visiones, números, animales, colores y escenas celestiales para revelar la soberanía de Dios y el desenlace de la historia. Daniel y Apocalipsis deben leerse dentro de sus contextos históricos y de su lenguaje simbólico.
 
-No todo símbolo tiene una interpretación obvia ni debe conectarse automáticamente con titulares contemporáneos. El propósito pastoral incluye fortalecer la fidelidad y la esperanza de comunidades bajo presión, recordando que Dios reina y juzga con justicia.''', references: "Daniel 7:1-28; Daniel 8:1-27; Apocalipsis 1:1-20; Apocalipsis 12:1-17."),
+No todo símbolo tiene una interpretación obvia ni debe conectarse automáticamente con titulares contemporáneos. El propósito pastoral incluye fortalecer la fidelidad y la esperanza de comunidades bajo presión, recordando que Dios reina y juzga con justicia.''', references: "Daniel 7:1-28; 8:1-27; Apocalipsis 1:1-20; 12:1-17."),
       StudySection(title: "9. Principios de interpretación y preguntas difíciles", content: '''El intérprete debe observar el género, el contexto inmediato, el contexto histórico, la estructura, las palabras clave y la relación con el conjunto bíblico. También debe distinguir lo que el texto afirma, lo que implica y lo que el lector infiere.
 
 ¿El lenguaje figurado niega la verdad? No. ¿Todo relato es ejemplo moral? No; algunos muestran advertencias. ¿Todo símbolo apocalíptico debe leerse literalmente? No; el propio género utiliza imágenes. ¿Una carta antigua carece de aplicación actual? No; sus principios deben aplicarse respetando el contexto y la enseñanza apostólica.''', references: "Nehemías 8:8; Lucas 24:27; Hechos 17:11; 2 Timoteo 2:15; 2 Pedro 3:15-16."),
       StudySection(title: "10. Perspectiva trinitaria y aplicación", content: '''El único Dios es autor de la revelación: el Padre habla y envía, el Hijo es la Palabra encarnada y centro del testimonio bíblico, y el Espíritu Santo inspira y guía a la verdad. La doctrina trinitaria debe surgir de la lectura conjunta de las Escrituras, no de imponer a cada género una fórmula que el pasaje no contiene.
 
-La Iglesia debe enseñar a leer la Biblia con atención, humildad y rigor. Reconocer el género protege de interpretaciones superficiales, mientras que comparar pasajes y respetar el contexto ayuda a presentar fielmente la sana doctrina.''', references: "Juan 1:1-14; Juan 14:16-17; Juan 14:26; 2 Timoteo 3:16-17; 2 Pedro 1:20-21.")
+La Iglesia debe enseñar a leer la Biblia con atención, humildad y rigor. Reconocer el género protege de interpretaciones superficiales, mientras que comparar pasajes y respetar el contexto ayuda a presentar fielmente la sana doctrina.''', references: "Juan 1:1-14; 14:16-17, 26; 2 Timoteo 3:16-17; 2 Pedro 1:20-21.")
     ],
     conclusion: '''Reconocer los géneros literarios permite comprender cómo comunica la Biblia y evita imponer al texto una forma de lectura inadecuada. La Iglesia debe examinar el contexto, la estructura y el argumento de cada pasaje, comparar las Escrituras y distinguir afirmación de inferencia. Esta disciplina sirve a la enseñanza fiel de la sana doctrina y a una lectura centrada en Cristo.''',
   ),
@@ -19699,31 +19837,31 @@ La Biblia fue escrita en idiomas, épocas y culturas distintas. La interpretaci�
 La interpretación es necesaria porque la Biblia fue escrita en idiomas, épocas y culturas distintas. El propósito no es alejar el texto del creyente, sino evitar que se use de forma incorrecta y permitir que su enseñanza guíe la fe y la vida.''', references: "Nehemías 8:8; Lucas 24:27; 2 Timoteo 2:15; 2 Pedro 3:15-16."),
       StudySection(title: "2. Contexto inmediato y argumento", content: '''El primer paso es leer el párrafo y el libro completos, observando qué viene antes y después. Una frase aislada puede parecer significar algo distinto cuando se separa de la pregunta que el autor responde o de la conclusión a la que conduce.
 
-En las cartas apostólicas, por ejemplo, una instrucción debe interpretarse dentro del argumento doctrinal y pastoral. En los relatos, las acciones de los personajes no son automáticamente mandatos. La unidad literaria permite distinguir la enseñanza del autor de los errores que describe.''', references: "Romanos 3:21-31; 1 Corintios 8:1-13; 1 Corintios 9:1-27; 1 Corintios 10:1-33; 2 Timoteo 3:16-17."),
+En las cartas apostólicas, por ejemplo, una instrucción debe interpretarse dentro del argumento doctrinal y pastoral. En los relatos, las acciones de los personajes no son automáticamente mandatos. La unidad literaria permite distinguir la enseñanza del autor de los errores que describe.''', references: "Romanos 3:21-31; 1 Corintios 8–10; 2 Timoteo 3:16-17."),
       StudySection(title: "3. Contexto histórico, cultural y geográfico", content: '''El intérprete considera quién escribe, a quién se dirige, qué circunstancias atraviesan los destinatarios y qué costumbres ayudan a comprender el pasaje. Las referencias a leyes, comercio, parentesco, agricultura o instituciones antiguas pueden aclarar el significado.
 
 El contexto histórico no debe utilizarse para anular el mensaje, sino para comprenderlo. Cuando la información externa es incierta, debe evitarse presentarla como hecho seguro. La Escritura sigue siendo la fuente principal para determinar su propia enseñanza doctrinal.''', references: "Lucas 1:1-4; Hechos 17:1-9; 1 Corintios 11:17-34."),
       StudySection(title: "4. Género literario y recursos del lenguaje", content: '''La Biblia contiene narración, ley, poesía, sabiduría, profecía, evangelio, parábola, carta y apocalíptica. Cada género utiliza recursos particulares. La poesía comunica mediante imágenes y paralelismos; las parábolas emplean relatos; las cartas desarrollan argumentos; y la literatura apocalíptica utiliza visiones y símbolos.
 
-El lector debe reconocer metáforas, hipérboles, ironías, proverbios y lenguaje figurado. Interpretar cada expresión de forma literal puede distorsionar el mensaje, del mismo modo que convertir toda frase en símbolo puede borrar el sentido claro del texto.''', references: "Salmos 23:1-6; Proverbios 26:4-5; Mateo 13:1-23; Apocalipsis 1:1-3."),
+El lector debe reconocer metáforas, hipérboles, ironías, proverbios y lenguaje figurado. Interpretar cada expresión de forma literal puede distorsionar el mensaje, del mismo modo que convertir toda frase en símbolo puede borrar el sentido claro del texto.''', references: "Salmos 23; Proverbios 26:4-5; Mateo 13:1-23; Apocalipsis 1:1-3."),
       StudySection(title: "5. Estudio de palabras y límites del léxico", content: '''El estudio de palabras puede ayudar a identificar usos, matices y relaciones entre términos, pero no debe convertirse en una búsqueda de significados ocultos. Una palabra puede tener varios sentidos y el contexto determina cuál corresponde a un pasaje.
 
 La etimología por sí sola no define el significado actual de una palabra. Tampoco es correcto importar todos los posibles sentidos de un término a cada versículo. El intérprete debe observar cómo se utiliza en la frase, el párrafo y el libro.''', references: "Mateo 5:3; Juan 1:1; Romanos 3:25; Filipenses 2:6-11."),
       StudySection(title: "6. Comparación de pasajes y unidad de la Escritura", content: '''Los textos claros ayudan a comprender los difíciles, pero la comparación debe respetar el contexto de cada pasaje. Una enseñanza no debe construirse mediante la unión de frases que responden a preguntas diferentes sin explicar su relación.
 
-La Biblia presenta una historia de revelación progresiva. El Antiguo Testamento debe leerse en su propio contexto y también a la luz del cumplimiento en Cristo. La lectura canónica no borra las diferencias entre pactos, géneros y destinatarios.''', references: "Lucas 24:25-27; Lucas 24:44-47; Hechos 17:11; Romanos 15:4; Hebreos 1:1-3."),
+La Biblia presenta una historia de revelación progresiva. El Antiguo Testamento debe leerse en su propio contexto y también a la luz del cumplimiento en Cristo. La lectura canónica no borra las diferencias entre pactos, géneros y destinatarios.''', references: "Lucas 24:25-27, 44-47; Hechos 17:11; Romanos 15:4; Hebreos 1:1-3."),
       StudySection(title: "7. Aparente contradicción y armonización responsable", content: '''Cuando dos pasajes parecen diferir, primero se deben comparar sus contextos, propósitos, destinatarios y vocabulario. A veces describen aspectos distintos de un mismo hecho; otras veces uno ofrece una visión general y otro añade detalles. No se debe declarar contradicción antes de examinar las opciones razonables.
 
 La armonización tampoco autoriza inventar datos para resolver toda dificultad. Si el texto no proporciona suficiente información, es legítimo reconocer el límite. La fidelidad exige distinguir entre lo que sabemos, lo que inferimos y lo que permanece sin resolver.''', references: "Mateo 27:5; Hechos 1:18; Romanos 3:28; Santiago 2:24."),
       StudySection(title: "8. Cristo como centro de la lectura bíblica", content: '''Jesús enseñó que las Escrituras daban testimonio de Él y explicó a sus discípulos lo que se refería a su sufrimiento y gloria. Leer la Biblia centrada en Cristo no significa encontrar una referencia directa a Jesús en cada objeto o número, sino reconocer cómo la historia de la redención conduce a su persona y obra.
 
-La interpretación cristiana debe respetar el sentido original y seguir las conexiones que el propio Nuevo Testamento establece. Cristo es la culminación de la revelación, no una excusa para ignorar el contexto de los pasajes anteriores.''', references: "Juan 5:39; Lucas 24:25-27; Lucas 24:44-47; Hebreos 1:1-3."),
+La interpretación cristiana debe respetar el sentido original y seguir las conexiones que el propio Nuevo Testamento establece. Cristo es la culminación de la revelación, no una excusa para ignorar el contexto de los pasajes anteriores.''', references: "Juan 5:39; Lucas 24:25-27, 44-47; Hebreos 1:1-3."),
       StudySection(title: "9. Perspectiva trinitaria y preguntas de método", content: '''El Padre se revela y envía al Hijo; el Hijo es la Palabra encarnada; y el Espíritu Santo inspira las Escrituras y guía a la verdad. La doctrina trinitaria surge de la lectura conjunta de muchos pasajes y no de forzar una fórmula sobre cada versículo.
 
-¿Puede una interpretación privada contradecir el conjunto de la Biblia? Debe ser examinada. ¿El contexto histórico elimina la aplicación actual? No; ayuda a establecerla correctamente. ¿Cada dificultad tiene solución explícita? No siempre. ¿La tradición o la experiencia reemplazan el texto? No; deben evaluarse bajo la autoridad de la Escritura.''', references: "Juan 1:1-14; Juan 14:16-17; Juan 14:26; Juan 16:13; 2 Timoteo 3:16-17; 2 Pedro 1:20-21."),
+¿Puede una interpretación privada contradecir el conjunto de la Biblia? Debe ser examinada. ¿El contexto histórico elimina la aplicación actual? No; ayuda a establecerla correctamente. ¿Cada dificultad tiene solución explícita? No siempre. ¿La tradición o la experiencia reemplazan el texto? No; deben evaluarse bajo la autoridad de la Escritura.''', references: "Juan 1:1-14; 14:16-17, 26; 16:13; 2 Timoteo 3:16-17; 2 Pedro 1:20-21."),
       StudySection(title: "10. Aplicación, enseñanza y conclusión", content: '''La interpretación responsable exige oración, estudio, humildad, comparación de pasajes y disposición a corregir ideas previas. Los maestros deben explicar el texto en su contexto y evitar utilizar versículos como frases aisladas para imponer opiniones.
 
-La Iglesia crece cuando escucha la Escritura con atención y la aplica con fidelidad. La meta no es acumular datos, sino conocer a Dios, confiar en Cristo y vivir bajo la guía del Espíritu. Una sana interpretación protege la doctrina y produce obediencia, amor y madurez.''', references: "Nehemías 8:8; Hechos 17:11; 2 Timoteo 2:15; 2 Timoteo 3:16-17; Santiago 1:22-25.")
+La Iglesia crece cuando escucha la Escritura con atención y la aplica con fidelidad. La meta no es acumular datos, sino conocer a Dios, confiar en Cristo y vivir bajo la guía del Espíritu. Una sana interpretación protege la doctrina y produce obediencia, amor y madurez.''', references: "Nehemías 8:8; Hechos 17:11; 2 Timoteo 2:15; 3:16-17; Santiago 1:22-25.")
     ],
     conclusion: '''La interpretación responsable exige oración, estudio, humildad, comparación de pasajes y disposición a corregir ideas previas. Los maestros deben explicar el texto en su contexto y evitar utilizar versículos aislados para imponer opiniones. La meta no es acumular datos, sino conocer a Dios, confiar en Cristo y vivir bajo la guía del Espíritu.''',
   ),
@@ -19743,10 +19881,10 @@ El canon debe distinguirse de las traducciones, las ediciones y las colecciones 
 La autoridad no dependía de que un texto resultara popular. Los escritos eran recibidos por su relación con la revelación divina y el pacto. El pueblo tenía la responsabilidad de conservar, leer y obedecer la palabra.''', references: "Éxodo 24:3-8; Deuteronomio 31:24-26; Josué 1:7-8; Nehemías 8:1-8."),
       StudySection(title: "3. La colección de la Ley, los Profetas y los Escritos", content: '''Jesús se refirió a la Ley de Moisés, los Profetas y los Salmos al explicar las Escrituras. Esta designación refleja la organización tripartita conocida en el judaísmo. El orden de los libros puede variar entre tradiciones y ediciones, pero el testimonio de Jesús confirma la autoridad de las Escrituras de Israel.
 
-La expresión no pretende enumerar cada libro individual, sino señalar el conjunto de la revelación escrita recibida por el pueblo. La lectura cristiana reconoce estos escritos como Antiguo Testamento y los interpreta a la luz de Cristo.''', references: "Lucas 24:44; Mateo 5:17-18; Mateo 7:12; Mateo 22:40."),
+La expresión no pretende enumerar cada libro individual, sino señalar el conjunto de la revelación escrita recibida por el pueblo. La lectura cristiana reconoce estos escritos como Antiguo Testamento y los interpreta a la luz de Cristo.''', references: "Lucas 24:44; Mateo 5:17-18; 7:12; 22:40."),
       StudySection(title: "4. Los escritos apostólicos y su autoridad", content: '''Los apóstoles fueron testigos autorizados de la vida, muerte y resurrección de Jesús. Sus enseñanzas fueron transmitidas oralmente y por escrito a las iglesias. Las cartas circularon entre congregaciones y eran leídas públicamente, mientras los evangelios preservaban el testimonio sobre Cristo.
 
-El Nuevo Testamento reconoce que algunos escritos apostólicos tenían autoridad comparable a las Escrituras. Esto no significa que cualquier texto antiguo que mencione a un apóstol pertenezca al canon; debe examinarse su origen y recepción.''', references: "1 Corintios 11:2; 1 Corintios 14:37; Colosenses 4:16; 1 Tesalonicenses 5:27; 2 Pedro 3:15-16."),
+El Nuevo Testamento reconoce que algunos escritos apostólicos tenían autoridad comparable a las Escrituras. Esto no significa que cualquier texto antiguo que mencione a un apóstol pertenezca al canon; debe examinarse su origen y recepción.''', references: "1 Corintios 11:2; 14:37; Colosenses 4:16; 1 Tesalonicenses 5:27; 2 Pedro 3:15-16."),
       StudySection(title: "5. Criterios históricos de reconocimiento", content: '''Entre los factores considerados por las comunidades cristianas estuvieron la relación con los apóstoles, la coherencia con la fe recibida, el uso extendido en las iglesias y el reconocimiento de su autoridad espiritual. Estos criterios describen el proceso histórico de discernimiento; no deben presentarse como una fórmula mecánica que sustituye la inspiración divina.
 
 Algunos escritos fueron discutidos durante un tiempo en ciertas regiones, mientras otros fueron recibidos ampliamente desde etapas tempranas. La historia del canon requiere estudiar testimonios antiguos con precisión y distinguir datos documentados de leyendas posteriores.''', references: "Hechos 2:42; 1 Corintios 15:1-11; 2 Timoteo 3:14-17; 2 Pedro 3:15-16."),
@@ -19758,10 +19896,10 @@ Una explicación rigurosa debe describir la diferencia sin caricaturizar a otras
 La existencia de variantes manuscritas no destruye por sí misma la confianza en la Biblia. La crítica textual compara testimonios antiguos para establecer la lectura más probable. La doctrina de la inspiración no exige afirmar que cada copia posterior carezca de errores de transmisión.''', references: "2 Timoteo 3:16-17; 2 Pedro 1:20-21; Salmo 119:89."),
       StudySection(title: "8. El canon y Jesucristo", content: '''Jesús reconoció la autoridad de las Escrituras de Israel y afirmó que daban testimonio de Él. Después de su resurrección, explicó a sus discípulos cómo la Ley, los Profetas y los Salmos apuntaban al cumplimiento de la obra mesiánica.
 
-Los escritos apostólicos dan testimonio de Jesús y transmiten la enseñanza recibida de Él. El canon cristiano no desplaza a Cristo: preserva el testimonio inspirado que anuncia su persona, su obra y la esperanza de su regreso.''', references: "Juan 5:39; Lucas 24:25-27; Lucas 24:44-47; Juan 16:13-15; 1 Juan 1:1-4."),
+Los escritos apostólicos dan testimonio de Jesús y transmiten la enseñanza recibida de Él. El canon cristiano no desplaza a Cristo: preserva el testimonio inspirado que anuncia su persona, su obra y la esperanza de su regreso.''', references: "Juan 5:39; Lucas 24:25-27, 44-47; Juan 16:13-15; 1 Juan 1:1-4."),
       StudySection(title: "9. Perspectiva trinitaria y preguntas difíciles", content: '''El Padre es fuente de la revelación; el Hijo es la Palabra encarnada y el centro del testimonio bíblico; y el Espíritu Santo inspiró a los autores y guía a la Iglesia a la verdad. La doctrina trinitaria no depende de que la palabra Trinidad aparezca como término en el canon, sino del testimonio conjunto de las Escrituras.
 
-¿La Iglesia creó la Biblia? No; reconoció los escritos que recibió como autoritativos. ¿Todos los textos religiosos antiguos son canónicos? No. ¿Las diferencias entre tradiciones deben ocultarse? No; deben explicarse con precisión histórica y respeto. ¿El canon cambia según preferencias personales? No; la autoridad de la Escritura no depende del gusto individual.''', references: "Juan 1:1-14; Juan 14:16-17; Juan 14:26; Juan 16:13; 2 Timoteo 3:16-17; 2 Pedro 1:20-21."),
+¿La Iglesia creó la Biblia? No; reconoció los escritos que recibió como autoritativos. ¿Todos los textos religiosos antiguos son canónicos? No. ¿Las diferencias entre tradiciones deben ocultarse? No; deben explicarse con precisión histórica y respeto. ¿El canon cambia según preferencias personales? No; la autoridad de la Escritura no depende del gusto individual.''', references: "Juan 1:1-14; 14:16-17, 26; 16:13; 2 Timoteo 3:16-17; 2 Pedro 1:20-21."),
       StudySection(title: "10. Aplicación y responsabilidad de la Iglesia", content: '''La Iglesia recibe las Escrituras como norma para la enseñanza, la corrección y la formación espiritual. Debe estudiarlas, preservarlas, traducirlas con cuidado y transmitirlas a nuevas generaciones. El respeto al canon implica no añadir autoridad divina a escritos que no pertenecen a él ni ignorar los libros bíblicos por preferencias personales.
 
 Comprender la historia del canon fortalece una confianza informada y ayuda a responder preguntas sin simplificaciones. La comunidad cristiana debe enseñar la autoridad de la Biblia con rigor histórico, claridad doctrinal y centralidad en Jesucristo.''', references: "Nehemías 8:8; Hechos 17:11; 2 Timoteo 3:14-17; Judas 3.")
@@ -21385,64 +21523,84 @@ Quienes enseñan deben estudiar con diligencia, vivir de manera coherente y reco
   Study(
     number: '149',
     title: "La madurez cristiana: crecimiento en conocimiento, carácter y servicio",
-    subtitle: "El proceso de crecer hacia la plenitud de Cristo mediante la verdad, la obediencia y la comunión.",
-    introduction: '''La madurez cristiana es el crecimiento progresivo del creyente en conocimiento de Dios, carácter semejante a Cristo, discernimiento y servicio. No significa alcanzar impecabilidad durante la vida presente ni acumular información religiosa. Significa avanzar en una fe estable, obediente y amorosa, sostenida por la gracia de Dios.
+    subtitle: "El desarrollo integral del creyente hacia una vida estable, fructífera y edificante.",
+    introduction: '''La madurez cristiana es el crecimiento progresivo del creyente hacia una vida conformada a Jesucristo. Incluye conocimiento de la verdad, transformación del carácter, discernimiento, amor, perseverancia y servicio. No equivale a alcanzar impecabilidad en esta vida, ni puede medirse únicamente por años de asistencia, conocimiento académico o posición dentro de una congregación.
 
-La Escritura presenta este crecimiento como una obra en la que Dios actúa y el creyente responde con perseverancia. La Iglesia contribuye mediante enseñanza, comunión, corrección y servicio. Este estudio distingue madurez de perfeccionismo, orgullo espiritual o comparación con otros, y examina la obra del Padre, del Hijo y del Espíritu Santo.''',
+La Escritura presenta la madurez como una obra de Dios en la que el creyente participa mediante la fe, la obediencia y la comunión con la Iglesia. Este estudio examina sus fundamentos bíblicos, distingue crecimiento de perfeccionismo y considera cómo se relacionan la gracia divina y la responsabilidad humana. La perspectiva trinitaria reconoce al Padre como quien forma a sus hijos, a Cristo como modelo y meta, y al Espíritu como quien produce fruto y fortalece al creyente.''',
     sections: [
-      StudySection(title: "1. Definición bíblica de madurez", content: '''La madurez cristiana es el crecimiento en comprensión de la verdad, estabilidad espiritual, amor y capacidad de discernir y servir. Efesios 4:13 habla de llegar a la medida de la plenitud de Cristo; Colosenses 1:28 presenta la meta de anunciar a Cristo para presentar a cada persona madura en Él.
+      StudySection(title: "1. Delimitación del tema y conceptos", content: '''Madurez cristiana es estabilidad y crecimiento en la fe, conocimiento de Dios, carácter semejante al de Cristo y capacidad de servir con amor. Perfección en algunos pasajes significa madurez o integridad, no ausencia absoluta de toda posibilidad de pecado. El creyente ha sido unido a Cristo y, a la vez, sigue creciendo hasta la consumación final.
 
-La madurez no equivale a ausencia total de luchas ni a superioridad sobre otros creyentes. Es crecimiento sostenido en dependencia de Dios. Tampoco se mide únicamente por años de asistencia, posición ministerial o facilidad para hablar; se evidencia en el fruto de una vida transformada.''', references: "Efesios 4:13-16; Colosenses 1:28-29; Filipenses 3:12-16."),
-      StudySection(title: "2. Fundamento en el Antiguo Testamento", content: '''Los Salmos describen al justo como árbol plantado junto a corrientes de agua, cuya vida está arraigada en la instrucción del Señor. Proverbios enseña que la sabiduría comienza con el temor de Dios y se expresa en decisiones prudentes. Estas imágenes muestran que el crecimiento requiere raíces, disciplina y orientación divina.
+Deben distinguirse justificación, santificación y glorificación. La justificación es la aceptación del creyente por la gracia mediante la fe; la santificación describe su transformación; y la glorificación será la consumación futura. La madurez pertenece al proceso de santificación y no compra ni completa la justificación.''', references: "Romanos 5:1; 6:19-22; Filipenses 3:12-15; 1 Tesalonicenses 5:23-24."),
+      StudySection(title: "2. Contexto histórico y literario", content: '''En el mundo del Nuevo Testamento, las comunidades cristianas reunían personas de distintos trasfondos y niveles de formación. Los apóstoles debían enseñarles a abandonar prácticas contrarias al evangelio y a crecer en una nueva manera de vivir. Las cartas pastorales y las epístolas generales responden a problemas concretos: inmadurez, divisiones, falsas enseñanzas, sufrimiento y falta de amor.
 
-El Antiguo Testamento también advierte que el conocimiento sin obediencia es insuficiente. Israel podía conocer los mandamientos y, sin embargo, apartarse del Señor. Por eso, la formación bíblica une memoria de la palabra, fidelidad del corazón y práctica de la justicia.''', references: "Salmo 1:1-6; 19:7-14; Proverbios 1:7; 4:18-27; Jeremías 17:7-8."),
-      StudySection(title: "3. La madurez en la enseñanza de Jesús", content: '''Jesús llama a permanecer en su palabra y presenta el amor como señal visible de sus discípulos. La parábola del sembrador muestra que la recepción de la palabra puede verse afectada por superficialidad, afanes y falta de perseverancia. El crecimiento verdadero produce fruto y no se limita a una respuesta emocional inicial.
+Por eso, los pasajes sobre madurez no son lemas aislados. Primera de Corintios 3 reprende celos y divisiones; Efesios 4 relaciona madurez con unidad doctrinal y edificación; Hebreos 5 llama a avanzar más allá de la inmadurez. Cada contexto muestra una dimensión del crecimiento cristiano.''', references: "1 Corintios 1:10-13; 3:1-9; Efesios 4:11-16; Hebreos 5:11-14."),
+      StudySection(title: "3. Fundamento y desarrollo en el Antiguo Testamento", content: '''El Antiguo Testamento vincula la sabiduría con el temor del Señor y la obediencia. El justo medita en la ley de Dios y da fruto a su tiempo (Salmo 1:1-3). Proverbios enseña que la sabiduría se manifiesta en decisiones, palabras, relaciones y disposición para recibir corrección.
 
-Jesús también enseña que la grandeza en su reino se expresa mediante el servicio. La madurez no conduce a buscar prestigio, sino a amar y servir como Él. El discípulo aprende a obedecer incluso cuando debe renunciar al orgullo o a intereses egoístas.''', references: "Mateo 13:1-23; Marcos 10:42-45; Juan 8:31-32; 13:12-17, 34-35; 15:1-8."),
-      StudySection(title: "4. Crecimiento en la enseñanza apostólica", content: '''Pablo compara a los creyentes inmaduros con niños que necesitan crecer y enseña que los dones ministeriales tienen el propósito de edificar el cuerpo hasta alcanzar unidad y madurez. Pedro exhorta a desear la palabra para crecer en salvación. Estas imágenes presentan el crecimiento como proceso alimentado por la verdad.
+La madurez no consiste en independencia de Dios, sino en aprender a confiar en Él. Deuteronomio 10:12-13 resume la respuesta esperada: temer al Señor, andar en sus caminos, amarlo y servirlo. Los profetas también muestran que el conocimiento verdadero de Dios debe producir justicia y misericordia, no solo observancia exterior.''', references: "Salmo 1:1-3; Proverbios 1:7; 9:10; 12:1; Deuteronomio 10:12-13; Miqueas 6:8."),
+      StudySection(title: "4. Enseñanza del Nuevo Testamento", content: '''Jesús llama a sus discípulos a permanecer en su palabra, amar como Él amó y producir fruto (Juan 8:31-32; 13:34-35; 15:1-8). Pablo describe la meta de su ministerio como presentar a cada persona madura en Cristo (Colosenses 1:28). Efesios 4:13-15 relaciona la madurez con la unidad de la fe, el conocimiento del Hijo y la estabilidad frente al engaño.
 
-La madurez incluye discernimiento para distinguir el bien del mal y estabilidad frente a enseñanzas engañosas. No se alcanza de manera aislada: la Iglesia es el cuerpo donde los miembros se ayudan mutuamente y cada uno aporta según la gracia recibida.''', references: "1 Corintios 3:1-3; Efesios 4:11-16; Hebreos 5:11-14; 1 Pedro 2:1-3; 2 Pedro 3:18."),
-      StudySection(title: "5. Exégesis: permanecer y crecer", content: '''Juan 15:1-8 presenta a Jesús como la vid y a sus discípulos como pámpanos. La imagen enseña que el fruto depende de permanecer en Cristo; no es una producción autónoma del creyente. La permanencia incluye recibir sus palabras y vivir en obediencia, y la fecundidad glorifica al Padre.
+Santiago enseña que las pruebas producen perseverancia y que la fe se evidencia en obras (Santiago 1:2-4, 22). Pedro llama a crecer en la gracia y el conocimiento de Jesucristo (2 Pedro 3:18). Estos textos no convierten las obras en precio de salvación; las presentan como fruto de una fe viva.''', references: "Juan 8:31-32; 13:34-35; 15:1-8; Colosenses 1:28; Efesios 4:13-15; Santiago 1:2-4, 22; 2 Pedro 3:18."),
+      StudySection(title: "5. Análisis exegético de pasajes principales", content: '''Efesios 4:13 utiliza la imagen de alcanzar la medida de la estatura de la plenitud de Cristo. El contexto inmediato explica cómo sucede: Cristo concede ministerios para equipar a los santos, edificar el cuerpo y evitar que los creyentes sean llevados por cualquier viento de doctrina. La madurez tiene dimensión individual y comunitaria.
 
-Efesios 4:13-16 describe el crecimiento del cuerpo hacia la madurez, unido por la verdad y el amor. El pasaje no enseña perfección instantánea, sino edificación progresiva bajo la dirección de Cristo. Hebreos 5:14 relaciona la madurez con el ejercicio del discernimiento, lo cual requiere práctica y formación constante.''', references: "Juan 15:1-8; Efesios 4:13-16; Hebreos 5:11-14."),
-      StudySection(title: "6. Relación con otras doctrinas", content: '''La madurez está relacionada con la justificación, la santificación y la esperanza futura, pero no debe confundirse con ellas. La justificación habla de la aceptación del creyente por medio de Cristo; la santificación describe su crecimiento en santidad; la glorificación será la consumación futura. El crecimiento presente es fruto de la gracia, no una forma de ganar la aceptación de Dios.
+Hebreos 5:12-14 contrasta la leche con el alimento sólido y describe a los maduros como quienes, por el uso, tienen los sentidos ejercitados en el discernimiento del bien y del mal. No es desprecio por los fundamentos, sino llamado a progresar. Filipenses 3:12-15 mantiene una tensión saludable: Pablo no afirma haber alcanzado la perfección final, pero prosigue hacia la meta y llama maduros a quienes comparten esa disposición.''', references: "Efesios 4:11-16; Hebreos 5:11-14; Filipenses 3:12-15."),
+      StudySection(title: "6. Relación con el conjunto de las Escrituras", content: '''La madurez se manifiesta en fruto del Espíritu, amor, dominio de la lengua, humildad, perseverancia y servicio. Gálatas 5:22-23 describe el fruto que el Espíritu produce; 1 Corintios 13 enseña que los dones sin amor carecen de valor; y Santiago 3 advierte sobre el poder de las palabras.
 
-Filipenses 1:6 expresa confianza en que Dios completará su obra; Filipenses 3:12-16 muestra a Pablo avanzando sin afirmar que ya haya alcanzado la perfección final. Estos pasajes se complementan: Dios sostiene la obra y el creyente persevera.''', references: "Romanos 5:1-2; 6:1-14; Filipenses 1:6; 3:12-16; 1 Tesalonicenses 4:3; 1 Juan 3:2-3."),
-      StudySection(title: "7. Perspectiva trinitaria del crecimiento", content: '''El Padre disciplina y forma a sus hijos; el Hijo es el modelo y la meta de la madurez; el Espíritu produce fruto y fortalece al creyente. La obra no se divide entre tres dioses ni se confunden las personas. El Padre adopta, Cristo redime y el Espíritu habita en los creyentes, transformándolos para vivir conforme a la voluntad divina.
+El crecimiento también requiere corrección y comunidad. Proverbios valora la reprensión sabia; Hebreos 10 llama a estimularse al amor y a las buenas obras; y Romanos 12 enseña humildad y servicio según la gracia recibida. Ningún pasaje permite reducir la madurez a una sola cualidad.''', references: "Proverbios 12:1; Romanos 12:3-13; 1 Corintios 13:1-13; Gálatas 5:22-23; Santiago 3:1-12; Hebreos 10:24-25."),
+      StudySection(title: "7. Perspectiva trinitaria: Padre, Hijo y Espíritu Santo", content: '''El Padre disciplina a sus hijos para que participen de su santidad (Hebreos 12:5-11). El Hijo es la imagen perfecta que el creyente está llamado a reflejar; Dios predestina a los suyos para ser conformes a la imagen de su Hijo (Romanos 8:29). El Espíritu produce fruto y fortalece la vida interior (Gálatas 5:22-23; Efesios 3:16-19).
 
-Gálatas 5:22-25 atribuye al Espíritu el fruto que debe caracterizar la vida cristiana. Efesios 4:13 habla de crecer hacia la plenitud de Cristo. El crecimiento es una vida de comunión con Dios, conformada al Hijo y sostenida por el Espíritu para la gloria del Padre.''', references: "Juan 14:16-17; Romanos 8:14-17, 29; Gálatas 5:22-25; Efesios 4:13; 2 Corintios 3:18."),
-      StudySection(title: "8. Preguntas difíciles y falsas medidas", content: '''¿Un creyente maduro nunca falla? No; la madurez no equivale a impecabilidad, y la Escritura llama a confesar el pecado y seguir creciendo. ¿La madurez se mide por dones extraordinarios? No; los dones deben ejercerse en amor y edificación. ¿Tener muchos años en la Iglesia garantiza madurez? No; Hebreos advierte que el tiempo transcurrido no siempre corresponde al crecimiento esperado.
+La obra es del único Dios y las personas se distinguen en el testimonio bíblico. El Padre no es el Hijo; el Hijo no es el Espíritu. La madurez no se logra por autosuficiencia, sino por la acción divina y la respuesta obediente del creyente. La comunión trinitaria no debe explicarse como si fueran tres dioses cooperando desde fuera, sino conforme a la unidad del único Dios revelado en tres personas.''', references: "Romanos 8:14-17, 29; Gálatas 5:22-23; Efesios 3:14-19; Hebreos 12:5-11."),
+      StudySection(title: "8. Preguntas difíciles y errores", content: '''¿Un cristiano maduro ya no peca? La Escritura llama a confesar los pecados y enseña que nadie debe afirmar que no tiene pecado (1 Juan 1:8-10). ¿Madurez significa saberlo todo? No; el conocimiento humano es parcial y debe ejercerse con amor (1 Corintios 8:1-3; 13:9-12). ¿Las pruebas demuestran necesariamente falta de fe? No; Santiago enseña que pueden producir perseverancia.
 
-¿La disciplina espiritual compra el favor de Dios? No; es una respuesta de fe y una ayuda para la formación, no un medio para merecer salvación. ¿Compararse con otros ayuda? La Escritura llama a examinar la propia vida delante de Dios, sin orgullo ni desprecio por el proceso ajeno.''', references: "1 Corintios 13:1-7; Hebreos 5:11-14; 1 Juan 1:8-9; Gálatas 6:1-5; 1 Timoteo 4:7-8."),
-      StudySection(title: "9. Preguntas y respuestas bíblicas", content: '''¿Cuál es la meta de la madurez? Ser conformados a Cristo y edificados en la verdad y el amor. ¿Cómo se crece? Permaneciendo en Cristo, recibiendo la palabra y obedeciendo. ¿Quién produce el fruto? El Espíritu Santo.
+¿El crecimiento depende solo del esfuerzo personal? No; Dios obra en el creyente, pero también lo llama a ocuparse en su salvación con reverencia (Filipenses 2:12-13). No hay contradicción entre gracia y responsabilidad: la gracia capacita la obediencia. Otro error es medir madurez por carisma, popularidad, antigüedad o cargo, en lugar de examinar el fruto y la fidelidad.''', references: "1 Corintios 8:1-3; 13:9-12; Filipenses 2:12-13; Santiago 1:2-4; 1 Juan 1:8-10."),
+      StudySection(title: "9. Preguntas y respuestas bíblicas", content: '''¿Cómo crece un creyente? Permanece en la palabra, ora, participa de la comunión, obedece y sirve con los dones recibidos (Hechos 2:42; Juan 15:4-5; 1 Pedro 4:10-11). ¿Qué evidencia la madurez? Amor, discernimiento, dominio propio, humildad, perseverancia y fidelidad a la verdad (Gálatas 5:22-23; Efesios 4:13-15).
 
-¿Puede el creyente considerarse ya perfecto? No; Pablo reconoce que todavía prosigue hacia la meta. ¿La madurez se vive individualmente? También se desarrolla en comunidad, porque cada miembro contribuye a la edificación del cuerpo.''', references: "Juan 15:1-8; Efesios 4:13-16; Filipenses 3:12-16; Gálatas 5:22-25; 1 Pedro 2:2-3."),
-      StudySection(title: "10. Aplicación y síntesis doctrinal", content: '''El creyente puede evaluar su crecimiento preguntándose si conoce mejor la Escritura, ama con mayor sinceridad, responde al pecado con arrepentimiento, discierne la enseñanza, sirve sin buscar reconocimiento y persevera en las pruebas. Estas evidencias no son una lista para presumir, sino motivos para depender más de la gracia de Dios.
+¿Puede alguien tener mucho conocimiento y poca madurez? Sí; 1 Corintios 8:1 advierte que el conocimiento envanece si no está gobernado por el amor. ¿Qué hacer ante una caída? Confesar, recibir corrección, arrepentirse y continuar dependiendo de la gracia de Dios (Gálatas 6:1; 1 Juan 1:9).''', references: "Hechos 2:42; Juan 15:4-5; Gálatas 5:22-23; 6:1; 1 Pedro 4:10-11; 1 Juan 1:9."),
+      StudySection(title: "10. Aplicación y síntesis doctrinal", content: '''La madurez debe buscarse con paciencia y constancia. Conviene evaluar el crecimiento por la fidelidad a Cristo, el amor al prójimo, la capacidad de discernir, la disposición para aprender y el servicio humilde. Las congregaciones deben promover enseñanza sólida y relaciones donde exista exhortación, cuidado y restauración.
 
-La Iglesia debe crear espacios donde la verdad se enseñe, las preguntas se reciban y los creyentes puedan servir de acuerdo con su madurez. Los más avanzados no deben despreciar a quienes comienzan; deben acompañarlos con paciencia. La madurez cristiana siempre se expresa en humildad, amor y fidelidad a Cristo.''', references: "Romanos 12:3-10; Gálatas 6:1-2; Efesios 4:15-16; Colosenses 3:12-17; 2 Pedro 3:18.")
+Ningún creyente debe compararse orgullosamente con otros ni desesperarse por no haber alcanzado todavía la plenitud. Filipenses 3 muestra a Pablo avanzando con perseverancia, consciente de que aún no había llegado a la meta. La esperanza final es ser plenamente conformados a Cristo. Mientras tanto, el Espíritu forma el carácter y la Iglesia se edifica en amor.''', references: "Filipenses 3:12-15; Efesios 4:15-16; Colosenses 3:12-17; 2 Pedro 3:18.")
     ],
-    conclusion: '''La madurez cristiana es crecimiento progresivo en conocimiento, carácter, discernimiento y servicio. No es impecabilidad ni superioridad, sino dependencia cada vez más profunda de Cristo. El Padre forma a sus hijos, el Hijo es la medida de la vida nueva y el Espíritu produce fruto. La Iglesia debe acompañar este proceso con verdad, paciencia y amor hasta que sus miembros sean edificados en la plenitud de Cristo.''',
+    conclusion: '''La madurez cristiana no es impecabilidad ni acumulación de información, sino crecimiento integral hacia la semejanza de Cristo. Se reconoce en la verdad acompañada de amor, el discernimiento, el fruto del Espíritu, la perseverancia y el servicio. El Padre forma a sus hijos, el Hijo es la meta y el modelo, y el Espíritu produce transformación. La gracia no elimina la responsabilidad del creyente: la hace posible y sostiene su avance hasta la consumación.''',
   ),
   Study(
     number: '150',
     title: "La fidelidad de la Iglesia a la verdad apostólica: guardar y transmitir la sana doctrina",
     subtitle: "La responsabilidad de conservar, enseñar y transmitir el evangelio recibido, sin añadir ni quitar a la Palabra.",
-    introduction: '''La fidelidad de la Iglesia a la verdad apostólica consiste en recibir, guardar, enseñar y transmitir el evangelio de Jesucristo sin alterarlo. La Iglesia no es dueña de la verdad ni puede reemplazar la revelación recibida por novedades humanas. Su responsabilidad es permanecer en la enseñanza apostólica, examinar toda doctrina y formar a nuevas generaciones para anunciar fielmente a Cristo.
+    introduction: '''La Iglesia recibió el encargo de guardar el evangelio apostólico, enseñar la verdad y transmitirla fielmente a las generaciones siguientes. La sana doctrina no es una colección de opiniones humanas ni una tradición que pueda modificarse según las preferencias de cada época. Es la enseñanza coherente con las Escrituras y centrada en Jesucristo, conforme al testimonio apostólico.
 
-Este estudio cierra el catálogo de 150 temas y reúne principios que atraviesan toda la obra: autoridad de las Escrituras, centralidad de Jesucristo, discernimiento doctrinal, vida santa y misión. La fidelidad no es rigidez sin amor ni tradición sin examen; es obediencia a la palabra de Dios. El Padre envía al Hijo, el Hijo revela al Padre, y el Espíritu guía en la verdad y glorifica a Cristo.''',
+Este estudio final del catálogo examina la responsabilidad de conservar la verdad, probar las enseñanzas, corregir el error y transmitir el mensaje sin alterarlo. También distingue fidelidad doctrinal de rigidez sectaria: la Iglesia debe mantener el evangelio con firmeza y, al mismo tiempo, enseñar con mansedumbre, amor y paciencia. La verdad que guarda es la revelación del único Dios: el Padre envió al Hijo, y el Espíritu Santo da testimonio de Cristo y guía a la Iglesia conforme a la verdad.''',
     sections: [
-      StudySection(title: "1. Delimitación y conceptos", content: '''La verdad apostólica es el mensaje acerca de Jesucristo transmitido por los apóstoles como testigos autorizados de su vida, muerte y resurrección, conforme a las Escrituras. Guardar la sana doctrina significa conservar el contenido del evangelio y enseñarlo fielmente. No significa elevar costumbres humanas al nivel de revelación ni prohibir toda reflexión teológica. La Iglesia sostiene y proclama la verdad recibida; no la crea.''', references: "Juan 17:17; Hechos 2:42; 1 Timoteo 3:14-16; 2 Timoteo 1:13-14."),
-      StudySection(title: "2. Contexto histórico y literario", content: '''Los apóstoles escribieron a iglesias que enfrentaban persecución, divisiones y enseñanzas que deformaban el evangelio. Las cartas pastorales advierten contra mitos y maestros que se apartaban de la verdad. Judas exhorta a contender por la fe entregada a los santos. La transmisión se realizaba mediante predicación, enseñanza oral y escritos leídos en las congregaciones.''', references: "1 Tesalonicenses 2:13; 2 Tesalonicenses 2:15; 1 Timoteo 1:3-7; Judas 3-4."),
-      StudySection(title: "3. Fundamento en el Antiguo Testamento", content: '''Deuteronomio 4:1-2 ordena escuchar los estatutos de Dios y no añadir ni quitar a sus mandamientos. Deuteronomio 6 exige guardar la palabra y transmitirla a los hijos. Los profetas denuncian a quienes hablan por su propia autoridad y no conforme a la palabra del Señor. La fidelidad requería recordar lo que Dios había dicho, no reemplazarlo por prácticas populares.''', references: "Deuteronomio 4:1-2; 6:4-9; 12:32; Jeremías 23:16-22."),
-      StudySection(title: "4. Enseñanza de Jesús y los apóstoles", content: '''Jesús afirma que la palabra de Dios es verdad y denuncia tradiciones humanas que invalidan el mandamiento divino. Después de resucitar comisiona a sus discípulos para enseñar todo lo que mandó. Pablo entrega a Timoteo un modelo de sana enseñanza y ordena confiarlo a personas fieles capaces de enseñar a otros. La Iglesia debe transmitir el mismo evangelio sin cambiar su contenido.''', references: "Mateo 28:18-20; Marcos 7:6-13; Juan 17:17; 2 Timoteo 1:13-14; 2:2; Judas 3."),
-      StudySection(title: "5. Análisis exegético", content: '''2 Timoteo 1:13-14 llama a retener las sanas palabras en la fe y el amor que son en Cristo, y a guardar el buen depósito por el Espíritu Santo. La doctrina no se conserva mediante orgullo, sino en fe, amor y dependencia del Espíritu. Judas 3 habla de la fe entregada a los santos; su carácter recibido impide sustituir el evangelio por enseñanzas que niegan al Señor.''', references: "2 Timoteo 1:13-14; Judas 3-4, 20-23; 2 Pedro 1:19-21."),
-      StudySection(title: "6. Relación con el conjunto de las Escrituras", content: '''La autoridad de la palabra atraviesa toda la Biblia: Dios habla, su pueblo escucha y los mensajeros transmiten fielmente. Los profetas llaman al arrepentimiento; Jesús cumple las Escrituras; los apóstoles dan testimonio de su obra. Hechos 17:11 elogia a los bereanos porque examinaban las Escrituras para comprobar lo que escuchaban. La fidelidad no exige credulidad ante cualquier predicador.''', references: "Deuteronomio 4:1-2; Lucas 24:25-27, 44-47; Hechos 17:10-12; 2 Pedro 1:19-21."),
-      StudySection(title: "7. Perspectiva trinitaria", content: '''La verdad apostólica anuncia al Padre, al Hijo y al Espíritu Santo. El Padre envía al Hijo y da testimonio de Él; el Hijo revela al Padre y promete al Consolador; el Espíritu enseña, recuerda las palabras de Jesús y glorifica al Hijo. Juan 14–16 mantiene estas distinciones personales. La Iglesia confiesa al único Dios sin confundir las personas ni dividir la esencia divina.''', references: "Mateo 3:16-17; 28:19; Juan 14:16-17, 26; 15:26; 16:13-15; Efesios 4:4-6."),
-      StudySection(title: "8. Preguntas difíciles y aparentes contradicciones", content: '''¿Contender por la fe significa discutir con todos? No; Judas llama a defender el mensaje y también a edificarse y mostrar misericordia. ¿La tradición carece de valor? No; puede transmitir fielmente la enseñanza, pero debe examinarse y nunca colocarse por encima de la Escritura. ¿La unidad exige aceptar cualquier enseñanza? No; la unidad bíblica está unida a una sola fe y al crecimiento en verdad.''', references: "Marcos 7:6-13; Efesios 4:1-16; 2 Timoteo 2:23-26; Judas 3, 20-23."),
-      StudySection(title: "9. Preguntas y respuestas bíblicas", content: '''¿Qué debe guardar la Iglesia? El evangelio apostólico y toda la enseñanza de Cristo. ¿Cómo reconoce el error? Compara lo enseñado con las Escrituras y examina el contexto. ¿Quién puede enseñar? Personas fieles, capacitadas y de carácter coherente, sujetas a la palabra. ¿Debe cambiarse el mensaje para hacerlo popular? No; debe comunicarse con claridad y amor sin alterar su contenido.''', references: "Mateo 28:18-20; Hechos 17:11; 1 Corintios 15:1-4; 2 Timoteo 2:2; Tito 2:1-8."),
-      StudySection(title: "10. Aplicación y conclusión", content: '''La Iglesia debe evaluar lo que enseña, formar maestros responsables, estudiar los textos en contexto y corregir con paciencia aquello que se aparta del evangelio. Cada creyente participa al conocer la Escritura, examinar lo que escucha, vivir en obediencia y compartir la esperanza con mansedumbre. La fidelidad apostólica no consiste en conservar fórmulas sin vida, sino en permanecer en Cristo y transmitir su verdad con amor.''', references: "Juan 17:17-21; Hechos 2:42; Efesios 4:15; 2 Timoteo 2:2; 1 Pedro 3:15-16.")
+      StudySection(title: "1. Delimitación del tema y conceptos", content: '''Sana doctrina significa enseñanza saludable, fiel al mensaje revelado y capaz de producir una vida conforme al evangelio. La fidelidad apostólica consiste en conservar el testimonio recibido de los apóstoles acerca de Jesucristo, su obra y las implicaciones de su señorío. Guardar la doctrina no significa congelar toda expresión cultural, sino no alterar el contenido de la fe.
+
+La Iglesia es columna y baluarte de la verdad en el sentido de que tiene la responsabilidad de sostener y proclamar la verdad recibida (1 Timoteo 3:15). No es propietaria de la revelación ni autoridad por encima de la Escritura. Su misión es servir a la verdad, enseñarla y vivir de acuerdo con ella.''', references: "1 Timoteo 3:14-16; 4:6-16; 2 Timoteo 1:13-14; Tito 2:1."),
+      StudySection(title: "2. Contexto histórico, cultural y literario", content: '''Los escritos apostólicos surgieron en comunidades reales que enfrentaban persecución, divisiones, enseñanzas distorsionadas y presiones culturales. Las cartas pastorales advierten contra mitos, genealogías interminables y doctrinas contrarias al evangelio. Judas exhorta a contender por la fe entregada una vez a los santos.
+
+La transmisión dependía de la predicación, la lectura pública, la enseñanza y la formación de nuevos maestros. En ese contexto, guardar la verdad exigía tanto claridad doctrinal como integridad moral. La Iglesia no debía responder al error con violencia o manipulación, sino con enseñanza fiel, corrección paciente y perseverancia.''', references: "Hechos 20:17-32; 1 Timoteo 1:3-7; 2 Timoteo 4:1-5; Judas 3-4."),
+      StudySection(title: "3. Fundamento en el Antiguo Testamento", content: '''Israel recibió el mandato de no añadir ni quitar a las palabras del pacto (Deuteronomio 4:1-2; 12:32). Los padres debían transmitir los mandamientos a sus hijos y recordar las obras de Dios. Los profetas denunciaron a quienes hablaban sin haber sido enviados por el Señor y a quienes alteraban la verdad para agradar al pueblo.
+
+La fidelidad bíblica incluye escuchar, obedecer y transmitir lo recibido. Jeremías 23 condena a los falsos profetas que hablaban visiones de su propio corazón y no la palabra del Señor. Estos principios preparan la exhortación apostólica a conservar el depósito de la fe sin inventar otro mensaje.''', references: "Deuteronomio 4:1-2; 6:4-9; 12:32; Jeremías 23:16-22; Proverbios 30:5-6."),
+      StudySection(title: "4. Enseñanza del Nuevo Testamento", content: '''Pablo encarga a Timoteo guardar el buen depósito por el Espíritu Santo (2 Timoteo 1:13-14) y transmitir lo aprendido a personas fieles capaces de enseñar a otros (2 Timoteo 2:2). Tito debe hablar lo que está de acuerdo con la sana doctrina (Tito 2:1). Judas llama a defender la fe entregada a los santos.
+
+La Iglesia apostólica perseveraba en la enseñanza de los apóstoles (Hechos 2:42). Gálatas 1:6-9 advierte contra cualquier evangelio diferente, incluso si quien lo proclama pretende tener autoridad extraordinaria. La autoridad del mensaje no depende del prestigio del mensajero, sino de su conformidad con la revelación de Dios.''', references: "Hechos 2:42; Gálatas 1:6-9; 2 Timoteo 1:13-14; 2:2; Tito 2:1; Judas 3."),
+      StudySection(title: "5. Análisis exegético de pasajes principales", content: '''En 2 Timoteo 1:13-14, Pablo manda retener la forma de las sanas palabras y guardar el buen depósito. El contexto incluye el sufrimiento por el evangelio y la necesidad de no avergonzarse del testimonio del Señor. La fidelidad doctrinal está unida al valor y a la perseverancia, pero se ejerce mediante el Espíritu Santo que habita en los creyentes.
+
+En Hechos 20:28-31, Pablo advierte a los ancianos sobre peligros externos e internos. La vigilancia pastoral tiene como fin proteger al rebaño y mantenerlo en la verdad. En Judas 3, la fe fue entregada una vez a los santos; la exhortación no autoriza a añadir nuevas revelaciones que sustituyan el evangelio, sino a defender el mensaje recibido.''', references: "Hechos 20:28-31; 2 Timoteo 1:13-14; Judas 3-4."),
+      StudySection(title: "6. Relación con el conjunto de las Escrituras", content: '''La fidelidad doctrinal se relaciona con la lectura pública de la Escritura, la enseñanza, el discernimiento y la obediencia. Isaías 8:20 llama a comparar las afirmaciones con la ley y el testimonio; los bereanos examinaron diariamente las Escrituras para comprobar la predicación que escuchaban (Hechos 17:11). Primera de Juan 4:1 ordena probar los espíritus.
+
+La verdad no debe separarse del amor. Efesios 4:15 llama a seguir la verdad en amor, y 2 Timoteo 2:24-25 pide que el siervo del Señor no sea contencioso, sino amable y apto para enseñar. La Iglesia debe rechazar el error sin adoptar orgullo, insulto o violencia. La doctrina sana forma una comunidad que habla verdad y practica justicia.''', references: "Isaías 8:20; Hechos 17:11; Efesios 4:15; 2 Timoteo 2:24-25; 1 Juan 4:1-6."),
+      StudySection(title: "7. Perspectiva trinitaria: el Dios que revela y guarda la verdad", content: '''El Padre es fuente y autor del propósito salvador; envía al Hijo y da testimonio de Él. Jesucristo es la verdad encarnada y el contenido central del evangelio (Juan 1:14; 14:6). El Espíritu Santo es el Espíritu de verdad que da testimonio de Cristo y recuerda sus palabras a los discípulos (Juan 14:26; 15:26; 16:13-14).
+
+La misión de enseñar la sana doctrina debe reflejar este testimonio bíblico sin confundir las personas. El Padre no es el Hijo, y el Espíritu no es el Hijo; sin embargo, no se proclaman tres dioses ni tres evangelios. La Iglesia guarda la verdad acerca del único Dios y anuncia la salvación que Él ha realizado por medio de Jesucristo en el poder del Espíritu.''', references: "Juan 1:14; 14:6, 26; 15:26; 16:13-14; 17:17-21; Efesios 4:4-6."),
+      StudySection(title: "8. Preguntas difíciles, aparentes contradicciones y errores", content: '''¿Contender por la fe significa discutir agresivamente? No; Judas 3 llama a defender la fe, mientras 2 Timoteo 2:24-25 ordena corregir con mansedumbre. ¿La fidelidad exige repetir cada formulación histórica sin examinarla? No; toda enseñanza debe probarse por las Escrituras. ¿La unidad cristiana permite aceptar cualquier doctrina? No; Gálatas 1:6-9 muestra que el evangelio no puede sustituirse para preservar una apariencia de unidad.
+
+¿La Iglesia puede añadir requisitos humanos para ser salvo? No; hacerlo puede distorsionar el evangelio de la gracia. ¿Cómo distinguir una explicación legítima de una doctrina nueva? Debe evaluarse su fundamento textual, contexto, coherencia con el conjunto de la Escritura y fidelidad al testimonio apostólico. La tradición puede ayudar, pero no reemplaza la autoridad de la Palabra.''', references: "Gálatas 1:6-9; Hechos 17:11; Judas 3; 2 Timoteo 2:24-25; Colosenses 2:8."),
+      StudySection(title: "9. Preguntas y respuestas fundamentadas bíblicamente", content: '''¿Qué debe guardar la Iglesia? El evangelio y la enseñanza apostólica recibida en las Escrituras (2 Timoteo 1:13-14; Judas 3). ¿Cómo debe examinar una doctrina? Comparándola con la Escritura en su contexto y considerando el testimonio bíblico completo (Hechos 17:11; 1 Juan 4:1). ¿Quién puede enseñar? Quienes sean capacitados y reconocidos conforme a los requisitos bíblicos, con fidelidad y carácter (1 Timoteo 3:1-7; 2 Timoteo 2:2).
+
+¿La verdad debe enseñarse con dureza? Debe hablarse con amor y corregirse con mansedumbre (Efesios 4:15; 2 Timoteo 2:24-25). ¿Qué hacer cuando una enseñanza contradice el evangelio? Rechazarla y permanecer en la doctrina de Cristo, procurando restaurar a quienes han sido confundidos (Gálatas 1:8-9; 2 Juan 9-11).''', references: "Hechos 17:11; 1 Timoteo 3:1-7; 2 Timoteo 1:13-14; 2:2, 24-25; Efesios 4:15; Judas 3."),
+      StudySection(title: "10. Aplicación, síntesis doctrinal y conclusión", content: '''La Iglesia debe leer y enseñar la Biblia de manera constante, preparar maestros responsables, examinar las enseñanzas y corregir el error con paciencia. También debe transmitir la fe a la siguiente generación y evitar que la doctrina se convierta en una herramienta de orgullo o dominio. La fidelidad se demuestra tanto en lo que se confiesa como en la manera en que se vive.
+
+El propósito final no es ganar discusiones, sino permanecer en Cristo, proteger el evangelio y edificar una comunidad que adore al Padre, siga al Hijo y camine por el Espíritu. La sana doctrina debe producir amor, santidad, justicia, perseverancia y testimonio. Así la Iglesia guarda el depósito recibido y lo transmite sin alterarlo.''', references: "Mateo 28:19-20; Hechos 2:42; Efesios 4:15-16; 2 Timoteo 2:2; 4:1-5; Tito 2:1-10.")
     ],
-    conclusion: '''La Iglesia recibió un evangelio que no le pertenece y que no puede modificar. Su tarea es conservarlo, enseñarlo, examinar toda doctrina a la luz de las Escrituras y transmitirlo con fidelidad a nuevas generaciones. La sana doctrina permanece unida al amor, la santidad y la misión. El Padre envía al Hijo, el Hijo revela al Padre y salva a su pueblo, y el Espíritu guía en la verdad y glorifica a Cristo.''',
+    conclusion: '''La fidelidad de la Iglesia consiste en guardar y transmitir el evangelio apostólico, probar toda enseñanza por las Escrituras y vivir de acuerdo con la verdad confesada. Esta responsabilidad requiere maestros fieles, discernimiento y corrección paciente. La Iglesia no es dueña de la revelación: es servidora de la Palabra. El Padre envió al Hijo, Jesucristo es la verdad y el centro del evangelio, y el Espíritu Santo da testimonio de Él y guía a los creyentes. La sana doctrina alcanza su propósito cuando forma una comunidad que persevera en la verdad, el amor y la obediencia.''',
   ),
 ];
 
