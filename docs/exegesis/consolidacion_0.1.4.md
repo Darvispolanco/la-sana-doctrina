@@ -19,3 +19,11 @@ El registro de cobertura se conserva en `coverage_progress.json`. Los estudios 1
 
 ## Distribución
 Los tres segmentos adicionales se cargan desde el servicio de contenido actualizable. La publicación remota los incorpora al manifiesto. El objetivo es una sola entrega consolidada 0.1.4, no una APK por cada PR.
+
+
+## Resultado de integración
+- PR #137 se fusionó mediante squash en `main` con commit `3eace35bbc4b6149fd4e56fa44215f6d421a1b6c`.
+- GitHub Actions #1670 terminó correctamente: análisis Flutter, pruebas, auditoría de referencias bíblicas y catálogo de contenido pasaron.
+- Las etapas de APK y Shorebird se omitieron; no se creó ni publicó un artefacto nuevo.
+- PR #101, #126 y #133 se cerraron como sustituidos por la consolidación.
+- El Estudio 110 continúa pendiente; el detalle actualizado está en `coverage_progress.json`.
