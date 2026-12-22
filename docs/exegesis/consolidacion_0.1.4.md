@@ -27,3 +27,7 @@ Los tres segmentos adicionales se cargan desde el servicio de contenido actualiz
 - Las etapas de APK y Shorebird se omitieron; no se creó ni publicó un artefacto nuevo.
 - PR #101, #126 y #133 se cerraron como sustituidos por la consolidación.
 - El Estudio 110 continúa pendiente; el detalle actualizado está en `coverage_progress.json`.
+
+
+## Parche Shorebird
+Se solicita un parche Dart sobre la versión instalada `0.1.4+1078`. Los cambios de esta consolidación no modifican Kotlin, Gradle, permisos ni identificador de paquete. Los tres segmentos exegéticos ya se publicaron como contenido remoto en GitHub Pages; el parche se limita al cargador Dart y su allowlist. El resultado de Shorebird se registrará después de completar el workflow.
