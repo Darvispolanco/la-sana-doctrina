@@ -209,6 +209,50 @@ add_file("exegesis/passage_commentaries.json", exegesis_raw,
          "Análisis exegético y contextual",
          f"{len(commentaries)} comentarios bíblicos documentados")
 
+# Publicar los segmentos consolidados de exégesis como recursos independientes.
+for segment_name, segment_title in [
+    ("branch_unique_merged_01.json", "Exégesis complementaria, segmento 1"),
+    ("branch_unique_merged_02.json", "Exégesis complementaria, segmento 2"),
+    ("supplemental_commentaries.json", "Exégesis complementaria, estudios 54–104"),
+]:
+    segment_source = ROOT / "assets" / "exegesis" / segment_name
+    if not segment_source.is_file():
+        raise SystemExit(f"Falta el segmento exegético: {segment_name}")
+    segment_raw = segment_source.read_bytes()
+    try:
+        segment_payload = json.loads(segment_raw)
+    except (UnicodeDecodeError, json.JSONDecodeError) as error:
+        raise SystemExit(f"El segmento {segment_name} no contiene JSON válido: {error}") from error
+    segment_commentaries = (
+        segment_payload.get("commentaries")
+        if isinstance(segment_payload, dict) else None
+    )
+    if not isinstance(segment_commentaries, dict) or not segment_commentaries:
+        raise SystemExit(f"El segmento {segment_name} no contiene comentarios")
+    for reference, commentary in segment_commentaries.items():
+        if (
+            not str(reference).strip()
+            or not isinstance(commentary, dict)
+            or not isinstance(commentary.get("sections"), list)
+            or len(commentary["sections"]) != 9
+            or not isinstance(commentary.get("bibliography"), list)
+            or not commentary["bibliography"]
+            or not isinstance(commentary.get("biblicalReferences"), list)
+            or not commentary["biblicalReferences"]
+        ):
+            raise SystemExit(f"Comentario exegético inválido en {segment_name}: {reference!r}")
+    segment_target = OUTPUT / "exegesis" / segment_name
+    segment_target.parent.mkdir(parents=True, exist_ok=True)
+    segment_target.write_bytes(segment_raw)
+    add_file(
+        f"exegesis/{segment_name}",
+        segment_raw,
+        f"exegesis_{segment_name.removesuffix('.json')}",
+        "exegesis",
+        segment_title,
+        f"{len(segment_commentaries)} comentarios exegéticos validados",
+    )
+
 bible_target = OUTPUT / "biblia" / "rv1909.json"
 bible_target.parent.mkdir(parents=True, exist_ok=True)
 bible_target.write_bytes(bible_raw)

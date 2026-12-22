@@ -20,6 +20,20 @@ void main() {
       ContentUpdateService.isAllowedContentPath('config/donations.json'),
       isTrue,
     );
+    for (final path in <String>[
+      'exegesis/passage_commentaries.json',
+      'exegesis/branch_unique_merged_01.json',
+      'exegesis/branch_unique_merged_02.json',
+      'exegesis/supplemental_commentaries.json',
+    ]) {
+      expect(ContentUpdateService.isAllowedContentPath(path), isTrue);
+    }
+    expect(
+      ContentUpdateService.isAllowedContentPath(
+        'exegesis/../../secrets.json',
+      ),
+      isFalse,
+    );
     expect(
       ContentUpdateService.isAllowedContentPath('config/../../secrets.json'),
       isFalse,
