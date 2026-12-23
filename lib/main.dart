@@ -338,7 +338,7 @@ Map<String, dynamic>? findCoveringExegesisCommentary({
     if(c2<c1 || (c2==c1 && v2<v1)) return null;
     final start=pos(c1,v1), end=pos(c2,v2);
     if(start==null || end==null || end<start) return null;
-    return {'start':start,'end':end};
+    return {'start':start,'end':end,'book':ordered.indexOf(book)};
   }
   final wanted=span(reference);
   if(wanted==null) return null;
@@ -352,7 +352,8 @@ Map<String, dynamic>? findCoveringExegesisCommentary({
     final scope=value['scope'] is String ? value['scope'] as String : entry.key;
     final candidate=span(scope) ?? span(entry.key);
     if(candidate==null) continue;
-    if(candidate['start']!<=wanted['start']! && candidate['end']!>=wanted['end']!) {
+    if(candidate['book']==wanted['book'] &&
+        candidate['start']!<=wanted['start']! && candidate['end']!>=wanted['end']!) {
       final width=candidate['end']!-candidate['start']!;
       if(width<bestWidth) { best=value;bestWidth=width; }
     }
@@ -719,6 +720,12 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
           debugPrint('No se pudo cargar el segmento exegético $segment: $error');
         }
       }
+      final originalSource = await ContentUpdateService.loadTextLatest(
+        'exegesis/original_commentary_overrides.json',
+        fallbackAssetPath: 'assets/exegesis/original_commentary_overrides.json',
+      );
+      final originals = (jsonDecode(originalSource) as Map<String, dynamic>)['commentaries'] as Map<String, dynamic>;
+      commentaries.addAll(originals);
       curatedCommentary = findCoveringExegesisCommentary(
         reference: normalizedReference,
         commentaries: commentaries,
