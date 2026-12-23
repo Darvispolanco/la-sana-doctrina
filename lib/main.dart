@@ -2919,6 +2919,25 @@ class PolicySection extends StatefulWidget {
 
 class _PolicySectionState extends State<PolicySection> {
   final List<TapGestureRecognizer> _linkRecognizers = [];
+  late List<InlineSpan> _bodySpans;
+
+  @override
+  void initState() {
+    super.initState();
+    _bodySpans = _buildBodySpans();
+  }
+
+  @override
+  void didUpdateWidget(covariant PolicySection oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.body != widget.body) {
+      for (final recognizer in _linkRecognizers) {
+        recognizer.dispose();
+      }
+      _linkRecognizers.clear();
+      _bodySpans = _buildBodySpans();
+    }
+  }
 
   @override
   void dispose() {
@@ -2996,7 +3015,7 @@ class _PolicySectionState extends State<PolicySection> {
           ),
           const SizedBox(height: 6),
           Text.rich(
-            TextSpan(children: _buildBodySpans()),
+            TextSpan(children: _bodySpans),
             style: const TextStyle(height: 1.5),
           ),
         ],
