@@ -161,9 +161,7 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
         .replaceAll(RegExp(r'(?<!\*)\*(?!\*)(.*?)\*(?!\*)'), r'$1')
         .replaceAll(RegExp(r'__(.*?)__'), r'$1')
         .replaceAll(RegExp(r'[\x60]{1,3}'), '')
-        // Primero se retira el formato Markdown: así también se reconocen
-        // enumeraciones como **1. Título** o **1)** Título.
-        .replaceAll(RegExp(r'^\s*\d+[.)]\s+', multiLine: true), '')
+        // Se conservan las enumeraciones explícitas del contenido original.
         .replaceAll(RegExp(r'^\s*[-*+]\s+', multiLine: true), '')
         .replaceAll(RegExp(r'^\s*>\s?', multiLine: true), '')
         .replaceAll(RegExp(r'^\s*[-|: ]{3,}\s*$', multiLine: true), '')
