@@ -1,6 +1,6 @@
 # Política de privacidad — La Sana Doctrina
 
-**Última actualización: 6 de diciembre de 2026**
+**Última actualización: 23 de diciembre de 2026**
 
 ## 1. Responsable y contacto
 
