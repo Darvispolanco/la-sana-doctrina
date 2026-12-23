@@ -60,12 +60,12 @@
         ],
         "judasNormalization": "implemented",
         "tests": "test/study_110_exegesis_test.dart",
-        "validation": "CI pendiente; no declarar cobertura completa hasta verificar auditoría integral."
+        "validation": "Validación estructural JSON aprobada; CI integral pendiente tras corrección de lib/main.dart."
       }
     }
   },
   "nextStudy": 110,
-  "lastBlocker": "Estudio 110: ámbitos y normalización implementados en rama; pendiente CI y auditoría integral.",
+  "lastBlocker": "Corpus pausado en estudio 110; pendiente CI integral antes de certificar cobertura.",
   "lastVerifiedWorkflow": {
     "run": 51190711293,
     "runNumber": 1670,
@@ -86,5 +86,12 @@
     "uniqueCommentaryKeys": 1328,
     "apkBuilt": false,
     "shorebirdPatchPublished": false
+  },
+  "corpusClosure": {
+    "status": "paused",
+    "lastStudy": 110,
+    "nextStudy": null,
+    "scope": "No continuar con el estudio 111 hasta nueva instrucción.",
+    "validation": "JSON válido; 266 comentarios suplementarios con nueve secciones y bibliografía; tres ámbitos del estudio 110 presentes. Corrección de duplicación de main.dart y normalización Judas 3. CI integral pendiente."
   }
 }
