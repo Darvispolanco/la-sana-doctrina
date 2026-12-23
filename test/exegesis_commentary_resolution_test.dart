@@ -132,4 +132,25 @@ void main() {
       books: books,
     ), isNull);
   });
+
+  test('acepta el contexto literario ampliado del comentario original', () {
+    final commentary = {
+      'scope': 'Juan 1:1-18, con atención especial a 1:1-5',
+      'title': 'El Verbo eterno hecho carne',
+    };
+    expect(findCoveringExegesisCommentary(
+      reference: 'Juan 1:1-18',
+      commentaries: {'juan 1:1-18': commentary},
+      books: books,
+    ), same(commentary));
+  });
+
+  test('acepta una cita principal dentro de su contexto ampliado', () {
+    final commentary = {'scope': 'Juan 1:1-18, con atención especial al prólogo'};
+    expect(findCoveringExegesisCommentary(
+      reference: 'Juan 1:2',
+      commentaries: {'juan 1:1-5': commentary},
+      books: books,
+    ), same(commentary));
+  });
 }
