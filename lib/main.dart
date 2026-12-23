@@ -12,6 +12,7 @@ import 'content_update_service.dart';
 import 'content_updates_tile.dart';
 import 'donations_page.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:url_launcher/url_launcher.dart';
 import 'dictionary_extra.dart';
 import 'dictionary_data.dart';
 import 'quiz_data.dart';
@@ -2902,30 +2903,115 @@ class AboutPage extends StatelessWidget {
   }
 }
 
-class PrivacyPolicyPage extends StatelessWidget {
-  const PrivacyPolicyPage({super.key});
+class PolicySection extends StatefulWidget {
+  const PolicySection({
+    super.key,
+    required this.heading,
+    required this.body,
+  });
 
-  static const Color _navy = Color(0xFF14243A);
+  final String heading;
+  final String body;
 
-  Widget _section(String heading, String body) {
+  @override
+  State<PolicySection> createState() => _PolicySectionState();
+}
+
+class _PolicySectionState extends State<PolicySection> {
+  final List<TapGestureRecognizer> _linkRecognizers = [];
+
+  @override
+  void dispose() {
+    for (final recognizer in _linkRecognizers) {
+      recognizer.dispose();
+    }
+    super.dispose();
+  }
+
+  List<InlineSpan> _buildBodySpans() {
+    final spans = <InlineSpan>[];
+    final urlPattern = RegExp(r'https?://[^\\s]+');
+    var currentIndex = 0;
+
+    for (final match in urlPattern.allMatches(widget.body)) {
+      if (match.start > currentIndex) {
+        spans.add(TextSpan(
+          text: widget.body.substring(currentIndex, match.start),
+        ));
+      }
+
+      var url = match.group(0)!;
+      var trailing = '';
+      while (url.isNotEmpty && '.,;:!?)]}'.contains(url[url.length - 1])) {
+        trailing = url[url.length - 1] + trailing;
+        url = url.substring(0, url.length - 1);
+      }
+
+      if (url.isNotEmpty) {
+        final uri = Uri.tryParse(url);
+        if (uri != null && (uri.scheme == 'http' || uri.scheme == 'https')) {
+          final recognizer = TapGestureRecognizer()
+            ..onTap = () {
+              launchUrl(uri, mode: LaunchMode.externalApplication);
+            };
+          _linkRecognizers.add(recognizer);
+          spans.add(TextSpan(
+            text: url,
+            style: const TextStyle(
+              color: Color(0xFF1B65A8),
+              decoration: TextDecoration.underline,
+            ),
+            recognizer: recognizer,
+          ));
+        } else {
+          spans.add(TextSpan(text: url));
+        }
+      }
+      if (trailing.isNotEmpty) {
+        spans.add(TextSpan(text: trailing));
+      }
+      currentIndex = match.end;
+    }
+
+    if (currentIndex < widget.body.length) {
+      spans.add(TextSpan(text: widget.body.substring(currentIndex)));
+    }
+    return spans;
+  }
+
+  @override
+  Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.only(bottom: 18),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            heading,
+            widget.heading,
             style: const TextStyle(
-              color: _navy,
+              color: Color(0xFF14243A),
               fontSize: 16,
               fontWeight: FontWeight.bold,
             ),
           ),
           const SizedBox(height: 6),
-          Text(body, style: const TextStyle(height: 1.5)),
+          Text.rich(
+            TextSpan(children: _buildBodySpans()),
+            style: const TextStyle(height: 1.5),
+          ),
         ],
       ),
     );
+  }
+}
+
+class PrivacyPolicyPage extends StatelessWidget {
+  const PrivacyPolicyPage({super.key});
+
+  static const Color _navy = Color(0xFF14243A);
+
+  Widget _section(String heading, String body) {
+    return PolicySection(heading: heading, body: body);
   }
 
   @override
