@@ -222,6 +222,62 @@ String normalizeRv1909Location(String bookName, String location) {
   return normalized;
 }
 
+/// Busca una coincidencia exacta o el comentario más específico que cubra
+/// completamente la referencia solicitada.
+Map<String, dynamic>? findCuratedCommentaryForReference(
+  Map<String, dynamic> commentaries,
+  String normalizedReference,
+) {
+  final exact = commentaries[normalizedReference];
+  if (exact is Map<String, dynamic>) return exact;
+
+  String normalizeBook(String value) => value
+      .toLowerCase()
+      .replaceAll('á', 'a')
+      .replaceAll('é', 'e')
+      .replaceAll('í', 'i')
+      .replaceAll('ó', 'o')
+      .replaceAll('ú', 'u')
+      .replaceAll('ü', 'u')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+
+  final requested = RegExp(r'^(.*?)\s+(\d{1,3}):(\d+)(?:-(\d+))?$')
+      .firstMatch(normalizedReference.trim());
+  if (requested == null) return null;
+
+  final requestedBook = normalizeBook(requested.group(1)!);
+  final requestedChapter = int.parse(requested.group(2)!);
+  final requestedStart = int.parse(requested.group(3)!);
+  final requestedEnd = int.tryParse(requested.group(4) ?? '') ?? requestedStart;
+  if (requestedStart > requestedEnd) return null;
+
+  Map<String, dynamic>? best;
+  var bestWidth = 1 << 30;
+  for (final entry in commentaries.entries) {
+    final candidate = entry.value;
+    if (candidate is! Map<String, dynamic>) continue;
+    final parsed = RegExp(r'^(.*?)\s+(\d{1,3}):(\d+)(?:-(\d+))?$')
+        .firstMatch(entry.key.trim());
+    if (parsed == null || normalizeBook(parsed.group(1)!) != requestedBook) {
+      continue;
+    }
+    if (int.parse(parsed.group(2)!) != requestedChapter) continue;
+
+    final candidateStart = int.parse(parsed.group(3)!);
+    final candidateEnd = int.tryParse(parsed.group(4) ?? '') ?? candidateStart;
+    if (candidateStart > requestedStart || candidateEnd < requestedEnd) {
+      continue;
+    }
+    final width = candidateEnd - candidateStart;
+    if (width < bestWidth) {
+      best = candidate;
+      bestWidth = width;
+    }
+  }
+  return best;
+}
+
 /// Expande una cita encadenada que omite el libro después del primer tramo.
 List<String> expandChainedBibleReferences(
   String reference, {
@@ -630,8 +686,10 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
           debugPrint('No se pudo cargar el segmento exegético $segment: $error');
         }
       }
-      final value = commentaries[normalizedReference];
-      if (value is Map<String, dynamic>) curatedCommentary = value;
+      curatedCommentary = findCuratedCommentaryForReference(
+        commentaries,
+        normalizedReference,
+      );
     } catch (error) {
       debugPrint('No se pudo cargar el corpus exegético: $error');
     }
