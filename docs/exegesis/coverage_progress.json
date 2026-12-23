@@ -38,7 +38,7 @@
       "coverage": "Las pruebas específicas y la auditoría integral del workflow #1657 pasaron; las 35 referencias principales resuelven ámbitos curatoriales."
     },
     "110": {
-      "status": "pending_exegesis",
+      "status": "pending_validation",
       "sections": 10,
       "uniqueReferenceGroups": 33,
       "coveredByExistingCuratedScopes": 29,
@@ -51,11 +51,21 @@
         "Judas 3"
       ],
       "coverage": "Comprobación puntual tras integrar el corpus de 1,328 claves únicas: siguen faltando los ámbitos independientes Deuteronomio 31:24-26, Nehemías 8:1-8 y Salmos 119:89. Existe una clave Judas 3, pero requiere normalización en el parser antes de considerarla resuelta. No se marca completo.",
-      "blocker": "La integración general se fusionó en main mediante PR #137, pero el Estudio 110 sigue pendiente de los tres ámbitos exegéticos y de normalizar Judas 3. La ejecución CI #1670 pasó análisis, pruebas, referencias bíblicas y catálogo; no ejecutó una auditoría específica de cobertura ni publicó un parche."
+      "blocker": "La integración general se fusionó en main mediante PR #137, pero el Estudio 110 sigue pendiente de los tres ámbitos exegéticos y de normalizar Judas 3. La ejecución CI #1670 pasó análisis, pruebas, referencias bíblicas y catálogo; no ejecutó una auditoría específica de cobertura ni publicó un parche.",
+      "implementation": {
+        "addedScopes": [
+          "Deuteronomio 31:24-26",
+          "Nehemías 8:1-8",
+          "Salmos 119:89"
+        ],
+        "judasNormalization": "implemented",
+        "tests": "test/study_110_exegesis_test.dart",
+        "validation": "CI pendiente; no declarar cobertura completa hasta verificar auditoría integral."
+      }
     }
   },
   "nextStudy": 110,
-  "lastBlocker": "Estudio 110 sigue pendiente: faltan Deuteronomio 31:24-26, Nehemías 8:1-8 y Salmos 119:89 como ámbitos independientes; Judas 3 requiere normalización. No marcar terminado hasta completar esos ámbitos y ejecutar la auditoría específica.",
+  "lastBlocker": "Estudio 110: ámbitos y normalización implementados en rama; pendiente CI y auditoría integral.",
   "lastVerifiedWorkflow": {
     "run": 51190711293,
     "runNumber": 1670,
