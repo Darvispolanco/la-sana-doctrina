@@ -342,16 +342,29 @@ Map<String, dynamic>? findCoveringExegesisCommentary({
   }
   final wanted=span(reference);
   if(wanted==null) return null;
+  // A matching key is not sufficient: the stored scope must also match.
   final exact=commentaries[norm(reference)];
-  if(exact is Map<String,dynamic>) return exact;
+  if(exact is Map<String,dynamic>) {
+    final scope=exact['scope'];
+    final declared=scope is String ? span(scope) : null;
+    if(declared!=null && declared['book']==wanted['book'] &&
+        declared['start']==wanted['start'] && declared['end']==wanted['end']) {
+      return exact;
+    }
+  }
   Map<String,dynamic>? best;
   var bestWidth=1<<62;
   for(final entry in commentaries.entries) {
     final value=entry.value;
     if(value is! Map<String,dynamic>) continue;
     final scope=value['scope'] is String ? value['scope'] as String : entry.key;
-    final candidate=span(scope) ?? span(entry.key);
-    if(candidate==null) continue;
+    final candidate=span(scope);
+    final keySpan=span(entry.key);
+    // Never silently substitute an unrelated or malformed scope.
+    if(candidate==null || keySpan==null ||
+        candidate['book']!=keySpan['book'] ||
+        candidate['start']!=keySpan['start'] ||
+        candidate['end']!=keySpan['end']) continue;
     if(candidate['start']!<=wanted['start']! && candidate['end']!>=wanted['end']!) {
       final width=candidate['end']!-candidate['start']!;
       if(width<bestWidth) { best=value;bestWidth=width; }
