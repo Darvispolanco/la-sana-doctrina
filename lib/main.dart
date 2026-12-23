@@ -275,6 +275,91 @@ List<String> expandChainedBibleReferences(
   }
   return expanded;
 }
+
+/// Resuelve el comentario más específico que cubre el pasaje solicitado.
+Map<String, dynamic>? findCoveringExegesisCommentary({
+  required String reference,
+  required Map<String, dynamic> commentaries,
+  required List<Map<String, dynamic>> books,
+}) {
+  String norm(String s) => s.toLowerCase()
+      .replaceAll('á','a').replaceAll('é','e').replaceAll('í','i')
+      .replaceAll('ó','o').replaceAll('ú','u').replaceAll('ü','u')
+      .replaceAll('–','-').replaceAll('—','-')
+      .replaceAll(RegExp(r'\s+'),' ').trim();
+  final ordered = [...books]..sort((a,b) =>
+      (b['name'] as String).length.compareTo((a['name'] as String).length));
+  Map<String,int>? span(String raw) {
+    final citation = norm(raw).split(',').first.trim();
+    Map<String,dynamic>? book;
+    String? loc;
+    for (final item in ordered) {
+      final name = norm(item['name'] as String);
+      if (citation.startsWith('$name ')) {
+        book = item; loc = citation.substring(name.length).trim(); break;
+      }
+    }
+    if (book == null || loc == null) return null;
+    final chapters = (book['chapters'] as List).cast<Map<String,dynamic>>();
+    int maxVerse(Map<String,dynamic> ch) =>
+      (ch['verses'] as List).cast<Map<String,dynamic>>().fold<int>(0,(m,v) {
+        final n=(v['endNumber'] as int?) ?? (v['number'] as int);
+        return n>m?n:m;
+      });
+    int? pos(int ch,int verse) {
+      var offset=0;
+      for(final item in chapters) {
+        final n=item['number'] as int, max=maxVerse(item);
+        if(n==ch) return verse>=1 && verse<=max ? offset+verse : null;
+        if(n<ch) offset+=max;
+      }
+      return null;
+    }
+    int c1,v1,c2,v2;
+    final vr=RegExp(r'^(\d{1,3}):(\d{1,3})(?:\s*-\s*(?:(\d{1,3}):)?(\d{1,3}))?$').firstMatch(loc);
+    if(vr!=null) {
+      c1=int.parse(vr.group(1)!); v1=int.parse(vr.group(2)!);
+      c2=int.tryParse(vr.group(3)??'')??c1;
+      v2=int.tryParse(vr.group(4)??'')??v1;
+    } else {
+      final cr=RegExp(r'^(\d{1,3})(?:\s*-\s*(\d{1,3}))?$').firstMatch(loc);
+      if(cr==null) return null;
+      final x=int.parse(cr.group(1)!);
+      final y=int.tryParse(cr.group(2)??'')??x;
+      if(chapters.length==1) { c1=1;v1=x;c2=1;v2=y; }
+      else {
+        c1=x;v1=1;c2=y;
+        Map<String,dynamic>? last;
+        for(final ch in chapters) { if(ch['number']==y) last=ch; }
+        if(last==null) return null;
+        v2=maxVerse(last);
+      }
+    }
+    if(c2<c1 || (c2==c1 && v2<v1)) return null;
+    final start=pos(c1,v1), end=pos(c2,v2);
+    if(start==null || end==null || end<start) return null;
+    return {'start':start,'end':end};
+  }
+  final wanted=span(reference);
+  if(wanted==null) return null;
+  final exact=commentaries[norm(reference)];
+  if(exact is Map<String,dynamic>) return exact;
+  Map<String,dynamic>? best;
+  var bestWidth=1<<62;
+  for(final entry in commentaries.entries) {
+    final value=entry.value;
+    if(value is! Map<String,dynamic>) continue;
+    final scope=value['scope'] is String ? value['scope'] as String : entry.key;
+    final candidate=span(scope) ?? span(entry.key);
+    if(candidate==null) continue;
+    if(candidate['start']!<=wanted['start']! && candidate['end']!>=wanted['end']!) {
+      final width=candidate['end']!-candidate['start']!;
+      if(width<bestWidth) { best=value;bestWidth=width; }
+    }
+  }
+  return best;
+}
+
 class BiblePassageDialog extends StatefulWidget {
   const BiblePassageDialog({
     super.key,
@@ -599,7 +684,9 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     if (selected.isEmpty || covered.length != wanted.length) {
       throw FormatException('La referencia contiene versículos inexistentes o incompletos en la RV1909.');
     }
-    final normalizedReference = _normalizeBook(reference)
+    // Canonicaliza el nombre del libro, pero conserva la referencia original
+    // para que la numeración RV1909 no altere la búsqueda del comentario.
+    final normalizedReference = '$rawBook ${match.group(2)}:${match.group(3)}'
         .replaceAll(RegExp(r'\s+'), ' ')
         .replaceAll('–', '-')
         .trim();
@@ -625,13 +712,18 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
           final payload = jsonDecode(segmentSource) as Map<String, dynamic>;
           final additions =
               payload['commentaries'] as Map<String, dynamic>? ?? {};
-          commentaries.addAll(additions);
+          for (final entry in additions.entries) {
+            commentaries.putIfAbsent(entry.key, () => entry.value);
+          }
         } catch (error) {
           debugPrint('No se pudo cargar el segmento exegético $segment: $error');
         }
       }
-      final value = commentaries[normalizedReference];
-      if (value is Map<String, dynamic>) curatedCommentary = value;
+      curatedCommentary = findCoveringExegesisCommentary(
+        reference: normalizedReference,
+        commentaries: commentaries,
+        books: books,
+      );
     } catch (error) {
       debugPrint('No se pudo cargar el corpus exegético: $error');
     }
