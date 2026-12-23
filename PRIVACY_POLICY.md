@@ -12,6 +12,10 @@ https://github.com/Darvispolanco/la-sana-doctrina/issues
 
 Las consultas publicadas allí pueden ser visibles para otras personas. No incluya contraseñas ni información personal sensible.
 
+## 2. Sitio web y distribución oficial
+
+La Sana Doctrina cuenta con un sitio web oficial: https://darvispolanco.github.io/la-sana-doctrina/. La aplicación Android está publicada en Uptodown y puede consultarse y descargarse desde su ficha oficial: https://la-sana-doctrina.uptodown.com/android. Estos enlaces identifican los canales oficiales del proyecto. La descarga, navegación e instalación se realizan mediante los servicios externos correspondientes y están sujetas también a sus políticas de privacidad y condiciones. El proyecto no recibe automáticamente los datos que el usuario proporcione a esos servicios.
+
 ## 2. Cuentas y registro
 
 La versión actual de La Sana Doctrina no ofrece creación de cuentas, inicio de sesión ni perfiles de usuario. La aplicación no solicita nombre, correo electrónico ni número telefónico para utilizar sus funciones principales.
@@ -32,7 +36,7 @@ La sección **Apoyar el proyecto** incluye un enlace que abre LAFISE Digital fue
 
 La aplicación no incorpora funciones de registro de cuentas ni solicita al usuario acceso a sus contactos, cámara, micrófono o fotografías para ofrecer sus funciones principales. En esta versión no se integra un servicio propio de analítica ni un sistema propio de perfiles de usuario.
 
-## 6. Conexión a Internet y terceros
+## 7. Conexión a Internet y terceros
 
 El contenido bíblico y los demás recursos integrados conservan una copia local para funcionar sin conexión. Cuando hay Internet, la aplicación puede comprobar actualizaciones de contenido para estudios, documentos de Defensa, evaluaciones, términos del diccionario y recursos visuales de perfil y portada desde GitHub Pages. Cada recurso se descarga individualmente, se valida mediante tamaño y SHA-256 y se guarda en el almacenamiento privado de la aplicación; no se entrega como archivo suelto en la carpeta Descargas. La aplicación utiliza esa copia al volver a cargar el contenido y conserva el recurso integrado como respaldo sin conexión. El icono del lanzador de Android forma parte de los recursos nativos y sus cambios requieren una actualización de la aplicación.
 
@@ -44,27 +48,27 @@ https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
 
 Shorebird trata los datos técnicos necesarios para prestar su servicio de actualización de código conforme a sus políticas y condiciones: https://shorebird.dev/
 
-## 7. Conservación y eliminación
+## 8. Conservación y eliminación
 
 Los identificadores de elementos guardados permanecen en el dispositivo hasta que el usuario los quite de Guardados, borre los datos de la aplicación o la desinstale.
 
 La aplicación no mantiene cuentas ni una base de datos propia en servidores. No almacena pagos ni códigos de retiro. Los datos técnicos tratados por GitHub y, cuando se active, Shorebird, se rigen por las políticas de esos proveedores. Si el usuario inicia una conversación por WhatsApp, el tratamiento de los mensajes corresponde a WhatsApp y se rige por sus políticas.
 
-## 8. Seguridad
+## 9. Seguridad
 
 Los datos de Guardados se almacenan en el espacio privado de la aplicación en el dispositivo. La aplicación no transmite esa lista a un servidor propio.
 
 La aplicación utiliza conexiones HTTPS para comunicarse con los servicios externos de actualización. Ningún método de almacenamiento o transmisión puede garantizar seguridad absoluta.
 
-## 9. Privacidad de menores
+## 10. Privacidad de menores
 
 La aplicación no solicita datos personales para crear una cuenta y no integra publicidad. Si cambia el público objetivo o se incorpora un nuevo servicio que trate datos personales o técnicos, esta política se actualizará antes de habilitarlo.
 
-## 10. Cambios en esta política
+## 11. Cambios en esta política
 
 Esta política puede actualizarse cuando cambien las funciones de la aplicación, los SDK integrados o los requisitos legales y de las plataformas. La fecha de actualización aparecerá al comienzo del documento.
 
-## 11. Documentación de terceros
+## 12. Documentación de terceros
 
 - [Declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)
 - [Shorebird](https://shorebird.dev/)
