@@ -680,10 +680,14 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   Future<String> _readContextualPassage(String reference) async {
     final bible = await _offlineBible;
     final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
-    final match = RegExp(r'^(.*?)\s+(.+)$').firstMatch(reference.trim());
-    if (match == null) throw FormatException('Referencia no válida: $reference');
-
-    final rawBook = _normalizeBook(_canonicalBookAlias(match.group(1)!));
+    final trimmedReference = reference.trim();
+    final separator = trimmedReference.lastIndexOf(' ');
+    if (separator <= 0 || separator == trimmedReference.length - 1) {
+      throw FormatException('Referencia no válida: $reference');
+    }
+    final rawBookInput = trimmedReference.substring(0, separator);
+    final rawLocationInput = trimmedReference.substring(separator + 1);
+    final rawBook = _normalizeBook(_canonicalBookAlias(rawBookInput));
     Map<String, dynamic>? selectedBook;
     for (final book in books) {
       final name = _normalizeBook(book['name'] as String);
@@ -705,7 +709,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
         .map((book) => _normalizeBook(book['name'] as String))
         .toSet();
 
-    final rawLocation = match.group(2)!.trim()
+    final rawLocation = rawLocationInput.trim()
         .replaceAll('–', '-').replaceAll('—', '-');
     final normalizedLocation = chapters.length == 1 && !rawLocation.contains(':')
         ? '1:$rawLocation'
