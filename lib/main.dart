@@ -290,7 +290,9 @@ Map<String, dynamic>? findCoveringExegesisCommentary({
   final ordered = [...books]..sort((a,b) =>
       (b['name'] as String).length.compareTo((a['name'] as String).length));
   Map<String,int>? span(String raw) {
-    final citation = norm(raw).split(',').first.trim();
+    // A disjoint reference must never be mistaken for its first segment.
+    if (raw.contains(',')) return null;
+    final citation = norm(raw);
     Map<String,dynamic>? book;
     String? loc;
     for (final item in ordered) {
@@ -338,7 +340,7 @@ Map<String, dynamic>? findCoveringExegesisCommentary({
     if(c2<c1 || (c2==c1 && v2<v1)) return null;
     final start=pos(c1,v1), end=pos(c2,v2);
     if(start==null || end==null || end<start) return null;
-    return {'start':start,'end':end};
+    return {'start':start,'end':end,'book':ordered.indexOf(book)};
   }
   final wanted=span(reference);
   if(wanted==null) return null;
@@ -365,7 +367,8 @@ Map<String, dynamic>? findCoveringExegesisCommentary({
         candidate['book']!=keySpan['book'] ||
         candidate['start']!=keySpan['start'] ||
         candidate['end']!=keySpan['end']) continue;
-    if(candidate['start']!<=wanted['start']! && candidate['end']!>=wanted['end']!) {
+    if(candidate['book']==wanted['book'] &&
+        candidate['start']!<=wanted['start']! && candidate['end']!>=wanted['end']!) {
       final width=candidate['end']!-candidate['start']!;
       if(width<bestWidth) { best=value;bestWidth=width; }
     }
