@@ -42,16 +42,10 @@
       "sections": 10,
       "uniqueReferenceGroups": 33,
       "coveredByExistingCuratedScopes": 29,
-      "missingIndependentScopes": [
-        "Deuteronomio 31:24-26",
-        "Nehemías 8:1-8",
-        "Salmo 119:89"
-      ],
-      "requiresNormalization": [
-        "Judas 3"
-      ],
-      "coverage": "Comprobación puntual tras integrar el corpus de 1,328 claves únicas: siguen faltando los ámbitos independientes Deuteronomio 31:24-26, Nehemías 8:1-8 y Salmos 119:89. Existe una clave Judas 3, pero requiere normalización en el parser antes de considerarla resuelta. No se marca completo.",
-      "blocker": "La integración general se fusionó en main mediante PR #137, pero el Estudio 110 sigue pendiente de los tres ámbitos exegéticos y de normalizar Judas 3. La ejecución CI #1670 pasó análisis, pruebas, referencias bíblicas y catálogo; no ejecutó una auditoría específica de cobertura ni publicó un parche.",
+      "missingIndependentScopes": [],
+      "requiresNormalization": [],
+      "coverage": "33 de 33 grupos de referencias cubiertos tras incorporar los tres ámbitos independientes y normalizar Judas 3. Pendiente ejecución CI posterior a la corrección del parser.",
+      "blocker": "No hay bloqueo estructural conocido en el corpus; falta CI integral de GitHub Actions para certificar análisis, pruebas y compilación.",
       "implementation": {
         "addedScopes": [
           "Deuteronomio 31:24-26",
@@ -60,12 +54,17 @@
         ],
         "judasNormalization": "implemented",
         "tests": "test/study_110_exegesis_test.dart",
-        "validation": "Validación estructural JSON aprobada; CI integral pendiente tras corrección de lib/main.dart."
-      }
+        "validation": "JSON y estructura de los 266 comentarios suplementarios verificados; parser y prueba de Judas incorporados. CI integral posterior al último commit pendiente."
+      },
+      "addedIndependentScopes": [
+        "Deuteronomio 31:24-26",
+        "Nehemías 8:1-8",
+        "Salmos 119:89"
+      ]
     }
   },
   "nextStudy": 110,
-  "lastBlocker": "Corpus pausado en estudio 110; pendiente CI integral antes de certificar cobertura.",
+  "lastBlocker": "Corpus del Estudio 110 estructuralmente completo; pendiente CI integral para certificación final.",
   "lastVerifiedWorkflow": {
     "run": 51190711293,
     "runNumber": 1670,
@@ -92,6 +91,6 @@
     "lastStudy": 110,
     "nextStudy": null,
     "scope": "No continuar con el estudio 111 hasta nueva instrucción.",
-    "validation": "JSON válido; 266 comentarios suplementarios con nueve secciones y bibliografía; tres ámbitos del estudio 110 presentes. Corrección de duplicación de main.dart y normalización Judas 3. CI integral pendiente."
+    "validation": "Corpus pausado en Estudio 110. 266 comentarios suplementarios válidos, tres ámbitos independientes incorporados y Judas 3 normalizado. CI integral pendiente; no publicar APK ni parche."
   }
 }
