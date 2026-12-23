@@ -196,12 +196,12 @@ class _TtsReaderControlsState extends State<TtsReaderControls> with AutomaticKee
         // Corrige el "1" suelto que aparece en algunos contenidos antiguos
         // antes de una frase tras punto; no altera "1. ..." ni "1 Juan".
         .replaceAllMapped(
-          RegExp(r'(?<=[.!?]\\s)1\\s+([a-záéíóúñ])', caseSensitive: false),
+          RegExp(r'(?<=[.!?]\s)1\s+([a-záéíóúñ])', caseSensitive: false),
           (match) => match.group(1)!.toUpperCase(),
         )
         // Algunos encabezados heredados llegaron como "1 Introducción".
         .replaceAll(
-          RegExp(r'^\\s*1\\s+(?=Introducción\\b)', multiLine: true),
+          RegExp(r'^\s*1\s+(?=Introducción\b)', multiLine: true),
           '',
         )
         .replaceAll(RegExp(r'\n{3,}'), '\n\n')
