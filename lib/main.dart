@@ -2895,8 +2895,7 @@ class PrivacyPolicyPage extends StatelessWidget {
       ),
     );
   }
-}
-).hasMatch(normalized)) {
+}).hasMatch(normalized)) {
     return '1:$normalized';
   }
   if (book == '2 corintios') {
