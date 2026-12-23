@@ -16,23 +16,23 @@ Las consultas publicadas allí pueden ser visibles para otras personas. No inclu
 
 La Sana Doctrina cuenta con un sitio web oficial: https://darvispolanco.github.io/la-sana-doctrina/. La aplicación Android está publicada en Uptodown y puede consultarse y descargarse desde su ficha oficial: https://la-sana-doctrina.uptodown.com/android. Estos enlaces identifican los canales oficiales del proyecto. La descarga, navegación e instalación se realizan mediante los servicios externos correspondientes y están sujetas también a sus políticas de privacidad y condiciones. El proyecto no recibe automáticamente los datos que el usuario proporcione a esos servicios.
 
-## 2. Cuentas y registro
+## 3. Cuentas y registro
 
 La versión actual de La Sana Doctrina no ofrece creación de cuentas, inicio de sesión ni perfiles de usuario. La aplicación no solicita nombre, correo electrónico ni número telefónico para utilizar sus funciones principales.
 
-## 3. Información guardada en el dispositivo
+## 4. Información guardada en el dispositivo
 
 La función **Guardados** almacena localmente identificadores de los estudios y documentos que el usuario marca como favoritos. Esta información se conserva en el almacenamiento privado de la aplicación mediante SharedPreferences y se utiliza para mostrar la lista de elementos guardados.
 
 El código de la aplicación no envía esa lista a un servidor. Los datos locales pueden eliminarse borrando los datos de la aplicación desde los ajustes de Android o desinstalándola. También pueden quitarse elementos individualmente desde la sección Guardados.
 
-## 4. Publicidad y contribuciones voluntarias
+## 5. Publicidad y contribuciones voluntarias
 
 La versión actual de La Sana Doctrina no integra Google Mobile Ads, AdMob, Google User Messaging Platform ni otros SDK publicitarios. No muestra anuncios, no solicita identificadores publicitarios y no realiza seguimiento publicitario.
 
 La sección **Apoyar el proyecto** incluye un enlace que abre LAFISE Digital fuera de la aplicación y un botón para contactar por WhatsApp y coordinar una contribución mediante remesa. El número de WhatsApp de contacto se muestra públicamente en la aplicación. Al pulsar el botón, WhatsApp se abre con un mensaje inicial preparado; el usuario decide si lo envía. Antes de enviar una remesa, se indica al usuario que confirme con el titular de la cuenta y directamente con LAFISE el nombre legal exacto que debe figurar como destinatario y los datos requeridos. Si el dinero se abonará a una cuenta bancaria, el destinatario debe coincidir con el titular, salvo que LAFISE confirme expresamente otra modalidad. No debe enviarse dinero hasta verificarlo con el banco o proveedor. Después del envío, puede compartir voluntariamente por esa conversación privada el banco o empresa de origen, país y ciudad de origen, nombre del remitente y destinatario, cantidad, moneda y referencia o código de retiro cuando sea necesario para verificar la operación. Se recomienda conservar el comprobante y esperar confirmación de recepción. No deben compartirse contraseñas, PIN, códigos de inicio de sesión o verificación ni números completos de tarjetas. El código de retiro es información sensible y solo debe compartirse en privado con el destinatario confirmado, nunca en espacios públicos. La aplicación no lee, procesa ni almacena mensajes, pagos, credenciales, datos bancarios o códigos de retiro. LAFISE y WhatsApp son servicios externos sujetos a sus propios términos y políticas. Antes de confirmar una operación, el usuario debe verificar los datos con el proveedor correspondiente. Toda contribución es voluntaria y nunca es requisito para utilizar las funciones educativas.
 
-## 5. Información que la aplicación no solicita
+## 6. Información que la aplicación no solicita
 
 La aplicación no incorpora funciones de registro de cuentas ni solicita al usuario acceso a sus contactos, cámara, micrófono o fotografías para ofrecer sus funciones principales. En esta versión no se integra un servicio propio de analítica ni un sistema propio de perfiles de usuario.
 
