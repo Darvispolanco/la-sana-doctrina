@@ -222,57 +222,135 @@ String normalizeRv1909Location(String bookName, String location) {
   return normalized;
 }
 
-/// Busca una coincidencia exacta o el comentario más específico que cubra
-/// completamente la referencia solicitada.
+class _CommentaryReferenceSpan {
+  const _CommentaryReferenceSpan({
+    required this.book,
+    required this.startChapter,
+    required this.startVerse,
+    required this.endChapter,
+    required this.endVerse,
+  });
+
+  final String book;
+  final int startChapter;
+  final int startVerse;
+  final int endChapter;
+  final int endVerse;
+
+  bool covers(_CommentaryReferenceSpan other) {
+    final startsBefore = startChapter < other.startChapter ||
+        (startChapter == other.startChapter && startVerse <= other.startVerse);
+    final endsAfter = endChapter > other.endChapter ||
+        (endChapter == other.endChapter && endVerse >= other.endVerse);
+    return book == other.book && startsBefore && endsAfter;
+  }
+
+  int get width =>
+      (endChapter - startChapter) * 100000 + endVerse - startVerse;
+}
+
+_CommentaryReferenceSpan? _parseCommentaryReference(
+  String reference,
+  Set<String> singleChapterBooks,
+) {
+  final trimmed = reference.trim().replaceAll('–', '-').replaceAll('—', '-');
+  final separator = trimmed.lastIndexOf(' ');
+  if (separator <= 0 || separator == trimmed.length - 1) return null;
+  final book = trimmed.substring(0, separator).toLowerCase()
+      .replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i')
+      .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u')
+      .replaceAll(RegExp(r'\s+'), ' ').trim();
+  final location = trimmed.substring(separator + 1).trim();
+
+  final withVerses =
+      RegExp(r'^(\d{1,3}):(\d+)(?:-(?:(\d{1,3}):)?(\d+))?$')
+          .firstMatch(location);
+  if (withVerses != null) {
+    final startChapter = int.parse(withVerses.group(1)!);
+    final startVerse = int.parse(withVerses.group(2)!);
+    final endChapter = int.tryParse(withVerses.group(3) ?? '') ?? startChapter;
+    final endVerse = int.tryParse(withVerses.group(4) ?? '') ?? startVerse;
+    if (endChapter < startChapter ||
+        (endChapter == startChapter && endVerse < startVerse)) {
+      return null;
+    }
+    return _CommentaryReferenceSpan(
+      book: book,
+      startChapter: startChapter,
+      startVerse: startVerse,
+      endChapter: endChapter,
+      endVerse: endVerse,
+    );
+  }
+
+  final withoutChapter =
+      RegExp(r'^(\d{1,3})(?:-(\d{1,3}))?$').firstMatch(location);
+  if (withoutChapter == null) return null;
+  final first = int.parse(withoutChapter.group(1)!);
+  final last = int.tryParse(withoutChapter.group(2) ?? '') ?? first;
+  if (last < first) return null;
+
+  if (singleChapterBooks.contains(book)) {
+    return _CommentaryReferenceSpan(
+      book: book,
+      startChapter: 1,
+      startVerse: first,
+      endChapter: 1,
+      endVerse: last,
+    );
+  }
+
+  return _CommentaryReferenceSpan(
+    book: book,
+    startChapter: first,
+    startVerse: 1,
+    endChapter: last,
+    endVerse: 100000,
+  );
+}
+
+/// Agrega segmentos sin permitir que un archivo complementario reemplace
+/// comentarios que ya existen en el corpus principal.
+void mergeCommentarySegmentPreservingExisting(
+  Map<String, dynamic> target,
+  Map<String, dynamic> additions,
+) {
+  for (final entry in additions.entries) {
+    target.putIfAbsent(entry.key, () => entry.value);
+  }
+}
+
+/// Resuelve una referencia exacta o el comentario de ámbito más específico
+/// que cubre por completo el pasaje solicitado.
 Map<String, dynamic>? findCuratedCommentaryForReference(
   Map<String, dynamic> commentaries,
-  String normalizedReference,
-) {
-  final exact = commentaries[normalizedReference];
+  String normalizedReference, {
+  Set<String> singleChapterBooks = const {
+    'abdias', 'filemon', '2 juan', '3 juan', 'judas',
+  },
+}) {
+  final normalized = normalizedReference.trim()
+      .toLowerCase()
+      .replaceAll('á', 'a').replaceAll('é', 'e').replaceAll('í', 'i')
+      .replaceAll('ó', 'o').replaceAll('ú', 'u').replaceAll('ü', 'u')
+      .replaceAll('–', '-').replaceAll('—', '-')
+      .replaceAll(RegExp(r'\s+'), ' ');
+  final exact = commentaries[normalized];
   if (exact is Map<String, dynamic>) return exact;
 
-  String normalizeBook(String value) => value
-      .toLowerCase()
-      .replaceAll('á', 'a')
-      .replaceAll('é', 'e')
-      .replaceAll('í', 'i')
-      .replaceAll('ó', 'o')
-      .replaceAll('ú', 'u')
-      .replaceAll('ü', 'u')
-      .replaceAll(RegExp(r'\s+'), ' ')
-      .trim();
-
-  final requested = RegExp(r'^(.*?)\s+(\d{1,3}):(\d+)(?:-(\d+))?$')
-      .firstMatch(normalizedReference.trim());
+  final requested = _parseCommentaryReference(normalized, singleChapterBooks);
   if (requested == null) return null;
 
-  final requestedBook = normalizeBook(requested.group(1)!);
-  final requestedChapter = int.parse(requested.group(2)!);
-  final requestedStart = int.parse(requested.group(3)!);
-  final requestedEnd = int.tryParse(requested.group(4) ?? '') ?? requestedStart;
-  if (requestedStart > requestedEnd) return null;
-
   Map<String, dynamic>? best;
-  var bestWidth = 1 << 30;
+  var bestWidth = 1 << 62;
   for (final entry in commentaries.entries) {
     final candidate = entry.value;
     if (candidate is! Map<String, dynamic>) continue;
-    final parsed = RegExp(r'^(.*?)\s+(\d{1,3}):(\d+)(?:-(\d+))?$')
-        .firstMatch(entry.key.trim());
-    if (parsed == null || normalizeBook(parsed.group(1)!) != requestedBook) {
-      continue;
-    }
-    if (int.parse(parsed.group(2)!) != requestedChapter) continue;
-
-    final candidateStart = int.parse(parsed.group(3)!);
-    final candidateEnd = int.tryParse(parsed.group(4) ?? '') ?? candidateStart;
-    if (candidateStart > requestedStart || candidateEnd < requestedEnd) {
-      continue;
-    }
-    final width = candidateEnd - candidateStart;
-    if (width < bestWidth) {
+    final parsed = _parseCommentaryReference(entry.key, singleChapterBooks);
+    if (parsed == null || !parsed.covers(requested)) continue;
+    if (parsed.width < bestWidth) {
       best = candidate;
-      bestWidth = width;
+      bestWidth = parsed.width;
     }
   }
   return best;
@@ -602,16 +680,10 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
   Future<String> _readContextualPassage(String reference) async {
     final bible = await _offlineBible;
     final books = (bible['books'] as List<dynamic>).cast<Map<String, dynamic>>();
-    final match = RegExp(r'^(.*?)\s+(\d{1,3}):(.+)$').firstMatch(reference.trim());
+    final match = RegExp(r'^(.*?)\s+(.+)$').firstMatch(reference.trim());
     if (match == null) throw FormatException('Referencia no válida: $reference');
+
     final rawBook = _normalizeBook(_canonicalBookAlias(match.group(1)!));
-    final mappedLocation = normalizeRv1909Location(
-      _canonicalBookAlias(match.group(1)!),
-      '${match.group(2)}:${match.group(3)}',
-    );
-    final mappedMatch =
-        RegExp(r'^(\d{1,3}):(.+)$').firstMatch(mappedLocation)!;
-    final chapterNo = int.parse(mappedMatch.group(1)!);
     Map<String, dynamic>? selectedBook;
     for (final book in books) {
       final name = _normalizeBook(book['name'] as String);
@@ -622,43 +694,94 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
         break;
       }
     }
-    if (selectedBook == null) throw FormatException('No se identificó el libro: ${match.group(1)}');
-    final chapters = (selectedBook['chapters'] as List<dynamic>).cast<Map<String, dynamic>>();
-    Map<String, dynamic>? chapter;
-    for (final item in chapters) {
-      if (item['number'] == chapterNo) chapter = item;
+    if (selectedBook == null) {
+      throw FormatException('No se identificó el libro: \${match.group(1)}');
     }
-    if (chapter == null) throw FormatException('No se encontró el capítulo $chapterNo.');
-    final wanted = <int>{};
-    for (final part in mappedMatch.group(2)!.replaceAll('–', '-').split(',')) {
-      final range = RegExp(r'^\s*(\d+)\s*(?:-\s*(\d+))?\s*$').firstMatch(part);
-      if (range == null) throw FormatException('Tramo de versículos no válido: $part');
-      final first = int.parse(range.group(1)!);
-      final last = int.tryParse(range.group(2) ?? '') ?? first;
-      if (last < first || last - first > 100) throw FormatException('Rango de versículos no válido.');
-      for (var n = first; n <= last; n++) { wanted.add(n); }
+
+    final chapters =
+        (selectedBook['chapters'] as List<dynamic>).cast<Map<String, dynamic>>();
+    final singleChapterBooks = books
+        .where((book) => (book['chapters'] as List<dynamic>).length == 1)
+        .map((book) => _normalizeBook(book['name'] as String))
+        .toSet();
+
+    final rawLocation = match.group(2)!.trim()
+        .replaceAll('–', '-').replaceAll('—', '-');
+    final normalizedLocation = chapters.length == 1 && !rawLocation.contains(':')
+        ? '1:$rawLocation'
+        : rawLocation;
+    final locationMatch = RegExp(
+      r'^(\d{1,3})(?::(\d+)(?:-(?:(\d{1,3}):)?(\d+))?)?$',
+    ).firstMatch(normalizedLocation);
+    if (locationMatch == null) {
+      throw FormatException('La referencia no tiene un formato válido: $reference');
     }
-    final verses = (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
-    final selected = verses.where((v) {
-      final first = v['number'] as int;
-      final last = (v['endNumber'] as int?) ?? first;
-      return wanted.any((number) => number >= first && number <= last);
-    }).toList();
-    final covered = <int>{};
-    for (final verse in selected) {
-      final first = verse['number'] as int;
-      final last = (verse['endNumber'] as int?) ?? first;
-      for (var number = first; number <= last; number++) {
-        if (wanted.contains(number)) covered.add(number);
+
+    final startChapter = int.parse(locationMatch.group(1)!);
+    final startVerse = int.tryParse(locationMatch.group(2) ?? '');
+    final endChapter = int.tryParse(locationMatch.group(3) ?? '') ?? startChapter;
+    final endVerse = int.tryParse(locationMatch.group(4) ?? '') ?? startVerse;
+    final mappedLocation = normalizeRv1909Location(
+      selectedBook['name'] as String,
+      normalizedLocation,
+    );
+    final selectedText = await _readOfflinePassage(
+      '\${selectedBook['name']} $mappedLocation',
+    );
+    if (selectedText.startsWith('No se pudo ') ||
+        selectedText.startsWith('No se encontró ') ||
+        selectedText.startsWith('El rango ') ||
+        selectedText.startsWith('La referencia ') ||
+        selectedText.startsWith('La selección ') ||
+        selectedText.startsWith('La referencia contiene')) {
+      throw FormatException(selectedText);
+    }
+
+    Map<String, dynamic>? findChapter(int number) {
+      for (final item in chapters) {
+        if (item['number'] == number) return item;
       }
+      return null;
     }
-    if (selected.isEmpty || covered.length != wanted.length) {
-      throw FormatException('La referencia contiene versículos inexistentes o incompletos en la RV1909.');
+
+    String serializeContext(
+      Map<String, dynamic>? chapter,
+      bool before,
+      int? boundary,
+    ) {
+      if (chapter == null || boundary == null) return '';
+      final verses =
+          (chapter['verses'] as List<dynamic>).cast<Map<String, dynamic>>();
+      final filtered = verses.where((verse) {
+        final first = verse['number'] as int;
+        final last = (verse['endNumber'] as int?) ?? first;
+        return before ? last < boundary : first > boundary;
+      }).toList();
+      final chosen = before
+          ? filtered.length > 3
+              ? filtered.sublist(filtered.length - 3)
+              : filtered
+          : filtered.length > 3
+              ? filtered.sublist(0, 3)
+              : filtered;
+      return chosen.map((verse) {
+        final first = verse['number'] as int;
+        final last = (verse['endNumber'] as int?) ?? first;
+        final label = last > first ? '$first-$last' : '$first';
+        return '$label: \${verse['text']}';
+      }).join('\n');
     }
-    final normalizedReference = _normalizeBook(reference)
-        .replaceAll(RegExp(r'\s+'), ' ')
-        .replaceAll('–', '-')
-        .trim();
+
+    final firstChapterData = findChapter(startChapter);
+    final lastChapterData = findChapter(endChapter);
+    if (firstChapterData == null || lastChapterData == null) {
+      throw FormatException('No se encontró el capítulo indicado en la RV1909.');
+    }
+
+    final normalizedReference = _normalizeBook(
+      '\${selectedBook['name']} $rawLocation',
+    ).replaceAll(RegExp(r'\s+'), ' ').replaceAll('–', '-').trim();
+
     Map<String, dynamic>? curatedCommentary;
     try {
       final commentarySource = await ContentUpdateService.loadTextLatest(
@@ -681,7 +804,7 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
           final payload = jsonDecode(segmentSource) as Map<String, dynamic>;
           final additions =
               payload['commentaries'] as Map<String, dynamic>? ?? {};
-          commentaries.addAll(additions);
+          mergeCommentarySegmentPreservingExisting(commentaries, additions);
         } catch (error) {
           debugPrint('No se pudo cargar el segmento exegético $segment: $error');
         }
@@ -689,30 +812,28 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       curatedCommentary = findCuratedCommentaryForReference(
         commentaries,
         normalizedReference,
+        singleChapterBooks: singleChapterBooks,
       );
     } catch (error) {
       debugPrint('No se pudo cargar el corpus exegético: $error');
     }
-    final firstNo = wanted.reduce((a, b) => a < b ? a : b);
-    final lastNo = wanted.reduce((a, b) => a > b ? a : b);
-    final before = verses.where((v) {
-      final end = (v['endNumber'] as int?) ?? (v['number'] as int);
-      return end < firstNo && end >= firstNo - 3;
-    }).toList();
-    final after = verses.where((v) =>
-        (v['number'] as int) > lastNo &&
-        (v['number'] as int) <= lastNo + 3).toList();
-    String serialize(List<Map<String, dynamic>> items) => items.map((v) {
-      final first = v['number'] as int;
-      final end = (v['endNumber'] as int?) ?? first;
-      final label = end > first ? '$first-$end' : '$first';
-      return '$label: ${v['text']}';
-    }).join('\n');
-    return jsonEncode({'book': selectedBook['name'], 'chapter': chapterNo,
-      'before': serialize(before), 'selected': serialize(selected), 'after': serialize(after),
-      'commentary': curatedCommentary});
-  }
 
+    final before = startVerse == null
+        ? ''
+        : serializeContext(firstChapterData, true, startVerse);
+    final after = endVerse == null
+        ? ''
+        : serializeContext(lastChapterData, false, endVerse);
+
+    return jsonEncode({
+      'book': selectedBook['name'],
+      'chapter': startChapter,
+      'before': before,
+      'selected': selectedText,
+      'after': after,
+      'commentary': curatedCommentary,
+    });
+  }
 
   Widget _buildExegesisContent(String contextualData) {
     final data = jsonDecode(contextualData) as Map<String, dynamic>;
