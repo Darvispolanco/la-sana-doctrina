@@ -684,7 +684,9 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
     if (selected.isEmpty || covered.length != wanted.length) {
       throw FormatException('La referencia contiene versículos inexistentes o incompletos en la RV1909.');
     }
-    final normalizedReference = _normalizeBook(reference)
+    // Canonicaliza el nombre del libro, pero conserva la referencia original
+    // para que la numeración RV1909 no altere la búsqueda del comentario.
+    final normalizedReference = '$rawBook ${match.group(2)}:${match.group(3)}'
         .replaceAll(RegExp(r'\s+'), ' ')
         .replaceAll('–', '-')
         .trim();
