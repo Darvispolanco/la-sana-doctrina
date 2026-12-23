@@ -634,7 +634,11 @@ class _BiblePassageDialogState extends State<BiblePassageDialog> {
       final alternateReference = normalizedReference.startsWith('judas 1:')
           ? normalizedReference.replaceFirst('judas 1:', 'judas ')
           : normalizedReference;
-      final value = commentaries[normalizedReference] ?? commentaries[alternateReference];
+      final psalmReference = normalizedReference.startsWith('salmo ')
+          ? normalizedReference.replaceFirst('salmo ', 'salmos ')
+          : normalizedReference;
+      final value = commentaries[normalizedReference] ??
+          commentaries[alternateReference] ?? commentaries[psalmReference];
       if (value is Map<String, dynamic>) curatedCommentary = value;
     } catch (error) {
       debugPrint('No se pudo cargar el corpus exegético: $error');
