@@ -81,6 +81,19 @@ void main() {
     );
   });
 
+  test('no cruza los límites entre libros bíblicos', () {
+    expect(
+      findCoveringExegesisCommentary(
+        reference: 'Juan 1:2',
+        commentaries: {
+          'hebreos 1:1-4': {'scope': 'Hebreos 1:1-4'},
+        },
+        books: books,
+      ),
+      isNull,
+    );
+  });
+
   test('no devuelve comentarios que solo cubren parte del rango', () {
     expect(
       findCoveringExegesisCommentary(
