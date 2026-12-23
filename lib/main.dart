@@ -2949,7 +2949,7 @@ class _PolicySectionState extends State<PolicySection> {
 
   List<InlineSpan> _buildBodySpans() {
     final spans = <InlineSpan>[];
-    final urlPattern = RegExp(r'https?://[^\\s]+');
+    final urlPattern = RegExp(r'https?://[^\s]+');
     var currentIndex = 0;
 
     for (final match in urlPattern.allMatches(widget.body)) {
