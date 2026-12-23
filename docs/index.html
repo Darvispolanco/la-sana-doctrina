@@ -150,7 +150,10 @@
     defensa: 'Defensa de la doctrina',
     evaluaciones: 'Evaluaciones',
     diccionario: 'Diccionario',
-    perfil: 'Perfil e identidad visual'
+    perfil: 'Perfil e identidad visual',
+    exegesis: 'Análisis exegético',
+    biblia: 'Texto bíblico',
+    configuracion: 'Configuración de la aplicación'
   };
   const safe = value => String(value ?? '').replace(/[&<>"']/g, char => ({
     '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
@@ -172,7 +175,7 @@
       const files = Object.values(manifest.files);
       const counts = {};
       for (const file of files) counts[file.category] = (counts[file.category] || 0) + 1;
-      const order = ['estudios','defensa','evaluaciones','diccionario','perfil'];
+      const order = ['estudios','defensa','evaluaciones','diccionario','exegesis','biblia','perfil','configuracion'];
       const cards = order.filter(key => counts[key]).map(key =>
         '<article class="update-item"><strong>' + labels[key] + '</strong>' +
         '<span>' + counts[key] + (key === 'perfil' ? ' recurso(s)' : ' archivo(s)') + ' disponibles en el catálogo.</span></article>'
