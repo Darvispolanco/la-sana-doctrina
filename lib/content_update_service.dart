@@ -89,15 +89,33 @@ class ContentUpdateService {
     try {
       final directory = await getApplicationSupportDirectory();
       final cache = Directory(directory.path + '/content_updates');
+      await cache.create(recursive: true);
       final file = _cachedFile(cache, path);
+      final manifest = await (_manifestFuture ??= _fetchManifest(cache));
+      final files = manifest['files'];
+      final metadata = files is Map<String, dynamic> ? files[path] : null;
+      final expectedHash = metadata is Map<String, dynamic>
+          ? (metadata['sha256'] as String? ?? '').toLowerCase()
+          : '';
+
       if (await file.exists()) {
-        unawaited(_refreshInBackground(path, file, cache));
-        return await file.readAsString();
+        final cachedBytes = await file.readAsBytes();
+        final cachedHash = sha256.convert(cachedBytes).toString();
+        if (RegExp(r'^[a-f0-9]{64}$').hasMatch(expectedHash) &&
+            cachedHash == expectedHash) {
+          return utf8.decode(cachedBytes);
+        }
+
+        // La caché antigua no coincide con el manifiesto vigente.
+        // Se descarta y se muestra el recurso íntegro incluido en la APK.
+        await file.delete();
       }
+
       unawaited(_refreshInBackground(path, file, cache));
     } catch (_) {
-      // Se utiliza el recurso incluido en la APK.
+      // Si no se puede verificar la caché, se prefiere el recurso de la APK.
     }
+
     return rootBundle.loadString(fallbackAssetPath);
   }
 
