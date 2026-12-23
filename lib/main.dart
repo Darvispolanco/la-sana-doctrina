@@ -200,6 +200,14 @@ class _BibleReferenceTextState extends State<BibleReferenceText> {
 String normalizeRv1909Location(String bookName, String location) {
   final book = bookName.toLowerCase().replaceAll('á', 'a');
   final normalized = location.trim().replaceAll('–', '-');
+  if (book == 'judas') {
+    final judasParts = normalized.split('-');
+    final isValidJudasLocation = judasParts.length <= 2 && judasParts.every((part) {
+      final verse = int.tryParse(part);
+      return verse != null && verse >= 1 && verse <= 25;
+    });
+    if (isValidJudasLocation) return '1:$normalized';
+  }
   if (book == '2 corintios') {
     final match = RegExp(r'^13:(\d+)(?:-(\d+))?$').firstMatch(normalized);
     if (match != null) {
