@@ -97,22 +97,20 @@ class ContentUpdateService {
       final expectedHash = metadata is Map<String, dynamic>
           ? (metadata['sha256'] as String? ?? '').toLowerCase()
           : '';
+      final expectedSize = metadata is Map<String, dynamic>
+          ? metadata['size']
+          : null;
 
       if (await file.exists()) {
-        final cachedText = await file.readAsString();
-        if (expectedHash.isEmpty ||
-            sha256.convert(utf8.encode(cachedText)).toString() == expectedHash) {
-          return cachedText;
+        final cachedBytes = await file.readAsBytes();
+        final cachedHash = sha256.convert(cachedBytes).toString();
+        if (expectedHash.isNotEmpty && cachedHash == expectedHash) {
+          return utf8.decode(cachedBytes);
         }
+      }
 
-        // Nunca se muestra contenido cacheado que no coincide con el manifiesto.
-        // Se intenta recuperar la versión íntegra antes de recurrir al recurso
-        // incluido en la APK.
-        final size = metadata is Map<String, dynamic> ? metadata['size'] : null;
-        if (size is int &&
-            size > 0 &&
-            size <= _maxFileBytes &&
-            RegExp(r'^[a-f0-9]{64}
+      if (expectedHash.isNotEmpty &&
+          RegExp(r'^[a-f0-9]{64}
   }
 
   static Future<String> loadTextLatest(
@@ -434,16 +432,18 @@ class ContentUpdateService {
     }
   }
 }
-).hasMatch(expectedHash)) {
-          await _downloadAndVerify(path, file, expectedHash, size);
-          return await file.readAsString();
-        }
-      } else {
-        unawaited(_refreshInBackground(path, file, cache));
+).hasMatch(expectedHash) &&
+          expectedSize is int &&
+          expectedSize > 0 &&
+          expectedSize <= _maxFileBytes) {
+        await _downloadAndVerify(path, file, expectedHash, expectedSize);
+        return await file.readAsString();
       }
+
+      // Sin metadatos verificables, no se confía en una caché antigua.
+      unawaited(_refreshInBackground(path, file, cache));
     } catch (_) {
-      // Si la caché está desactualizada o no se puede verificar, se utiliza
-      // el recurso incluido en la APK en lugar de mostrar texto dudoso.
+      // Ante un fallo de red o verificación se utiliza el recurso de la APK.
     }
     return rootBundle.loadString(fallbackAssetPath);
   }
