@@ -374,22 +374,6 @@ class ContentUpdateService {
     Directory cache,
   ) async {
     final file = File(cache.path + '/manifest.json');
-    Map<String, dynamic>? local;
-
-    if (await file.exists()) {
-      try {
-        final decoded = jsonDecode(await file.readAsString());
-        if (decoded is Map<String, dynamic> &&
-            decoded['schemaVersion'] is int &&
-            decoded['schemaVersion'] >= 1 &&
-            decoded['files'] is Map<String, dynamic>) {
-          local = decoded;
-        }
-      } catch (_) {
-        // Se intentará recuperar el manifiesto remoto.
-      }
-    }
-
     final client = HttpClient()
       ..connectionTimeout = const Duration(seconds: 12);
     try {
@@ -428,11 +412,12 @@ class ContentUpdateService {
       return decoded;
     } catch (_) {
       _manifestFuture = null;
-      return local ??
-          <String, dynamic>{
-            'schemaVersion': 2,
-            'files': <String, dynamic>{},
-          };
+      // Un manifiesto local antiguo no sirve para validar la integridad
+      // de una caché. Sin manifiesto remoto vigente se usa el asset de la APK.
+      return <String, dynamic>{
+        'schemaVersion': 2,
+        'files': <String, dynamic>{},
+      };
     } finally {
       client.close(force: true);
     }
