@@ -93,4 +93,64 @@ void main() {
       isNull,
     );
   });
+
+  test('no confunde libros con la misma numeración', () {
+    final wrong = {'scope': 'Juan 1:1-3'};
+    expect(findCoveringExegesisCommentary(
+      reference: 'Hebreos 3:1',
+      commentaries: {'juan 1:1-3': wrong},
+      books: books,
+    ), isNull);
+  });
+
+  test('rechaza una clave exacta con alcance de otro pasaje', () {
+    expect(findCoveringExegesisCommentary(
+      reference: 'Juan 1:2',
+      commentaries: {
+        'juan 1:2': {'scope': 'Juan 2:2'},
+      },
+      books: books,
+    ), isNull);
+  });
+
+  test('rechaza un comentario cuyo alcance difiere de su clave', () {
+    expect(findCoveringExegesisCommentary(
+      reference: 'Juan 1:2',
+      commentaries: {
+        'juan 1:1-3': {'scope': 'Juan 2:1-3'},
+      },
+      books: books,
+    ), isNull);
+  });
+
+  test('no reduce referencias disjuntas al primer versículo', () {
+    expect(findCoveringExegesisCommentary(
+      reference: 'Juan 1:2,4',
+      commentaries: {
+        'juan 1:2': {'scope': 'Juan 1:2'},
+      },
+      books: books,
+    ), isNull);
+  });
+
+  test('acepta el contexto literario ampliado del comentario original', () {
+    final commentary = {
+      'scope': 'Juan 1:1-18, con atención especial a 1:1-5',
+      'title': 'El Verbo eterno hecho carne',
+    };
+    expect(findCoveringExegesisCommentary(
+      reference: 'Juan 1:1-18',
+      commentaries: {'juan 1:1-18': commentary},
+      books: books,
+    ), same(commentary));
+  });
+
+  test('acepta una cita principal dentro de su contexto ampliado', () {
+    final commentary = {'scope': 'Juan 1:1-18, con atención especial al prólogo'};
+    expect(findCoveringExegesisCommentary(
+      reference: 'Juan 1:2',
+      commentaries: {'juan 1:1-5': commentary},
+      books: books,
+    ), same(commentary));
+  });
 }

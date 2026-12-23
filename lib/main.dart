@@ -290,7 +290,9 @@ Map<String, dynamic>? findCoveringExegesisCommentary({
   final ordered = [...books]..sort((a,b) =>
       (b['name'] as String).length.compareTo((a['name'] as String).length));
   Map<String,int>? span(String raw) {
-    final citation = norm(raw).split(',').first.trim();
+    // A disjoint reference must never be mistaken for its first segment.
+    if (raw.contains(',')) return null;
+    final citation = norm(raw);
     Map<String,dynamic>? book;
     String? loc;
     for (final item in ordered) {
@@ -338,21 +340,34 @@ Map<String, dynamic>? findCoveringExegesisCommentary({
     if(c2<c1 || (c2==c1 && v2<v1)) return null;
     final start=pos(c1,v1), end=pos(c2,v2);
     if(start==null || end==null || end<start) return null;
-    return {'start':start,'end':end};
+    return {'start':start,'end':end,'book':ordered.indexOf(book)};
   }
   final wanted=span(reference);
   if(wanted==null) return null;
+  // Scope may describe a broader literary context in prose. The key identifies
+  // the focus passage; the leading scope must contain that focus.
+  bool validIdentity(String key, Map<String,dynamic> value) {
+    final focus=span(key);
+    final raw=value['scope'];
+    if(focus==null || raw is! String) return false;
+    final context=span(raw.split(',').first.trim());
+    return context!=null && context['book']==focus['book'] &&
+        context['start']!<=focus['start']! && context['end']!>=focus['end']!;
+  }
   final exact=commentaries[norm(reference)];
-  if(exact is Map<String,dynamic>) return exact;
+  if(exact is Map<String,dynamic> && validIdentity(norm(reference),exact)) {
+    return exact;
+  }
   Map<String,dynamic>? best;
   var bestWidth=1<<62;
   for(final entry in commentaries.entries) {
     final value=entry.value;
     if(value is! Map<String,dynamic>) continue;
-    final scope=value['scope'] is String ? value['scope'] as String : entry.key;
-    final candidate=span(scope) ?? span(entry.key);
+    if(!validIdentity(entry.key,value)) continue;
+    final candidate=span(entry.key);
     if(candidate==null) continue;
-    if(candidate['start']!<=wanted['start']! && candidate['end']!>=wanted['end']!) {
+    if(candidate['book']==wanted['book'] &&
+        candidate['start']!<=wanted['start']! && candidate['end']!>=wanted['end']!) {
       final width=candidate['end']!-candidate['start']!;
       if(width<bestWidth) { best=value;bestWidth=width; }
     }
