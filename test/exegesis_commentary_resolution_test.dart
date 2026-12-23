@@ -28,6 +28,19 @@ void main() {
     _book('Judas', [_chapter(1, 25)]),
   ];
 
+  test('nunca selecciona un comentario de otro libro', () {
+    expect(
+      findCoveringExegesisCommentary(
+        reference: 'Juan 1:2-3',
+        commentaries: {
+          'hebreos 3:7-4:13': {'scope': 'Hebreos 3:7-4:13'},
+        },
+        books: books,
+      ),
+      isNull,
+    );
+  });
+
   test('elige el comentario que cubre el rango más específico', () {
     final narrow = {'scope': 'Juan 1:1-3', 'title': 'Alcance específico'};
     final commentaries = <String, dynamic>{
