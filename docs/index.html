@@ -4,59 +4,141 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#14243a">
-  <meta name="description" content="Sitio oficial de La Sana Doctrina. Estudios bíblicos, defensa de la fe y política de privacidad.">
-  <title>La Sana Doctrina</title>
+  <meta name="description" content="La Sana Doctrina: aplicación Android para estudiar la Biblia, profundizar en la doctrina cristiana y fortalecer la fe con fundamento en las Escrituras.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="La Sana Doctrina — Conociendo más de Dios">
+  <meta property="og:description" content="Estudia la Palabra. Afirma la verdad. Defiende la fe con fundamento bíblico.">
+  <meta property="og:image" content="https://img.utdstc.com/icon/cd5/ba3/cd5ba3e36eadcf447d30aa70ac275db8c7105dbcb2ba8ff7708a8a7596139089">
+  <title>La Sana Doctrina | Conociendo más de Dios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;600;700&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:dark;--navy:#14243a;--gold:#d5b46a;--paper:#f7f5f0;--muted:#c7ced8}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#263e5c 0,var(--navy) 58%);color:var(--paper);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-    main{width:min(900px,92%);margin:0 auto;padding:64px 0 48px}.brand{display:inline-flex;align-items:center;gap:12px;color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
-    .mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;font-size:22px}
-    h1{font-family:Georgia,serif;font-size:clamp(2.5rem,8vw,5rem);line-height:1.02;margin:42px 0 16px;font-weight:500}
-    h1 span{color:var(--gold)}.lead{max-width:650px;color:var(--muted);font-size:1.12rem}
-    .rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:36px 0}
-    .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
-    a.card{display:block;padding:22px;border:1px solid #53647a;border-radius:16px;color:var(--paper);text-decoration:none;background:#ffffff08;transition:border-color .2s,transform .2s}
-    a.card:hover{border-color:var(--gold);transform:translateY(-2px)}.card strong{display:block;color:var(--gold);font-size:1.05rem;margin-bottom:5px}
-    footer{margin-top:60px;color:#aeb8c5;font-size:.85rem}
-
-    .updates{margin-top:34px;padding:24px;border:1px solid #53647a;border-radius:18px;background:#ffffff08}
-    .updates h2{font:500 1.8rem Georgia,serif;color:var(--gold);margin:0 0 8px}
+    :root{color-scheme:dark;--navy:#14243a;--navy-deep:#0b1728;--gold:#d5b46a;--paper:#f7f5f0;--muted:#c7ced8;--line:#53647a}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--navy-deep);color:var(--paper);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    a{color:inherit}
+    .site-header{border-bottom:1px solid #ffffff18;background:#0b1728}
+    .header-inner{width:min(1100px,92%);margin:auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--gold);font:600 .85rem 'Roboto Slab',serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+    .brand-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:12px;display:grid;place-items:center;font-size:22px}
+    nav{display:flex;gap:22px;flex-wrap:wrap}
+    nav a{color:var(--muted);text-decoration:none;font-size:.9rem}
+    nav a:hover{color:var(--gold)}
+    main{width:min(1100px,92%);margin:auto}
+    .hero{padding:78px 0 58px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:44px}
+    .eyebrow{color:var(--gold);font:600 .78rem 'Roboto Slab',serif;letter-spacing:.18em;text-transform:uppercase}
+    h1{font:600 clamp(2.6rem,7vw,5.2rem)/1.04 'Roboto Slab',Georgia,serif;margin:18px 0}
+    h1 span{color:var(--gold)}
+    .lead{max-width:650px;color:var(--muted);font-size:1.12rem}
+    .verse{color:#e6d5ad;font:italic 1rem 'Roboto Slab',serif;margin-top:24px}
+    .hero-art{border:1px solid #d5b46a55;border-radius:24px;padding:12px;background:linear-gradient(145deg,#ffffff12,#ffffff03);box-shadow:0 24px 70px #0005}
+    .hero-art img{display:block;width:100%;height:auto;border-radius:16px}
+    .section{padding:46px 0}
+    .section-heading{font:600 clamp(1.8rem,4vw,2.5rem) 'Roboto Slab',Georgia,serif;margin:0 0 10px}
+    .section-intro{max-width:720px;color:var(--muted);margin:0 0 26px}
+    .download-panel{display:grid;grid-template-columns:120px 1fr auto;align-items:center;gap:22px;padding:26px;border:1px solid var(--gold);border-radius:20px;background:linear-gradient(120deg,#d5b46a16,#ffffff06)}
+    .app-icon{width:112px;height:112px;border-radius:22px;object-fit:cover;box-shadow:0 8px 24px #0006}
+    .item{min-width:100px;width:100%;position:relative;vertical-align:top;white-space:normal;line-height:1.2}
+    .item figure{width:auto;height:100px;margin:0 0 10px;text-align:center;cursor:pointer}
+    .item figure img{width:100px;height:100px;object-fit:cover;border-radius:14px}
+    .item div.name{font-family:'Roboto Slab',serif;color:var(--paper);font-size:16px;font-weight:600;word-break:break-word;text-align:left}
+    .item div.name a{text-decoration:none;color:inherit}
+    .item div.description{font-family:'Roboto Slab',serif;color:var(--muted);font-size:13px;font-weight:300;margin-top:7px;max-width:460px}
+    .download-badge img{display:block;max-width:100%;height:auto}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .feature{padding:22px;border:1px solid var(--line);border-radius:16px;background:#ffffff08}
+    .feature h3{font:600 1.08rem 'Roboto Slab',serif;color:var(--gold);margin:0 0 8px}
+    .feature p{margin:0;color:var(--muted);font-size:.94rem}
+    .updates{margin:20px 0 54px;padding:26px;border:1px solid var(--line);border-radius:18px;background:#ffffff08}
+    .updates h2{font:600 1.8rem 'Roboto Slab',serif;color:var(--gold);margin:0 0 8px}
     .updates-intro{color:var(--muted);margin:0 0 18px}
-    .update-status{color:#c7ced8;font-size:.92rem;margin:12px 0}
-    .update-list{display:grid;gap:12px}
-    .update-item{padding:16px;border:1px solid #53647a;border-radius:12px;background:#14243a99}
+    .update-status{color:var(--muted);font-size:.92rem;margin:12px 0}
+    .update-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+    .update-item{padding:16px;border:1px solid var(--line);border-radius:12px;background:#14243a99;color:var(--muted)}
     .update-item strong{display:block;color:var(--gold);margin-bottom:4px}
-    .update-meta{font-size:.82rem;color:#aeb8c5;margin-top:8px}
-    .update-empty{color:var(--muted);padding:16px;border:1px dashed #53647a;border-radius:12px}
-    .refresh{border:1px solid var(--gold);border-radius:999px;padding:9px 16px;background:transparent;color:var(--gold);font:inherit;cursor:pointer}
+    .update-empty{color:var(--muted);padding:16px;border:1px dashed var(--line);border-radius:12px}
+    .refresh{border:1px solid var(--gold);border-radius:999px;padding:10px 18px;background:transparent;color:var(--gold);font:inherit;cursor:pointer}
     .refresh:hover{background:#d5b46a18}
-
+    .refresh:disabled{opacity:.6;cursor:wait}
+    .site-footer{border-top:1px solid #ffffff18;background:#0b1728;padding:28px 0;color:#aeb8c5;font-size:.88rem}
+    .footer-inner{width:min(1100px,92%);margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .footer-inner a{color:var(--gold);text-decoration:none}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:54px 0 34px;gap:28px}.hero-art{max-width:560px}.download-panel{grid-template-columns:90px 1fr}.app-icon{width:84px;height:84px}.download-badge{grid-column:1/-1}.download-badge img{width:fit-content}.features{grid-template-columns:1fr 1fr}nav{gap:12px}}
+    @media(max-width:480px){.header-inner{align-items:flex-start;padding:14px 0;flex-direction:column}.features{grid-template-columns:1fr}.download-panel{padding:18px}.item div.name{text-align:left}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
-<main>
-  <div class="brand"><span class="mark" aria-hidden="true">✝</span> La Sana Doctrina</div>
-  <h1>Conociendo más <span>de Dios</span></h1>
-  <p class="lead">Un espacio educativo para estudiar las Escrituras, fortalecer el conocimiento bíblico y examinar las enseñanzas con fundamento.</p>
-  <div class="rule"></div>
-  <section aria-label="Información del proyecto">
-    <p>Crecer en la verdad de las Escrituras · Tito 2:1</p>
-    <div class="links">
-      <a class="card" href="./privacidad/"><strong>Política de privacidad</strong><span>Información sobre datos, almacenamiento local y servicios publicitarios.</span></a>
-      <a class="card" href="https://github.com/Darvispolanco/la-sana-doctrina"><strong>Repositorio del proyecto</strong><span>Consulta el desarrollo y los canales públicos del proyecto.</span></a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">✝</span> La Sana Doctrina</a>
+    <nav aria-label="Navegación principal">
+      <a href="#aplicacion">La aplicación</a>
+      <a href="#contenido">Contenido</a>
+      <a href="#actualizaciones">Actualizaciones</a>
+      <a href="./privacidad/">Privacidad</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Formación bíblica · Aplicación Android</div>
+      <h1>Conociendo más <span>de Dios</span></h1>
+      <p class="lead">Estudia las Escrituras, profundiza en la doctrina cristiana y fortalece tu fe mediante recursos de formación bíblica y herramientas de consulta.</p>
+      <p class="verse">«Pero tú habla lo que está de acuerdo con la sana doctrina». — Tito 2:1</p>
+    </div>
+    <div class="hero-art">
+      <img src="https://img.utdstc.com/icon/cd5/ba3/cd5ba3e36eadcf447d30aa70ac275db8c7105dbcb2ba8ff7708a8a7596139089" alt="Icono oficial de La Sana Doctrina" width="300" height="300" fetchpriority="high">
     </div>
   </section>
 
-  <section class="updates" aria-labelledby="updates-title">
-    <h2 id="updates-title">Actualizaciones de contenido</h2>
-    <p class="updates-intro">Consulta los estudios, materiales y recursos que forman parte del catálogo de La Sana Doctrina.</p>
-    <button class="refresh" id="refresh-updates" type="button">Comprobar actualizaciones</button>
-    <p class="update-status" id="update-status" role="status" aria-live="polite">Consultando el catálogo publicado…</p>
-    <div class="update-list" id="update-list">
-      <div class="update-empty">Cargando catálogo…</div>
+  <section class="section" id="aplicacion">
+    <h2 class="section-heading">Lleva el estudio contigo</h2>
+    <p class="section-intro">La Sana Doctrina es una aplicación educativa para Android. Consulta sus recursos y descarga la versión disponible desde su ficha oficial en Uptodown.</p>
+    <div class="download-panel">
+      <img class="app-icon" src="https://img.utdstc.com/icon/cd5/ba3/cd5ba3e36eadcf447d30aa70ac275db8c7105dbcb2ba8ff7708a8a7596139089" alt="Icono de La Sana Doctrina" width="112" height="112" loading="lazy">
+      <div class="item">
+        <div class="name"><a href="https://la-sana-doctrina.uptodown.com/android" title="Descargar La Sana Doctrina">La Sana Doctrina</a></div>
+        <div class="description">Estudia la Biblia, profundiza en la doctrina y fortalece tu fe.</div>
+      </div>
+      <a class="download-badge" href="https://la-sana-doctrina.uptodown.com/android" title="Descargar La Sana Doctrina">
+        <img src="https://stc.utdstc.com/img/mediakit/download-aao-small-b.png" alt="Descargar La Sana Doctrina" loading="lazy">
+      </a>
     </div>
   </section>
-  <footer>© 2026 La Sana Doctrina · Sitio informativo del proyecto</footer>
+
+  <section class="section" id="contenido">
+    <h2 class="section-heading">Estudia. Aprende. Examina.</h2>
+    <p class="section-intro">La aplicación reúne herramientas para el estudio bíblico y la formación doctrinal.</p>
+    <div class="features">
+      <article class="feature"><h3>Estudios bíblicos</h3><p>Materiales de estudio para profundizar en las Escrituras y comprender sus enseñanzas.</p></article>
+      <article class="feature"><h3>Defensa de la fe</h3><p>Recursos de apologética para examinar afirmaciones doctrinales con fundamento bíblico.</p></article>
+      <article class="feature"><h3>Evaluaciones</h3><p>Cuestionarios para repasar los temas estudiados y comprobar su comprensión.</p></article>
+      <article class="feature"><h3>Diccionario teológico</h3><p>Consulta términos y conceptos relacionados con el estudio de la doctrina cristiana.</p></article>
+      <article class="feature"><h3>Biblia sin conexión</h3><p>Consulta el texto bíblico integrado en la aplicación sin depender de Internet.</p></article>
+      <article class="feature"><h3>Lectura y guardados</h3><p>Utiliza el lector de audio del dispositivo y conserva tus materiales favoritos.</p></article>
+    </div>
+  </section>
+
+  <section class="updates" id="actualizaciones" aria-labelledby="updates-title">
+    <h2 id="updates-title">Actualizaciones de contenido</h2>
+    <p class="updates-intro">Consulta los recursos que forman parte del catálogo publicado de La Sana Doctrina.</p>
+    <button class="refresh" id="refresh-updates" type="button">Comprobar actualizaciones</button>
+    <p class="update-status" id="update-status" role="status" aria-live="polite">Consultando el catálogo publicado…</p>
+    <div class="update-list" id="update-list"><div class="update-empty">Cargando catálogo…</div></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 La Sana Doctrina · Conociendo más de Dios</span>
+    <span><a href="./privacidad/">Política de privacidad</a> · <a href="https://github.com/Darvispolanco/la-sana-doctrina">Repositorio del proyecto</a></span>
+  </div>
+</footer>
 
 <script>
 (() => {
@@ -111,7 +193,5 @@
   loadCatalog();
 })();
 </script>
-
-</main>
 </body>
 </html>
